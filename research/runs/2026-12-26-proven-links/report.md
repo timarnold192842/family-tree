@@ -38,14 +38,14 @@ Links from a person to their child:
 
 **New people:** Thomas Polhill (h190, probable) and Thirza Lawton (h191, possible).
 
-**Seven new records:** the wills of John James Trabue and John James Dupuy (1775), the Jaudon biography (1895), the Luther story (1902), Bud Hillman in three newspaper notices (1915 and 1920), P. G. Hillman, Jr.'s obituary (1920), and the sheriff's sale of 1852.
+**Eight new records:** the wills of John James Trabue and John James Dupuy (1775), the Jaudon biography (1895), the Luther story (1902), Bud Hillman in the newspaper (1915, and two notices on one page in 1920), P. G. Hillman, Jr.'s obituary (1920), and the sheriff's sale of 1852.
 
 ## 2. What turned out wrong
 
 - Our reasons said two Swedish marriage pages name the parents. They don't.
 - Our reasons said "no record says" for ten links where we held the birth or marriage record.
 - John James Trabue died in late 1775, not 1803, and wasn't the ensign.
-- 102 fixes to the descriptions and transcriptions of about 225 records. See `text-fixes-1.json` to `text-fixes-3.json`.
+- 102 fixes to the descriptions and transcriptions of the 211 records checked. See `text-fixes-1.json` to `text-fixes-3.json`.
 
 **Hard facts that were missing, or told too softly**
 
