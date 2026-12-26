@@ -1,0 +1,1485 @@
+{
+ "en-001.jpg": {
+  "file": "capture/records/1819-02-27-will-robert-grigg.jpg",
+  "links": [
+   "352"
+  ],
+  "size": [
+   910,
+   2574
+  ]
+ },
+ "de-002.jpg": {
+  "file": "capture/records/1880-06-05-census-west-bay-city-arnold.jpg",
+  "links": [
+   "32",
+   "33"
+  ],
+  "size": [
+   1586,
+   2000
+  ]
+ },
+ "en-003.jpg": {
+  "file": "capture/records/1870-08-04-census-bartow-countryman.jpg",
+  "links": [
+   "k101"
+  ],
+  "size": [
+   3260,
+   4412
+  ]
+ },
+ "de-004.jpg": {
+  "file": "capture/records/1816-03-12-baptism-ernst-undeutsch.jpg",
+  "links": [
+   "192",
+   "193",
+   "386"
+  ],
+  "size": [
+   3000,
+   2447
+  ]
+ },
+ "de-005.jpg": {
+  "file": "capture/records/1828-marriage-card-arnold-bluemlein.jpg",
+  "links": [
+   "64",
+   "65"
+  ],
+  "size": [
+   1732,
+   2284
+  ]
+ },
+ "en-006.jpg": {
+  "file": "capture/sources/1847-05-16-baptism-maria-anna-reiz-fulda.jpg",
+  "links": [
+   "57"
+  ],
+  "size": [
+   1565,
+   606
+  ]
+ },
+ "en-007.jpg": {
+  "file": "capture/records/1868-09-29-crow-estate-receipts.jpg",
+  "links": [
+   "k101"
+  ],
+  "size": [
+   1900,
+   2990
+  ]
+ },
+ "hu-008.jpg": {
+  "file": "capture/records/1898-01-03-birth-maria-boehm.jpg",
+  "links": [
+   "26",
+   "27"
+  ],
+  "size": [
+   1900,
+   4865
+  ]
+ },
+ "hu-009.jpg": {
+  "file": "capture/records/1899-12-06-birth-johann-boehm.jpg",
+  "links": [
+   "26",
+   "27"
+  ],
+  "size": [
+   1900,
+   4544
+  ]
+ },
+ "hu-010.jpg": {
+  "file": "capture/records/1895-05-06-baptism-theresia-boehm.jpg",
+  "links": [
+   "26",
+   "27"
+  ],
+  "size": [
+   1900,
+   473
+  ]
+ },
+ "en-011.jpg": {
+  "file": "capture/records/1917-06-05-draft-card-harley-smith.jpg",
+  "links": [
+   "h10"
+  ],
+  "size": [
+   1900,
+   879
+  ]
+ },
+ "en-012.jpg": {
+  "file": "capture/records/1942-02-10-death-anna-arnold-leinberger.jpg",
+  "links": [
+   "32",
+   "33"
+  ],
+  "size": [
+   590,
+   570
+  ]
+ },
+ "en-013.jpg": {
+  "file": "capture/records/1915-08-10-death-anna-barbara-zill-arnold.jpg",
+  "links": [
+   "33"
+  ],
+  "size": [
+   472,
+   476
+  ]
+ },
+ "de-014.jpg": {
+  "file": "capture/records/1828-02-24-marriage-meyer-bluemlein.jpg",
+  "links": [
+   "65"
+  ],
+  "size": [
+   2504,
+   4232
+  ]
+ },
+ "en-015.jpg": {
+  "file": "capture/records/1954-04-23-death-certificate-louisa-smith.jpg",
+  "links": [
+   "h21",
+   "h42",
+   "h43"
+  ],
+  "size": [
+   1900,
+   3473
+  ]
+ },
+ "en-016.jpg": {
+  "file": "capture/records/1909-01-31-marriage-powell-slaton.jpg",
+  "links": [
+   "k26"
+  ],
+  "size": [
+   3600,
+   2771
+  ]
+ },
+ "de-017.jpg": {
+  "file": "capture/records/1873-08-25-baptism-theresia-pultz.jpg",
+  "links": [
+   "27"
+  ],
+  "size": [
+   1900,
+   967
+  ]
+ },
+ "en-018.jpg": {
+  "file": "capture/records/1880-06-11-census-lindsey-bandera.jpg",
+  "links": [
+   "h21",
+   "h42",
+   "h43"
+  ],
+  "size": [
+   1900,
+   1087
+  ]
+ },
+ "en-019.jpg": {
+  "file": "capture/records/1860-02-06-caveat-yarborough-will.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   1900,
+   3911
+  ]
+ },
+ "en-020.jpg": {
+  "file": "capture/originals/1853-06-13-bark-celle-arnold-gerhaeuser-closeup.jpg",
+  "links": [
+   "32"
+  ],
+  "size": [
+   1326,
+   1811
+  ]
+ },
+ "hu-021.jpg": {
+  "file": "capture/records/1904-02-26-birth-register-susanna-boehm.jpg",
+  "links": [
+   "26",
+   "27"
+  ],
+  "size": [
+   1900,
+   4221
+  ]
+ },
+ "en-022.jpg": {
+  "file": "capture/records/1850-11-01-census-lindsey-itawamba.jpg",
+  "links": [
+   "h42",
+   "h84",
+   "h85"
+  ],
+  "size": [
+   1900,
+   1402
+  ]
+ },
+ "en-023.jpg": {
+  "file": "capture/records/1918-08-22-draft-card-william-werstler.jpg",
+  "links": [
+   "h24"
+  ],
+  "size": [
+   1900,
+   1047
+  ]
+ },
+ "en-024.jpg": {
+  "file": "capture/records/1915-02-24-death-thomas-kolb.jpg",
+  "links": [
+   "34",
+   "68"
+  ],
+  "size": [
+   478,
+   486
+  ]
+ },
+ "en-025.jpg": {
+  "file": "capture/records/1880-06-23-census-bartow-countryman.jpg",
+  "links": [
+   "k101"
+  ],
+  "size": [
+   4348,
+   4524
+  ]
+ },
+ "de-026.jpg": {
+  "file": "capture/records/1875-10-17-marriage-marx-becker.jpg",
+  "links": [
+   "120",
+   "121",
+   "122",
+   "123",
+   "60",
+   "61"
+  ],
+  "size": [
+   1480,
+   620
+  ]
+ },
+ "en-027.jpg": {
+  "file": "capture/sources/1787-01-09-marriage-ullmiger-dach-fulda.jpg",
+  "links": [
+   "460",
+   "461"
+  ],
+  "size": [
+   1565,
+   368
+  ]
+ },
+ "en-028.jpg": {
+  "file": "capture/records/1860-08-17-census-lindsey-itawamba.jpg",
+  "links": [
+   "h42",
+   "h84",
+   "h85"
+  ],
+  "size": [
+   1900,
+   1480
+  ]
+ },
+ "de-029.jpg": {
+  "file": "capture/records/1821-11-11-baptism-franz-undeutsch.jpg",
+  "links": [
+   "192",
+   "193"
+  ],
+  "size": [
+   3000,
+   2451
+  ]
+ },
+ "de-030.png": {
+  "file": "capture/records/1820-01-22-marriage-ulmicher-haendler.png",
+  "links": [
+   "230",
+   "231",
+   "460",
+   "461",
+   "462",
+   "463"
+  ],
+  "size": [
+   1540,
+   320
+  ]
+ },
+ "en-031.jpg": {
+  "file": "capture/records/1900-06-19-census-smith-bandera-county.jpg",
+  "links": [
+   "h40",
+   "h81"
+  ],
+  "size": [
+   1900,
+   767
+  ]
+ },
+ "en-032.jpg": {
+  "file": "capture/sources/1810-12-18-marriage-franz-wilhelm-fischer-krah-fulda.jpg",
+  "links": [
+   "112",
+   "224"
+  ],
+  "size": [
+   910,
+   1320
+  ]
+ },
+ "de-033.jpg": {
+  "file": "capture/records/1810-05-20-marriage-johann-gottlob-undeutsch.jpg",
+  "links": [
+   "192",
+   "193",
+   "384",
+   "386"
+  ],
+  "size": [
+   8844,
+   5486
+  ]
+ },
+ "en-034.jpg": {
+  "file": "capture/records/1942-06-18-obituary-maude-powell-stalvey.jpg",
+  "links": [
+   "k26"
+  ],
+  "size": [
+   670,
+   1270
+  ]
+ },
+ "en-035.jpg": {
+  "file": "capture/originals/history-of-bay-county-1905-page-681.jpg",
+  "links": [
+   "16",
+   "17",
+   "32",
+   "33",
+   "34",
+   "35",
+   "68"
+  ],
+  "size": [
+   936,
+   1284
+  ]
+ },
+ "en-036.jpg": {
+  "file": "capture/records/1920-11-05-passport-alice-bagby.jpg",
+  "links": [
+   "h11",
+   "h22"
+  ],
+  "size": [
+   1900,
+   5107
+  ]
+ },
+ "en-037.jpg": {
+  "file": "capture/records/1920-01-15-census-smith-hunt-county.jpg",
+  "links": [
+   "h20",
+   "h21"
+  ],
+  "size": [
+   1900,
+   468
+  ]
+ },
+ "en-038.jpg": {
+  "file": "capture/records/1910-04-26-census-werstler-chicago.jpg",
+  "links": [
+   "h24"
+  ],
+  "size": [
+   1900,
+   459
+  ]
+ },
+ "en-039.jpg": {
+  "file": "capture/records/1951-09-29-obituary-maria-arnold.jpg",
+  "links": [
+   "17"
+  ],
+  "size": [
+   1146,
+   486
+  ]
+ },
+ "hu-040.jpg": {
+  "file": "capture/records/1904-02-25-birth-extract-susanna-boehm.jpg",
+  "links": [
+   "26",
+   "27"
+  ],
+  "size": [
+   1600,
+   2414
+  ]
+ },
+ "en-041.jpg": {
+  "file": "capture/records/1940-04-20-census-dade-powell.jpg",
+  "links": [
+   "k26"
+  ],
+  "size": [
+   7112,
+   5368
+  ]
+ },
+ "en-042.jpg": {
+  "file": "capture/records/1912-02-23-death-margaretta-gerhauser-kolb.jpg",
+  "links": [
+   "35"
+  ],
+  "size": [
+   606,
+   604
+  ]
+ },
+ "en-043.jpg": {
+  "file": "capture/records/1937-08-09-death-john-g-arnold.jpg",
+  "links": [
+   "16",
+   "17"
+  ],
+  "size": [
+   623,
+   597
+  ]
+ },
+ "de-044.jpg": {
+  "file": "capture/records/1877-08-15-marriage-krebs-koehler.jpg",
+  "links": [
+   "124",
+   "125",
+   "126",
+   "127",
+   "62",
+   "63"
+  ],
+  "size": [
+   775,
+   1550
+  ]
+ },
+ "en-045.jpg": {
+  "file": "capture/records/1954-headstone-j-m-and-louisa-smith.jpg",
+  "links": [
+   "h20",
+   "h21"
+  ],
+  "size": [
+   800,
+   1828
+  ]
+ },
+ "en-046.jpg": {
+  "file": "capture/records/1951-03-11-obituary-j-m-smith.jpg",
+  "links": [
+   "h10",
+   "h20",
+   "h21",
+   "h40"
+  ],
+  "size": [
+   865,
+   3361
+  ]
+ },
+ "sv-047.jpg": {
+  "file": "capture/records/1910-12-31-census-hedemora-jansson.jpg",
+  "links": [
+   "k16",
+   "k17"
+  ],
+  "size": [
+   1598,
+   1136
+  ]
+ },
+ "de-048.jpg": {
+  "file": "capture/records/1870-06-11-census-bangor-arnold.jpg",
+  "links": [
+   "32",
+   "33"
+  ],
+  "size": [
+   1487,
+   2000
+  ]
+ },
+ "en-049.jpg": {
+  "file": "capture/sources/1884-04-07-death-anna-maria-theresia-fischer-fulda.jpg",
+  "links": [
+   "56"
+  ],
+  "size": [
+   1565,
+   405
+  ]
+ },
+ "en-050.jpg": {
+  "file": "capture/originals/1917-marriage-john-arnold-alma-draves-index.jpg",
+  "links": [
+   "16",
+   "17"
+  ],
+  "size": [
+   1745,
+   1812
+  ]
+ },
+ "de-051.jpg": {
+  "file": "capture/records/1783-02-baptism-valentin-kircher.jpg",
+  "links": [
+   "226",
+   "452",
+   "453"
+  ],
+  "size": [
+   1900,
+   950
+  ]
+ },
+ "hu-052.jpg": {
+  "file": "capture/records/1917-09-16-marriage-maria-boehm-stefan-artner.jpg",
+  "links": [
+   "26",
+   "27"
+  ],
+  "size": [
+   1900,
+   1396
+  ]
+ },
+ "en-053.jpg": {
+  "file": "capture/records/1755-08-03-will-robert-grigg.jpg",
+  "links": [
+   "1408"
+  ],
+  "size": [
+   910,
+   2574
+  ]
+ },
+ "en-054.jpg": {
+  "file": "capture/records/1944-headstone-george-and-florence-lindsey.jpg",
+  "links": [
+   "h42",
+   "h43"
+  ],
+  "size": [
+   1400,
+   1049
+  ]
+ },
+ "en-055.jpg": {
+  "file": "capture/records/1860-07-23-census-cass-countryman.jpg",
+  "links": [
+   "k101"
+  ],
+  "size": [
+   5008,
+   6630
+  ]
+ },
+ "en-056.jpg": {
+  "file": "capture/records/1850-08-17-census-cass-yarbrough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   2800,
+   3747
+  ]
+ },
+ "en-057.jpg": {
+  "file": "capture/records/1860-01-09-guardian-angeline-yarborough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   1900,
+   1278
+  ]
+ },
+ "en-058.jpg": {
+  "file": "capture/sources/1884-03-05-death-adolph-fischer-fulda.jpg",
+  "links": [
+   "56"
+  ],
+  "size": [
+   1565,
+   368
+  ]
+ },
+ "en-059.jpg": {
+  "file": "capture/records/1900-07-13-census-lindsey-medina-county.jpg",
+  "links": [
+   "h42",
+   "h43"
+  ],
+  "size": [
+   1900,
+   747
+  ]
+ },
+ "de-060.jpg": {
+  "file": "capture/records/1819-06-06-baptism-louis-undeutsch.jpg",
+  "links": [
+   "192",
+   "193"
+  ],
+  "size": [
+   8350,
+   5505
+  ]
+ },
+ "de-061.jpg": {
+  "file": "capture/records/1859-07-marriage-adolph-undeutsch-schkoelen.jpg",
+  "links": [
+   "192"
+  ],
+  "size": [
+   7933,
+   5723
+  ]
+ },
+ "en-062.jpg": {
+  "file": "capture/records/1890-05-01-marriage-john-m-arnold-maria-kolb.jpg",
+  "links": [
+   "16",
+   "17",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "size": [
+   1764,
+   3156
+  ]
+ },
+ "en-063.jpg": {
+  "file": "capture/sources/1845-10-26-baptism-adolph-fischer-fulda.jpg",
+  "links": [
+   "56"
+  ],
+  "size": [
+   3130,
+   403
+  ]
+ },
+ "de-064.jpg": {
+  "file": "capture/records/1756-03-20-baptism-christoph-kircher.jpg",
+  "links": [
+   "452",
+   "904"
+  ],
+  "size": [
+   1900,
+   583
+  ]
+ },
+ "en-065.jpg": {
+  "file": "capture/originals/1923-05-26-president-harding-manifest-closeup.jpg",
+  "links": [
+   "24"
+  ],
+  "size": [
+   1948,
+   698
+  ]
+ },
+ "en-066.jpg": {
+  "file": "capture/records/1976-11-29-death-certificate-harley-smith.jpg",
+  "links": [
+   "h10",
+   "h20",
+   "h21"
+  ],
+  "size": [
+   1900,
+   1764
+  ]
+ },
+ "en-067.jpg": {
+  "file": "capture/records/1902-06-21-passenger-list-anton-werstler.jpg",
+  "links": [
+   "h24"
+  ],
+  "size": [
+   1900,
+   361
+  ]
+ },
+ "en-068.jpg": {
+  "file": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "links": [
+   "230",
+   "231"
+  ],
+  "size": [
+   1565,
+   400
+  ]
+ },
+ "de-069.jpg": {
+  "file": "capture/records/1824-06-06-baptism-adolph-undeutsch.jpg",
+  "links": [
+   "192",
+   "193"
+  ],
+  "size": [
+   8167,
+   5574
+  ]
+ },
+ "en-070.jpg": {
+  "file": "capture/records/1874-10-fire-house-661-fulda.jpg",
+  "links": [
+   "112",
+   "113"
+  ],
+  "size": [
+   1900,
+   814
+  ]
+ },
+ "en-071.jpg": {
+  "file": "capture/records/1872-09-02-parrott-v-yarbrough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   1900,
+   2597
+  ]
+ },
+ "en-072.jpg": {
+  "file": "capture/records/1854-family-book-ulmicher-fulda.jpg",
+  "links": [
+   "230",
+   "231",
+   "460",
+   "461",
+   "462",
+   "463"
+  ],
+  "size": [
+   1900,
+   819
+  ]
+ },
+ "hu-073.jpg": {
+  "file": "capture/records/1871-1875-baptisms-ruled-out-boehm-pultz.jpg",
+  "links": [
+   "26",
+   "27"
+  ],
+  "size": [
+   1900,
+   820
+  ]
+ },
+ "en-074.jpg": {
+  "file": "capture/records/1870-07-29-census-lindsey-kaufman.jpg",
+  "links": [
+   "h21",
+   "h42",
+   "h43",
+   "h84",
+   "h85"
+  ],
+  "size": [
+   1900,
+   1425
+  ]
+ },
+ "en-075.jpg": {
+  "file": "capture/records/1930-04-14-census-dade-powell.jpg",
+  "links": [
+   "k26"
+  ],
+  "size": [
+   4096,
+   2960
+  ]
+ },
+ "de-076.jpg": {
+  "file": "capture/records/1880-06-28-census-monitor-kolb.jpg",
+  "links": [
+   "68"
+  ],
+  "size": [
+   1591,
+   2000
+  ]
+ },
+ "sv-077.jpg": {
+  "file": "capture/records/1924-01-31-marriage-johansson-karlsson.jpg",
+  "links": [
+   "k16",
+   "k17",
+   "k18",
+   "k19"
+  ],
+  "size": [
+   3126,
+   1970
+  ]
+ },
+ "en-078.jpg": {
+  "file": "capture/records/1900-06-01-census-smith-bandera.jpg",
+  "links": [
+   "h10",
+   "h20",
+   "h21"
+  ],
+  "size": [
+   1900,
+   610
+  ]
+ },
+ "en-079.jpg": {
+  "file": "capture/records/1966-11-24-death-certificate-beulah-mccartney.jpg",
+  "links": [
+   "h40"
+  ],
+  "size": [
+   1900,
+   1780
+  ]
+ },
+ "en-080.jpg": {
+  "file": "capture/originals/1848-09-24-marriage-entry-140-closeup.jpg",
+  "links": [
+   "192",
+   "194"
+  ],
+  "size": [
+   1748,
+   425
+  ]
+ },
+ "en-081.jpg": {
+  "file": "capture/records/1857-11-06-inventory-henry-yarborough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   1900,
+   2777
+  ]
+ },
+ "en-082.jpg": {
+  "file": "capture/sources/1883-12-18-death-maria-anna-reiz-fischer-fulda.jpg",
+  "links": [
+   "57"
+  ],
+  "size": [
+   1565,
+   368
+  ]
+ },
+ "en-083.jpg": {
+  "file": "capture/records/1920-02-06-census-dade-powell.jpg",
+  "links": [
+   "k26"
+  ],
+  "size": [
+   3756,
+   2620
+  ]
+ },
+ "en-084.jpg": {
+  "file": "capture/records/1951-03-10-death-certificate-james-marion-smith.jpg",
+  "links": [
+   "h20",
+   "h40"
+  ],
+  "size": [
+   1900,
+   1646
+  ]
+ },
+ "en-085.png": {
+  "file": "capture/sources/1941-obituary-index-edward-powell.png",
+  "links": [
+   "k26"
+  ],
+  "size": [
+   1170,
+   962
+  ]
+ },
+ "en-086.jpg": {
+  "file": "capture/records/1912-06-14-naturalization-card-anton-werstler.jpg",
+  "links": [
+   "h24"
+  ],
+  "size": [
+   1900,
+   620
+  ]
+ },
+ "en-087.jpg": {
+  "file": "capture/records/1944-01-20-death-certificate-george-w-lindsey.jpg",
+  "links": [
+   "h42",
+   "h84",
+   "h85"
+  ],
+  "size": [
+   1900,
+   1670
+  ]
+ },
+ "en-088.jpg": {
+  "file": "capture/records/1850-08-21-census-cass-crow.jpg",
+  "links": [
+   "k101"
+  ],
+  "size": [
+   4666,
+   6401
+  ]
+ },
+ "de-089.jpg": {
+  "file": "capture/records/1880-06-28-census-kolb-families.jpg",
+  "links": [
+   "34",
+   "68"
+  ],
+  "size": [
+   1565,
+   251
+  ]
+ },
+ "de-090.jpg": {
+  "file": "capture/records/1870-06-11-census-arnold-family.jpg",
+  "links": [
+   "32",
+   "33"
+  ],
+  "size": [
+   1486,
+   362
+  ]
+ },
+ "en-091.jpg": {
+  "file": "capture/records/1910-census-smith-brown-county.jpg",
+  "links": [
+   "h10",
+   "h20",
+   "h21"
+  ],
+  "size": [
+   1900,
+   349
+  ]
+ },
+ "en-092.jpg": {
+  "file": "capture/records/1860-06-11-slave-schedule-cass-yarbrough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   2257,
+   3005
+  ]
+ },
+ "en-093.jpg": {
+  "file": "capture/sources/1901-06-29-marriage-marx-krebs-frankfurt.jpg",
+  "links": [
+   "60",
+   "61",
+   "62",
+   "63"
+  ],
+  "size": [
+   1744,
+   1377
+  ]
+ },
+ "en-094.jpg": {
+  "file": "capture/sources/1851-04-10-death-franz-wilhelm-fischer-fulda.jpg",
+  "links": [
+   "112"
+  ],
+  "size": [
+   1920,
+   220
+  ]
+ },
+ "de-095.jpg": {
+  "file": "capture/records/1868-09-22-marriage-fischer-reiz.jpg",
+  "links": [
+   "112",
+   "113",
+   "56",
+   "57"
+  ],
+  "size": [
+   1565,
+   409
+  ]
+ },
+ "en-096.jpg": {
+  "file": "capture/records/1920-01-09-census-werstler-chicago.jpg",
+  "links": [
+   "h24"
+  ],
+  "size": [
+   1900,
+   422
+  ]
+ },
+ "en-097.jpg": {
+  "file": "capture/records/1908-dupuy-book-willson.jpg",
+  "links": [
+   "h11",
+   "h22",
+   "h45"
+  ],
+  "size": [
+   1700,
+   5986
+  ]
+ },
+ "en-098.jpg": {
+  "file": "capture/sources/1784-04-18-baptism-franz-wilhelm-fischer-fulda.jpg",
+  "links": [
+   "112",
+   "224"
+  ],
+  "size": [
+   2040,
+   280
+  ]
+ },
+ "en-099.jpg": {
+  "file": "capture/sources/1875-03-05-death-johann-friedrich-krebs-bornheim.jpg",
+  "links": [
+   "124",
+   "125"
+  ],
+  "size": [
+   1440,
+   520
+  ]
+ },
+ "de-100.jpg": {
+  "file": "capture/records/1827-07-01-marriage-arnold-church-book.jpg",
+  "links": [
+   "128",
+   "64",
+   "65"
+  ],
+  "size": [
+   2504,
+   4232
+  ]
+ },
+ "de-101.jpg": {
+  "file": "capture/records/1828-08-21-birth-card-john-george-arnold.jpg",
+  "links": [
+   "32",
+   "64",
+   "65"
+  ],
+  "size": [
+   1732,
+   2276
+  ]
+ },
+ "en-102.jpg": {
+  "file": "capture/records/1853-11-24-marriage-countryman-crow.jpg",
+  "links": [
+   "k101"
+  ],
+  "size": [
+   10100,
+   7908
+  ]
+ },
+ "en-103.jpg": {
+  "file": "capture/records/1941-05-01-card-of-thanks-powell.jpg",
+  "links": [
+   "k26"
+  ],
+  "size": [
+   760,
+   680
+  ]
+ },
+ "sv-104.jpg": {
+  "file": "capture/records/1934-06-16-marriage-olsson-byfelt.jpg",
+  "links": [
+   "k20",
+   "k21",
+   "k23"
+  ],
+  "size": [
+   3126,
+   1993
+  ]
+ },
+ "en-105.jpg": {
+  "file": "capture/records/1910-04-20-census-stipes-champaign.jpg",
+  "links": [
+   "h26",
+   "h27"
+  ],
+  "size": [
+   1900,
+   374
+  ]
+ },
+ "en-106.jpg": {
+  "file": "capture/originals/1900-01-15-birth-wilhelm-undeutsch-erfurt-108.jpg",
+  "links": [
+   "24",
+   "25"
+  ],
+  "size": [
+   606,
+   1320
+  ]
+ },
+ "en-107.jpg": {
+  "file": "capture/records/1830-census-habersham-countryman.jpg",
+  "links": [
+   "k101"
+  ],
+  "size": [
+   3000,
+   2714
+  ]
+ },
+ "en-108.jpg": {
+  "file": "capture/records/1852-05-10-will-henry-yarborough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   1900,
+   8291
+  ]
+ },
+ "de-109.jpg": {
+  "file": "capture/records/1785-03-12-baptism-josepha-dimmerling.jpg",
+  "links": [
+   "227",
+   "454",
+   "455"
+  ],
+  "size": [
+   1900,
+   1467
+  ]
+ },
+ "en-110.jpg": {
+  "file": "capture/records/1939-04-21-death-certificate-florence-amanda-lindsey.jpg",
+  "links": [
+   "h43",
+   "h87"
+  ],
+  "size": [
+   1900,
+   1650
+  ]
+ },
+ "de-111.jpg": {
+  "file": "capture/records/1827-07-01-marriage-card-arnold-maurer.jpg",
+  "links": [
+   "64",
+   "65"
+  ],
+  "size": [
+   1250,
+   1750
+  ]
+ },
+ "en-112.jpg": {
+  "file": "capture/records/1930-04-11-census-smith-hunt-county.jpg",
+  "links": [
+   "h20",
+   "h21"
+  ],
+  "size": [
+   1900,
+   422
+  ]
+ },
+ "en-113.jpg": {
+  "file": "capture/records/1854-family-book-fischer-house-661.jpg",
+  "links": [
+   "112",
+   "113",
+   "224",
+   "226",
+   "227",
+   "56"
+  ],
+  "size": [
+   1900,
+   1221
+  ]
+ },
+ "de-114.jpg": {
+  "file": "capture/records/1868-09-02-baptism-alexander-fischer.jpg",
+  "links": [
+   "56",
+   "57"
+  ],
+  "size": [
+   1565,
+   209
+  ]
+ },
+ "de-115.jpg": {
+  "file": "capture/records/1892-08-05-marriage-fischer-daube.jpg",
+  "links": [
+   "56",
+   "57",
+   "58",
+   "59"
+  ],
+  "size": [
+   728,
+   1565
+  ]
+ },
+ "en-116.jpg": {
+  "file": "capture/records/1880-06-28-census-smith-smith-county.jpg",
+  "links": [
+   "h20",
+   "h40",
+   "h81"
+  ],
+  "size": [
+   1900,
+   1201
+  ]
+ },
+ "de-117.jpg": {
+  "file": "capture/records/1844-06-20-marriage-fischer-kircher.jpg",
+  "links": [
+   "112",
+   "113",
+   "224",
+   "226",
+   "227"
+  ],
+  "size": [
+   1565,
+   506
+  ]
+ },
+ "de-118.jpg": {
+  "file": "capture/records/1740-05-17-marriage-barth-jul.jpg",
+  "links": [
+   "906"
+  ],
+  "size": [
+   1900,
+   645
+  ]
+ },
+ "en-119.jpg": {
+  "file": "capture/records/1923-08-09-passport-harley-and-alice.jpg",
+  "links": [
+   "h10",
+   "h11",
+   "h20",
+   "h21"
+  ],
+  "size": [
+   1900,
+   4847
+  ]
+ },
+ "en-120.jpg": {
+  "file": "capture/records/1932-08-28-death-james-madison-countryman.jpg",
+  "links": [
+   "k101"
+  ],
+  "size": [
+   2884,
+   2481
+  ]
+ },
+ "en-121.jpg": {
+  "file": "capture/records/1857-11-02-letters-george-john-yarborough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   1900,
+   1403
+  ]
+ },
+ "en-122.jpg": {
+  "file": "capture/records/1959-09-04-death-certificate-william-werstler.jpg",
+  "links": [
+   "h24"
+  ],
+  "size": [
+   1900,
+   1583
+  ]
+ },
+ "en-123.jpg": {
+  "file": "capture/records/1897-09-29-marriage-stipes-keelor.jpg",
+  "links": [
+   "h26",
+   "h27"
+  ],
+  "size": [
+   1900,
+   731
+  ]
+ },
+ "en-124.jpg": {
+  "file": "capture/records/1870-06-17-census-smith-jasper-county.jpg",
+  "links": [
+   "h20",
+   "h40",
+   "h81"
+  ],
+  "size": [
+   1900,
+   877
+  ]
+ },
+ "en-125.jpg": {
+  "file": "capture/originals/1870-census-monitor-michael-kolb-closeup.jpg",
+  "links": [
+   "34",
+   "68"
+  ],
+  "size": [
+   1530,
+   272
+  ]
+ },
+ "de-126.jpg": {
+  "file": "capture/records/1751-12-05-baptism-anna-maria-barth.jpg",
+  "links": [
+   "453",
+   "906"
+  ],
+  "size": [
+   1900,
+   1547
+  ]
+ },
+ "de-127.jpg": {
+  "file": "capture/records/1779-02-01-marriage-kircher-barth.jpg",
+  "links": [
+   "452",
+   "453",
+   "904",
+   "906"
+  ],
+  "size": [
+   1900,
+   1043
+  ]
+ },
+ "en-128.jpg": {
+  "file": "capture/records/1857-annual-return-yarborough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   1900,
+   3107
+  ]
+ },
+ "en-129.jpg": {
+  "file": "capture/sources/1806-08-19-marriage-kircher-dimmerling-marbach.jpg",
+  "links": [
+   "226",
+   "227",
+   "452",
+   "453",
+   "454",
+   "455"
+  ],
+  "size": [
+   1565,
+   484
+  ]
+ },
+ "en-130.jpg": {
+  "file": "capture/records/1930-04-22-census-werstler-champaign.jpg",
+  "links": [
+   "h26"
+  ],
+  "size": [
+   1900,
+   404
+  ]
+ },
+ "en-131.jpg": {
+  "file": "capture/records/1830-census-abbeville-yarbrough.jpg",
+  "links": [
+   "k204"
+  ],
+  "size": [
+   3000,
+   2693
+  ]
+ },
+ "hu-132.jpg": {
+  "file": "capture/records/1903-09-17-death-stefan-boehm.jpg",
+  "links": [
+   "26"
+  ],
+  "size": [
+   1900,
+   4645
+  ]
+ },
+ "de-133.jpg": {
+  "file": "capture/records/1880-06-05-census-arnold-family.jpg",
+  "links": [
+   "16",
+   "32",
+   "33"
+  ],
+  "size": [
+   1565,
+   251
+  ]
+ }
+}

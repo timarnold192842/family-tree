@@ -1,0 +1,4006 @@
+[
+ {
+  "id": "2",
+  "name": [
+   "Kevin Arnold",
+   ""
+  ],
+  "child": "1",
+  "childname": null,
+  "why": "Tim's own parents.",
+  "both": [],
+  "src": [
+   [
+    "n",
+    "Obituary of Norman John Arnold",
+    "CARD"
+   ],
+   [
+    "j",
+    "Obituary of Josepha Undeutsch",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "3",
+  "name": [
+   "Barbara Undeutsch Arnold",
+   ""
+  ],
+  "child": "1",
+  "childname": null,
+  "why": "Tim's own parents.",
+  "both": [],
+  "src": [
+   [
+    "j",
+    "Obituary of Josepha Undeutsch",
+    "CARD"
+   ],
+   [
+    "w",
+    "Obituary of William Undeutsch",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "h2",
+  "name": [
+   "Bradley Ian Hillman",
+   ""
+  ],
+  "child": "h1",
+  "childname": [
+   "Elizabeth Hillman",
+   ""
+  ],
+  "why": "Tim told us, and both of Jimmye and Helen's obituaries name Elizabeth among their three grandchildren.",
+  "both": [],
+  "src": [
+   [
+    "x",
+    "Told to us by the family",
+    "CARD"
+   ],
+   [
+    "ს",
+    "Obituary of Jimmye S. Hillman, Arizona Daily Star, June 7, 2015",
+    "CARD"
+   ],
+   [
+    "ტ",
+    "Obituary of Helen Frances Hillman, Arizona Daily Star, January 2, 2024",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "h3",
+  "name": [
+   "Valerie Werstler",
+   ""
+  ],
+  "child": "h1",
+  "childname": [
+   "Elizabeth Hillman",
+   ""
+  ],
+  "why": "Tim told us, and both obituaries name Valerie Werstler as Bradley's wife.",
+  "both": [],
+  "src": [
+   [
+    "x",
+    "Told to us by the family",
+    "CARD"
+   ],
+   [
+    "ს",
+    "Obituary of Jimmye S. Hillman, Arizona Daily Star, June 7, 2015",
+    "CARD"
+   ],
+   [
+    "ტ",
+    "Obituary of Helen Frances Hillman, Arizona Daily Star, January 2, 2024",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "k2",
+  "name": [
+   "Peter Nils-Erik Annestrand",
+   "born 1960"
+  ],
+  "child": "k1",
+  "childname": null,
+  "why": "Kelly's own parents.",
+  "both": [],
+  "src": [
+   [
+    "π",
+    "Petition for naturalization no. 37,748, Portland, Oregon, 1978: Peter Annestrand",
+    "1978-06-06-petition-peter-annestrand"
+   ],
+   [
+    "ρ",
+    "Naturalization index: Thomas Annestrand, Oregon, 1983",
+    "CARD"
+   ],
+   [
+    "s",
+    "Obituary of Stig Annestrand",
+    "CARD"
+   ],
+   [
+    "q",
+    "Bonneville Power Administration High-Voltage Transmission Testing Historic Context, page 59",
+    "2026-bpa-high-voltage-history-page-59.jpg"
+   ],
+   [
+    "x",
+    "Told to us by the family",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "k3",
+  "name": [
+   "Sharon Lucille Lee",
+   ""
+  ],
+  "child": "k1",
+  "childname": null,
+  "why": "Kelly's own parents.",
+  "both": [],
+  "src": [
+   [
+    "r",
+    "Obituary of Robert Owen Lee Jr.",
+    "CARD"
+   ],
+   [
+    "У",
+    "Virginia birth index: Thomas Dewayne Lee, 1964",
+    "CARD"
+   ],
+   [
+    "x",
+    "Told to us by the family",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "4",
+  "name": [
+   "Norman John Arnold",
+   "1931–2014"
+  ],
+  "child": "2",
+  "childname": [
+   "Kevin Arnold",
+   ""
+  ],
+  "why": "Tim knew them, and Norman's obituary names Kevin as his son.",
+  "both": [],
+  "src": [
+   [
+    "n",
+    "Obituary of Norman John Arnold",
+    "CARD"
+   ],
+   [
+    "d",
+    "Obituary of Dorothy E. Cooper",
+    "CARD"
+   ],
+   [
+    "V",
+    "1950 football team, Athletics Hall of Fame",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "5",
+  "name": [
+   "Janet Milne Arndt",
+   "1933–2011"
+  ],
+  "child": "2",
+  "childname": [
+   "Kevin Arnold",
+   ""
+  ],
+  "why": "Tim knew them, and Norman's obituary names Kevin as his son.",
+  "both": [],
+  "src": [
+   [
+    "a",
+    "Obituary of Janet Arndt Arnold",
+    "CARD"
+   ],
+   [
+    "n",
+    "Obituary of Norman John Arnold",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "6",
+  "name": [
+   "William Charles Undeutsch",
+   "1925–2008"
+  ],
+  "child": "3",
+  "childname": [
+   "Barbara Undeutsch Arnold",
+   ""
+  ],
+  "why": "Tim knew them, and both obituaries name Barbara as their daughter.",
+  "both": [],
+  "src": [
+   [
+    "w",
+    "Obituary of William Undeutsch",
+    "CARD"
+   ],
+   [
+    "j",
+    "Obituary of Josepha Undeutsch",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "7",
+  "name": [
+   "Josepha Klementine Barbara Fischer",
+   "1928–2020"
+  ],
+  "child": "3",
+  "childname": [
+   "Barbara Undeutsch Arnold",
+   ""
+  ],
+  "why": "Tim knew them, and both obituaries name Barbara as their daughter.",
+  "both": [],
+  "src": [
+   [
+    "j",
+    "Obituary of Josepha Undeutsch",
+    "CARD"
+   ],
+   [
+    "w",
+    "Obituary of William Undeutsch",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "h4",
+  "name": [
+   "Jimmye S. Hillman",
+   "1923–2015"
+  ],
+  "child": "h2",
+  "childname": [
+   "Bradley Ian Hillman",
+   ""
+  ],
+  "why": "Both obituaries name Bradley as a son of Jimmye and Helen, and Helen's says Brad was born in Tucson after they moved there in 1950.",
+  "both": [],
+  "src": [
+   [
+    "ს",
+    "Obituary of Jimmye S. Hillman, Arizona Daily Star, June 7, 2015",
+    "CARD"
+   ],
+   [
+    "შ",
+    "Find a Grave memorial 147554459, Dr Jimmye S. Hillman",
+    "CARD"
+   ],
+   [
+    "ტ",
+    "Obituary of Helen Frances Hillman, Arizona Daily Star, January 2, 2024",
+    "CARD"
+   ],
+   [
+    "ᑐ",
+    "Jimmye Hillman, Hogs, Mules, and Yellow Dogs: Growing Up on a Mississippi Subsistence Farm (University of Ariz",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h5",
+  "name": [
+   "Helen Frances Smith",
+   "1924–2023"
+  ],
+  "child": "h2",
+  "childname": [
+   "Bradley Ian Hillman",
+   ""
+  ],
+  "why": "Both obituaries name Bradley as a son of Jimmye and Helen, and Helen's says Brad was born in Tucson after they moved there in 1950.",
+  "both": [],
+  "src": [
+   [
+    "ტ",
+    "Obituary of Helen Frances Hillman, Arizona Daily Star, January 2, 2024",
+    "CARD"
+   ],
+   [
+    "უ",
+    "Helen Hillman, translator: biography, Center for the Art of Translation",
+    "CARD"
+   ],
+   [
+    "ფ",
+    "Luther-Bagby collection, 1821-2001: finding aid, Baylor University, The Texas Collection",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k4",
+  "name": [
+   "Stig Alvar Annestrand",
+   "1933–2018"
+  ],
+  "child": "k2",
+  "childname": [
+   "Peter Nils-Erik Annestrand",
+   "born 1960"
+  ],
+  "why": "Kelly knew them, and Stig's obituary names Peter as his son.",
+  "both": [],
+  "src": [
+   [
+    "θ",
+    "Husby birth book extract, 1933, no. 58: Stig Alvar",
+    "1933-09-18-birth-stig-husby"
+   ],
+   [
+    "T",
+    "Tribute to Stig A. Annestrand, by Vernon L. Chartier",
+    "CARD"
+   ],
+   [
+    "s",
+    "Obituary of Stig Annestrand",
+    "CARD"
+   ],
+   [
+    "q",
+    "Bonneville Power Administration High-Voltage Transmission Testing Historic Context, page 59",
+    "2026-bpa-high-voltage-history-page-59.jpg"
+   ],
+   [
+    "ξ",
+    "Petition for naturalization no. 33,942, Portland, Oregon, 1972: Stig Annestrand",
+    "1972-09-11-petition-stig-annestrand"
+   ],
+   [
+    "L",
+    "1930 Swedish census index: Erik August Johansson, Bergsgärde, Husby",
+    "1930-census-index-bergsgarde-husby-johansson.jpg"
+   ],
+   [
+    "x",
+    "Told to us by the family",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "k5",
+  "name": [
+   "Britta Vivi-Ann Olsson",
+   "1934–2015"
+  ],
+  "child": "k2",
+  "childname": [
+   "Peter Nils-Erik Annestrand",
+   "born 1960"
+  ],
+  "why": "Kelly knew them, and Stig's obituary names Peter as his son.",
+  "both": [],
+  "src": [
+   [
+    "κ",
+    "Amnehärad birth book extract, 1934, no. 25: Britta",
+    "1934-04-05-birth-britta-amneharad"
+   ],
+   [
+    "λ",
+    "Swedish birth index: Britta Vivi-Ann, Nysund, 1934",
+    "CARD"
+   ],
+   [
+    "3",
+    "Obituary of Britta Annestrand",
+    "CARD"
+   ],
+   [
+    "T",
+    "Tribute to Stig A. Annestrand, by Vernon L. Chartier",
+    "CARD"
+   ],
+   [
+    "s",
+    "Obituary of Stig Annestrand",
+    "CARD"
+   ],
+   [
+    "q",
+    "Bonneville Power Administration High-Voltage Transmission Testing Historic Context, page 59",
+    "2026-bpa-high-voltage-history-page-59.jpg"
+   ],
+   [
+    "x",
+    "Told to us by the family",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "k6",
+  "name": [
+   "Robert Owen Lee Jr.",
+   "1937–2020"
+  ],
+  "child": "k3",
+  "childname": [
+   "Sharon Lucille Lee",
+   ""
+  ],
+  "why": "Kelly knew them.",
+  "both": [],
+  "src": [
+   [
+    "r",
+    "Obituary of Robert Owen Lee Jr.",
+    "CARD"
+   ],
+   [
+    "З",
+    "1950 U.S. census, Dade County, Georgia",
+    "1950-03-31-census-dade-lee"
+   ],
+   [
+    "И",
+    "Korean War era draft card index: Robert Owen Lee Jr., 1955",
+    "CARD"
+   ],
+   [
+    "Й",
+    "Texas divorce index: Robert O. Lee Jr. and Barbara R. Lee, 1992",
+    "CARD"
+   ],
+   [
+    "К",
+    "Find a Grave index: Robert Owen Lee Jr.",
+    "CARD"
+   ],
+   [
+    "Ф",
+    "Bexar County court case 2000CI04014, Rosario A. Lee and Robert Owen Lee Jr., 2000 to 2001",
+    "2000-03-16-divorce-case-rosario-robert-lee"
+   ],
+   [
+    "Х",
+    "Guadalupe County court case 91-0612-CV, Barbara Renate Lee and Robert Owen Lee, 1991 to 1992",
+    "1991-05-30-divorce-case-barbara-robert-lee"
+   ],
+   [
+    "x",
+    "Told to us by the family",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "k7",
+  "name": [
+   "Barbara Renate Bischoff",
+   "1939–2012"
+  ],
+  "child": "k3",
+  "childname": [
+   "Sharon Lucille Lee",
+   ""
+  ],
+  "why": "Kelly knew them.",
+  "both": [],
+  "src": [
+   [
+    "ο",
+    "Obituary of Barbara Lee",
+    "CARD"
+   ],
+   [
+    "П",
+    "U.S. Public Records Index: Barbara R. Lee",
+    "CARD"
+   ],
+   [
+    "Й",
+    "Texas divorce index: Robert O. Lee Jr. and Barbara R. Lee, 1992",
+    "CARD"
+   ],
+   [
+    "Х",
+    "Guadalupe County court case 91-0612-CV, Barbara Renate Lee and Robert Owen Lee, 1991 to 1992",
+    "1991-05-30-divorce-case-barbara-robert-lee"
+   ],
+   [
+    "x",
+    "Told to us by the family",
+    "CARD"
+   ]
+  ],
+  "ck": true
+ },
+ {
+  "id": "h10",
+  "name": [
+   "Harley Smith",
+   "1891–1976"
+  ],
+  "child": "h5",
+  "childname": [
+   "Helen Frances Smith",
+   "1924–2023"
+  ],
+  "why": "Baylor's finding aid for the Luther-Bagby papers says Harley and Alice Bagby Smith had three children, Helen Frances (1924), Paul Bagby (1928) and Thelma Lou (1936), and that Helen Frances married Jimmye Hillman in 1947. Helen's obituary names the same two siblings and the same wedding year.",
+  "both": [],
+  "src": [
+   [
+    "ჸ",
+    "Passport application of Harley Smith and wife Alice Bagby Smith, Fort Worth, Texas, August 9, 1923, with the a",
+    "1923-08-09-passport-harley-and-alice"
+   ],
+   [
+    "ჶ",
+    "World War I draft registration card of Harley Smith, Brown County, Texas, no. 75, June 5, 1917. National Archi",
+    "1917-06-05-draft-card-harley-smith"
+   ],
+   [
+    "ჴ",
+    "1900 census, Justice Precinct 4, Bandera County, Texas, district 4, sheet 4, family 60. National Archives T623",
+    "1900-06-01-census-smith-bandera"
+   ],
+   [
+    "ჵ",
+    "1910 census, Justice Precinct 6, Brown County, Texas, district 107, sheet 8B, family 150. National Archives T6",
+    "1910-census-smith-brown-county"
+   ],
+   [
+    "ჹ",
+    "Certificate of death of Harley Smith, McLennan County, Texas, state file no. 95589, 1976. Texas Department of ",
+    "1976-11-29-death-certificate-harley-smith"
+   ],
+   [
+    "ფ",
+    "Luther-Bagby collection, 1821-2001: finding aid, Baylor University, The Texas Collection",
+    "CARD"
+   ],
+   [
+    "ყ",
+    "The James Bagby report, generation six: William Buck Bagby and his children, bagby.org",
+    "CARD"
+   ],
+   [
+    "ხ",
+    "\"Research Ready: October 2013,\" The Texas Collection blog, Baylor University",
+    "CARD"
+   ],
+   [
+    "ᐉ",
+    "\"J. M. Smith Dies At Quinlan; Last Rites are Pending,\" Greenville Evening Banner, Greenville, Texas, March 11,",
+    "1951-03-11-obituary-j-m-smith"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h11",
+  "name": [
+   "Alice Anne Bagby",
+   "1896–1973"
+  ],
+  "child": "h5",
+  "childname": [
+   "Helen Frances Smith",
+   "1924–2023"
+  ],
+  "why": "Baylor's finding aid for the Luther-Bagby papers names the Smiths' three children, Helen Frances, Paul Bagby and Thelma Lou, and Helen's obituary names the same two siblings and says she was born into a Baptist missionary family in São Paulo.",
+  "both": [],
+  "src": [
+   [
+    "ჷ",
+    "Passport application of Alice Anne Bagby, Fort Worth, Texas, November 5, 1920, issued November 23, 1920. Natio",
+    "1920-11-05-passport-alice-bagby"
+   ],
+   [
+    "ჸ",
+    "Passport application of Harley Smith and wife Alice Bagby Smith, Fort Worth, Texas, August 9, 1923, with the a",
+    "1923-08-09-passport-harley-and-alice"
+   ],
+   [
+    "ფ",
+    "Luther-Bagby collection, 1821-2001: finding aid, Baylor University, The Texas Collection",
+    "CARD"
+   ],
+   [
+    "ყ",
+    "The James Bagby report, generation six: William Buck Bagby and his children, bagby.org",
+    "CARD"
+   ],
+   [
+    "ხ",
+    "\"Research Ready: October 2013,\" The Texas Collection blog, Baylor University",
+    "CARD"
+   ],
+   [
+    "ᐁ",
+    "B. H. Dupuy, The Huguenot Bartholomew Dupuy and his Descendants (Louisville, Ky.: Courier-Journal Job Printing",
+    "1908-dupuy-book-willson"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "16",
+  "name": [
+   "John Michael Arnold",
+   "1868–1955"
+  ],
+  "child": "8",
+  "childname": [
+   "John George Arnold",
+   "1892–1937"
+  ],
+  "why": "Two later records agree: History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser, pages 680…, and Michigan marriage index: John Arnold and Alma Draves, May 6, 1917.",
+  "both": [
+   "1937-08-09-death-john-g-arnold.jpg"
+  ],
+  "src": [
+   [
+    "э",
+    "Michigan death certificate: John G. Arnold, 1937",
+    "1937-08-09-death-john-g-arnold"
+   ],
+   [
+    "g",
+    "History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser (1905), pages 680 to 682",
+    "history-of-bay-county-1905-page-681"
+   ],
+   [
+    "p",
+    "The County of Bay, Michigan (atlas, 1896): Monitor and Bangor township maps",
+    "1896-atlas-arnold-kolb-farms"
+   ],
+   [
+    "m",
+    "Michigan marriage index: John Arnold and Alma Draves, May 6, 1917 (record 17927, film 132)",
+    "1917-marriage-john-arnold-alma-draves-index"
+   ],
+   [
+    "b",
+    "Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890",
+    "1890-05-01-marriage-john-m-arnold-maria-kolb"
+   ],
+   [
+    "O",
+    "The County of Bay (atlas of Bay County, Michigan), 1916",
+    "1916-map-monitor-arnold-kolb"
+   ],
+   [
+    "1",
+    "1880 U.S. census, West Bay City, Michigan, schedule page 14: Arnold",
+    "1880-06-05-census-arnold-family"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "17",
+  "name": [
+   "Maria Katharina Kolb",
+   "1870–1951"
+  ],
+  "child": "8",
+  "childname": [
+   "John George Arnold",
+   "1892–1937"
+  ],
+  "why": "Two later records agree: History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser, pages 680…, and Michigan marriage index: John Arnold and Alma Draves, May 6, 1917.",
+  "both": [
+   "1937-08-09-death-john-g-arnold.jpg"
+  ],
+  "src": [
+   [
+    "э",
+    "Michigan death certificate: John G. Arnold, 1937",
+    "1937-08-09-death-john-g-arnold"
+   ],
+   [
+    "g",
+    "History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser (1905), pages 680 to 682",
+    "history-of-bay-county-1905-page-681"
+   ],
+   [
+    "m",
+    "Michigan marriage index: John Arnold and Alma Draves, May 6, 1917 (record 17927, film 132)",
+    "1917-marriage-john-arnold-alma-draves-index"
+   ],
+   [
+    "b",
+    "Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890",
+    "1890-05-01-marriage-john-m-arnold-maria-kolb"
+   ],
+   [
+    "k",
+    "Obituary of Mrs. Maria K. Arnold, September 29, 1951",
+    "1951-09-29-obituary-maria-arnold"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "24",
+  "name": [
+   "Karl Gustav Alexander Undeutsch",
+   "born 1875"
+  ],
+  "child": "12",
+  "childname": [
+   "Wilhelm Karl Undeutsch",
+   "1900–1951"
+  ],
+  "why": "Erfurt birth register, 1900, no. 108: Karl Wilhelm Undeutsch names him as Wilhelm's father.",
+  "both": [],
+  "src": [
+   [
+    "e",
+    "Erfurt birth register, 1900, no. 108: Karl Wilhelm Undeutsch",
+    "1900-01-15-birth-wilhelm-undeutsch-erfurt-108"
+   ],
+   [
+    "h",
+    "Passenger list of the SS President Harding, from Bremen, May 26, 1923, list 3, line 3",
+    "1923-05-26-president-harding-manifest-closeup"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "25",
+  "name": [
+   "Dorothea Marie Latsch",
+   "1876–1932"
+  ],
+  "child": "12",
+  "childname": [
+   "Wilhelm Karl Undeutsch",
+   "1900–1951"
+  ],
+  "why": "Erfurt birth register, 1900, no. 108: Karl Wilhelm Undeutsch names her as Wilhelm's mother.",
+  "both": [],
+  "src": [
+   [
+    "e",
+    "Erfurt birth register, 1900, no. 108: Karl Wilhelm Undeutsch",
+    "1900-01-15-birth-wilhelm-undeutsch-erfurt-108"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "26",
+  "name": [
+   "Stefan Böhm",
+   "1870–1903"
+  ],
+  "child": "13",
+  "childname": [
+   "Susanna Boehm",
+   "1904–1992"
+  ],
+  "why": "Susanna's birth certificate and the town register both name him, and the register gives the number of his death record.",
+  "both": [
+   "1904-02-25-birth-extract-susanna-boehm.jpg",
+   "1904-02-26-birth-register-susanna-boehm.jpg"
+  ],
+  "src": [
+   [
+    "ᐟ",
+    "\"Hungary, Civil Registration, 1895-1980\", Németkeresztúr deaths, 1903, no. 99",
+    "1903-09-17-death-stefan-boehm"
+   ],
+   [
+    "ᐠ",
+    "\"Hungary, Civil Registration, 1895-1980\", Németkeresztúr births, 1904, no. 18",
+    "1904-02-26-birth-register-susanna-boehm"
+   ],
+   [
+    "ᒘ",
+    "Geburtsmatrikenauszug (birth register extract) for Susanna Böhm, born 1904. Family papers",
+    "1904-02-25-birth-extract-susanna-boehm"
+   ],
+   [
+    "ᐡ",
+    "\"Hungary, Civil Registration, 1895-1980\", Németkeresztúr births, 1898, no. 1",
+    "1898-01-03-birth-maria-boehm"
+   ],
+   [
+    "ᐢ",
+    "\"Hungary, Civil Registration, 1895-1980\", Németkeresztúr births, 1899, no. 187",
+    "1899-12-06-birth-johann-boehm"
+   ],
+   [
+    "ᐣ",
+    "Catholic baptisms of Németkeresztúr, 1895, no. 53. \"Hungary, Catholic Church Records, 1636-1895\"",
+    "1895-05-06-baptism-theresia-boehm"
+   ],
+   [
+    "ᐤ",
+    "\"Hungary, Civil Registration, 1895-1980\", Sopronkeresztúr marriages, 1917, no. 9",
+    "1917-09-16-marriage-maria-boehm-stefan-artner"
+   ],
+   [
+    "ᐦ",
+    "Catholic baptisms of Németkeresztúr, 1871, no. 45; 1873, nos. 15 and 64; 1875, nos. 1 and 112",
+    "1871-1875-baptisms-ruled-out-boehm-pultz"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "27",
+  "name": [
+   "Theresia Pultz",
+   "1873–1962"
+  ],
+  "child": "13",
+  "childname": [
+   "Susanna Boehm",
+   "1904–1992"
+  ],
+  "why": "Susanna's birth certificate and the town register both name her.",
+  "both": [
+   "1904-02-25-birth-extract-susanna-boehm.jpg",
+   "1904-02-26-birth-register-susanna-boehm.jpg"
+  ],
+  "src": [
+   [
+    "ᐠ",
+    "\"Hungary, Civil Registration, 1895-1980\", Németkeresztúr births, 1904, no. 18",
+    "1904-02-26-birth-register-susanna-boehm"
+   ],
+   [
+    "ᒘ",
+    "Geburtsmatrikenauszug (birth register extract) for Susanna Böhm, born 1904. Family papers",
+    "1904-02-25-birth-extract-susanna-boehm"
+   ],
+   [
+    "ᐥ",
+    "Catholic baptisms of Németkeresztúr, 1873, page 11, no. 82. \"Hungary, Catholic Church Records, 1636-1895\"",
+    "1873-08-25-baptism-theresia-pultz"
+   ],
+   [
+    "B",
+    "Burgenlanders buried in Ohio (remembrance list)",
+    "CARD"
+   ],
+   [
+    "R",
+    "Records cited in Kevin Arnold's Ancestry tree",
+    "CARD"
+   ],
+   [
+    "ᐡ",
+    "\"Hungary, Civil Registration, 1895-1980\", Németkeresztúr births, 1898, no. 1",
+    "1898-01-03-birth-maria-boehm"
+   ],
+   [
+    "ᐢ",
+    "\"Hungary, Civil Registration, 1895-1980\", Németkeresztúr births, 1899, no. 187",
+    "1899-12-06-birth-johann-boehm"
+   ],
+   [
+    "ᐣ",
+    "Catholic baptisms of Németkeresztúr, 1895, no. 53. \"Hungary, Catholic Church Records, 1636-1895\"",
+    "1895-05-06-baptism-theresia-boehm"
+   ],
+   [
+    "ᐤ",
+    "\"Hungary, Civil Registration, 1895-1980\", Sopronkeresztúr marriages, 1917, no. 9",
+    "1917-09-16-marriage-maria-boehm-stefan-artner"
+   ],
+   [
+    "ᐦ",
+    "Catholic baptisms of Németkeresztúr, 1871, no. 45; 1873, nos. 15 and 64; 1875, nos. 1 and 112",
+    "1871-1875-baptisms-ruled-out-boehm-pultz"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h20",
+  "name": [
+   "James Marion Smith",
+   "1866–1951"
+  ],
+  "child": "h10",
+  "childname": [
+   "Harley Smith",
+   "1891–1976"
+  ],
+  "why": "He and Louisa swore in 1923 that Harley was their son, and both signed. The 1900 and 1910 censuses have Harley in their house, his death certificate names James M. Smith as his father, and James's own obituary names Rev. Harley Smith of Porto Alegre, Brazil, as a son.",
+  "both": [
+   "1900-06-01-census-smith-bandera.jpg",
+   "1910-census-smith-brown-county.jpg",
+   "1923-08-09-passport-harley-and-alice.jpg",
+   "1976-11-29-death-certificate-harley-smith.jpg",
+   "1951-03-11-obituary-j-m-smith.jpg"
+  ],
+  "src": [
+   [
+    "ჸ",
+    "Passport application of Harley Smith and wife Alice Bagby Smith, Fort Worth, Texas, August 9, 1923, with the a",
+    "1923-08-09-passport-harley-and-alice"
+   ],
+   [
+    "ჵ",
+    "1910 census, Justice Precinct 6, Brown County, Texas, district 107, sheet 8B, family 150. National Archives T6",
+    "1910-census-smith-brown-county"
+   ],
+   [
+    "ჴ",
+    "1900 census, Justice Precinct 4, Bandera County, Texas, district 4, sheet 4, family 60. National Archives T623",
+    "1900-06-01-census-smith-bandera"
+   ],
+   [
+    "ჹ",
+    "Certificate of death of Harley Smith, McLennan County, Texas, state file no. 95589, 1976. Texas Department of ",
+    "1976-11-29-death-certificate-harley-smith"
+   ],
+   [
+    "ᐇ",
+    "Certificate of death of James Marion Smith, Hunt County, Texas, state file no. 14021, 1951. Texas Department o",
+    "1951-03-10-death-certificate-james-marion-smith"
+   ],
+   [
+    "ᐉ",
+    "\"J. M. Smith Dies At Quinlan; Last Rites are Pending,\" Greenville Evening Banner, Greenville, Texas, March 11,",
+    "1951-03-11-obituary-j-m-smith"
+   ],
+   [
+    "ᐅ",
+    "1920 census, Precinct 7, Hunt County, Texas, district 145, sheet 11B, family 93. National Archives T625",
+    "1920-01-15-census-smith-hunt-county"
+   ],
+   [
+    "ᐆ",
+    "1930 census, Precinct 7, Hunt County, Texas, district 116-36, sheet 6A, family 110. National Archives T626",
+    "1930-04-11-census-smith-hunt-county"
+   ],
+   [
+    "ᐋ",
+    "Texas, County Marriage Index, 1837-1977: J. M. Smith and Louisa Lindsey, Bandera County, October 8, 1888",
+    "CARD"
+   ],
+   [
+    "ᐊ",
+    "Find a Grave memorials 9325296 and 9325301, James Marion Smith and Louisa Jane Lindsey Smith, East Mount Cemet",
+    "1954-headstone-j-m-and-louisa-smith"
+   ],
+   [
+    "ᐕ",
+    "1870 census, Center Beat, Jasper County, Mississippi, page 72, family 488, post office Paulding. National Arch",
+    "1870-06-17-census-smith-jasper-county"
+   ],
+   [
+    "ᐖ",
+    "1880 census, District 1, Smith County, Mississippi, district 103, page 42, family 382. National Archives T9",
+    "1880-06-28-census-smith-smith-county"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h21",
+  "name": [
+   "Louisa Jane Lindsey",
+   "1870–1954"
+  ],
+  "child": "h10",
+  "childname": [
+   "Harley Smith",
+   "1891–1976"
+  ],
+  "why": "She swore in 1923 that Harley was her son. Her maiden name is now on three records: Harley's death certificate, her husband's obituary and the Bandera County marriage index.",
+  "both": [
+   "1900-06-01-census-smith-bandera.jpg",
+   "1910-census-smith-brown-county.jpg",
+   "1923-08-09-passport-harley-and-alice.jpg",
+   "1976-11-29-death-certificate-harley-smith.jpg",
+   "1951-03-11-obituary-j-m-smith.jpg"
+  ],
+  "src": [
+   [
+    "ჸ",
+    "Passport application of Harley Smith and wife Alice Bagby Smith, Fort Worth, Texas, August 9, 1923, with the a",
+    "1923-08-09-passport-harley-and-alice"
+   ],
+   [
+    "ჵ",
+    "1910 census, Justice Precinct 6, Brown County, Texas, district 107, sheet 8B, family 150. National Archives T6",
+    "1910-census-smith-brown-county"
+   ],
+   [
+    "ჴ",
+    "1900 census, Justice Precinct 4, Bandera County, Texas, district 4, sheet 4, family 60. National Archives T623",
+    "1900-06-01-census-smith-bandera"
+   ],
+   [
+    "ჹ",
+    "Certificate of death of Harley Smith, McLennan County, Texas, state file no. 95589, 1976. Texas Department of ",
+    "1976-11-29-death-certificate-harley-smith"
+   ],
+   [
+    "ᐈ",
+    "Certificate of death of Louisa Jane Smith, Hunt County, Texas, state file no. 29079, 1954, first copy and corr",
+    "1954-04-23-death-certificate-louisa-smith"
+   ],
+   [
+    "ᐄ",
+    "1880 census, Precinct 3, Bandera County, Texas, district 8, page 13, family 61. National Archives T9",
+    "1880-06-11-census-lindsey-bandera"
+   ],
+   [
+    "ᐉ",
+    "\"J. M. Smith Dies At Quinlan; Last Rites are Pending,\" Greenville Evening Banner, Greenville, Texas, March 11,",
+    "1951-03-11-obituary-j-m-smith"
+   ],
+   [
+    "ᐅ",
+    "1920 census, Precinct 7, Hunt County, Texas, district 145, sheet 11B, family 93. National Archives T625",
+    "1920-01-15-census-smith-hunt-county"
+   ],
+   [
+    "ᐆ",
+    "1930 census, Precinct 7, Hunt County, Texas, district 116-36, sheet 6A, family 110. National Archives T626",
+    "1930-04-11-census-smith-hunt-county"
+   ],
+   [
+    "ᐋ",
+    "Texas, County Marriage Index, 1837-1977: J. M. Smith and Louisa Lindsey, Bandera County, October 8, 1888",
+    "CARD"
+   ],
+   [
+    "ᐊ",
+    "Find a Grave memorials 9325296 and 9325301, James Marion Smith and Louisa Jane Lindsey Smith, East Mount Cemet",
+    "1954-headstone-j-m-and-louisa-smith"
+   ],
+   [
+    "ᐔ",
+    "1870 census, Kaufman County, Texas, page 88, families 586 to 589, post office Kaufman. National Archives M593",
+    "1870-07-29-census-lindsey-kaufman"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h22",
+  "name": [
+   "William Buck Bagby",
+   "1855–1939"
+  ],
+  "child": "h11",
+  "childname": [
+   "Alice Anne Bagby",
+   "1896–1973"
+  ],
+  "why": "Alice swore in 1920 that her father was W. B. Bagby, born in Coryell County, Texas. The Bagby family report lists her among his children too.",
+  "both": [
+   "1920-11-05-passport-alice-bagby.jpg",
+   "1908-dupuy-book-willson.jpg"
+  ],
+  "src": [
+   [
+    "ქ",
+    "\"Bagby, William Buck,\" Handbook of Texas, Texas State Historical Association",
+    "CARD"
+   ],
+   [
+    "ღ",
+    "\"William Buck Bagby,\" Southern Baptist Historical Library and Archives",
+    "CARD"
+   ],
+   [
+    "ყ",
+    "The James Bagby report, generation six: William Buck Bagby and his children, bagby.org",
+    "CARD"
+   ],
+   [
+    "ჭ",
+    "Find a Grave memorial 131480302, Dr William Buck Bagby",
+    "CARD"
+   ],
+   [
+    "ჷ",
+    "Passport application of Alice Anne Bagby, Fort Worth, Texas, November 5, 1920, issued November 23, 1920. Natio",
+    "1920-11-05-passport-alice-bagby"
+   ],
+   [
+    "ᐁ",
+    "B. H. Dupuy, The Huguenot Bartholomew Dupuy and his Descendants (Louisville, Ky.: Courier-Journal Job Printing",
+    "1908-dupuy-book-willson"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h23",
+  "name": [
+   "Anne Ellen Luther",
+   "1859–1942"
+  ],
+  "child": "h11",
+  "childname": [
+   "Alice Anne Bagby",
+   "1896–1973"
+  ],
+  "why": "The Bagby family report lists Alice Anne among the children of William Buck Bagby and Anne Ellen Luther, and Baylor, who hold the family's papers, call her Alice Bagby Smith.",
+  "both": [],
+  "src": [
+   [
+    "წ",
+    "\"Anne Luther Bagby,\" English Wikipedia",
+    "CARD"
+   ],
+   [
+    "ღ",
+    "\"William Buck Bagby,\" Southern Baptist Historical Library and Archives",
+    "CARD"
+   ],
+   [
+    "ჳ",
+    "Find a Grave memorial 131480387, Anne Ellen Luther Bagby",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h24",
+  "name": [
+   "Anton Werstler",
+   "b. 1872"
+  ],
+  "child": "h12",
+  "childname": [
+   "William Joseph Werstler Sr.",
+   "1897–1959"
+  ],
+  "why": "William's death certificate names him as father. The draft card gives him as nearest relative at the same address, and the 1920 census lists William as his son.",
+  "both": [
+   "1910-04-26-census-werstler-chicago.jpg",
+   "1918-08-22-draft-card-william-werstler.jpg",
+   "1920-01-09-census-werstler-chicago.jpg",
+   "1959-09-04-death-certificate-william-werstler.jpg"
+  ],
+  "src": [
+   [
+    "ᑺ",
+    "Certificate of death of William J. Werstler, Pima County, Arizona, state file no. 7193, 1959. Arizona State De",
+    "1959-09-04-death-certificate-william-werstler"
+   ],
+   [
+    "ᑳ",
+    "World War I draft registration card, William J. Werstler, Local Board 77, Chicago, August 22, 1918. National A",
+    "1918-08-22-draft-card-william-werstler"
+   ],
+   [
+    "ᑴ",
+    "1920 census, Ward 32, Chicago, Cook County, Illinois, district 2031, sheet 8B, family 197. National Archives T",
+    "1920-01-09-census-werstler-chicago"
+   ],
+   [
+    "ᑰ",
+    "1910 census, Ward 32, Chicago, Cook County, Illinois, district 1415, sheet 11A, family 230. National Archives ",
+    "1910-04-26-census-werstler-chicago"
+   ],
+   [
+    "ᑱ",
+    "Naturalization index card, Superior Court of Cook County, Illinois, certificate P-5959, June 14, 1912",
+    "1912-06-14-naturalization-card-anton-werstler"
+   ],
+   [
+    "ᑮ",
+    "Passenger list of the S.S. Fürst Bismarck, Hamburg to New York, arrived June 21, 1902, list 3, line 4",
+    "1902-06-21-passenger-list-anton-werstler"
+   ],
+   [
+    "ᑿ",
+    "Family book of Lanczyn (Delatyn), Galicia, 1821 to 1900, by Manfred Daum: index of names",
+    "CARD"
+   ],
+   [
+    "ᒀ",
+    "Family book of Stanislau, Galicia, 1800 to 1915, by Manfred Daum: index of names",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h26",
+  "name": [
+   "Clarence H. Stipes",
+   "b. c.1872"
+  ],
+  "child": "h13",
+  "childname": [
+   "Edna Stipes",
+   "1902–1996"
+  ],
+  "why": "The 1910 census has Edna G., eight, as his daughter in Champaign. In 1930 Edna G. Werstler was 28 and said her father was born in Kansas. Her memorial names him too.",
+  "both": [
+   "1910-04-20-census-stipes-champaign.jpg"
+  ],
+  "src": [
+   [
+    "ᑶ",
+    "1910 census, Ward 3, Champaign, Champaign County, Illinois, district 8, sheet 4B, family 58. National Archives",
+    "1910-04-20-census-stipes-champaign"
+   ],
+   [
+    "ᑷ",
+    "Marriage license and certificate, Champaign County, Illinois, no. 66, September 29, 1897",
+    "1897-09-29-marriage-stipes-keelor"
+   ],
+   [
+    "ᑸ",
+    "1930 census, Champaign, Champaign County, Illinois, district 10-19, sheet 16A, family 413. National Archives T",
+    "1930-04-22-census-werstler-champaign"
+   ],
+   [
+    "ᑾ",
+    "Find a Grave memorial 158715720, Edna Stipes Werstler, Roselawn Cemetery, Champaign, Illinois",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h27",
+  "name": [
+   "Daisy Keelor",
+   "b. c.1873"
+  ],
+  "child": "h13",
+  "childname": [
+   "Edna Stipes",
+   "1902–1996"
+  ],
+  "why": "The same census has Edna as her daughter. The marriage license gives her maiden name.",
+  "both": [
+   "1910-04-20-census-stipes-champaign.jpg"
+  ],
+  "src": [
+   [
+    "ᑶ",
+    "1910 census, Ward 3, Champaign, Champaign County, Illinois, district 8, sheet 4B, family 58. National Archives",
+    "1910-04-20-census-stipes-champaign"
+   ],
+   [
+    "ᑷ",
+    "Marriage license and certificate, Champaign County, Illinois, no. 66, September 29, 1897",
+    "1897-09-29-marriage-stipes-keelor"
+   ],
+   [
+    "ᑾ",
+    "Find a Grave memorial 158715720, Edna Stipes Werstler, Roselawn Cemetery, Champaign, Illinois",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k16",
+  "name": [
+   "Johan Jansson",
+   "born 1866"
+  ],
+  "child": "k8",
+  "childname": [
+   "Erik August Johansson",
+   "born 1898"
+  ],
+  "why": "Husby marriage book extract, 1924, no. 1: Johansson and Karlsson names him as Erik's father.",
+  "both": [
+   "1910-12-31-census-hedemora-jansson.jpg"
+  ],
+  "src": [
+   [
+    "δ",
+    "1910 Swedish census, Hedemora country parish, page 110: Örängarna",
+    "1910-12-31-census-hedemora-jansson"
+   ],
+   [
+    "ι",
+    "Husby marriage book extract, 1924, no. 1: Johansson and Karlsson",
+    "1924-01-31-marriage-johansson-karlsson"
+   ],
+   [
+    "է",
+    "1900 Swedish census index: Magnuses Johan Jansson, Vibberbo, Hedemora",
+    "1900-census-index-vibberbo-hedemora-jansson.jpg"
+   ],
+   [
+    "ը",
+    "1880 and 1890 Swedish census index: two boys named Johan, Olshyttan, Garpenberg",
+    "1880-1890-census-index-two-johans-garpenberg.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k17",
+  "name": [
+   "Anna Erika Eriksson",
+   "born 1872"
+  ],
+  "child": "k8",
+  "childname": [
+   "Erik August Johansson",
+   "born 1898"
+  ],
+  "why": "Husby marriage book extract, 1924, no. 1: Johansson and Karlsson names her as Erik's mother.",
+  "both": [
+   "1910-12-31-census-hedemora-jansson.jpg"
+  ],
+  "src": [
+   [
+    "δ",
+    "1910 Swedish census, Hedemora country parish, page 110: Örängarna",
+    "1910-12-31-census-hedemora-jansson"
+   ],
+   [
+    "ι",
+    "Husby marriage book extract, 1924, no. 1: Johansson and Karlsson",
+    "1924-01-31-marriage-johansson-karlsson"
+   ],
+   [
+    "ζ",
+    "1890 Swedish census index: Anna Erika, Örängarna, Hedemora",
+    "1890-census-index-orangarna-hedemora-janson.jpg"
+   ],
+   [
+    "է",
+    "1900 Swedish census index: Magnuses Johan Jansson, Vibberbo, Hedemora",
+    "1900-census-index-vibberbo-hedemora-jansson.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k18",
+  "name": [
+   "Karl Johan Andersson",
+   "born 1873"
+  ],
+  "child": "k9",
+  "childname": [
+   "Frida Linnea Karlsson",
+   "born 1902"
+  ],
+  "why": "Husby marriage book extract, 1924, no. 1: Johansson and Karlsson names him as Frida's father.",
+  "both": [],
+  "src": [
+   [
+    "γ",
+    "1910 Swedish census index: Frida Linnea, Ytternora, Husby",
+    "1910-census-index-ytternora-husby-andersson.jpg"
+   ],
+   [
+    "ι",
+    "Husby marriage book extract, 1924, no. 1: Johansson and Karlsson",
+    "1924-01-31-marriage-johansson-karlsson"
+   ],
+   [
+    "ա",
+    "1880 Swedish census index: Jans Anders Jansson, Ytternora, Husby",
+    "1880-census-index-ytternora-husby-jansson.jpg"
+   ],
+   [
+    "բ",
+    "1910 Swedish census index: Karl Johan Andersson, Ytternora, Husby",
+    "1910-census-index-ytternora-husby-household.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k19",
+  "name": [
+   "Anna Maria Karlsdotter",
+   "born 1877"
+  ],
+  "child": "k9",
+  "childname": [
+   "Frida Linnea Karlsson",
+   "born 1902"
+  ],
+  "why": "Husby marriage book extract, 1924, no. 1: Johansson and Karlsson names her as Frida's mother.",
+  "both": [],
+  "src": [
+   [
+    "γ",
+    "1910 Swedish census index: Frida Linnea, Ytternora, Husby",
+    "1910-census-index-ytternora-husby-andersson.jpg"
+   ],
+   [
+    "ι",
+    "Husby marriage book extract, 1924, no. 1: Johansson and Karlsson",
+    "1924-01-31-marriage-johansson-karlsson"
+   ],
+   [
+    "բ",
+    "1910 Swedish census index: Karl Johan Andersson, Ytternora, Husby",
+    "1910-census-index-ytternora-husby-household.jpg"
+   ],
+   [
+    "գ",
+    "1890 Swedish census index: Anna Maria, Svinö, Husby",
+    "1890-census-index-svino-husby-gustafsson.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k20",
+  "name": [
+   "Karl Ragnar Olsson",
+   "born 1889"
+  ],
+  "child": "k10",
+  "childname": [
+   "Nils Ragnvald Hildebrand Olsson",
+   "1911–1988"
+  ],
+  "why": "Nysund marriage book extract, 1934, no. 4: Olsson and Byfelt names him as Nils's father.",
+  "both": [],
+  "src": [
+   [
+    "α",
+    "1930 Swedish census index: Nils Ragnvald Hildebrand Olsson, Haga, Amnehärad",
+    "1930-census-index-haga-amneharad-olsson.jpg"
+   ],
+   [
+    "μ",
+    "Nysund marriage book extract, 1934, no. 4: Olsson and Byfelt",
+    "1934-06-16-marriage-olsson-byfelt"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k21",
+  "name": [
+   "Elin Maria Olsson",
+   "born 1892"
+  ],
+  "child": "k10",
+  "childname": [
+   "Nils Ragnvald Hildebrand Olsson",
+   "1911–1988"
+  ],
+  "why": "Nysund marriage book extract, 1934, no. 4: Olsson and Byfelt names her as Nils's mother.",
+  "both": [],
+  "src": [
+   [
+    "α",
+    "1930 Swedish census index: Nils Ragnvald Hildebrand Olsson, Haga, Amnehärad",
+    "1930-census-index-haga-amneharad-olsson.jpg"
+   ],
+   [
+    "μ",
+    "Nysund marriage book extract, 1934, no. 4: Olsson and Byfelt",
+    "1934-06-16-marriage-olsson-byfelt"
+   ],
+   [
+    "դ",
+    "1900 Swedish census index: Elin Maria, Östra Guttebol, Rudskoga",
+    "1900-census-index-guttebol-rudskoga-olsson.jpg"
+   ],
+   [
+    "ե",
+    "1910 Swedish census index: Olof Hildebrand Olsson, Östra Guttebol, Rudskoga",
+    "1910-census-index-guttebol-rudskoga-olsson.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k23",
+  "name": [
+   "Gunhilda Svensson",
+   "born 1892"
+  ],
+  "child": "k11",
+  "childname": [
+   "Rut Asta Kristina Byfelt",
+   "born 1910"
+  ],
+  "why": "Nysund marriage book extract, 1934, no. 4: Olsson and Byfelt names her as Rut's mother.",
+  "both": [],
+  "src": [
+   [
+    "ε",
+    "1910 Swedish census index: Rut Asta Kristina, Mariestad",
+    "1910-census-index-mariestad-svensson.jpg"
+   ],
+   [
+    "β",
+    "1930 Swedish census index: Rut Asta Kristina Byfelt, Billinge, Nysund",
+    "1930-census-index-billinge-nysund-byfelt.jpg"
+   ],
+   [
+    "μ",
+    "Nysund marriage book extract, 1934, no. 4: Olsson and Byfelt",
+    "1934-06-16-marriage-olsson-byfelt"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k26",
+  "name": [
+   "Edward G. Powell",
+   "about 1883–1941"
+  ],
+  "child": "k13",
+  "childname": [
+   "Mallie Lucille Powell",
+   "1916–1997"
+  ],
+  "why": "Two later records agree: Newspapers.com obituary index: Edward G. Powell, 1941, and Dade County Times, 1942: Maude Stalvey's obituary.",
+  "both": [
+   "1920-02-06-census-dade-powell.jpg",
+   "1930-04-14-census-dade-powell.jpg",
+   "1940-04-20-census-dade-powell.jpg",
+   "1941-05-01-card-of-thanks-powell.jpg",
+   "1942-06-18-obituary-maude-powell-stalvey.jpg"
+  ],
+  "src": [
+   [
+    "Ѣ",
+    "Marriage license, Dade County, Georgia, 1909: Edward Powell and Callie Slaton",
+    "1909-01-31-marriage-powell-slaton"
+   ],
+   [
+    "Я",
+    "1920 U.S. census, Dade County, Georgia: the Powells",
+    "1920-02-06-census-dade-powell"
+   ],
+   [
+    "Ъ",
+    "1930 U.S. census, Dade County, Georgia: the Powells",
+    "1930-04-14-census-dade-powell"
+   ],
+   [
+    "Џ",
+    "1940 U.S. census, Dade County, Georgia: the Powells",
+    "1940-04-20-census-dade-powell"
+   ],
+   [
+    "∀",
+    "Newspapers.com obituary index: Edward G. Powell, 1941",
+    "1941-obituary-index-edward-powell.png"
+   ],
+   [
+    "ѫ",
+    "Dade County Times, 1942: Maude Stalvey's obituary",
+    "1942-06-18-obituary-maude-powell-stalvey"
+   ],
+   [
+    "ѭ",
+    "Dade County Times, 1941: the Powells' card of thanks",
+    "1941-05-01-card-of-thanks-powell"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "32",
+  "name": [
+   "John G. Arnold",
+   "1828–1900"
+  ],
+  "child": "16",
+  "childname": [
+   "John Michael Arnold",
+   "1868–1955"
+  ],
+  "why": "Two later records agree: History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser, pages 680…, and Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890.",
+  "both": [
+   "1870-06-11-census-bangor-arnold.jpg",
+   "1870-06-11-census-arnold-family.jpg",
+   "1880-06-05-census-west-bay-city-arnold.jpg",
+   "1880-06-05-census-arnold-family.jpg",
+   "1896-county-atlas-title-page.jpg",
+   "1896-bay-city-public-buildings.jpg",
+   "1904-bay-city-streets.jpg",
+   "1905-history-of-bay-county-title-page.jpg",
+   "1905-bay-city-lumber-industry.jpg",
+   "1890-05-01-marriage-john-m-arnold-maria-kolb.jpg"
+  ],
+  "src": [
+   [
+    "ѕ",
+    "Family card, Neuendettelsau: the children of George Leonhard Arnold and Kunigunda Blümlein",
+    "1828-08-21-birth-card-john-george-arnold"
+   ],
+   [
+    "A",
+    "Passenger list of the bark Celle, New York, June 13, 1853, list 549",
+    "1853-06-13-bark-celle-arnold-gerhaeuser-closeup"
+   ],
+   [
+    "g",
+    "History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser (1905), pages 680 to 682",
+    "history-of-bay-county-1905-page-681"
+   ],
+   [
+    "p",
+    "The County of Bay, Michigan (atlas, 1896): Monitor and Bangor township maps",
+    "1896-atlas-arnold-kolb-farms"
+   ],
+   [
+    "b",
+    "Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890",
+    "1890-05-01-marriage-john-m-arnold-maria-kolb"
+   ],
+   [
+    "S",
+    "1870 U.S. census, Bangor Township, Bay County, Michigan: Arnold and Zill",
+    "1870-06-11-census-bangor-arnold"
+   ],
+   [
+    "E",
+    "1870 U.S. census, Bangor Township, Bay County, Michigan: Arnold and Zill",
+    "1870-06-11-census-bangor-arnold"
+   ],
+   [
+    "1",
+    "1880 U.S. census, West Bay City, Michigan, schedule page 14: Arnold",
+    "1880-06-05-census-arnold-family"
+   ],
+   [
+    "ѥ",
+    "Michigan death certificate: Anna Arnold Leinberger, 1942",
+    "1942-02-10-death-anna-arnold-leinberger"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "33",
+  "name": [
+   "Anna B. Zill",
+   "died 1915"
+  ],
+  "child": "16",
+  "childname": [
+   "John Michael Arnold",
+   "1868–1955"
+  ],
+  "why": "Two later records agree: History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser, pages 680…, and Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890.",
+  "both": [
+   "1870-06-11-census-bangor-arnold.jpg",
+   "1870-06-11-census-arnold-family.jpg",
+   "1880-06-05-census-west-bay-city-arnold.jpg",
+   "1880-06-05-census-arnold-family.jpg",
+   "1904-bay-city-streets.jpg",
+   "1905-history-of-bay-county-title-page.jpg",
+   "1890-05-01-marriage-john-m-arnold-maria-kolb.jpg"
+  ],
+  "src": [
+   [
+    "ы",
+    "Michigan death certificate: Anna Barbara Arnold, 1915",
+    "1915-08-10-death-anna-barbara-zill-arnold"
+   ],
+   [
+    "g",
+    "History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser (1905), pages 680 to 682",
+    "history-of-bay-county-1905-page-681"
+   ],
+   [
+    "b",
+    "Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890",
+    "1890-05-01-marriage-john-m-arnold-maria-kolb"
+   ],
+   [
+    "S",
+    "1870 U.S. census, Bangor Township, Bay County, Michigan: Arnold and Zill",
+    "1870-06-11-census-bangor-arnold"
+   ],
+   [
+    "E",
+    "1870 U.S. census, Bangor Township, Bay County, Michigan: Arnold and Zill",
+    "1870-06-11-census-bangor-arnold"
+   ],
+   [
+    "1",
+    "1880 U.S. census, West Bay City, Michigan, schedule page 14: Arnold",
+    "1880-06-05-census-arnold-family"
+   ],
+   [
+    "ѥ",
+    "Michigan death certificate: Anna Arnold Leinberger, 1942",
+    "1942-02-10-death-anna-arnold-leinberger"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "34",
+  "name": [
+   "Thomas G. Kolb",
+   "1846–1915"
+  ],
+  "child": "17",
+  "childname": [
+   "Maria Katharina Kolb",
+   "1870–1951"
+  ],
+  "why": "Two later records agree: History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser, pages 680…, and Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890.",
+  "both": [
+   "1905-history-of-bay-county-title-page.jpg",
+   "1890-05-01-marriage-john-m-arnold-maria-kolb.jpg"
+  ],
+  "src": [
+   [
+    "т",
+    "Michigan death certificate: Thomas Kolb, 1915",
+    "1915-02-24-death-thomas-kolb"
+   ],
+   [
+    "K",
+    "1870 U.S. census, Monitor Township, Bay County, Michigan, schedule page 6: Kolb",
+    "1870-census-monitor-michael-kolb-closeup"
+   ],
+   [
+    "N",
+    "1880 U.S. census, Monitor Township, Bay County, Michigan, schedule page 36: Kolb",
+    "1880-06-28-census-kolb-families"
+   ],
+   [
+    "g",
+    "History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser (1905), pages 680 to 682",
+    "history-of-bay-county-1905-page-681"
+   ],
+   [
+    "p",
+    "The County of Bay, Michigan (atlas, 1896): Monitor and Bangor township maps",
+    "1896-atlas-arnold-kolb-farms"
+   ],
+   [
+    "b",
+    "Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890",
+    "1890-05-01-marriage-john-m-arnold-maria-kolb"
+   ],
+   [
+    "2",
+    "1880 U.S. census, Monitor Township, Bay County, Michigan, schedule page 36: Kolb",
+    "1880-06-28-census-kolb-families"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "35",
+  "name": [
+   "Maria Margaret Gerhaenser",
+   "1852–1912"
+  ],
+  "child": "17",
+  "childname": [
+   "Maria Katharina Kolb",
+   "1870–1951"
+  ],
+  "why": "Two later records agree: History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser, pages 680…, and Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890.",
+  "both": [
+   "1905-history-of-bay-county-title-page.jpg",
+   "1890-05-01-marriage-john-m-arnold-maria-kolb.jpg"
+  ],
+  "src": [
+   [
+    "у",
+    "Michigan death certificate: Margaretta Kolb, 1912",
+    "1912-02-23-death-margaretta-gerhauser-kolb"
+   ],
+   [
+    "g",
+    "History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser (1905), pages 680 to 682",
+    "history-of-bay-county-1905-page-681"
+   ],
+   [
+    "b",
+    "Michigan marriage index: John M. Arnold and Mary Katharina Kolb, May 1, 1890",
+    "1890-05-01-marriage-john-m-arnold-maria-kolb"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "56",
+  "name": [
+   "Adolph Fischer",
+   "1845–1884"
+  ],
+  "child": "28",
+  "childname": [
+   "Alexander Wilhelm Fischer",
+   "born 1868"
+  ],
+  "why": "Marriage register, Frankfurt I, 1892, no. 1085. Hessian State Archives Marburg, HStAM 903 no. 95… names him as Alexander's father.",
+  "both": [
+   "1892-08-05-marriage-fischer-daube.jpg",
+   "1868-09-02-baptism-alexander-fischer.jpg"
+  ],
+  "src": [
+   [
+    "в",
+    "Fulda cathedral parish, baptisms 1842-1864, page 59, no. 435: Adolph Fischer, 1845",
+    "1845-10-26-baptism-adolph-fischer-fulda.jpg"
+   ],
+   [
+    "б",
+    "Fulda cathedral parish, marriages 1843-1873, page 132, no. 696: Fischer and Reiz, 1868",
+    "1868-09-22-marriage-fischer-reiz"
+   ],
+   [
+    "е",
+    "Fulda cathedral parish, deaths 1867-1908, page 114, no. 1806: Adolph Fischer, 1884",
+    "1884-03-05-death-adolph-fischer-fulda.jpg"
+   ],
+   [
+    "ж",
+    "Fulda cathedral parish, deaths 1867-1908, page 115, no. 1813: Anna Maria Theresia Fischer, 1884",
+    "1884-04-07-death-anna-maria-theresia-fischer-fulda.jpg"
+   ],
+   [
+    "8",
+    "Marriage register, Frankfurt I, August 5, 1892, no. 1085: Fischer and Daube",
+    "1892-08-05-marriage-fischer-daube"
+   ],
+   [
+    "ᒊ",
+    "Fulda cathedral parish, family book A, volume I, page 167: Fischer, house 661",
+    "1854-family-book-fischer-house-661"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "57",
+  "name": [
+   "Maria Anna Reiz",
+   "1847–1883"
+  ],
+  "child": "28",
+  "childname": [
+   "Alexander Wilhelm Fischer",
+   "born 1868"
+  ],
+  "why": "Marriage register, Frankfurt I, 1892, no. 1085. Hessian State Archives Marburg, HStAM 903 no. 95… names her as Alexander's mother.",
+  "both": [
+   "1892-08-05-marriage-fischer-daube.jpg",
+   "1868-09-02-baptism-alexander-fischer.jpg"
+  ],
+  "src": [
+   [
+    "г",
+    "Fulda cathedral parish, baptisms 1842-1864, page 87, no. 579: Maria Anna Reiz, 1847",
+    "1847-05-16-baptism-maria-anna-reiz-fulda.jpg"
+   ],
+   [
+    "б",
+    "Fulda cathedral parish, marriages 1843-1873, page 132, no. 696: Fischer and Reiz, 1868",
+    "1868-09-22-marriage-fischer-reiz"
+   ],
+   [
+    "д",
+    "Fulda cathedral parish, deaths 1867-1908, page 113, no. 1794: Maria Anna Fischer, born Reiz, 1883",
+    "1883-12-18-death-maria-anna-reiz-fischer-fulda.jpg"
+   ],
+   [
+    "8",
+    "Marriage register, Frankfurt I, August 5, 1892, no. 1085: Fischer and Daube",
+    "1892-08-05-marriage-fischer-daube"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "58",
+  "name": [
+   "Lorenz Daube",
+   "died before 1892"
+  ],
+  "child": "29",
+  "childname": [
+   "Barbara Elisabeth Daube",
+   "born 1867"
+  ],
+  "why": "Marriage register, Frankfurt I, 1892, no. 1085. Hessian State Archives Marburg, HStAM 903 no. 95… names him as Barbara's father.",
+  "both": [
+   "1892-08-05-marriage-fischer-daube.jpg"
+  ],
+  "src": [
+   [
+    "8",
+    "Marriage register, Frankfurt I, August 5, 1892, no. 1085: Fischer and Daube",
+    "1892-08-05-marriage-fischer-daube"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "59",
+  "name": [
+   "Barbara Quanz",
+   "living 1892"
+  ],
+  "child": "29",
+  "childname": [
+   "Barbara Elisabeth Daube",
+   "born 1867"
+  ],
+  "why": "Marriage register, Frankfurt I, 1892, no. 1085. Hessian State Archives Marburg, HStAM 903 no. 95… names her as Barbara's mother.",
+  "both": [
+   "1892-08-05-marriage-fischer-daube.jpg"
+  ],
+  "src": [
+   [
+    "8",
+    "Marriage register, Frankfurt I, August 5, 1892, no. 1085: Fischer and Daube",
+    "1892-08-05-marriage-fischer-daube"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "60",
+  "name": [
+   "Jacob H. Marx",
+   ""
+  ],
+  "child": "30",
+  "childname": [
+   "Georg Jacob Marx",
+   "1876–1916"
+  ],
+  "why": "Marriage register, Frankfurt I, June 29, 1901, no. 1283: Georg Jacob Marx and Ernestine Krebs names him as Georg's father.",
+  "both": [],
+  "src": [
+   [
+    "9",
+    "Marriage register, Bornheim, October 17, 1875, no. 51: Marx and Becker",
+    "1875-10-17-marriage-marx-becker"
+   ],
+   [
+    "H",
+    "Marriage register, Frankfurt I, June 29, 1901, no. 1283: Georg Jacob Marx and Ernestine Krebs",
+    "1901-06-29-marriage-marx-krebs-frankfurt.jpg"
+   ],
+   [
+    "R",
+    "Records cited in Kevin Arnold's Ancestry tree",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "61",
+  "name": [
+   "Margaretha Becker",
+   ""
+  ],
+  "child": "30",
+  "childname": [
+   "Georg Jacob Marx",
+   "1876–1916"
+  ],
+  "why": "Marriage register, Frankfurt I, June 29, 1901, no. 1283: Georg Jacob Marx and Ernestine Krebs names her as Georg's mother.",
+  "both": [],
+  "src": [
+   [
+    "9",
+    "Marriage register, Bornheim, October 17, 1875, no. 51: Marx and Becker",
+    "1875-10-17-marriage-marx-becker"
+   ],
+   [
+    "H",
+    "Marriage register, Frankfurt I, June 29, 1901, no. 1283: Georg Jacob Marx and Ernestine Krebs",
+    "1901-06-29-marriage-marx-krebs-frankfurt.jpg"
+   ],
+   [
+    "R",
+    "Records cited in Kevin Arnold's Ancestry tree",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "62",
+  "name": [
+   "Hermann P. Krebs",
+   "1852–1935"
+  ],
+  "child": "31",
+  "childname": [
+   "Ernestine Krebs",
+   "1882–1965"
+  ],
+  "why": "Marriage register, Frankfurt I, June 29, 1901, no. 1283: Georg Jacob Marx and Ernestine Krebs names him as Ernestine's father.",
+  "both": [],
+  "src": [
+   [
+    "0",
+    "Marriage register, Frankfurt I, August 15, 1877, no. 869: Krebs and Köhler",
+    "1877-08-15-marriage-krebs-koehler"
+   ],
+   [
+    "H",
+    "Marriage register, Frankfurt I, June 29, 1901, no. 1283: Georg Jacob Marx and Ernestine Krebs",
+    "1901-06-29-marriage-marx-krebs-frankfurt.jpg"
+   ],
+   [
+    "R",
+    "Records cited in Kevin Arnold's Ancestry tree",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "63",
+  "name": [
+   "Elisabeth E. Köhler",
+   "1856–1920"
+  ],
+  "child": "31",
+  "childname": [
+   "Ernestine Krebs",
+   "1882–1965"
+  ],
+  "why": "Marriage register, Frankfurt I, June 29, 1901, no. 1283: Georg Jacob Marx and Ernestine Krebs names her as Ernestine's mother.",
+  "both": [],
+  "src": [
+   [
+    "0",
+    "Marriage register, Frankfurt I, August 15, 1877, no. 869: Krebs and Köhler",
+    "1877-08-15-marriage-krebs-koehler"
+   ],
+   [
+    "H",
+    "Marriage register, Frankfurt I, June 29, 1901, no. 1283: Georg Jacob Marx and Ernestine Krebs",
+    "1901-06-29-marriage-marx-krebs-frankfurt.jpg"
+   ],
+   [
+    "R",
+    "Records cited in Kevin Arnold's Ancestry tree",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h40",
+  "name": [
+   "Solomon D. Smith",
+   "1843–?"
+  ],
+  "child": "h20",
+  "childname": [
+   "James Marion Smith",
+   "1866–1951"
+  ],
+  "why": "James's death certificate and obituary name his father as Rev. S. D. Smith, and say he had a sister Beulah and came from Smith County, Mississippi. The 1880 census there has James M., son, 14, with Solomon Smith. In 1900 Solomon D. Smith is in Bandera County, Texas, with a daughter Bula born in December 1891, the month and year on Beulah's death certificate.",
+  "both": [
+   "1951-03-10-death-certificate-james-marion-smith.jpg",
+   "1951-03-11-obituary-j-m-smith.jpg",
+   "1870-06-17-census-smith-jasper-county.jpg",
+   "1880-06-28-census-smith-smith-county.jpg"
+  ],
+  "src": [
+   [
+    "ᐇ",
+    "Certificate of death of James Marion Smith, Hunt County, Texas, state file no. 14021, 1951. Texas Department o",
+    "1951-03-10-death-certificate-james-marion-smith"
+   ],
+   [
+    "ᐉ",
+    "\"J. M. Smith Dies At Quinlan; Last Rites are Pending,\" Greenville Evening Banner, Greenville, Texas, March 11,",
+    "1951-03-11-obituary-j-m-smith"
+   ],
+   [
+    "ᐕ",
+    "1870 census, Center Beat, Jasper County, Mississippi, page 72, family 488, post office Paulding. National Arch",
+    "1870-06-17-census-smith-jasper-county"
+   ],
+   [
+    "ᐖ",
+    "1880 census, District 1, Smith County, Mississippi, district 103, page 42, family 382. National Archives T9",
+    "1880-06-28-census-smith-smith-county"
+   ],
+   [
+    "ᐗ",
+    "1900 census, Bandera County, Texas, district 4, family 76, lines 93 to 100. National Archives T623",
+    "1900-06-19-census-smith-bandera-county"
+   ],
+   [
+    "ᐛ",
+    "Certificate of death of Beulah Avis McCartney, Ector County, Texas, no. 79806, 1966. Texas Department of Healt",
+    "1966-11-24-death-certificate-beulah-mccartney"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h42",
+  "name": [
+   "George Washington Lindsey",
+   "1849–1944"
+  ],
+  "child": "h21",
+  "childname": [
+   "Louisa Jane Lindsey",
+   "1870–1954"
+  ],
+  "why": "Louisa's death certificate names G. W. Lindsey as her father. The 1870 census has her at two months with him and Amanda, and the 1880 census calls her his daughter.",
+  "both": [
+   "1880-06-11-census-lindsey-bandera.jpg",
+   "1954-04-23-death-certificate-louisa-smith.jpg",
+   "1870-07-29-census-lindsey-kaufman.jpg"
+  ],
+  "src": [
+   [
+    "ᐈ",
+    "Certificate of death of Louisa Jane Smith, Hunt County, Texas, state file no. 29079, 1954, first copy and corr",
+    "1954-04-23-death-certificate-louisa-smith"
+   ],
+   [
+    "ᐄ",
+    "1880 census, Precinct 3, Bandera County, Texas, district 8, page 13, family 61. National Archives T9",
+    "1880-06-11-census-lindsey-bandera"
+   ],
+   [
+    "ᐏ",
+    "George Washington Lindsey, 1849-1942, family tree page at Geni",
+    "CARD"
+   ],
+   [
+    "ᐚ",
+    "Certificate of death of George W. Lindsey, Medina County, Texas, no. 4594, 1944. Texas Department of Health, b",
+    "1944-01-20-death-certificate-george-w-lindsey"
+   ],
+   [
+    "ᐒ",
+    "1850 census, District 6, Itawamba County, Mississippi, dwellings 916 and 917, families 923 and 924. National A",
+    "1850-11-01-census-lindsey-itawamba"
+   ],
+   [
+    "ᐓ",
+    "1860 census, Itawamba County, Mississippi, page 199, families 1312 and 1313, post office Campbellton. National",
+    "1860-08-17-census-lindsey-itawamba"
+   ],
+   [
+    "ᐔ",
+    "1870 census, Kaufman County, Texas, page 88, families 586 to 589, post office Kaufman. National Archives M593",
+    "1870-07-29-census-lindsey-kaufman"
+   ],
+   [
+    "ᐘ",
+    "1900 census, Precinct 5, Medina County, Texas, district 60, sheet 20A, family 382. National Archives T623",
+    "1900-07-13-census-lindsey-medina-county"
+   ],
+   [
+    "ᐜ",
+    "Find a Grave memorial 83620914, George W. and Florence A. Lindsey, Evergreen Cemetery, Devine, Texas",
+    "1944-headstone-george-and-florence-lindsey"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h43",
+  "name": [
+   "Florence Amanda Gray",
+   "1851–1939"
+  ],
+  "child": "h21",
+  "childname": [
+   "Louisa Jane Lindsey",
+   "1870–1954"
+  ],
+  "why": "Louisa's death certificate names her mother as Amanda Gray. The 1870 census has Amanda with the baby, and her own certificate shows she was Florence Amanda, wife of George W. Lindsey.",
+  "both": [
+   "1880-06-11-census-lindsey-bandera.jpg",
+   "1954-04-23-death-certificate-louisa-smith.jpg",
+   "1870-07-29-census-lindsey-kaufman.jpg"
+  ],
+  "src": [
+   [
+    "ᐈ",
+    "Certificate of death of Louisa Jane Smith, Hunt County, Texas, state file no. 29079, 1954, first copy and corr",
+    "1954-04-23-death-certificate-louisa-smith"
+   ],
+   [
+    "ᐄ",
+    "1880 census, Precinct 3, Bandera County, Texas, district 8, page 13, family 61. National Archives T9",
+    "1880-06-11-census-lindsey-bandera"
+   ],
+   [
+    "ᐏ",
+    "George Washington Lindsey, 1849-1942, family tree page at Geni",
+    "CARD"
+   ],
+   [
+    "ᐙ",
+    "Certificate of death of Florence Amanda Lindsey, Medina County, Texas, no. 19821, 1939. Texas Department of He",
+    "1939-04-21-death-certificate-florence-amanda-lindsey"
+   ],
+   [
+    "ᐔ",
+    "1870 census, Kaufman County, Texas, page 88, families 586 to 589, post office Kaufman. National Archives M593",
+    "1870-07-29-census-lindsey-kaufman"
+   ],
+   [
+    "ᐘ",
+    "1900 census, Precinct 5, Medina County, Texas, district 60, sheet 20A, family 382. National Archives T623",
+    "1900-07-13-census-lindsey-medina-county"
+   ],
+   [
+    "ᐜ",
+    "Find a Grave memorial 83620914, George W. and Florence A. Lindsey, Evergreen Cemetery, Devine, Texas",
+    "1944-headstone-george-and-florence-lindsey"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h45",
+  "name": [
+   "Mary Franklin Willson",
+   "1824–1883"
+  ],
+  "child": "h22",
+  "childname": [
+   "William Buck Bagby",
+   "1855–1939"
+  ],
+  "why": "Three accounts that know nothing of each other agree. The Handbook of Texas and his memorial give William Buck Bagby's mother as Mary Franklin Willson; and a Huguenot genealogy printed in Louisville in 1908, which is interested in her for quite another reason, lists him under her as the fourth of her children, missionary to Brazil since 1880.",
+  "both": [
+   "1908-dupuy-book-willson.jpg"
+  ],
+  "src": [
+   [
+    "ქ",
+    "\"Bagby, William Buck,\" Handbook of Texas, Texas State Historical Association",
+    "CARD"
+   ],
+   [
+    "ჭ",
+    "Find a Grave memorial 131480302, Dr William Buck Bagby",
+    "CARD"
+   ],
+   [
+    "ᐁ",
+    "B. H. Dupuy, The Huguenot Bartholomew Dupuy and his Descendants (Louisville, Ky.: Courier-Journal Job Printing",
+    "1908-dupuy-book-willson"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h46",
+  "name": [
+   "John Hill Luther",
+   "1824–1903"
+  ],
+  "child": "h23",
+  "childname": [
+   "Anne Ellen Luther",
+   "1859–1942"
+  ],
+  "why": "The Handbook of Texas says Bagby married Anne Luther, daughter of John Luther, president of Baylor at Independence, and Anne's Find a Grave memorial gives the same father.",
+  "both": [],
+  "src": [
+   [
+    "ც",
+    "John Hill Luther, biography at the Cyber Hymnal",
+    "CARD"
+   ],
+   [
+    "ძ",
+    "\"Rev. John Hill Luther, D.D.,\" Biographies of Missouri Baptists, volume 3",
+    "CARD"
+   ],
+   [
+    "ფ",
+    "Luther-Bagby collection, 1821-2001: finding aid, Baylor University, The Texas Collection",
+    "CARD"
+   ],
+   [
+    "ჳ",
+    "Find a Grave memorial 131480387, Anne Ellen Luther Bagby",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "112",
+  "name": [
+   "Franz Wilhelm Fischer",
+   "1784–1851"
+  ],
+  "child": "56",
+  "childname": [
+   "Adolph Fischer",
+   "1845–1884"
+  ],
+  "why": "The family book of Fulda cathedral parish lists Adolph, born October 24, 1845, among his children in house 661. The baptism agrees.",
+  "both": [
+   "1868-09-22-marriage-fischer-reiz.jpg",
+   "1854-family-book-fischer-house-661.jpg"
+  ],
+  "src": [
+   [
+    "б",
+    "Fulda cathedral parish, marriages 1843-1873, page 132, no. 696: Fischer and Reiz, 1868",
+    "1868-09-22-marriage-fischer-reiz"
+   ],
+   [
+    "з",
+    "Fulda cathedral parish, marriages 1843-1873, page 8, no. 32: Fischer and Kircher, 1844",
+    "1844-06-20-marriage-fischer-kircher"
+   ],
+   [
+    "й",
+    "Fulda cathedral parish, baptisms, page 154: Franz Wilhelm Fischer, 1784",
+    "1784-04-18-baptism-franz-wilhelm-fischer-fulda.jpg"
+   ],
+   [
+    "к",
+    "Fulda cathedral parish, marriages 1801-1842, page 176: Fischer and Krah, 1810",
+    "1810-12-18-marriage-franz-wilhelm-fischer-krah-fulda.jpg"
+   ],
+   [
+    "и",
+    "Fulda cathedral parish, deaths 1842-1866, page 154, no. 957: Franz Wilhelm Fischer, 1851",
+    "1851-04-10-death-franz-wilhelm-fischer-fulda.jpg"
+   ],
+   [
+    "ᒊ",
+    "Fulda cathedral parish, family book A, volume I, page 167: Fischer, house 661",
+    "1854-family-book-fischer-house-661"
+   ],
+   [
+    "ᒋ",
+    "Fulda cathedral parish, family book A, volume I, page 167, foot: the fire of 1874",
+    "1874-10-fire-house-661-fulda"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "113",
+  "name": [
+   "Anna Barbara Therese Kircher",
+   "1815–1883"
+  ],
+  "child": "56",
+  "childname": [
+   "Adolph Fischer",
+   "1845–1884"
+  ],
+  "why": "The family book of Fulda cathedral parish lists Adolph, born October 24, 1845, as a child of this marriage. The baptism agrees.",
+  "both": [
+   "1868-09-22-marriage-fischer-reiz.jpg",
+   "1854-family-book-fischer-house-661.jpg"
+  ],
+  "src": [
+   [
+    "б",
+    "Fulda cathedral parish, marriages 1843-1873, page 132, no. 696: Fischer and Reiz, 1868",
+    "1868-09-22-marriage-fischer-reiz"
+   ],
+   [
+    "з",
+    "Fulda cathedral parish, marriages 1843-1873, page 8, no. 32: Fischer and Kircher, 1844",
+    "1844-06-20-marriage-fischer-kircher"
+   ],
+   [
+    "ᒊ",
+    "Fulda cathedral parish, family book A, volume I, page 167: Fischer, house 661",
+    "1854-family-book-fischer-house-661"
+   ],
+   [
+    "ᒋ",
+    "Fulda cathedral parish, family book A, volume I, page 167, foot: the fire of 1874",
+    "1874-10-fire-house-661-fulda"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "120",
+  "name": [
+   "Heinrich Jacob Marx",
+   ""
+  ],
+  "child": "60",
+  "childname": [
+   "Jacob H. Marx",
+   ""
+  ],
+  "why": "Marriage register, Bornheim, 1875, no. 51, p. 117. Hessian State Archives Marburg, HStAM 903 no.… names him as Jacob's father.",
+  "both": [
+   "1875-10-17-marriage-marx-becker.jpg"
+  ],
+  "src": [
+   [
+    "9",
+    "Marriage register, Bornheim, October 17, 1875, no. 51: Marx and Becker",
+    "1875-10-17-marriage-marx-becker"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "121",
+  "name": [
+   "Anna Magdalena Wenzel",
+   ""
+  ],
+  "child": "60",
+  "childname": [
+   "Jacob H. Marx",
+   ""
+  ],
+  "why": "Marriage register, Bornheim, 1875, no. 51, p. 117. Hessian State Archives Marburg, HStAM 903 no.… names her as Jacob's mother.",
+  "both": [
+   "1875-10-17-marriage-marx-becker.jpg"
+  ],
+  "src": [
+   [
+    "9",
+    "Marriage register, Bornheim, October 17, 1875, no. 51: Marx and Becker",
+    "1875-10-17-marriage-marx-becker"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "122",
+  "name": [
+   "Georg Becker",
+   ""
+  ],
+  "child": "61",
+  "childname": [
+   "Margaretha Becker",
+   ""
+  ],
+  "why": "Marriage register, Bornheim, 1875, no. 51, p. 117. Hessian State Archives Marburg, HStAM 903 no.… names him as Margaretha's father.",
+  "both": [
+   "1875-10-17-marriage-marx-becker.jpg"
+  ],
+  "src": [
+   [
+    "9",
+    "Marriage register, Bornheim, October 17, 1875, no. 51: Marx and Becker",
+    "1875-10-17-marriage-marx-becker"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "123",
+  "name": [
+   "Elisabetha Goebel",
+   ""
+  ],
+  "child": "61",
+  "childname": [
+   "Margaretha Becker",
+   ""
+  ],
+  "why": "Marriage register, Bornheim, 1875, no. 51, p. 117. Hessian State Archives Marburg, HStAM 903 no.… names her as Margaretha's mother.",
+  "both": [
+   "1875-10-17-marriage-marx-becker.jpg"
+  ],
+  "src": [
+   [
+    "9",
+    "Marriage register, Bornheim, October 17, 1875, no. 51: Marx and Becker",
+    "1875-10-17-marriage-marx-becker"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "124",
+  "name": [
+   "Johann F. Krebs",
+   "1818–1875"
+  ],
+  "child": "62",
+  "childname": [
+   "Hermann P. Krebs",
+   "1852–1935"
+  ],
+  "why": "Marriage register, Frankfurt I, 1877, no. 869. Hessian State Archives Marburg, HStAM 903 no. 937… names him as Hermann's father.",
+  "both": [
+   "1877-08-15-marriage-krebs-koehler.jpg"
+  ],
+  "src": [
+   [
+    "0",
+    "Marriage register, Frankfurt I, August 15, 1877, no. 869: Krebs and Köhler",
+    "1877-08-15-marriage-krebs-koehler"
+   ],
+   [
+    "Q",
+    "Death register, Bornheim, 1875, no. 50: Johann Friedrich Krebs",
+    "1875-03-05-death-johann-friedrich-krebs-bornheim.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "125",
+  "name": [
+   "Louise Volz",
+   "1823–1895"
+  ],
+  "child": "62",
+  "childname": [
+   "Hermann P. Krebs",
+   "1852–1935"
+  ],
+  "why": "Marriage register, Frankfurt I, 1877, no. 869. Hessian State Archives Marburg, HStAM 903 no. 937… names her as Hermann's mother.",
+  "both": [
+   "1877-08-15-marriage-krebs-koehler.jpg"
+  ],
+  "src": [
+   [
+    "0",
+    "Marriage register, Frankfurt I, August 15, 1877, no. 869: Krebs and Köhler",
+    "1877-08-15-marriage-krebs-koehler"
+   ],
+   [
+    "Q",
+    "Death register, Bornheim, 1875, no. 50: Johann Friedrich Krebs",
+    "1875-03-05-death-johann-friedrich-krebs-bornheim.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "126",
+  "name": [
+   "Philipp F. Köhler",
+   ""
+  ],
+  "child": "63",
+  "childname": [
+   "Elisabeth E. Köhler",
+   "1856–1920"
+  ],
+  "why": "Marriage register, Frankfurt I, 1877, no. 869. Hessian State Archives Marburg, HStAM 903 no. 937… names him as Elisabeth's father.",
+  "both": [
+   "1877-08-15-marriage-krebs-koehler.jpg"
+  ],
+  "src": [
+   [
+    "0",
+    "Marriage register, Frankfurt I, August 15, 1877, no. 869: Krebs and Köhler",
+    "1877-08-15-marriage-krebs-koehler"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "127",
+  "name": [
+   "Elisabeth Lohrmann",
+   "born 1815"
+  ],
+  "child": "63",
+  "childname": [
+   "Elisabeth E. Köhler",
+   "1856–1920"
+  ],
+  "why": "Marriage register, Frankfurt I, 1877, no. 869. Hessian State Archives Marburg, HStAM 903 no. 937… names her as Elisabeth's mother.",
+  "both": [
+   "1877-08-15-marriage-krebs-koehler.jpg"
+  ],
+  "src": [
+   [
+    "0",
+    "Marriage register, Frankfurt I, August 15, 1877, no. 869: Krebs and Köhler",
+    "1877-08-15-marriage-krebs-koehler"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "64",
+  "name": [
+   "George Leonhard Arnold",
+   "1781–1840"
+  ],
+  "child": "32",
+  "childname": [
+   "John G. Arnold",
+   "1828–1900"
+  ],
+  "why": "Ansbach Lutheran parish register extracts, family card, Neuendettelsau, the children's side names him as John's father.",
+  "both": [
+   "1828-08-21-birth-card-john-george-arnold.jpg",
+   "1827-07-01-marriage-card-arnold-maurer.jpg"
+  ],
+  "src": [
+   [
+    "Ѐ",
+    "Marriage book, Neuendettelsau, 1827, no. 4: Georg Leonhard Arnold and Kunigunda Barbara Maurer",
+    "1827-07-01-marriage-arnold-church-book"
+   ],
+   [
+    "Ѫ",
+    "Family card, Neuendettelsau, 1827: Georg Leonhard Arnold and Kunigunda Barbara Maurer",
+    "1827-07-01-marriage-card-arnold-maurer"
+   ],
+   [
+    "Ѕ",
+    "Family card, Neuendettelsau, 1828: Georg Leonhard Arnold and Kunigunda Barbara Blümlein",
+    "1828-marriage-card-arnold-bluemlein"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ],
+   [
+    "ѕ",
+    "Family card, Neuendettelsau: the children of George Leonhard Arnold and Kunigunda Blümlein",
+    "1828-08-21-birth-card-john-george-arnold"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "65",
+  "name": [
+   "Kunigunda Barbara Blümlein",
+   "1795–1840"
+  ],
+  "child": "32",
+  "childname": [
+   "John G. Arnold",
+   "1828–1900"
+  ],
+  "why": "Ansbach Lutheran parish register extracts, family card, Neuendettelsau, the children's side names her as John's mother.",
+  "both": [
+   "1828-08-21-birth-card-john-george-arnold.jpg",
+   "1827-07-01-marriage-card-arnold-maurer.jpg"
+  ],
+  "src": [
+   [
+    "Ѝ",
+    "Marriage book, Neuendettelsau, 1828, no. 1: Georg Michael Meyer and Anna Barbara Blümlein",
+    "1828-02-24-marriage-meyer-bluemlein"
+   ],
+   [
+    "Ѐ",
+    "Marriage book, Neuendettelsau, 1827, no. 4: Georg Leonhard Arnold and Kunigunda Barbara Maurer",
+    "1827-07-01-marriage-arnold-church-book"
+   ],
+   [
+    "Ѫ",
+    "Family card, Neuendettelsau, 1827: Georg Leonhard Arnold and Kunigunda Barbara Maurer",
+    "1827-07-01-marriage-card-arnold-maurer"
+   ],
+   [
+    "Ѕ",
+    "Family card, Neuendettelsau, 1828: Georg Leonhard Arnold and Kunigunda Barbara Blümlein",
+    "1828-marriage-card-arnold-bluemlein"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ],
+   [
+    "ѕ",
+    "Family card, Neuendettelsau: the children of George Leonhard Arnold and Kunigunda Blümlein",
+    "1828-08-21-birth-card-john-george-arnold"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "68",
+  "name": [
+   "Michael Kolb",
+   "born about 1821"
+  ],
+  "child": "34",
+  "childname": [
+   "Thomas G. Kolb",
+   "1846–1915"
+  ],
+  "why": "Two later records agree: History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser, pages 680…, and Michigan death certificate, Archives of Michigan.",
+  "both": [
+   "1880-06-28-census-monitor-kolb.jpg",
+   "1880-06-28-census-kolb-families.jpg",
+   "1915-02-24-death-thomas-kolb.jpg"
+  ],
+  "src": [
+   [
+    "т",
+    "Michigan death certificate: Thomas Kolb, 1915",
+    "1915-02-24-death-thomas-kolb"
+   ],
+   [
+    "K",
+    "1870 U.S. census, Monitor Township, Bay County, Michigan, schedule page 6: Kolb",
+    "1870-census-monitor-michael-kolb-closeup"
+   ],
+   [
+    "N",
+    "1880 U.S. census, Monitor Township, Bay County, Michigan, schedule page 36: Kolb",
+    "1880-06-28-census-kolb-families"
+   ],
+   [
+    "g",
+    "History of Bay County, Michigan, and Representative Citizens, ed. Augustus H. Gansser (1905), pages 680 to 682",
+    "history-of-bay-county-1905-page-681"
+   ],
+   [
+    "2",
+    "1880 U.S. census, Monitor Township, Bay County, Michigan, schedule page 36: Kolb",
+    "1880-06-28-census-kolb-families"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h81",
+  "name": [
+   "Mary Smith",
+   "b. c.1800"
+  ],
+  "child": "h40",
+  "childname": [
+   "Solomon D. Smith",
+   "1843–?"
+  ],
+  "why": "The 1870 census has her in Solomon's house and says Living with son. Both later censuses say his mother was born in Georgia, as she was.",
+  "both": [
+   "1870-06-17-census-smith-jasper-county.jpg"
+  ],
+  "src": [
+   [
+    "ᐕ",
+    "1870 census, Center Beat, Jasper County, Mississippi, page 72, family 488, post office Paulding. National Arch",
+    "1870-06-17-census-smith-jasper-county"
+   ],
+   [
+    "ᐖ",
+    "1880 census, District 1, Smith County, Mississippi, district 103, page 42, family 382. National Archives T9",
+    "1880-06-28-census-smith-smith-county"
+   ],
+   [
+    "ᐗ",
+    "1900 census, Bandera County, Texas, district 4, family 76, lines 93 to 100. National Archives T623",
+    "1900-06-19-census-smith-bandera-county"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h84",
+  "name": [
+   "James Monroe Lindsey",
+   "1826–1915"
+  ],
+  "child": "h42",
+  "childname": [
+   "George Washington Lindsey",
+   "1849–1944"
+  ],
+  "why": "George's death certificate names his father as James M. Lindsey. The 1850 and 1860 censuses have George W., ten months and then ten years old, in the house of James and Tabitha Lindsey.",
+  "both": [
+   "1850-11-01-census-lindsey-itawamba.jpg",
+   "1860-08-17-census-lindsey-itawamba.jpg",
+   "1870-07-29-census-lindsey-kaufman.jpg",
+   "1944-01-20-death-certificate-george-w-lindsey.jpg"
+  ],
+  "src": [
+   [
+    "ᐐ",
+    "Itawamba County, Mississippi, Marriage Book 2, abstract, entry 156",
+    "CARD"
+   ],
+   [
+    "ᐍ",
+    "Fred Lindsey, \"Lindsey Clan,\" an account of the Josiah Lindsey family, updated October 8, 2001",
+    "CARD"
+   ],
+   [
+    "ᐎ",
+    "Find a Grave memorial 33973582, Josiah Lindsey, College Mound Cemetery, Terrell, Texas",
+    "CARD"
+   ],
+   [
+    "ᐏ",
+    "George Washington Lindsey, 1849-1942, family tree page at Geni",
+    "CARD"
+   ],
+   [
+    "ᐚ",
+    "Certificate of death of George W. Lindsey, Medina County, Texas, no. 4594, 1944. Texas Department of Health, b",
+    "1944-01-20-death-certificate-george-w-lindsey"
+   ],
+   [
+    "ᐒ",
+    "1850 census, District 6, Itawamba County, Mississippi, dwellings 916 and 917, families 923 and 924. National A",
+    "1850-11-01-census-lindsey-itawamba"
+   ],
+   [
+    "ᐓ",
+    "1860 census, Itawamba County, Mississippi, page 199, families 1312 and 1313, post office Campbellton. National",
+    "1860-08-17-census-lindsey-itawamba"
+   ],
+   [
+    "ᐔ",
+    "1870 census, Kaufman County, Texas, page 88, families 586 to 589, post office Kaufman. National Archives M593",
+    "1870-07-29-census-lindsey-kaufman"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h85",
+  "name": [
+   "Tabitha Catherine Mackey",
+   "1830–1883"
+  ],
+  "child": "h42",
+  "childname": [
+   "George Washington Lindsey",
+   "1849–1944"
+  ],
+  "why": "George's death certificate names his mother as Tobathy Mackey, and the same two censuses have him with Tabitha.",
+  "both": [
+   "1850-11-01-census-lindsey-itawamba.jpg",
+   "1860-08-17-census-lindsey-itawamba.jpg",
+   "1870-07-29-census-lindsey-kaufman.jpg",
+   "1944-01-20-death-certificate-george-w-lindsey.jpg"
+  ],
+  "src": [
+   [
+    "ᐐ",
+    "Itawamba County, Mississippi, Marriage Book 2, abstract, entry 156",
+    "CARD"
+   ],
+   [
+    "ᐍ",
+    "Fred Lindsey, \"Lindsey Clan,\" an account of the Josiah Lindsey family, updated October 8, 2001",
+    "CARD"
+   ],
+   [
+    "ᐏ",
+    "George Washington Lindsey, 1849-1942, family tree page at Geni",
+    "CARD"
+   ],
+   [
+    "ᐚ",
+    "Certificate of death of George W. Lindsey, Medina County, Texas, no. 4594, 1944. Texas Department of Health, b",
+    "1944-01-20-death-certificate-george-w-lindsey"
+   ],
+   [
+    "ᐒ",
+    "1850 census, District 6, Itawamba County, Mississippi, dwellings 916 and 917, families 923 and 924. National A",
+    "1850-11-01-census-lindsey-itawamba"
+   ],
+   [
+    "ᐓ",
+    "1860 census, Itawamba County, Mississippi, page 199, families 1312 and 1313, post office Campbellton. National",
+    "1860-08-17-census-lindsey-itawamba"
+   ],
+   [
+    "ᐔ",
+    "1870 census, Kaufman County, Texas, page 88, families 586 to 589, post office Kaufman. National Archives M593",
+    "1870-07-29-census-lindsey-kaufman"
+   ],
+   [
+    "ᐝ",
+    "Rice family papers and a post by Mike Mackey, quoted on the WikiTree pages of Robert Rice and Mary Beavers",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "h87",
+  "name": [
+   "Louisa J. Bullard",
+   "1833–1915"
+  ],
+  "child": "h43",
+  "childname": [
+   "Florence Amanda Gray",
+   "1851–1939"
+  ],
+  "why": "Amanda's death certificate names her mother as Louisa Bullard. Her daughter gave the facts in 1939.",
+  "both": [
+   "1939-04-21-death-certificate-florence-amanda-lindsey.jpg"
+  ],
+  "src": [
+   [
+    "ᐙ",
+    "Certificate of death of Florence Amanda Lindsey, Medina County, Texas, no. 19821, 1939. Texas Department of He",
+    "1939-04-21-death-certificate-florence-amanda-lindsey"
+   ],
+   [
+    "ᑌ",
+    "Narcissa Caroline Gray Tennison: FamilySearch tree page and Find a Grave memorial 65956649",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k101",
+  "name": [
+   "Margaret Crow",
+   "born about 1836"
+  ],
+  "child": "k50",
+  "childname": [
+   "John S. Countryman",
+   "1862–1919"
+  ],
+  "why": "The 1853 marriage record and the 1870 census, which has her keeping house with their children.",
+  "both": [
+   "1870-08-04-census-bartow-countryman.jpg"
+  ],
+  "src": [
+   [
+    "Ь",
+    "Marriage license, Cass County, Georgia, November 1853: John F. Countryman and Margaret Crow",
+    "1853-11-24-marriage-countryman-crow"
+   ],
+   [
+    "Β",
+    "1870 U.S. census, Bartow County, Georgia: Margaret Countryman",
+    "1870-08-04-census-bartow-countryman"
+   ],
+   [
+    "Р",
+    "1880 U.S. census, Bartow County, Georgia: the Countrymans",
+    "1880-06-23-census-bartow-countryman"
+   ],
+   [
+    "Γ",
+    "Death certificate, James Madison Countryman, Bartow County, Georgia, 1932",
+    "1932-08-28-death-james-madison-countryman"
+   ],
+   [
+    "Ї",
+    "1850 U.S. census, Cass County, Georgia: Nancy Crow",
+    "1850-08-21-census-cass-crow"
+   ],
+   [
+    "Ћ",
+    "1860 U.S. census, Cass County, Georgia: J. Countryman",
+    "1860-07-23-census-cass-countryman"
+   ],
+   [
+    "խ",
+    "1830 U.S. census, Habersham County, Georgia: Andrew Countryman",
+    "1830-census-habersham-countryman"
+   ],
+   [
+    "մ",
+    "Habersham County, Georgia, marriages, 1818 to 1842",
+    "CARD"
+   ],
+   [
+    "თ",
+    "Index to the estate books, Bartow County, Georgia, 1867 to 1870",
+    "CARD"
+   ],
+   [
+    "ო",
+    "Returns of H. F. Price, administrator of William Crow, Bartow County, Georgia, 1867 and 1868. Annual Returns M",
+    "1868-09-29-crow-estate-receipts"
+   ],
+   [
+    "პ",
+    "Index to the wills, Bartow County, Georgia, 1836 to 1922: the letter C",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "128",
+  "name": [
+   "Johann Conrad Arnold",
+   "1754–1814"
+  ],
+  "child": "64",
+  "childname": [
+   "George Leonhard Arnold",
+   "1781–1840"
+  ],
+  "why": "Marriage book, Neuendettelsau, 1827, no. 4: Georg Leonhard Arnold and Kunigunda Barbara Maurer names him as George's father.",
+  "both": [
+   "1827-07-01-marriage-arnold-church-book.jpg"
+  ],
+  "src": [
+   [
+    "Ѐ",
+    "Marriage book, Neuendettelsau, 1827, no. 4: Georg Leonhard Arnold and Kunigunda Barbara Maurer",
+    "1827-07-01-marriage-arnold-church-book"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "152",
+  "name": [
+   "Erdmann Michael Pommerening",
+   "1730–1794"
+  ],
+  "child": "76",
+  "childname": [
+   "Christian Pommerening",
+   "1763–1837"
+  ],
+  "why": "1777 list of the people on the Glasenapp estates, page 9: Grünwald names him as Christian's father.",
+  "both": [],
+  "src": [
+   [
+    "G",
+    "1777 list of the people on the Glasenapp estates, page 9: Grünwald",
+    "CARD"
+   ],
+   [
+    "J",
+    "Study of the farm owners of Grünwald, 1777 to 1858",
+    "CARD"
+   ],
+   [
+    "R",
+    "Records cited in Kevin Arnold's Ancestry tree",
+    "CARD"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "192",
+  "name": [
+   "Johann Gottlob Undeutsch",
+   "born 1781, died before 1848"
+  ],
+  "child": "96",
+  "childname": [
+   "Gottlob Louis Undeutsch",
+   "born 1819, died before 1883"
+  ],
+  "why": "Berlin marriage register, September 1848, no. 140: Louis Undeutsch and Charlotte Tennius names him as Gottlob's father.",
+  "both": [
+   "1819-06-06-baptism-louis-undeutsch.jpg"
+  ],
+  "src": [
+   [
+    "Ѯ",
+    "Baptism register, Schkölen, 1821, no. 52: Franz Ludewig Undeutsch",
+    "1821-11-11-baptism-franz-undeutsch"
+   ],
+   [
+    "Ѭ",
+    "Baptism register, Schkölen, 1816, no. 14: Johann Gottlob Ernst Undeutsch",
+    "1816-03-12-baptism-ernst-undeutsch"
+   ],
+   [
+    "ђ",
+    "Baptism register, Schkölen, 1819, no. 21: Gottlob Louis Undeutsch",
+    "1819-06-06-baptism-louis-undeutsch"
+   ],
+   [
+    "є",
+    "Baptism register, Schkölen, 1824, no. 24: Johann Gottlob Adolph Undeutsch",
+    "1824-06-06-baptism-adolph-undeutsch"
+   ],
+   [
+    "Α",
+    "Marriage register, Abtlöbnitz and Mollschütz, 1810, no. 3: Johann Gottlob Undeutsch and Dorothea Henrietta För",
+    "1810-05-20-marriage-johann-gottlob-undeutsch"
+   ],
+   [
+    "Σ",
+    "Marriage register, Schkölen, 1859, no. 21: Johann Gottlob Adolph Undeutsch",
+    "1859-07-marriage-adolph-undeutsch-schkoelen"
+   ],
+   [
+    "M",
+    "Berlin marriage register, September 1848, no. 140: Louis Undeutsch and Charlotte Tennius",
+    "1848-09-24-marriage-entry-140-closeup"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "193",
+  "name": [
+   "Dorothea Henrietta Förster",
+   ""
+  ],
+  "child": "96",
+  "childname": [
+   "Gottlob Louis Undeutsch",
+   "born 1819, died before 1883"
+  ],
+  "why": "Baptism register, Schkölen, 1819, no. 21: Gottlob Louis Undeutsch names her as Gottlob's mother.",
+  "both": [
+   "1819-06-06-baptism-louis-undeutsch.jpg"
+  ],
+  "src": [
+   [
+    "Ѯ",
+    "Baptism register, Schkölen, 1821, no. 52: Franz Ludewig Undeutsch",
+    "1821-11-11-baptism-franz-undeutsch"
+   ],
+   [
+    "Ѭ",
+    "Baptism register, Schkölen, 1816, no. 14: Johann Gottlob Ernst Undeutsch",
+    "1816-03-12-baptism-ernst-undeutsch"
+   ],
+   [
+    "ђ",
+    "Baptism register, Schkölen, 1819, no. 21: Gottlob Louis Undeutsch",
+    "1819-06-06-baptism-louis-undeutsch"
+   ],
+   [
+    "є",
+    "Baptism register, Schkölen, 1824, no. 24: Johann Gottlob Adolph Undeutsch",
+    "1824-06-06-baptism-adolph-undeutsch"
+   ],
+   [
+    "Α",
+    "Marriage register, Abtlöbnitz and Mollschütz, 1810, no. 3: Johann Gottlob Undeutsch and Dorothea Henrietta För",
+    "1810-05-20-marriage-johann-gottlob-undeutsch"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "194",
+  "name": [
+   "Herr Tennius",
+   "died before 1848"
+  ],
+  "child": "97",
+  "childname": [
+   "Johanne Charlotte Tennius",
+   "born about 1821"
+  ],
+  "why": "Berlin marriage register, September 1848, no. 140: Louis Undeutsch and Charlotte Tennius names him as Johanne's father.",
+  "both": [],
+  "src": [
+   [
+    "M",
+    "Berlin marriage register, September 1848, no. 140: Louis Undeutsch and Charlotte Tennius",
+    "1848-09-24-marriage-entry-140-closeup"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "224",
+  "name": [
+   "Anton Fischer",
+   "died before 1810"
+  ],
+  "child": "112",
+  "childname": [
+   "Franz Wilhelm Fischer",
+   "1784–1851"
+  ],
+  "why": "Fulda cathedral parish, baptisms, page 154: Franz Wilhelm Fischer, 1784 names him as Franz's father.",
+  "both": [
+   "1844-06-20-marriage-fischer-kircher.jpg",
+   "1854-family-book-fischer-house-661.jpg"
+  ],
+  "src": [
+   [
+    "й",
+    "Fulda cathedral parish, baptisms, page 154: Franz Wilhelm Fischer, 1784",
+    "1784-04-18-baptism-franz-wilhelm-fischer-fulda.jpg"
+   ],
+   [
+    "к",
+    "Fulda cathedral parish, marriages 1801-1842, page 176: Fischer and Krah, 1810",
+    "1810-12-18-marriage-franz-wilhelm-fischer-krah-fulda.jpg"
+   ],
+   [
+    "з",
+    "Fulda cathedral parish, marriages 1843-1873, page 8, no. 32: Fischer and Kircher, 1844",
+    "1844-06-20-marriage-fischer-kircher"
+   ],
+   [
+    "ᒊ",
+    "Fulda cathedral parish, family book A, volume I, page 167: Fischer, house 661",
+    "1854-family-book-fischer-house-661"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "226",
+  "name": [
+   "Valentin Kircher",
+   "1783–1830"
+  ],
+  "child": "113",
+  "childname": [
+   "Anna Barbara Therese Kircher",
+   "1815–1883"
+  ],
+  "why": "The family book of Fulda cathedral parish lists Valentin Kircher and Josepha Diemerling as her parents.",
+  "both": [
+   "1844-06-20-marriage-fischer-kircher.jpg",
+   "1854-family-book-fischer-house-661.jpg"
+  ],
+  "src": [
+   [
+    "з",
+    "Fulda cathedral parish, marriages 1843-1873, page 8, no. 32: Fischer and Kircher, 1844",
+    "1844-06-20-marriage-fischer-kircher"
+   ],
+   [
+    "н",
+    "Marbach parish near Fulda, marriages, page 26: Kircher and Dimmerling, 1806",
+    "1806-08-19-marriage-kircher-dimmerling-marbach.jpg"
+   ],
+   [
+    "ᒁ",
+    "Marbach parish near Fulda, baptisms, 1783: Johann Valentin Kircher",
+    "1783-02-baptism-valentin-kircher"
+   ],
+   [
+    "ᒊ",
+    "Fulda cathedral parish, family book A, volume I, page 167: Fischer, house 661",
+    "1854-family-book-fischer-house-661"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "227",
+  "name": [
+   "Maria Josepha Dimmerling",
+   "born 1785"
+  ],
+  "child": "113",
+  "childname": [
+   "Anna Barbara Therese Kircher",
+   "1815–1883"
+  ],
+  "why": "The family book of Fulda cathedral parish lists Valentin Kircher and Josepha Diemerling as her parents.",
+  "both": [
+   "1844-06-20-marriage-fischer-kircher.jpg",
+   "1854-family-book-fischer-house-661.jpg"
+  ],
+  "src": [
+   [
+    "з",
+    "Fulda cathedral parish, marriages 1843-1873, page 8, no. 32: Fischer and Kircher, 1844",
+    "1844-06-20-marriage-fischer-kircher"
+   ],
+   [
+    "н",
+    "Marbach parish near Fulda, marriages, page 26: Kircher and Dimmerling, 1806",
+    "1806-08-19-marriage-kircher-dimmerling-marbach.jpg"
+   ],
+   [
+    "ᒈ",
+    "Fulda town parish, baptisms, page 11: Maria Josepha Dümmerling, 1785",
+    "1785-03-12-baptism-josepha-dimmerling"
+   ],
+   [
+    "ᒊ",
+    "Fulda cathedral parish, family book A, volume I, page 167: Fischer, house 661",
+    "1854-family-book-fischer-house-661"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "230",
+  "name": [
+   "Franz Ulmicher",
+   "died 1860"
+  ],
+  "child": "115",
+  "childname": [
+   "Maria Anna Ulmicher",
+   "born 1821"
+  ],
+  "why": "The family book of Fulda cathedral parish lists Maria Anna, born July 12, 1821, among his children.",
+  "both": [
+   "1846-09-08-marriage-reiz-ulmicher.jpg",
+   "1854-family-book-ulmicher-fulda.jpg"
+  ],
+  "src": [
+   [
+    "о",
+    "Fulda cathedral parish, marriages 1843-1873, page 21, no. 76: Reiz and Ulmicher, 1846",
+    "1846-09-08-marriage-reiz-ulmicher"
+   ],
+   [
+    "р",
+    "Fulda cathedral parish, marriages 1801-1842, page 204: Ulmicher and Händler, 1820",
+    "1820-01-22-marriage-ulmicher-haendler"
+   ],
+   [
+    "ᒉ",
+    "Fulda cathedral parish, family book B, page 627: Ulmicher",
+    "1854-family-book-ulmicher-fulda"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "231",
+  "name": [
+   "Margaretha Händler",
+   "died 1831"
+  ],
+  "child": "115",
+  "childname": [
+   "Maria Anna Ulmicher",
+   "born 1821"
+  ],
+  "why": "The family book of Fulda cathedral parish lists Maria Anna, born July 12, 1821, as a child of the first marriage.",
+  "both": [
+   "1846-09-08-marriage-reiz-ulmicher.jpg",
+   "1854-family-book-ulmicher-fulda.jpg"
+  ],
+  "src": [
+   [
+    "о",
+    "Fulda cathedral parish, marriages 1843-1873, page 21, no. 76: Reiz and Ulmicher, 1846",
+    "1846-09-08-marriage-reiz-ulmicher"
+   ],
+   [
+    "р",
+    "Fulda cathedral parish, marriages 1801-1842, page 204: Ulmicher and Händler, 1820",
+    "1820-01-22-marriage-ulmicher-haendler"
+   ],
+   [
+    "ᒉ",
+    "Fulda cathedral parish, family book B, page 627: Ulmicher",
+    "1854-family-book-ulmicher-fulda"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "k204",
+  "name": [
+   "Henry Yarbrough",
+   "about 1785 – 1857"
+  ],
+  "child": "k102",
+  "childname": [
+   "George Yarbrough",
+   "born about 1814"
+  ],
+  "why": "His 1852 will names \"my sons George, John and Henry,\" and George was one of the two executors who brought it to court in 1857.",
+  "both": [
+   "1850-08-17-census-cass-yarbrough.jpg",
+   "1830-census-abbeville-yarbrough.jpg",
+   "1852-05-10-will-henry-yarborough.jpg",
+   "1857-11-06-inventory-henry-yarborough.jpg",
+   "1857-11-02-letters-george-john-yarborough.jpg",
+   "1857-annual-return-yarborough.jpg",
+   "1860-02-06-caveat-yarborough-will.jpg",
+   "1860-01-09-guardian-angeline-yarborough.jpg",
+   "1872-09-02-parrott-v-yarbrough.jpg"
+  ],
+  "src": [
+   [
+    "Ѧ",
+    "1860 slave schedule, Cass County, Georgia: the Yarbroughs",
+    "1860-06-11-slave-schedule-cass-yarbrough"
+   ],
+   [
+    "Ѥ",
+    "1850 U.S. census, Cass County, Georgia: the Yarboroughs",
+    "1850-08-17-census-cass-yarbrough"
+   ],
+   [
+    "ծ",
+    "1830 U.S. census, Abbeville District, South Carolina: Henry Yarbrough",
+    "1830-census-abbeville-yarbrough"
+   ],
+   [
+    "ս",
+    "Will of Henry Yarborough, Cass County, Georgia, made May 10, 1852, proved November 2, 1857. Wills, pages 164 t",
+    "1852-05-10-will-henry-yarborough"
+   ],
+   [
+    "վ",
+    "Inventory of the estate of Henry Yarborough, Cass County, Georgia, November 6, 1857. Probate Records A, page 2",
+    "1857-11-06-inventory-henry-yarborough"
+   ],
+   [
+    "տ",
+    "Letters testamentary, estate of Henry Yarborough, Cass County, Georgia, November 2, 1857. Letters, page 26",
+    "1857-11-02-letters-george-john-yarborough"
+   ],
+   [
+    "ր",
+    "Annual return of George and John Yarborough, executors, Cass County, Georgia, for 1857. Annual Returns I, page",
+    "1857-annual-return-yarborough"
+   ],
+   [
+    "ց",
+    "Court of Ordinary minutes, Cass County, Georgia, January and February 1860, pages 172 and 173",
+    "1860-02-06-caveat-yarborough-will"
+   ],
+   [
+    "ւ",
+    "Letters of guardianship, Angeline Yarborough, Cass County, Georgia, January 9, 1860. Letters, page 54",
+    "1860-01-09-guardian-angeline-yarborough"
+   ],
+   [
+    "ვ",
+    "Bartow Superior Court minutes, September term 1872, pages 406 and 407",
+    "1872-09-02-parrott-v-yarbrough"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "352",
+  "name": [
+   "Robert Grigg",
+   "1761–1819"
+  ],
+  "child": "176",
+  "childname": [
+   "Robert Grigg",
+   "1786–1867"
+  ],
+  "why": "His 1819 will names his son Robert and makes him an executor.",
+  "both": [
+   "1819-02-27-will-robert-grigg.jpg"
+  ],
+  "src": [
+   [
+    "C",
+    "Cornwall OPC Database: parish registers of St Dennis, St Columb Major and nearby",
+    "CARD"
+   ],
+   [
+    "R",
+    "Records cited in Kevin Arnold's Ancestry tree",
+    "CARD"
+   ],
+   [
+    "ժ",
+    "Will of Robert Grigg, St Dennis, 1819 (transcript)",
+    "1819-02-27-will-robert-grigg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "384",
+  "name": [
+   "Karl Heinrich Undeutsch",
+   "1740–1783"
+  ],
+  "child": "192",
+  "childname": [
+   "Johann Gottlob Undeutsch",
+   "born 1781, died before 1848"
+  ],
+  "why": "Marriage register, Abtlöbnitz and Mollschütz, 1810, no. 3: Johann Gottlob Undeutsch and Dorothea… names him as Johann's father.",
+  "both": [
+   "1810-05-20-marriage-johann-gottlob-undeutsch.jpg"
+  ],
+  "src": [
+   [
+    "Α",
+    "Marriage register, Abtlöbnitz and Mollschütz, 1810, no. 3: Johann Gottlob Undeutsch and Dorothea Henrietta För",
+    "1810-05-20-marriage-johann-gottlob-undeutsch"
+   ],
+   [
+    "t",
+    "Kevin Arnold Family Tree, Ancestry",
+    "2026-kevin-arnold-family-tree-fan-chart.jpg"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "386",
+  "name": [
+   "Johann Adolph Förster",
+   "died by 1816"
+  ],
+  "child": "193",
+  "childname": [
+   "Dorothea Henrietta Förster",
+   ""
+  ],
+  "why": "Marriage register, Abtlöbnitz and Mollschütz, 1810, no. 3: Johann Gottlob Undeutsch and Dorothea… names him as Dorothea's father.",
+  "both": [
+   "1810-05-20-marriage-johann-gottlob-undeutsch.jpg",
+   "1816-03-12-baptism-ernst-undeutsch.jpg"
+  ],
+  "src": [
+   [
+    "Ѭ",
+    "Baptism register, Schkölen, 1816, no. 14: Johann Gottlob Ernst Undeutsch",
+    "1816-03-12-baptism-ernst-undeutsch"
+   ],
+   [
+    "Α",
+    "Marriage register, Abtlöbnitz and Mollschütz, 1810, no. 3: Johann Gottlob Undeutsch and Dorothea Henrietta För",
+    "1810-05-20-marriage-johann-gottlob-undeutsch"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "452",
+  "name": [
+   "Christoph Kircher",
+   "born 1756"
+  ],
+  "child": "226",
+  "childname": [
+   "Valentin Kircher",
+   "1783–1830"
+  ],
+  "why": "Valentin's baptism in February 1783 names him, and so does Valentin's marriage in 1806.",
+  "both": [
+   "1783-02-baptism-valentin-kircher.jpg"
+  ],
+  "src": [
+   [
+    "н",
+    "Marbach parish near Fulda, marriages, page 26: Kircher and Dimmerling, 1806",
+    "1806-08-19-marriage-kircher-dimmerling-marbach.jpg"
+   ],
+   [
+    "ᒁ",
+    "Marbach parish near Fulda, baptisms, 1783: Johann Valentin Kircher",
+    "1783-02-baptism-valentin-kircher"
+   ],
+   [
+    "ᒂ",
+    "Marbach parish near Fulda, marriages, page 41: Kircher and Barth, 1779",
+    "1779-02-01-marriage-kircher-barth"
+   ],
+   [
+    "ᒃ",
+    "Margretenhaun parish near Fulda, baptisms, page 333: Christoph Kircher, 1756",
+    "1756-03-20-baptism-christoph-kircher"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "453",
+  "name": [
+   "Anna Maria Barth",
+   "born 1751"
+  ],
+  "child": "226",
+  "childname": [
+   "Valentin Kircher",
+   "1783–1830"
+  ],
+  "why": "Valentin's baptism in February 1783 names her, and so does Valentin's marriage in 1806.",
+  "both": [
+   "1783-02-baptism-valentin-kircher.jpg"
+  ],
+  "src": [
+   [
+    "н",
+    "Marbach parish near Fulda, marriages, page 26: Kircher and Dimmerling, 1806",
+    "1806-08-19-marriage-kircher-dimmerling-marbach.jpg"
+   ],
+   [
+    "ᒁ",
+    "Marbach parish near Fulda, baptisms, 1783: Johann Valentin Kircher",
+    "1783-02-baptism-valentin-kircher"
+   ],
+   [
+    "ᒂ",
+    "Marbach parish near Fulda, marriages, page 41: Kircher and Barth, 1779",
+    "1779-02-01-marriage-kircher-barth"
+   ],
+   [
+    "ᒄ",
+    "Marbach parish near Fulda, baptisms, page 148: Anna Maria Barth, 1751",
+    "1751-12-05-baptism-anna-maria-barth"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "454",
+  "name": [
+   "Conrad Dimmerling",
+   "living 1806"
+  ],
+  "child": "227",
+  "childname": [
+   "Maria Josepha Dimmerling",
+   "born 1785"
+  ],
+  "why": "Josepha's baptism on March 12, 1785, names him, and so does her marriage in 1806.",
+  "both": [
+   "1785-03-12-baptism-josepha-dimmerling.jpg"
+  ],
+  "src": [
+   [
+    "н",
+    "Marbach parish near Fulda, marriages, page 26: Kircher and Dimmerling, 1806",
+    "1806-08-19-marriage-kircher-dimmerling-marbach.jpg"
+   ],
+   [
+    "ᒈ",
+    "Fulda town parish, baptisms, page 11: Maria Josepha Dümmerling, 1785",
+    "1785-03-12-baptism-josepha-dimmerling"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "455",
+  "name": [
+   "Eva Koch",
+   "living 1792"
+  ],
+  "child": "227",
+  "childname": [
+   "Maria Josepha Dimmerling",
+   "born 1785"
+  ],
+  "why": "Josepha's baptism on March 12, 1785, names her, and so does her marriage in 1806.",
+  "both": [
+   "1785-03-12-baptism-josepha-dimmerling.jpg"
+  ],
+  "src": [
+   [
+    "н",
+    "Marbach parish near Fulda, marriages, page 26: Kircher and Dimmerling, 1806",
+    "1806-08-19-marriage-kircher-dimmerling-marbach.jpg"
+   ],
+   [
+    "ᒈ",
+    "Fulda town parish, baptisms, page 11: Maria Josepha Dümmerling, 1785",
+    "1785-03-12-baptism-josepha-dimmerling"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "460",
+  "name": [
+   "Johann Adam Ulmicher",
+   "died 1831"
+  ],
+  "child": "230",
+  "childname": [
+   "Franz Ulmicher",
+   "died 1860"
+  ],
+  "why": "The family book of Fulda cathedral parish lists him as Franz's father.",
+  "both": [
+   "1820-01-22-marriage-ulmicher-haendler.png",
+   "1854-family-book-ulmicher-fulda.jpg"
+  ],
+  "src": [
+   [
+    "р",
+    "Fulda cathedral parish, marriages 1801-1842, page 204: Ulmicher and Händler, 1820",
+    "1820-01-22-marriage-ulmicher-haendler"
+   ],
+   [
+    "с",
+    "Fulda cathedral parish, marriages, pages 92 and 93: Ullmiger and Dach, 1787",
+    "1787-01-09-marriage-ullmiger-dach-fulda.jpg"
+   ],
+   [
+    "ᒉ",
+    "Fulda cathedral parish, family book B, page 627: Ulmicher",
+    "1854-family-book-ulmicher-fulda"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "461",
+  "name": [
+   "Margaretha Dach",
+   "died 1829"
+  ],
+  "child": "230",
+  "childname": [
+   "Franz Ulmicher",
+   "died 1860"
+  ],
+  "why": "The family book of Fulda cathedral parish lists her as Franz's mother.",
+  "both": [
+   "1820-01-22-marriage-ulmicher-haendler.png",
+   "1854-family-book-ulmicher-fulda.jpg"
+  ],
+  "src": [
+   [
+    "р",
+    "Fulda cathedral parish, marriages 1801-1842, page 204: Ulmicher and Händler, 1820",
+    "1820-01-22-marriage-ulmicher-haendler"
+   ],
+   [
+    "с",
+    "Fulda cathedral parish, marriages, pages 92 and 93: Ullmiger and Dach, 1787",
+    "1787-01-09-marriage-ullmiger-dach-fulda.jpg"
+   ],
+   [
+    "ᒉ",
+    "Fulda cathedral parish, family book B, page 627: Ulmicher",
+    "1854-family-book-ulmicher-fulda"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "462",
+  "name": [
+   "Philipp Händler",
+   "died before 1820"
+  ],
+  "child": "231",
+  "childname": [
+   "Margaretha Händler",
+   "died 1831"
+  ],
+  "why": "The family book of Fulda cathedral parish lists him as Margaretha's father.",
+  "both": [
+   "1820-01-22-marriage-ulmicher-haendler.png",
+   "1854-family-book-ulmicher-fulda.jpg"
+  ],
+  "src": [
+   [
+    "р",
+    "Fulda cathedral parish, marriages 1801-1842, page 204: Ulmicher and Händler, 1820",
+    "1820-01-22-marriage-ulmicher-haendler"
+   ],
+   [
+    "ᒉ",
+    "Fulda cathedral parish, family book B, page 627: Ulmicher",
+    "1854-family-book-ulmicher-fulda"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "463",
+  "name": [
+   "Anna Margaretha Friederich",
+   ""
+  ],
+  "child": "231",
+  "childname": [
+   "Margaretha Händler",
+   "died 1831"
+  ],
+  "why": "The family book of Fulda cathedral parish lists her as Margaretha's mother.",
+  "both": [
+   "1820-01-22-marriage-ulmicher-haendler.png",
+   "1854-family-book-ulmicher-fulda.jpg"
+  ],
+  "src": [
+   [
+    "р",
+    "Fulda cathedral parish, marriages 1801-1842, page 204: Ulmicher and Händler, 1820",
+    "1820-01-22-marriage-ulmicher-haendler"
+   ],
+   [
+    "ᒉ",
+    "Fulda cathedral parish, family book B, page 627: Ulmicher",
+    "1854-family-book-ulmicher-fulda"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "904",
+  "name": [
+   "Nikolaus Kircher",
+   "died before 1779"
+  ],
+  "child": "452",
+  "childname": [
+   "Christoph Kircher",
+   "born 1756"
+  ],
+  "why": "Christoph's marriage in 1779 names him as father, and so does a baptism at Steinhaus in 1756.",
+  "both": [
+   "1779-02-01-marriage-kircher-barth.jpg",
+   "1756-03-20-baptism-christoph-kircher.jpg"
+  ],
+  "src": [
+   [
+    "ᒂ",
+    "Marbach parish near Fulda, marriages, page 41: Kircher and Barth, 1779",
+    "1779-02-01-marriage-kircher-barth"
+   ],
+   [
+    "ᒃ",
+    "Margretenhaun parish near Fulda, baptisms, page 333: Christoph Kircher, 1756",
+    "1756-03-20-baptism-christoph-kircher"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "906",
+  "name": [
+   "Johann Adam Barth",
+   "died before 1779"
+  ],
+  "child": "453",
+  "childname": [
+   "Anna Maria Barth",
+   "born 1751"
+  ],
+  "why": "Anna Maria's marriage in 1779 names him as father, and so does a baptism at Dammersbach in 1751.",
+  "both": [
+   "1779-02-01-marriage-kircher-barth.jpg",
+   "1751-12-05-baptism-anna-maria-barth.jpg"
+  ],
+  "src": [
+   [
+    "ᒂ",
+    "Marbach parish near Fulda, marriages, page 41: Kircher and Barth, 1779",
+    "1779-02-01-marriage-kircher-barth"
+   ],
+   [
+    "ᒄ",
+    "Marbach parish near Fulda, baptisms, page 148: Anna Maria Barth, 1751",
+    "1751-12-05-baptism-anna-maria-barth"
+   ],
+   [
+    "ᒅ",
+    "Marbach parish near Fulda, marriages: Barth and Jul, 1740",
+    "1740-05-17-marriage-barth-jul"
+   ]
+  ],
+  "ck": false
+ },
+ {
+  "id": "1408",
+  "name": [
+   "Robert Grigg",
+   "1683–1755"
+  ],
+  "child": "704",
+  "childname": [
+   "Isaac Grigg",
+   "1722–1790"
+  ],
+  "why": "His 1755 will names his sons Robert, Richard, Abraham, Joseph and Isaac.",
+  "both": [
+   "1755-08-03-will-robert-grigg.jpg"
+  ],
+  "src": [
+   [
+    "C",
+    "Cornwall OPC Database: parish registers of St Dennis, St Columb Major and nearby",
+    "CARD"
+   ],
+   [
+    "թ",
+    "Will of Robert Grigg, St Dennis, 1755 (transcript)",
+    "1755-08-03-will-robert-grigg"
+   ]
+  ],
+  "ck": false
+ }
+]

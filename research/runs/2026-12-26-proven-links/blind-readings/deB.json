@@ -1,0 +1,984 @@
+{
+ "de-051.jpg": {
+  "what": "Latin Catholic baptism register, crop with four full entries. Places Mittelleimbach, Dammersbach, Marbach, Bernards. January and February; no year on the crop",
+  "is_original": "handwritten original",
+  "text": "[1] Mittel [crossed out word] Leimbach die 1ma Januarij [cross]: Joannes, Joannis Ebert possessoris Villae mediae, et Mariae Elisabethae natae Sandin f. L. Levavit Joannes Sand Sol. ex Dam̄ersbach\n[2] [D]am̄ersbach [cross] die [..]a Februarii: Joannes Valentinus Christophori Kircher Textoris et Annae Mariae natae Barthin f. L. Levavit Joannes Valentinus Kircher Sol. ex Mittelaschenbach. [later, margin:] obiit d. 27. Jun. 1830.\n[3] Marbach die 20ma Februarij: Joannes Kaspar, Balthasaris Trabert pos[sesso]ris Villae integrae, et Mariae Margrethae natae N[eu?]landin, Levavit Joannes Kaspar Vogl Sol. ex Dam̄ersbach [margin: a note that he died, unclear]\n[4] Bernards die 22da Februarij [cross]: Joannes, Joannis Schwab Textoris et Mariae Elisabethae natae Göblin f. L. Levavit Joannes Wizel Sol. ex L.[?]",
+  "english": "[2] Dammersbach, on the [torn] of February: Joannes Valentinus, legitimate son of Christoph Kircher, weaver, and Anna Maria, born Barth. Godfather Joannes Valentinus Kircher, unmarried, of Mittelaschenbach. Later margin note: died 27 June 1830. [1] Joannes, son of Joannes Ebert, holder of a half farm, and Maria Elisabetha born Sand. [3] Joannes Kaspar, son of Balthasar Trabert, holder of a full farm, and Maria Margretha born Neuland[?]. [4] Joannes, son of Joannes Schwab, weaver, and Maria Elisabetha born Göbl.",
+  "relations": [
+   {
+    "a": "Joannes Valentinus",
+    "rel": "child of",
+    "b": "Christophori Kircher",
+    "words": "Christophori Kircher Textoris et Annae Mariae natae Barthin f. L.",
+    "stated": true
+   },
+   {
+    "a": "Joannes Valentinus",
+    "rel": "child of",
+    "b": "Annae Mariae natae Barthin",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Christophori Kircher",
+    "rel": "spouse of",
+    "b": "Annae Mariae natae Barthin",
+    "words": "both named as parents of a legitimate child (f. L.)",
+    "stated": true
+   },
+   {
+    "a": "Joannes",
+    "rel": "child of",
+    "b": "Joannis Ebert and Mariae Elisabethae natae Sandin",
+    "words": "f. L.",
+    "stated": true
+   },
+   {
+    "a": "Joannes Kaspar",
+    "rel": "child of",
+    "b": "Balthasaris Trabert and Mariae Margrethae natae N[eu?]landin",
+    "words": "genitive names of parents",
+    "stated": true
+   },
+   {
+    "a": "Joannes",
+    "rel": "child of",
+    "b": "Joannis Schwab and Mariae Elisabethae natae Göblin",
+    "words": "f. L.",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Joannes Valentinus Kircher": "baptized [day torn] February, Dammersbach; later note died 27 June 1830",
+   "Christoph Kircher": "weaver (textor)",
+   "Anna Maria": "born Barth(in)"
+  },
+  "informant": "priest; none named",
+  "doubts": "No year on the crop. Day of the Kircher baptism is under a torn edge: only a final 'a' shows; it falls between 1 January and 20 February by page order. The 1830 note is in a later, neater hand; the 3 of 1830 is a little blurred but reads 3; month 'Jun.' could be 'Jan.'[?]. The initial D of Dammersbach is torn off. The surname is clearly K-r/i-cher, Kircher. Which entry is the subject was not stated."
+ },
+ "de-064.jpg": {
+  "what": "Latin Catholic baptism register, page numbered 333, crop. Entry 20 (month above not shown, but the next heading is Aprilis, so March). No year",
+  "is_original": "handwritten original",
+  "text": "20. Christophorus fil: leg: Nicolai Kircher et Annae Mariae Conj: in Steinhaus / pat: Christophorus Streng ibidem.\n29. Joannes Casparus fil: leg: Joannis Trabert[?] et Elisabethae Conj: in Dreisbach, pat: Jöes Casparus Schwab ibidem.\nAprilis 3 Maria Catharina fil. Joannis [crossed out] Nicolai Schefer Molitoris et Annae Margarethae Conj: [rest cut off]",
+  "english": "20 [March]: Christopher, legitimate son of Nicholas Kircher and Anna Maria, a married couple in Steinhaus. Godfather Christopher Streng of the same place. 29: Joannes Casparus, legitimate son of Joannes Trabert[?] and Elisabetha, in Dreisbach. 3 April: Maria Catharina, daughter of Joannes Nicolaus Schefer, miller, and Anna Margaretha.",
+  "relations": [
+   {
+    "a": "Christophorus",
+    "rel": "child of",
+    "b": "Nicolai Kircher",
+    "words": "fil: leg: Nicolai Kircher et Annae Mariae Conj:",
+    "stated": true
+   },
+   {
+    "a": "Christophorus",
+    "rel": "child of",
+    "b": "Annae Mariae",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Nicolai Kircher",
+    "rel": "spouse of",
+    "b": "Annae Mariae",
+    "words": "Conj:",
+    "stated": true
+   },
+   {
+    "a": "Joannes Casparus",
+    "rel": "child of",
+    "b": "Joannis Trabert[?] and Elisabethae",
+    "words": "fil: leg:",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Christophorus Kircher": "baptized the 20th, by position March",
+   "Nicolaus Kircher": "of Steinhaus; no trade given",
+   "Anna Maria": "no maiden name given"
+  },
+  "informant": "priest; none named",
+  "doubts": "No year or month heading for entry 20 on the crop; March is inferred from the Aprilis heading below. Place at the line end is squeezed: 'Steinhaus' best, 'Steinhaug' possible. Second letters could be read Kirchen but the last letter matches r elsewhere. Trabert could be Drabert. Mother's maiden name is not given."
+ },
+ "de-109.jpg": {
+  "what": "Latin Catholic baptism register, late February to 14 March ('Martius'). Screenshot from an online viewer. No year shown",
+  "is_original": "handwritten original",
+  "text": "12. In Horas M: Josepha Conradi Dümmerling fabri ferrarii et Evae natae Kochin[?] Conj: f. l: matrina M: Josepha Götzin[?] Conjugata.\nOthers: 1. Fridericus Josephus Ignatius D. Friderici Josephi Simon Consiliarii Aulici et M. Annae Genovefae natae Gerlachin. 3. Josephus Antonius Georgii Adami Weismöller pistoris et M: Elisabethae natae Ihlin[?]; patrinus Josephus Antonius Haselstab venator in Kemmerzell. 4. Elisabetha Theresia Jöis Braun Sutoris et Evae Elisabethae natae Pfisterin[?] [margin: ob. 20. No[v?] 1863?]. 6. Anna Catharina Georgii Francisci Hahner [Wagner?] et M: Catharinae natae Gutberlin[?]. 7. M: Anna filia illegitima Elisabethae Jostin ex Dimbach, pater assignatus Casparus Vogel ex Künzell. 10. Maria Eva Georgii Giesel Pistoris et M: Evae natae Schmittin. 11. M. Francisca Jöis Jacobi Mann Nadelmacher et M. Elisabethae natae Gombin[?]. 14. Magdalena Josepha D. Jöis Ludovici Arnoldi Vanhosen[?] Consiliarii camerae aulicae et M: Annae natae Guberlansin[?].",
+  "english": "12 March, in Horas: Maria Josepha, legitimate daughter of Conrad Dümmerling, blacksmith, and Eva born Koch[?], married couple. Godmother Maria Josepha Götz[?], a married woman.",
+  "relations": [
+   {
+    "a": "M: Josepha",
+    "rel": "child of",
+    "b": "Conradi Dümmerling",
+    "words": "Conradi Dümmerling fabri ferrarii et Evae natae Kochin Conj: f. l:",
+    "stated": true
+   },
+   {
+    "a": "M: Josepha",
+    "rel": "child of",
+    "b": "Evae natae Kochin[?]",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Conradi Dümmerling",
+    "rel": "spouse of",
+    "b": "Evae natae Kochin[?]",
+    "words": "Conj:",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Maria Josepha Dümmerling": "baptized 12 March, Horas",
+   "Conrad Dümmerling": "blacksmith (faber ferrarius), Horas",
+   "Eva": "maiden name Koch(in)[?], first letter overwritten"
+  },
+  "informant": "priest; none named",
+  "doubts": "No year on the image. The first letter of the mother's maiden name is blotted or corrected: Kochin fits, but Rothin, Kothin or Hochin are possible. Godmother Götzin or Götin. Entry 12 was taken as the best-written in full because it is the only one with a village (Horas) underlined; the subject was not stated. Another possible subject is 4 (its margin and child's name are marked)."
+ },
+ "de-126.jpg": {
+  "what": "Latin Catholic baptism register: end of November, December and then the heading 1752, so the December entries are 1751. Screenshot from an online viewer",
+  "is_original": "handwritten original",
+  "text": "Dammersbach. [December] Die 5ta[?] Anna Maria Joannis adami Barth et Annae Mariae conjug: filia matrina Anna Maria jylin[?] er[?] uxorata in wölff prope Eyterfeldt. vices egit Dorothea Schedhammerin[?] solut. in Dammersbach\nAlso: Dammersbach die decima sexta: Anna Margretha Joannis Neulandt pt. praetoris[?] ibid. et Annae Mariae; matrina Anna Margretha Bonuländterin[?]. Marbach die decima octava: Joannes Georgius Sebastianus Joannis Nicolai Bugoldt et Annae Catharinae conjug: filius, patrinus Joannes Georgius Sebastianus Arnoldt solut: filius molitoris in der Grübenmühl[?]. 1752 Januarius: Marbach die 21ma[?] Joannes Thomas Joannis Axt et Annae Mariae. Bernard[s] die 22da Eva Elisabetha Ludovici Jordan victoris[?] ibidem et Elisabethae; matrina Eva Elisabetha Jordanin soluta ex Almendorff soror parentis. Rückers die 24ta[?] Andreas Mathiae Printzhausen[?] et Annae Margrethae. Februarius: Marbach die 2da Joannes Joannis Schultheis et Mariae Barbarae.",
+  "english": "Dammersbach, 5[?] December [1751]: Anna Maria, daughter of the married couple Johann Adam Barth and Anna Maria. Godmother Anna Maria Jylin[?], a married woman of Wölf near Eiterfeld; Dorothea Schedhammer[?], unmarried, of Dammersbach stood in for her.",
+  "relations": [
+   {
+    "a": "Anna Maria",
+    "rel": "child of",
+    "b": "Joannis adami Barth",
+    "words": "Joannis adami Barth et Annae Mariae conjug: filia",
+    "stated": true
+   },
+   {
+    "a": "Anna Maria",
+    "rel": "child of",
+    "b": "Annae Mariae",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Joannis adami Barth",
+    "rel": "spouse of",
+    "b": "Annae Mariae",
+    "words": "conjug:",
+    "stated": true
+   },
+   {
+    "a": "Joannes Georgius Sebastianus Arnoldt",
+    "rel": "child of",
+    "b": "the miller in the Grübenmühl[?] (not named)",
+    "words": "solut: filius molitoris in der Grübenmühl",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Anna Maria Barth": "baptized December [1751], Dammersbach",
+   "Johann Adam Barth": "of Dammersbach; no trade given",
+   "Anna Maria": "no maiden name given"
+  },
+  "informant": "priest; none named",
+  "doubts": "Day written as a figure plus 'ta', which looks like '5ta' but the figure is poorly formed ('sta'); could also be 6ta. Year 1751 is inferred from the 1752 heading that follows. Mother's maiden name not given. Godmother's surname jylin / gylin / Jyhlin uncertain. The place label Dammersbach is underlined for the December entry only, which is why it was taken as the subject. Barth is clear."
+ },
+ "de-127.jpg": {
+  "what": "Latin Catholic marriage register, headed Anno 1779. Place column: Dammersbach",
+  "is_original": "handwritten original",
+  "text": "Anno 1779. d. 1ma[?] febr: Joannes Adamus + Jacobi Wehner f.L. ex Oberfeld cum vidua Anna Catharina Henckelin[?] ex Dammersbach. Testantibus Joanne Adamo Herlich[?] ex Dammersbach et Joanne Wehner ex Oberfeld.\neodem Christophorus + Nicolai Kircher f.L. ex Sternhaüßen[?] cum Anna Maria + Joannis Adami Bardt[?] f.L. ex Dammersbach. Testantibus Joanne Kircher et Joanne Sippel utergs[=uterque] ex Sternhaüß[?]. [margin: Dammersbach]\nd. 3tia febr: Dominus Joannes Michael Baumann venator in Dammersbach cum praenobili vidua Anna Barbara Vogelin ex Schleid. Testantibus D.D. Jacobo Niedermayer ex Hammelburg et Christophoro Schmitt venatore in Haßelstein",
+  "english": "Same day (1 February[?] 1779), Dammersbach: Christopher, legitimate son of the late (+) Nicholas Kircher of St[ei/er]nhaus, with Anna Maria, legitimate daughter of the late (+) Johann Adam Bardt [Barth?] of Dammersbach. Witnesses Joannes Kircher and Joannes Sippel, both of St[ei/er]nhaus.",
+  "relations": [
+   {
+    "a": "Christophorus",
+    "rel": "child of",
+    "b": "+ Nicolai Kircher",
+    "words": "+ Nicolai Kircher f.L.",
+    "stated": true
+   },
+   {
+    "a": "Anna Maria",
+    "rel": "child of",
+    "b": "+ Joannis Adami Bardt[?]",
+    "words": "+ Joannis Adami Bardt f.L.",
+    "stated": true
+   },
+   {
+    "a": "Christophorus Kircher",
+    "rel": "spouse of",
+    "b": "Anna Maria Bardt[?]",
+    "words": "cum",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Christophorus Kircher": "of Steinhaus/Sternhaus; father Nicolaus dead by then (cross before his name); mother not named; no trade",
+   "Anna Maria Bardt[?]": "of Dammersbach; father Johann Adam dead by then (cross before his name); mother not named"
+  },
+  "informant": "priest; witnesses Joannes Kircher and Joannes Sippel",
+  "doubts": "Cross marks before the fathers' names are read as 'deceased'. Neither mother is named, and no trades. The day is a figure with 'ma' or 'ta' (1ma best; the entry above and this share it; next entry is the 3rd). Bride's surname looks like Bard or Bardt; Barth possible, end letters unclear. Place looks like 'Sternhaüßen' or 'Steinhaüßen' (r and i alike here)."
+ },
+ "en-129.jpg": {
+  "what": "Latin Catholic marriage register, heading Augustus, 19 August, Dammersbach. No year on the crop",
+  "is_original": "handwritten original",
+  "text": "Augustus. 19. damersbach: die 19na Augusti Matrimonium contraxerunt honestus Adolescens Valentinus Kircher, Christophori Kircher et Annae Mariae Barth p. m. in damersbach filius Legitimus et honesta virgo Maria Josepha dimerling, Conradi dimerling â Kothen[?] et evae natae Koch in Horas filia Legitima. copulati sunt in Horas â L.[?] D. Ignatio Hillenbrand, Alumno Clerico fuldensi. Testibus Conrado Düm[merling, cut off] et philippo Jähn[?] ex Horas.",
+  "english": "On 19 August were married the respectable young man Valentin Kircher, legitimate son of Christoph Kircher and Anna Maria Barth, of blessed memory (dead), in Dammersbach, and the respectable maiden Maria Josepha Dimerling, legitimate daughter of Conrad Dimerling 'a Kothen'[?] and Eva born Koch in Horas. They were married in Horas by Ignaz Hillenbrand, clerical student of Fulda. Witnesses Conrad Düm[merling] and Philipp Jähn[?] of Horas.",
+  "relations": [
+   {
+    "a": "Valentinus Kircher",
+    "rel": "child of",
+    "b": "Christophori Kircher",
+    "words": "Christophori Kircher et Annae Mariae Barth p. m. in damersbach filius Legitimus",
+    "stated": true
+   },
+   {
+    "a": "Valentinus Kircher",
+    "rel": "child of",
+    "b": "Annae Mariae Barth",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Maria Josepha dimerling",
+    "rel": "child of",
+    "b": "Conradi dimerling",
+    "words": "Conradi dimerling â Kothen et evae natae Koch in Horas filia Legitima",
+    "stated": true
+   },
+   {
+    "a": "Maria Josepha dimerling",
+    "rel": "child of",
+    "b": "evae natae Koch",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Valentinus Kircher",
+    "rel": "spouse of",
+    "b": "Maria Josepha dimerling",
+    "words": "Matrimonium contraxerunt",
+    "stated": true
+   },
+   {
+    "a": "Christophori Kircher",
+    "rel": "spouse of",
+    "b": "Annae Mariae Barth",
+    "words": "named as parents of a legitimate son",
+    "stated": true
+   },
+   {
+    "a": "Conradi dimerling",
+    "rel": "spouse of",
+    "b": "evae natae Koch",
+    "words": "named as parents of a legitimate daughter",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Valentinus Kircher": "single; parents of Dammersbach",
+   "Anna Maria Barth": "dead (p. m.)",
+   "Christophorus Kircher": "dead or not: 'p. m.' stands after the mother and may cover only her or both",
+   "Maria Josepha Dimerling": "single; parents of Horas, not marked dead",
+   "Conrad Dimerling": "'â Kothen'[?], perhaps an origin; no trade"
+  },
+  "informant": "priest; witnesses Conrad Düm[merling], Philipp Jähn[?]",
+  "doubts": "No year on the crop. The abbreviation p. m. (piae memoriae) is ambiguous between mother alone and both parents. 'â Kothen' may be a place or byname, and the ending is unsure. 'Alumno Clerico' read with some doubt. No ages or trades."
+ },
+ "en-098.jpg": {
+  "what": "Latin Catholic baptism register, crop, entry 18. Month and year not shown",
+  "is_original": "handwritten original",
+  "text": "18. Hujus natus eodemque a me baptizatus est Franciscus Wilhelmus Antonii Fischer Murarii in platea Eichsfeld et Elisabethae Jahnin[?] conjugum Filius. Patrinus fuit Franciscus Wilhelmus Arnd Scriniarius[?]. [margin, later hand:] obiit 10. Aprilis 1851.",
+  "english": "On the 18th of this month was born and the same day baptized by me Franz Wilhelm, son of the married couple Anton Fischer, mason in Eichsfeld street, and Elisabeth Jahn[?]. Godfather was Franz Wilhelm Arnd, joiner[?]. Later margin note: died 10 April 1851.",
+  "relations": [
+   {
+    "a": "Franciscus Wilhelmus",
+    "rel": "child of",
+    "b": "Antonii Fischer",
+    "words": "Antonii Fischer Murarii ... et Elisabethae Jahnin conjugum Filius",
+    "stated": true
+   },
+   {
+    "a": "Franciscus Wilhelmus",
+    "rel": "child of",
+    "b": "Elisabethae Jahnin[?]",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Antonii Fischer",
+    "rel": "spouse of",
+    "b": "Elisabethae Jahnin[?]",
+    "words": "conjugum",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Franciscus Wilhelmus Fischer": "born and baptized on the 18th; died 10 April 1851 by later note",
+   "Anton Fischer": "mason, Eichsfeld street",
+   "Elisabetha": "surname Jahnin, Jehnin or Fahnin"
+  },
+  "informant": "priest; none named",
+  "doubts": "No month or year on the crop. Mother's surname has an initial J or F, then a or e, then hnin: Jahnin best. It is not Krämer and her first name is Elisabetha. The baptism is one entry, no caption."
+ },
+ "en-032.jpg": {
+  "what": "Latin Catholic marriage register, page 176, year 1810 at the top; entry dated the 18th, under December. Screenshot from an online viewer",
+  "is_original": "handwritten original",
+  "text": "[11 Decembris, then] 18 hujus post obtentam tempore Sacrato dispensationem a trina proclamatione et factam manuum stipulationem de statu libertatis nullum palam factum est impedimentum. Quare a me matrimonio conjuncti sunt honestus adolescens Franciscus Wilhelmus Fischer murarius, Antonii Fischer murarii et Catharinae n. Krämer in platea Eichsfeld p. m. conjugum filius legitimus et Barbara Krah ibidem, Christophori Krah mercenarii et p. m. Margaritae n. Müller honestorum in Oberfeld conjugum filia legitima. Testes fuere Franciscus Wilhelmus Arnd in urbe hujate et Josephus Quell in platea Eichsfeld.",
+  "english": "18 [December 1810]: after a dispensation from the three banns, given in the sacred season, and a pledge that they were free to marry, no obstacle came to light. So I joined in marriage the respectable young man Franz Wilhelm Fischer, mason, legitimate son of Anton Fischer, mason, and Catharina born Krämer, a deceased couple[?] in Eichsfeld street, and Barbara Krah of the same street, legitimate daughter of Christoph Krah, day laborer, and the late Margarita born Müller, a respectable couple in Oberfeld. Witnesses Franz Wilhelm Arnd of this town and Joseph Quell of Eichsfeld street.",
+  "relations": [
+   {
+    "a": "Franciscus Wilhelmus Fischer",
+    "rel": "child of",
+    "b": "Antonii Fischer",
+    "words": "Antonii Fischer murarii et Catharinae n. Krämer ... conjugum filius legitimus",
+    "stated": true
+   },
+   {
+    "a": "Franciscus Wilhelmus Fischer",
+    "rel": "child of",
+    "b": "Catharinae n. Krämer",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Barbara Krah",
+    "rel": "child of",
+    "b": "Christophori Krah",
+    "words": "Christophori Krah mercenarii et p. m. Margaritae n. Müller ... conjugum filia legitima",
+    "stated": true
+   },
+   {
+    "a": "Barbara Krah",
+    "rel": "child of",
+    "b": "Margaritae n. Müller",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Franciscus Wilhelmus Fischer",
+    "rel": "spouse of",
+    "b": "Barbara Krah",
+    "words": "matrimonio conjuncti sunt",
+    "stated": true
+   },
+   {
+    "a": "Antonii Fischer",
+    "rel": "spouse of",
+    "b": "Catharinae n. Krämer",
+    "words": "conjugum",
+    "stated": true
+   },
+   {
+    "a": "Christophori Krah",
+    "rel": "spouse of",
+    "b": "Margaritae n. Müller",
+    "words": "conjugum",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Franz Wilhelm Fischer": "mason (murarius), single, Eichsfeld street",
+   "Anton Fischer": "mason, Eichsfeld street; apparently dead",
+   "Catharina Krämer": "apparently dead",
+   "Barbara Krah": "living in Eichsfeld street; parents of Oberfeld",
+   "Christoph Krah": "day laborer, Oberfeld; not marked dead",
+   "Margarita Müller": "dead (p. m. before her name)"
+  },
+  "informant": "priest; witnesses Franz Wilhelm Arnd, Joseph Quell",
+  "doubts": "For the groom, 'p. m.' stands after both parents and the street and before 'conjugum', so it probably covers both. No ages. Oberfeld could be Oberfeld or Oberseld. No birth date of either spouse. Other marriages on the page (Eckert and Weber/Hohl[?]; Borbach and Wadrott/Keller; Schumann and Maus) were not copied in full. The buttons at the bottom belong to the viewer."
+ },
+ "de-060.jpg": {
+  "what": "German Lutheran-style birth and baptism register in columns, entry no. 21, born 31 May, baptized 6 June. No year or parish name on the page",
+  "is_original": "handwritten original",
+  "text": "No. 21. | den ein und dreyßigsten May Nachts um eilf Uhr. | den sechsten Juny. | Gottlob Louis Unteutsch, anderes Kind. | Mstr. Gottlob Unteutschens, Einwohners und Pachtmüllers in der Schloßmühle allhier anderer Sohn. | Frau Dorothee Henriette, gebh. Försterin von Abtlöbnitz. | 1, Carl Friedrich Krebs, iuven. Mstr. Carl August Krebsens, Bürgers und Schneiders, wie auch Rathscämmerers allhier ältester Sohn. 2, Jungfer Wilhelmine Schneiderin, Mstr. Gotthelf Schneiders, Einwohners und Müllers in Mollschütz älteste Tochter. 3, Johann Gottfried Beyer, iuven. Mstr. Johann Gottfried Beyers, Bürgers und Töpfers allhier ältester Sohn, in Abwesenheit deßen Vater.",
+  "english": "No. 21. Born 31 May at eleven at night, baptized 6 June. Gottlob Louis Unteutsch, second child; second son of Master Gottlob Unteutsch, resident and tenant miller in the Schlossmühle (castle mill) here. Mother: Dorothee Henriette, born Förster, from Abtlöbnitz. Godparents: Carl Friedrich Krebs, eldest son of the citizen, tailor and town treasurer Carl August Krebs; Miss Wilhelmine Schneider, eldest daughter of the miller Gotthelf Schneider in Mollschütz; Johann Gottfried Beyer, eldest son of the potter Johann Gottfried Beyer here, with his father standing in for him.",
+  "relations": [
+   {
+    "a": "Gottlob Louis Unteutsch",
+    "rel": "child of",
+    "b": "Mstr. Gottlob Unteutsch",
+    "words": "column Name und Stand des Vaters: '... anderer Sohn'",
+    "stated": true
+   },
+   {
+    "a": "Gottlob Louis Unteutsch",
+    "rel": "child of",
+    "b": "Frau Dorothee Henriette, gebh. Försterin",
+    "words": "column Name der Mutter",
+    "stated": true
+   },
+   {
+    "a": "Mstr. Gottlob Unteutsch",
+    "rel": "spouse of",
+    "b": "Frau Dorothee Henriette, gebh. Försterin",
+    "words": "'Frau', no 'uneheliches Kind' remark; both parents listed",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Gottlob Louis Unteutsch": "born 31 May, 11 at night; baptized 6 June; second child, second son",
+   "Gottlob Unteutsch": "master, resident, tenant miller in the Schlossmühle",
+   "Dorothee Henriette Förster": "from Abtlöbnitz"
+  },
+  "informant": "not stated",
+  "doubts": "No year or parish name on the image. 'anderes Kind' and 'anderer Sohn' mean second child and second son. The page fold hides the last letters of the father's column. The surname is written Unteutsch (genitive Unteutschens) here."
+ },
+ "de-004.jpg": {
+  "what": "German Lutheran-style birth and baptism register in columns, entry no. 14 (born 6 March, baptized 12 March). No year or parish name on the page",
+  "is_original": "handwritten original",
+  "text": "No. 14. | den sechsten März Nachmittags um drey Uhr. | den zwölften März. | Johann Gottlob Ernst Unteutsch. zweytes Kind am Leben. | Mstr. Johann Gottlob Unteutschens, Pachtmüllers in der Schloßmühle allhier anderer Sohn. | [Fr]au Dorothee Hen[ri]ette, gebh. Försterin [vo]n Abtlöbnitz. | 1, Johann Gottlob Adolph Förster, iuven. weil. Herrn Johann Gottlob Adolph Försters, gewesenen Schullehrers zu Abtlöbnitz einziger Sohn. 2, Mstr. Tobias Widdersberg, iuven. Mstr. Tobias Widdersbergs, Bürgers und Hufschmidts allhier ältester Sohn. 3, Jungfer Marie Rosine Lucaßin, Mstr. Gottlob Heinrich Lucaßens, Bürgers und Fleischers allhier einzige Tochter.",
+  "english": "No. 14. Born 6 March at three in the afternoon, baptized 12 March. Johann Gottlob Ernst Unteutsch, second living child; second son of Master Johann Gottlob Unteutsch, tenant miller in the Schlossmühle here. Mother: Dorothee Henriette, born Förster, from Abtlöbnitz. Godparents: Johann Gottlob Adolph Förster, unmarried, only son of the late Johann Gottlob Adolph Förster, former schoolteacher at Abtlöbnitz; Master Tobias Widdersberg the younger, eldest son of the citizen and farrier Tobias Widdersberg here; Miss Marie Rosine Lucas, only daughter of the citizen and butcher Gottlob Heinrich Lucas here.",
+  "relations": [
+   {
+    "a": "Johann Gottlob Ernst Unteutsch",
+    "rel": "child of",
+    "b": "Mstr. Johann Gottlob Unteutsch",
+    "words": "father column: '... anderer Sohn'",
+    "stated": true
+   },
+   {
+    "a": "Johann Gottlob Ernst Unteutsch",
+    "rel": "child of",
+    "b": "Frau Dorothee Henriette, gebh. Försterin",
+    "words": "mother column",
+    "stated": true
+   },
+   {
+    "a": "Mstr. Johann Gottlob Unteutsch",
+    "rel": "spouse of",
+    "b": "Frau Dorothee Henriette, gebh. Försterin",
+    "words": "'Frau', both parents listed; not said in so many words",
+    "stated": false
+   },
+   {
+    "a": "Johann Gottlob Adolph Förster, iuven.",
+    "rel": "child of",
+    "b": "weil. Herrn Johann Gottlob Adolph Förster, gewesenen Schullehrers zu Abtlöbnitz",
+    "words": "einziger Sohn",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Johann Gottlob Ernst Unteutsch": "born 6 March, 3 pm; baptized 12 March; second child living, second son",
+   "Johann Gottlob Unteutsch": "master, tenant miller in the Schlossmühle",
+   "Dorothee Henriette Förster": "from Abtlöbnitz",
+   "Johann Gottlob Adolph Förster senior": "dead, formerly schoolteacher at Abtlöbnitz. The record does NOT say he was the mother's father"
+  },
+  "informant": "not stated",
+  "doubts": "No year or parish on the image. The first letters of the mother's cell and the last of the father's are lost in the fold. No relationship between the godfather Förster and the mother is written. Other entries (15 Thieme, 16 Thate, 17 Oehler, 18 Voigt, 19 Kühn) not copied out."
+ },
+ "de-100.jpg": {
+  "what": "German Lutheran register of banns and marriages, 'Neuendettelsauer Copulations- und Proclamations-Register 1827', page 215, no. 4",
+  "is_original": "handwritten original",
+  "text": "Nro 4. [margin: copul:] Georg Leonhard Arnold, des weyland Konrad Arnold, herrschaftlichen Unterthanen, Bauers und Ortsvorstehers dahier, ehelich erzeugter, ältester Sohn, neuangehender herrschaftlicher Unterthan und Gütler dahier, und seine Verlobte, Kunigunda Barbara Maurerin, verwittibten Standes, sind Fest: Trin: Dom: Trin: I & II dahier proklamirt, und nach geendigtem Frühgottesdienste, Dom: Trin: III, am 1ten Julius, dahier kopulirt worden.",
+  "english": "No. 4. Married. Georg Leonhard Arnold, legitimate eldest son of the late Konrad Arnold, subject of the lordship, farmer and village head here, himself newly become a subject of the lordship and smallholder here, and his betrothed, Kunigunda Barbara Maurer, a widow, had their banns read here on Trinity and the 1st and 2nd Sundays after Trinity, and were married here after the early service on the 3rd Sunday after Trinity, 1 July [1827].",
+  "relations": [
+   {
+    "a": "Georg Leonhard Arnold",
+    "rel": "child of",
+    "b": "weyland Konrad Arnold",
+    "words": "des weyland Konrad Arnold ... ehelich erzeugter, ältester Sohn",
+    "stated": true
+   },
+   {
+    "a": "Georg Leonhard Arnold",
+    "rel": "spouse of",
+    "b": "Kunigunda Barbara Maurerin",
+    "words": "seine Verlobte ... kopulirt worden",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Georg Leonhard Arnold": "Gütler (smallholder), Neuendettelsau; eldest son; his own marital state not given",
+   "Konrad Arnold": "dead by 1827; farmer and Ortsvorsteher, Neuendettelsau",
+   "Kunigunda Barbara Maurer": "widow ('verwittibten Standes'); parents not named; home not named"
+  },
+  "informant": "pastor; none named",
+  "doubts": "Neither mother is named, and the bride's parents are not given at all. Because she was a widow, Maurerin could be her late husband's name or her maiden name; the entry does not say. No ages."
+ },
+ "de-101.jpg": {
+  "what": "Back of a printed German family-sheet form (Familienblatt) filled in by hand and stamp, 'Kinder:' side; a 'POOR COPY' slip belongs to the filming",
+  "is_original": "index",
+  "text": "Kinder: 1. Gg * 21.8.1828 in Neuendettelsau. 2. Gg Leonhard * 16.1.1832 in Neuendettelsau (- - 5) † 22.1.1832 in N. Nos. 3 to 8 blank.",
+  "english": "Children: 1. Georg, born 21 August 1828 in Neuendettelsau. 2. Georg Leonhard, born 16 January 1832 in Neuendettelsau, died 22 January 1832 in N[euendettelsau], aged 5 days.",
+  "relations": [
+   {
+    "a": "Gg",
+    "rel": "child of",
+    "b": "[parents not named on this side]",
+    "words": "Kinder: 1.",
+    "stated": false
+   },
+   {
+    "a": "Gg Leonhard",
+    "rel": "child of",
+    "b": "[parents not named on this side]",
+    "words": "Kinder: 2.",
+    "stated": false
+   },
+   {
+    "a": "Gg",
+    "rel": "sibling of",
+    "b": "Gg Leonhard",
+    "words": "both listed under Kinder",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Georg": "born 21 August 1828, Neuendettelsau; no death or marriage filled in",
+   "Georg Leonhard": "born 16 January 1832, died 22 January 1832, 5 days"
+  },
+  "informant": "not stated; a later compiler working from church books, apparently",
+  "doubts": "No surname and no parents' names on this image. By itself it does not say whose children they are. This is a 20th-century compiled sheet, not an original entry. 'N' presumably Neuendettelsau."
+ },
+ "de-111.jpg": {
+  "what": "Front of a printed German family-sheet form (Familienblatt), filled in by hand; marriage 1 July 1827 in Neuendettelsau",
+  "is_original": "index",
+  "text": "∞ am 1. 7. 1827 in Neuendettelsau. Mann: Arnold, Gg. Leonh., Beruf Bauer, Wohnort N; * 1781; † 17.7.1840 (alt: 59.5.17) in N. Frau: Mädchenname Maurer, Kgd. Barb; Wohnort N; * 1795; † 8.4.1840 (alt: 45.2.7) in N, an Lungenlähmg. Eltern, Vater, Mutter: blank for both. Andere Ehen: blank.",
+  "english": "Married 1 July 1827 in Neuendettelsau. Husband Georg Leonhard Arnold, farmer, of N[euendettelsau], born 1781, died 17 July 1840 aged 59 years 5 months 17 days. Wife Kunigunda Barbara, maiden name Maurer, born 1795, died 8 April 1840 aged 45 years 2 months 7 days, of lung paralysis. Parents not filled in.",
+  "relations": [
+   {
+    "a": "Gg. Leonh. Arnold",
+    "rel": "spouse of",
+    "b": "Kgd. Barb Maurer",
+    "words": "∞ am 1.7.1827; Mann / Frau",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Georg Leonhard Arnold": "born 1781 (about 31 January by the age), died 17 July 1840; farmer",
+   "Kunigunda Barbara Maurer": "born 1795 (about 1 February by the age), died 8 April 1840; lung paralysis"
+  },
+  "informant": "not stated; later compiler",
+  "doubts": "No parents and no children on this side. A compiled sheet, so 'Mädchenname: Maurer' is only the compiler's view. 'Other marriages' is blank. The 0 in both 1840 dates is open at the top, like a v, but reads 0."
+ },
+ "de-014.jpg": {
+  "what": "German Lutheran register of banns and marriages, 'Neuendettelsauer Proclamations- und Copulations-Register 1828', page 217, no. 1",
+  "is_original": "handwritten original",
+  "text": "Nro. 1. [margin: cop:] Georg Michael Meyer, neuangehender Königlicher Unterthan und Bauer zu Bechhofen, des Joh: Philipp Meyer, K. U. und Bauers daselbst, ehelich erzeugter ältester Sohn, und seine Verlobte, Anna Barbara Blümleinin, des weyl. Matthias Blümlein, K. U. und Bauers zu Seitendorf, hinterlassene, ehelich erzeugte vierte Tochter, gleichfalls ledigen Standes, sind Dom̄. Sexag. Estom: Invoc: zu Rohr u. dahier proklamirt, und am letztgenannten Sonntage, d. 24ten Februar, dahier nach dem Frühgottesdienste kopulirt worden.",
+  "english": "No. 1. Married. Georg Michael Meyer, newly become a royal subject and farmer at Bechhofen, legitimate eldest son of Johann Philipp Meyer, royal subject and farmer there, and his betrothed Anna Barbara Blümlein, legitimate fourth daughter left by the late Matthias Blümlein, royal subject and farmer at Seitendorf, also single, had banns read on Sexagesima, Estomihi and Invocavit at Rohr and here, and were married here after the early service on the last of these Sundays, 24 February [1828].",
+  "relations": [
+   {
+    "a": "Georg Michael Meyer",
+    "rel": "child of",
+    "b": "Joh: Philipp Meyer",
+    "words": "des Joh: Philipp Meyer ... ehelich erzeugter ältester Sohn",
+    "stated": true
+   },
+   {
+    "a": "Anna Barbara Blümleinin",
+    "rel": "child of",
+    "b": "weyl. Matthias Blümlein",
+    "words": "des weyl. Matthias Blümlein ... hinterlassene, ehelich erzeugte vierte Tochter",
+    "stated": true
+   },
+   {
+    "a": "Georg Michael Meyer",
+    "rel": "spouse of",
+    "b": "Anna Barbara Blümleinin",
+    "words": "seine Verlobte ... kopulirt worden",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Georg Michael Meyer": "farmer, Bechhofen; single ('gleichfalls ledigen Standes')",
+   "Johann Philipp Meyer": "farmer, Bechhofen; not marked dead",
+   "Anna Barbara Blümlein": "single; fourth daughter",
+   "Matthias Blümlein": "dead by 1828; farmer, Seitendorf"
+  },
+  "informant": "pastor; none named",
+  "doubts": "Neither mother is named. No ages. The second spelling of the father's surname looks like 'Meyer' or 'Meger'. Matthias has its middle letters blurred. Seitendorf could be read Seitersdorf at a glance but the letters are Seitendorf."
+ },
+ "sv-077.jpg": {
+  "what": "Swedish yearly extract from the banns and marriage book for 1924, Husby parish, Hedemora kontrakt, Västerås stift, Kopparbergs län, sheet 6, nos. 1 to 11",
+  "is_original": "certified extract",
+  "text": "1. M. Jordbr.arb. Erik August Johansson fr. Örängarna[?], Hedemora landsf., f. 98 6/1 | Kv. Frida Linnea Karlsson från Ytternora[?], f. 02 9/5 | vigda jan 31\n2. M. Hem.äg.sonen Karl Hammarström fr. Arkhyttan, Stora Skedvi, f. 94 14/5 | Kv. Hulda Erika Hanson i Smedby, f. 93 19/7 | vigda april 4\n3. M. Grovarb. Erik Oskar Landgren, Långshyttan, f. 02 2/9 | Kv. Rut Gustava Elfsberg, därstädes, f. 00 2/10 | vigda mars 1\n4. M. Verkstadsarb. Anders Harald Holmberg, Långshyttan, f. 02 25/5 | Kv. Klara Elisabet Jansson, därstädes, f. 03 7/1 | vigda april 5\n5. M. Jordbr.arb. änkl. Gustav Konrad Bergkvist, Strömsberg, f. 83 21/10 | Kv. Judit Matilda Johansson, därstädes, f. 83 4/10 | vigda april 19\n6. M. Jordbr.arb. Gustav Axel Hellberg i Långsbyn, f. 01 22/4 | Kv. Anna Gunhild Mattsson i Lomö[?], f. 02 30/1 | vigda april 19\n7. M. Hyttarb. änkl. Erik Basilius Andersson i Långshyttan, f. 84 30/5 | Kv. Anna Helena Eriksson, därstädes, f. 93 31/1 | vigda maj 10\n8. M. Hyttarb. Karl Algot Resare[?] i Långshyttan, f. 01 2/8 | Kv. Hanna Karlsson i Koberga, f. 90 28/5 | vigda juni 7\n9. M. Sågv.arb. Valfrid Eugen Nordqvist fr. Hamrånge, Gävl. län, f. 93 17/10 | Kv. Emma Aline Axelsson i Långshyttan, f. 93 4/8 | vigda juni 7\n10. M. Jordbr.arb. Karl Axel Andersson i Aspåker, f. 01 20/8 | Kv. Frida Vilhelmina Vikholm, Duvåker, f. 01 3/7 | vigda maj 24\n11. M. Valsverksarb. Oskar Andersson, Rällingsberg[?], f. 00 11/11 | Kv. Anna Vilhelmina Berglund i Långshyttan, f. 04 14/6 | vigda juni 7\nNo. 1: officiant A. Carlsson; first marriage for both; remark 'Anm. till Hedemora 31/1 24'",
+  "english": "No. 1: farm worker Erik August Johansson of Örängarna[?], Hedemora rural parish, born 6 January 1898, and Frida Linnea Karlsson of Ytternora[?], born 9 May 1902, married 31 January 1924 by A. Carlsson. Notice sent to Hedemora 31 January 1924.",
+  "relations": [
+   {
+    "a": "Jordbr.arb. Erik August Johansson fr. Örängarna[?], Hedemora landsf.",
+    "rel": "spouse of",
+    "b": "Frida Linnea Karlsson från Ytternora[?]",
+    "words": "same numbered entry 1, vigda jan 31",
+    "stated": true
+   },
+   {
+    "a": "Hem.äg.sonen Karl Hammarström fr. Arkhyttan, Stora Skedvi",
+    "rel": "spouse of",
+    "b": "Hulda Erika Hanson i Smedby",
+    "words": "same numbered entry 2, vigda april 4",
+    "stated": true
+   },
+   {
+    "a": "Grovarb. Erik Oskar Landgren, Långshyttan",
+    "rel": "spouse of",
+    "b": "Rut Gustava Elfsberg, därstädes",
+    "words": "same numbered entry 3, vigda mars 1",
+    "stated": true
+   },
+   {
+    "a": "Verkstadsarb. Anders Harald Holmberg, Långshyttan",
+    "rel": "spouse of",
+    "b": "Klara Elisabet Jansson, därstädes",
+    "words": "same numbered entry 4, vigda april 5",
+    "stated": true
+   },
+   {
+    "a": "Jordbr.arb. änkl. Gustav Konrad Bergkvist, Strömsberg",
+    "rel": "spouse of",
+    "b": "Judit Matilda Johansson, därstädes",
+    "words": "same numbered entry 5, vigda april 19",
+    "stated": true
+   },
+   {
+    "a": "Jordbr.arb. Gustav Axel Hellberg i Långsbyn",
+    "rel": "spouse of",
+    "b": "Anna Gunhild Mattsson i Lomö[?]",
+    "words": "same numbered entry 6, vigda april 19",
+    "stated": true
+   },
+   {
+    "a": "Hyttarb. änkl. Erik Basilius Andersson i Långshyttan",
+    "rel": "spouse of",
+    "b": "Anna Helena Eriksson, därstädes",
+    "words": "same numbered entry 7, vigda maj 10",
+    "stated": true
+   },
+   {
+    "a": "Hyttarb. Karl Algot Resare[?] i Långshyttan",
+    "rel": "spouse of",
+    "b": "Hanna Karlsson i Koberga",
+    "words": "same numbered entry 8, vigda juni 7",
+    "stated": true
+   },
+   {
+    "a": "Sågv.arb. Valfrid Eugen Nordqvist fr. Hamrånge, Gävl. län",
+    "rel": "spouse of",
+    "b": "Emma Aline Axelsson i Långshyttan",
+    "words": "same numbered entry 9, vigda juni 7",
+    "stated": true
+   },
+   {
+    "a": "Jordbr.arb. Karl Axel Andersson i Aspåker",
+    "rel": "spouse of",
+    "b": "Frida Vilhelmina Vikholm, Duvåker",
+    "words": "same numbered entry 10, vigda maj 24",
+    "stated": true
+   },
+   {
+    "a": "Valsverksarb. Oskar Andersson, Rällingsberg[?]",
+    "rel": "spouse of",
+    "b": "Anna Vilhelmina Berglund i Långshyttan",
+    "words": "same numbered entry 11, vigda juni 7",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Jordbr.arb. Erik August Johansson fr. Örängarna[?], Hedemora landsf.": "born 98 6/1 (year then day/month); married 1924 jan 31",
+   "Hem.äg.sonen Karl Hammarström fr. Arkhyttan, Stora Skedvi": "born 94 14/5 (year then day/month); married 1924 april 4",
+   "Grovarb. Erik Oskar Landgren, Långshyttan": "born 02 2/9 (year then day/month); married 1924 mars 1",
+   "Verkstadsarb. Anders Harald Holmberg, Långshyttan": "born 02 25/5 (year then day/month); married 1924 april 5",
+   "Jordbr.arb. änkl. Gustav Konrad Bergkvist, Strömsberg": "born 83 21/10 (year then day/month); married 1924 april 19",
+   "Jordbr.arb. Gustav Axel Hellberg i Långsbyn": "born 01 22/4 (year then day/month); married 1924 april 19",
+   "Hyttarb. änkl. Erik Basilius Andersson i Långshyttan": "born 84 30/5 (year then day/month); married 1924 maj 10",
+   "Hyttarb. Karl Algot Resare[?] i Långshyttan": "born 01 2/8 (year then day/month); married 1924 juni 7",
+   "Sågv.arb. Valfrid Eugen Nordqvist fr. Hamrånge, Gävl. län": "born 93 17/10 (year then day/month); married 1924 juni 7",
+   "Jordbr.arb. Karl Axel Andersson i Aspåker": "born 01 20/8 (year then day/month); married 1924 maj 24",
+   "Valsverksarb. Oskar Andersson, Rällingsberg[?]": "born 00 11/11 (year then day/month); married 1924 juni 7",
+   "Frida Linnea Karlsson från Ytternora[?]": "born 02 9/5",
+   "Hulda Erika Hanson i Smedby": "born 93 19/7",
+   "Rut Gustava Elfsberg, därstädes": "born 00 2/10",
+   "Klara Elisabet Jansson, därstädes": "born 03 7/1",
+   "Judit Matilda Johansson, därstädes": "born 83 4/10",
+   "Anna Gunhild Mattsson i Lomö[?]": "born 02 30/1",
+   "Anna Helena Eriksson, därstädes": "born 93 31/1",
+   "Hanna Karlsson i Koberga": "born 90 28/5",
+   "Emma Aline Axelsson i Långshyttan": "born 93 4/8",
+   "Frida Vilhelmina Vikholm, Duvåker": "born 01 3/7",
+   "Anna Vilhelmina Berglund i Långshyttan": "born 04 14/6"
+  },
+  "informant": "parish pastor's yearly extract",
+  "doubts": "No parents are named anywhere on this form. The birth year of the man in no. 1 has its second figure written over or thick: 98 best, 91 possible. Örängarna, Ytternora, Lomö, Resare and Rällingsberg doubtful. The large figures over the names (7, 95, 16...) are statistical codes added later. No entry was named as the subject, so all 11 are listed."
+ },
+ "sv-104.jpg": {
+  "what": "Swedish yearly extract from the banns and marriage book for 1934, Nysunds parish, Visnums kontrakt, Karlstad stift, Örebro län, stamped or numbered 46, nos. 1 to 11",
+  "is_original": "certified extract",
+  "text": "1. M. Karl Sven Grufman, sågverksarb., Tomnen[?], Kvistbro, f. 08 24/12 | Kv. Ellen Olivia Ingeborg Bergdahl, Gökhult; hemäg. d:r, f. 11 6/4[?] | vigda jan. 27\n2. M. Karl Gustav Eriksson, lägenhetsäg., Gärdsbol, f. 99 26/10 | Kv. Berta Sonja Maria Nilsson, Gärdsbol; hemäg. d:r, f. 14 22/4 | vigda april 31 [so written]\n3. M. David Emanuel Jonsson, snickare, Högbergstorp, Degerfors, f. 01 16/4 | Kv. Alice Vilhelmina Karlsson, Liden; hemäg. d:r, f. 01 10/4 | vigda mars 31\n4. M. Nils Ragnvald Hildebrand Olsson, fabriksarb., Hagu[?], Amnehärads förs. Skb. län, f. 11 16/5 | Kv. Rut Asta Kristina Byfelt, Billinge; arr. d:r, f. 10 12/6 | vigda juni 16\n5. M. Erik Georgius Palin, kyrkoherde, änkling, Sunnebol, Rudskoga, f. 91 18/11 | Kv. Gerda Maria Edgren, Åtorp; sjuksköterska, f. 91 26/1 | vigda maj 26\n6. M. Gustav Julius Andersson, hemmansäg., Vårbo, f. 07 12/5 | Kv. Dagny Viola Andersson, Ekan[?]; hemäg. d:r, f. 12 17/5 | vigda juli 14\n7. M. Nils Rikard Nilsson, chaufför, Sund, f. 05 2/2 | Kv. Ellen Maria Nilsson, Åtorp; [ä?]ttar[?] d:r, f. 07 15/8 | vigda juni 16\n8. M. Josef Bertil Johansson, sågverksarb., Gårdsjö, Lerbäcks förs., f. 02 9/4 | Kv. Rut Astrid Dagmar Karlsson, Backtorp; läg.äg. d:r, f. 11 29/4 | vigda juli 10\n9. M. Oskar Emanuel Jansson, arrendator, Äng[?], f. 99 20/6 | Kv. Signe Elvira Persson, Äng[?]; hushållerska, f. 09 19/7 | vigda okt. 6\n10. M. Bengt Tore Eriksson, bilreparatör, Slättåsen, f. 09 19/10 | Kv. Berta Anna Ingeborg Nilsson, Åtorp; järnhandl. d:r, f. 09 17/12[?] | vigda sept. 23\n11. M. Gustav Simeon Johansson, hemmason, Backerud, Finnerödja, f. 99 3/1 | Kv. Hedvig Olivia Johansson, Björkfallet; hemäg. d:r, f. 99 8/11 | vigda nov. 2",
+  "english": "M. = man, Kv. = woman. 'hemäg. d:r' = farm owner's daughter; 'arr. d:r' = tenant farmer's daughter; 'läg.äg. d:r' = small-property owner's daughter; 'järnhandl. d:r' = ironmonger's daughter; hushållerska = housekeeper; sjuksköterska = nurse; änkling = widower. No. 2 remark: 'Föräldrarnas medgivande för kvinnan' (parents' consent for the woman). No. 3 was a civil marriage by the former mayor of Kristinehamn, Erik Vikström, notice sent to Degerfors. No. 6 also civil.",
+  "relations": [
+   {
+    "a": "Karl Sven Grufman, sågverksarb., Tomnen[?], Kvistbro",
+    "rel": "spouse of",
+    "b": "Ellen Olivia Ingeborg Bergdahl, Gökhult; hemäg. d:r",
+    "words": "same numbered entry 1, vigda jan. 27",
+    "stated": true
+   },
+   {
+    "a": "Karl Gustav Eriksson, lägenhetsäg., Gärdsbol",
+    "rel": "spouse of",
+    "b": "Berta Sonja Maria Nilsson, Gärdsbol; hemäg. d:r",
+    "words": "same numbered entry 2, vigda april 31 [so written]",
+    "stated": true
+   },
+   {
+    "a": "David Emanuel Jonsson, snickare, Högbergstorp, Degerfors",
+    "rel": "spouse of",
+    "b": "Alice Vilhelmina Karlsson, Liden; hemäg. d:r",
+    "words": "same numbered entry 3, vigda mars 31",
+    "stated": true
+   },
+   {
+    "a": "Nils Ragnvald Hildebrand Olsson, fabriksarb., Hagu[?], Amnehärads förs. Skb. län",
+    "rel": "spouse of",
+    "b": "Rut Asta Kristina Byfelt, Billinge; arr. d:r",
+    "words": "same numbered entry 4, vigda juni 16",
+    "stated": true
+   },
+   {
+    "a": "Erik Georgius Palin, kyrkoherde, änkling, Sunnebol, Rudskoga",
+    "rel": "spouse of",
+    "b": "Gerda Maria Edgren, Åtorp; sjuksköterska",
+    "words": "same numbered entry 5, vigda maj 26",
+    "stated": true
+   },
+   {
+    "a": "Gustav Julius Andersson, hemmansäg., Vårbo",
+    "rel": "spouse of",
+    "b": "Dagny Viola Andersson, Ekan[?]; hemäg. d:r",
+    "words": "same numbered entry 6, vigda juli 14",
+    "stated": true
+   },
+   {
+    "a": "Nils Rikard Nilsson, chaufför, Sund",
+    "rel": "spouse of",
+    "b": "Ellen Maria Nilsson, Åtorp; [ä?]ttar[?] d:r",
+    "words": "same numbered entry 7, vigda juni 16",
+    "stated": true
+   },
+   {
+    "a": "Josef Bertil Johansson, sågverksarb., Gårdsjö, Lerbäcks förs.",
+    "rel": "spouse of",
+    "b": "Rut Astrid Dagmar Karlsson, Backtorp; läg.äg. d:r",
+    "words": "same numbered entry 8, vigda juli 10",
+    "stated": true
+   },
+   {
+    "a": "Oskar Emanuel Jansson, arrendator, Äng[?]",
+    "rel": "spouse of",
+    "b": "Signe Elvira Persson, Äng[?]; hushållerska",
+    "words": "same numbered entry 9, vigda okt. 6",
+    "stated": true
+   },
+   {
+    "a": "Bengt Tore Eriksson, bilreparatör, Slättåsen",
+    "rel": "spouse of",
+    "b": "Berta Anna Ingeborg Nilsson, Åtorp; järnhandl. d:r",
+    "words": "same numbered entry 10, vigda sept. 23",
+    "stated": true
+   },
+   {
+    "a": "Gustav Simeon Johansson, hemmason, Backerud, Finnerödja",
+    "rel": "spouse of",
+    "b": "Hedvig Olivia Johansson, Björkfallet; hemäg. d:r",
+    "words": "same numbered entry 11, vigda nov. 2",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Karl Sven Grufman, sågverksarb., Tomnen[?], Kvistbro": "born 08 24/12 (year then day/month); married 1934 jan. 27",
+   "Karl Gustav Eriksson, lägenhetsäg., Gärdsbol": "born 99 26/10 (year then day/month); married 1934 april 31 [so written]",
+   "David Emanuel Jonsson, snickare, Högbergstorp, Degerfors": "born 01 16/4 (year then day/month); married 1934 mars 31",
+   "Nils Ragnvald Hildebrand Olsson, fabriksarb., Hagu[?], Amnehärads förs. Skb. län": "born 11 16/5 (year then day/month); married 1934 juni 16",
+   "Erik Georgius Palin, kyrkoherde, änkling, Sunnebol, Rudskoga": "born 91 18/11 (year then day/month); married 1934 maj 26",
+   "Gustav Julius Andersson, hemmansäg., Vårbo": "born 07 12/5 (year then day/month); married 1934 juli 14",
+   "Nils Rikard Nilsson, chaufför, Sund": "born 05 2/2 (year then day/month); married 1934 juni 16",
+   "Josef Bertil Johansson, sågverksarb., Gårdsjö, Lerbäcks förs.": "born 02 9/4 (year then day/month); married 1934 juli 10",
+   "Oskar Emanuel Jansson, arrendator, Äng[?]": "born 99 20/6 (year then day/month); married 1934 okt. 6",
+   "Bengt Tore Eriksson, bilreparatör, Slättåsen": "born 09 19/10 (year then day/month); married 1934 sept. 23",
+   "Gustav Simeon Johansson, hemmason, Backerud, Finnerödja": "born 99 3/1 (year then day/month); married 1934 nov. 2",
+   "Ellen Olivia Ingeborg Bergdahl, Gökhult; hemäg. d:r": "born 11 6/4[?]",
+   "Berta Sonja Maria Nilsson, Gärdsbol; hemäg. d:r": "born 14 22/4",
+   "Alice Vilhelmina Karlsson, Liden; hemäg. d:r": "born 01 10/4",
+   "Rut Asta Kristina Byfelt, Billinge; arr. d:r": "born 10 12/6",
+   "Gerda Maria Edgren, Åtorp; sjuksköterska": "born 91 26/1",
+   "Dagny Viola Andersson, Ekan[?]; hemäg. d:r": "born 12 17/5",
+   "Ellen Maria Nilsson, Åtorp; [ä?]ttar[?] d:r": "born 07 15/8",
+   "Rut Astrid Dagmar Karlsson, Backtorp; läg.äg. d:r": "born 11 29/4",
+   "Signe Elvira Persson, Äng[?]; hushållerska": "born 09 19/7",
+   "Berta Anna Ingeborg Nilsson, Åtorp; järnhandl. d:r": "born 09 17/12[?]",
+   "Hedvig Olivia Johansson, Björkfallet; hemäg. d:r": "born 99 8/11"
+  },
+  "informant": "parish pastor's yearly extract",
+  "doubts": "No parent is named; the brides' notes give only a father's trade, in a different, looser hand (probably added by the statistics office). No. 2 date is written 'april 31', which cannot be right. No. 1 bride's birth day blurred (6/4 or 1/4). No. 10 bride's month overwritten. Large figures over the names are later statistical codes. No entry was named as the subject, so all 11 are listed."
+ },
+ "sv-047.jpg": {
+  "what": "Swedish census extract (church-book household list), crop without heading; no year or parish shown. Youngest child born '10', so 1910 or soon after",
+  "is_original": "certified extract",
+  "text": "[Household cut off above] Svärfar[?] Gislar Olof Olsson, 30, Rättvik.\n(1) Ägare: Karl Erik Persson Bergqvist, Hemmansäg., 55, Husby; h. Vilhelmina Andersdotter 54 Husby; d. Emma Paulina icke döpt 91; d. Elin Kristina icke döpt 93; s. Sven Erik icke döpt 98 (all Husby).\n(2) Lars Ols. Ägare: Johan Jansson, Hemmansäg., 66, Garpenberg; h. Anna Erika Eriksson 72 Hedemora; s. Erik August 98 Garpenberg; s. Henning Emanuel 00 Hedemora; s. Klas Joel 03; d. Ester Erika 06; d. Elsa Vilhelmina 09 (all Hedemora). In the same bracket: Erik Jansson 44; h. Anna Andersdotter 47; d. Selma Sofia 85 (all Hedemora).\n(3) Snils. Ägare: Johan Johansson, Stenhuggare, 62, Hedemora; h. Emma Lovisa Johansson 72 Kroppa Värml. l.; d. Annie[?] Karolina icke döpt 96 Hedemora; d. Mimmi Karolina icke döpt 99; s. Johan Bertil icke döpt 01; d. Ingeborg icke döpt 04; d. Astrid icke döpt 06; s. Johan Bernhard icke döpt 10 (all Hedemora). Remark by the couple: Borgerl. äkt. Baptist 95 2/11[?].\n(4) Hyr i templarlokalen: Karl (Jansson) Blom, Sadelmakare, 66, Rättvik; h. Anna Lovisa Hermansson 64 Rättvik.",
+  "english": "Heads, trade, birth year and birthplace. Ägare = owner; Hemmansägare = farm owner; Stenhuggare = stonecutter; Sadelmakare = saddler; icke döpt = not baptized; h., s., d. = wife, son, daughter. Household 3's remark: civil marriage, Baptist, [18]95 2 November[?].",
+  "relations": [
+   {
+    "a": "Vilhelmina Andersdotter",
+    "rel": "spouse of",
+    "b": "Karl Erik Persson Bergqvist",
+    "words": "'h.' (hustru, wife) under the head",
+    "stated": true
+   },
+   {
+    "a": "Emma Paulina",
+    "rel": "child of",
+    "b": "Karl Erik Persson Bergqvist and/or Vilhelmina Andersdotter",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Elin Kristina",
+    "rel": "child of",
+    "b": "Karl Erik Persson Bergqvist and/or Vilhelmina Andersdotter",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Sven Erik",
+    "rel": "child of",
+    "b": "Karl Erik Persson Bergqvist and/or Vilhelmina Andersdotter",
+    "words": "'s.' (son) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Anna Erika Eriksson",
+    "rel": "spouse of",
+    "b": "Johan Jansson",
+    "words": "'h.' (hustru, wife) under the head",
+    "stated": true
+   },
+   {
+    "a": "Erik August",
+    "rel": "child of",
+    "b": "Johan Jansson and/or Anna Erika Eriksson",
+    "words": "'s.' (son) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Henning Emanuel",
+    "rel": "child of",
+    "b": "Johan Jansson and/or Anna Erika Eriksson",
+    "words": "'s.' (son) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Klas Joel",
+    "rel": "child of",
+    "b": "Johan Jansson and/or Anna Erika Eriksson",
+    "words": "'s.' (son) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Ester Erika",
+    "rel": "child of",
+    "b": "Johan Jansson and/or Anna Erika Eriksson",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Elsa Vilhelmina",
+    "rel": "child of",
+    "b": "Johan Jansson and/or Anna Erika Eriksson",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Anna Andersdotter",
+    "rel": "spouse of",
+    "b": "Erik Jansson",
+    "words": "'h.' (hustru, wife) under the head",
+    "stated": true
+   },
+   {
+    "a": "Selma Sofia",
+    "rel": "child of",
+    "b": "Erik Jansson and/or Anna Andersdotter",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Emma Lovisa Johansson",
+    "rel": "spouse of",
+    "b": "Johan Johansson",
+    "words": "'h.' (hustru, wife) under the head",
+    "stated": true
+   },
+   {
+    "a": "Annie Karolina",
+    "rel": "child of",
+    "b": "Johan Johansson and/or Emma Lovisa Johansson",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Mimmi Karolina",
+    "rel": "child of",
+    "b": "Johan Johansson and/or Emma Lovisa Johansson",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Johan Bertil",
+    "rel": "child of",
+    "b": "Johan Johansson and/or Emma Lovisa Johansson",
+    "words": "'s.' (son) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Ingeborg",
+    "rel": "child of",
+    "b": "Johan Johansson and/or Emma Lovisa Johansson",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Astrid",
+    "rel": "child of",
+    "b": "Johan Johansson and/or Emma Lovisa Johansson",
+    "words": "'d.' (dotter) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Johan Bernhard",
+    "rel": "child of",
+    "b": "Johan Johansson and/or Emma Lovisa Johansson",
+    "words": "'s.' (son) in the bracketed household",
+    "stated": true
+   },
+   {
+    "a": "Karl (Jansson) Blom",
+    "rel": "spouse of",
+    "b": "Anna Lovisa Hermansson",
+    "words": "'h.' under the head",
+    "stated": true
+   },
+   {
+    "a": "Erik Jansson and Anna Andersdotter",
+    "rel": "parents of",
+    "b": "Anna Erika Eriksson",
+    "words": "only the shared bracket, ages, and her surname Eriksson; nothing written",
+    "stated": false
+   },
+   {
+    "a": "Erik Jansson",
+    "rel": "father of",
+    "b": "Johan Jansson",
+    "words": "only the shared bracket; no word written, and ages 44 and 66 (22 years) would allow it",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Johan Jansson": "farm owner, born 1866 Garpenberg",
+   "Anna Erika Eriksson": "born 1872 Hedemora",
+   "Erik August": "born 1898 Garpenberg",
+   "Johan Johansson": "stonecutter, born 1862 Hedemora",
+   "Emma Lovisa Johansson": "born 1872 Kroppa, Värmland",
+   "Karl Erik Persson Bergqvist": "farm owner, born 1855 Husby",
+   "Erik Jansson": "born 1844 Hedemora",
+   "Anna Andersdotter": "born 1847 Hedemora",
+   "Selma Sofia": "born 1885 Hedemora"
+  },
+  "informant": "parish pastor's extract from the church books",
+  "doubts": "Only two-figure birth years; centuries inferred. Place and year of the list are not on the crop. The son and daughter marks follow the head of house and do not say which spouse is the parent, so a stepchild would not show. Erik Jansson's relation to the family above him is not written. 'Annie' could be 'Amzie'; the farm names 'Lars Ols' and 'Snils' (Smils?) are doubtful, as is the date '95 2/11'. The households were not named in the assignment, so all are copied."
+ }
+}

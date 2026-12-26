@@ -1,0 +1,1099 @@
+{
+ "de-026.jpg": {
+  "what": "Civil marriage register entry no. 51, headed 1875, married 'Sonntag den 17. October 1875'. Town is only 'dahier/hier'; a later margin note says Ffm.",
+  "is_original": "handwritten original",
+  "text": "51. Marx, Heinrich Jacob, von hier, Fuhrmann, geboren dahier 28. September 1845, ehelicher Sohn des hiesigen Bürgers Heinrich Jacob Marx und dessen Ehefrau Anna Magdalena, gebornen Wenzel, - und Becker, Margaretha, von Schotten im Großherzogthum Hessen, geboren dortselbst 22. Dezember 1849, eheliche Tochter des dasigen Bürgers und Tuchmachermeisters Georg Becker und dessen Ehefrau Elisabetha, geb. Göbel, wurden nach vorausgegangenem Aufgebot dahier durch öffentlichen Anschlag vom 31. August bis 14. September 1875 und zu Schotten durch dreimalige Proclamation in der evangelischen Kirche bürgerlich getraut dahier: Sonntag den 17. October 1875. || Later margin notes: under Marx '+ 18 April 190[9?] V 499'; beside Becker '+ 24 9. 16. 143 N/V'; 'Sohn: Heinrich geb. 18.9.77 Ffm. I/2872'; next line cut off",
+  "english": "Heinrich Jacob Marx, of here, carter, born here 28 Sept 1845, legitimate son of the local citizen Heinrich Jacob Marx and his wife Anna Magdalena née Wenzel; and Margaretha Becker of Schotten in the Grand Duchy of Hesse, born there 22 Dec 1849, legitimate daughter of the citizen there and master clothmaker Georg Becker and his wife Elisabetha née Göbel; after banns posted here 31 Aug to 14 Sept 1875 and called three times in the Protestant church at Schotten, civilly married here Sunday 17 Oct 1875.",
+  "relations": [
+   {
+    "a": "Heinrich Jacob Marx (groom)",
+    "rel": "child of",
+    "b": "Heinrich Jacob Marx",
+    "words": "ehelicher Sohn des hiesigen Bürgers Heinrich Jacob Marx",
+    "stated": true
+   },
+   {
+    "a": "Heinrich Jacob Marx (groom)",
+    "rel": "child of",
+    "b": "Anna Magdalena geb. Wenzel",
+    "words": "und dessen Ehefrau Anna Magdalena, gebornen Wenzel",
+    "stated": true
+   },
+   {
+    "a": "Margaretha Becker",
+    "rel": "child of",
+    "b": "Georg Becker",
+    "words": "eheliche Tochter des dasigen Bürgers und Tuchmachermeisters Georg Becker",
+    "stated": true
+   },
+   {
+    "a": "Margaretha Becker",
+    "rel": "child of",
+    "b": "Elisabetha geb. Göbel",
+    "words": "und dessen Ehefrau Elisabetha, geb. Göbel",
+    "stated": true
+   },
+   {
+    "a": "Heinrich Jacob Marx (groom)",
+    "rel": "spouse of",
+    "b": "Margaretha Becker",
+    "words": "bürgerlich getraut dahier",
+    "stated": true
+   },
+   {
+    "a": "Heinrich",
+    "rel": "child of",
+    "b": "Marx / Becker couple",
+    "words": "later margin note: Sohn: Heinrich geb. 18.9.77 Ffm.",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Heinrich Jacob Marx (groom)": "b. 28 Sept 1845 'dahier'; Fuhrmann; margin death note 18 April 190[9?]",
+   "Margaretha Becker": "b. 22 Dec 1849 Schotten; margin death note 24.9.16",
+   "Heinrich Jacob Marx (father)": "hiesiger Bürger; no trade given; not called dead",
+   "Anna Magdalena Wenzel": "not called dead",
+   "Georg Becker": "citizen and master clothmaker at Schotten; not called dead",
+   "Elisabetha Göbel": "not called dead"
+  },
+  "informant": "",
+  "doubts": "Last digit of the year in Marx's margin death note runs into the text: 1909 looks likeliest, 1900 or 1906 possible. Crop does not name the town in the entry itself. None of the four parents is called 'verstorben', but nothing says they are alive."
+ },
+ "de-044.jpg": {
+  "what": "Civil marriage record no. 869, Blatt 169, Frankfurt a/Main, 15 August 1877 (page one only)",
+  "is_original": "handwritten original",
+  "text": "Frankfurt a/Main, am fünfzehnten August tausend acht hundert siebenzig und sieben. ... der Metzger Hermann Philipp Ludwig Friedrich Krebs, der Persönlichkeit nach bekannt, evangelischer Religion, geboren den fünften August 1800 zwei und fünfzig zu Frankfurt a/M., wohnhaft zu Frankfurt a/M. Vilbelerstraße Nr 18. Sohn des verst. Metzgers Johann Friedrich Krebs und dessen Ehefrau, Louise, geb. Volz wohnhaft zu Frankfurt a/M. 2. die Elisabeth Köhler, bekannt, katholischer Religion, geboren den acht und zwanzigsten November 1800 sechs und fünfzig zu Heppenheim im Großh. Hessen, wohnhaft zu Darmstadt. Tochter der verst. Eheleute Philipp Köhler Stadtbaumeister u. Elisabeth geb. Lohrmann[?] zul. wohnhaft zu Heppenheim.",
+  "english": "Butcher Hermann Philipp Ludwig Friedrich Krebs, Protestant, born 5 Aug 1852 Frankfurt, living Vilbelerstrasse 18, son of the late butcher Johann Friedrich Krebs and his wife Louise née Volz, living in Frankfurt. Elisabeth Köhler, Catholic, born 28 Nov 1856 at Heppenheim, Grand Duchy of Hesse, living in Darmstadt, daughter of the late couple Philipp Köhler, town master builder, and Elisabeth née Lohrmann[?], last living in Heppenheim.",
+  "relations": [
+   {
+    "a": "Hermann Philipp Ludwig Friedrich Krebs",
+    "rel": "child of",
+    "b": "Johann Friedrich Krebs",
+    "words": "Sohn des verst. Metzgers Johann Friedrich Krebs",
+    "stated": true
+   },
+   {
+    "a": "Hermann Philipp Ludwig Friedrich Krebs",
+    "rel": "child of",
+    "b": "Louise geb. Volz",
+    "words": "und dessen Ehefrau, Louise, geb. Volz",
+    "stated": true
+   },
+   {
+    "a": "Elisabeth Köhler",
+    "rel": "child of",
+    "b": "Philipp Köhler",
+    "words": "Tochter der verst. Eheleute Philipp Köhler Stadtbaumeister",
+    "stated": true
+   },
+   {
+    "a": "Elisabeth Köhler",
+    "rel": "child of",
+    "b": "Elisabeth geb. Lohrmann[?]",
+    "words": "u. Elisabeth geb. Lohrmann",
+    "stated": true
+   },
+   {
+    "a": "Hermann Philipp Ludwig Friedrich Krebs",
+    "rel": "spouse of",
+    "b": "Elisabeth Köhler",
+    "words": "erschienen heute zum Zwecke der Eheschließung",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Hermann Philipp Ludwig Friedrich Krebs": "b. 5 Aug 1852 Frankfurt; butcher; Protestant; Vilbelerstrasse 18",
+   "Elisabeth Köhler": "b. 28 Nov 1856 Heppenheim; Catholic; living Darmstadt; no trade",
+   "Johann Friedrich Krebs": "butcher; dead",
+   "Louise Volz": "not called dead; the residence Frankfurt appears to be hers",
+   "Philipp Köhler": "Stadtbaumeister; dead; last lived Heppenheim",
+   "Elisabeth Lohrmann[?]": "dead; last lived Heppenheim"
+  },
+  "informant": "The couple, before the registrar",
+  "doubts": "Bride's mother's maiden name: Lohrmann best fits; Lehrmann also possible. Volz: first letter could be read V or P, V likelier. The page with signatures and witnesses is not in the image."
+ },
+ "en-093.jpg": {
+  "what": "Civil marriage record no. 1283, Blatt 254, Frankfurt a/Main, 29 June 1901 (both pages)",
+  "is_original": "certified extract",
+  "text": "am neun und zwanzigsten Juni tausend neunhundert eins ... 1. der Kaufmann Georg Jacob Marx, bekannt, evangelischer Religion, geboren am neunten August 1800 sechs und siebzig zu Frankfurt am Main, wohnhaft in Frankfurt am Main, Roßdorferstraße 5, Sohn des Wirths Jacob Heinrich Marx und seiner Ehefrau Margarethe geborenen Becker wohnhaft in Frankfurt am Main; 2. die berufslose Ernestine Krebs, bekannt, evangelischer Religion, geboren am drei und zwanzigsten Dezember 1800 zwei und achtzig zu Frankfurt am Main, wohnhaft in Frankfurt am Main, Tochter des Kaufmanns Hermann Philipp Ludwig Friedrich Krebs und seiner Ehefrau Elisabethe geborenen Köhler, wohnhaft in Frankfurt am Main. Zeugen: 3. der Techniker Wilhelm Helfrich, 25 Jahre alt, Frankfurt am Main, Thurmstraße 23; 4. der Techniker Gustav Hörhold, 25 Jahre alt, Frankfurt am Main, Roßdorferstraße 14. Signed: Jacob Marx, Ernestine Marx geborene Krebs, Wilhelm Helfrich, Gustav Hörhold. Der Standesbeamte Garny[?]. Die Uebereinstimmung mit dem Hauptregister beglaubigt 29ten Juni 1901.",
+  "english": "Merchant Georg Jacob Marx, Protestant, born 9 Aug 1876 Frankfurt, living Rossdorferstrasse 5, son of the innkeeper Jacob Heinrich Marx and his wife Margarethe née Becker, living in Frankfurt; and Ernestine Krebs, no occupation, Protestant, born 23 Dec 1882 Frankfurt, daughter of the merchant Hermann Philipp Ludwig Friedrich Krebs and his wife Elisabethe née Köhler, living in Frankfurt. Witnesses: technicians Wilhelm Helfrich, 25, and Gustav Hörhold, 25.",
+  "relations": [
+   {
+    "a": "Georg Jacob Marx",
+    "rel": "child of",
+    "b": "Jacob Heinrich Marx",
+    "words": "Sohn des Wirths Jacob Heinrich Marx",
+    "stated": true
+   },
+   {
+    "a": "Georg Jacob Marx",
+    "rel": "child of",
+    "b": "Margarethe geb. Becker",
+    "words": "und seiner Ehefrau Margarethe geborenen Becker",
+    "stated": true
+   },
+   {
+    "a": "Ernestine Krebs",
+    "rel": "child of",
+    "b": "Hermann Philipp Ludwig Friedrich Krebs",
+    "words": "Tochter des Kaufmanns Hermann Philipp Ludwig Friedrich Krebs",
+    "stated": true
+   },
+   {
+    "a": "Ernestine Krebs",
+    "rel": "child of",
+    "b": "Elisabethe geb. Köhler",
+    "words": "und seiner Ehefrau Elisabethe geborenen Köhler",
+    "stated": true
+   },
+   {
+    "a": "Georg Jacob Marx",
+    "rel": "spouse of",
+    "b": "Ernestine Krebs",
+    "words": "Eheschließung; signed Ernestine Marx geborene Krebs",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Georg Jacob Marx": "b. 9 Aug 1876 Frankfurt; Kaufmann; signs Jacob Marx",
+   "Ernestine Krebs": "b. 23 Dec 1882 Frankfurt; berufslos",
+   "Jacob Heinrich Marx": "Wirth, living in Frankfurt",
+   "Margarethe Becker": "living in Frankfurt",
+   "Hermann Philipp Ludwig Friedrich Krebs": "Kaufmann, living in Frankfurt",
+   "Elisabethe Köhler": "living in Frankfurt"
+  },
+  "informant": "The couple, before the registrar",
+  "doubts": "Duplicate register (Nebenregister) certified the same day against the main register, so the signatures appear to be copied by the clerk. Registrar's name Garny[?]. No parent is called dead."
+ },
+ "de-115.jpg": {
+  "what": "Civil marriage record no. 1085, Blatt 4[3?], Frankfurt a/Main, 5 August 1892 (page one only)",
+  "is_original": "handwritten original",
+  "text": "am fünften August tausend acht hundert neunzig und zwei ... 1. der Hilfsbremser Alexander Wilhelm Fischer, bekannt, katholischer Religion, geboren den zweiten September 1800 acht und sechzig zu Fulda, wohnhaft zu Bockenheim, Sohn der verstorbenen Eheleute, des Maschinenwärters Adolf Fischer, und Maria Anna geborene Reiz, beide zuletzt wohnhaft zu Fulda. 2. die Barbara Elisabeth Daube, Köchin, bekannt, evangelischer Religion, geboren den dreißigsten Juli 1800 sieben und sechzig zu Oberstoppel Kreis Hünfeld, wohnhaft zu Frankfurt a/M. Tochter des zu Oberstoppel verstorbenen Schreiners Lorenz Daube und dessen Ehefrau Barbara, geborene Quanz[?], wohnhaft zu Burghaun.",
+  "english": "Assistant brakeman Alexander Wilhelm Fischer, Catholic, born 2 Sept 1868 Fulda, living in Bockenheim, son of the late couple, machine tender Adolf Fischer and Maria Anna née Reiz, both last living in Fulda. Barbara Elisabeth Daube, cook, Protestant, born 30 July 1867 Oberstoppel, Kreis Hünfeld, living in Frankfurt, daughter of the joiner Lorenz Daube, who died at Oberstoppel, and his wife Barbara née Quanz[?], living in Burghaun.",
+  "relations": [
+   {
+    "a": "Alexander Wilhelm Fischer",
+    "rel": "child of",
+    "b": "Adolf Fischer",
+    "words": "Sohn der verstorbenen Eheleute, des Maschinenwärters Adolf Fischer",
+    "stated": true
+   },
+   {
+    "a": "Alexander Wilhelm Fischer",
+    "rel": "child of",
+    "b": "Maria Anna geb. Reiz",
+    "words": "und Maria Anna geborene Reiz",
+    "stated": true
+   },
+   {
+    "a": "Barbara Elisabeth Daube",
+    "rel": "child of",
+    "b": "Lorenz Daube",
+    "words": "Tochter des zu Oberstoppel verstorbenen Schreiners Lorenz Daube",
+    "stated": true
+   },
+   {
+    "a": "Barbara Elisabeth Daube",
+    "rel": "child of",
+    "b": "Barbara geb. Quanz[?]",
+    "words": "und dessen Ehefrau Barbara, geborene Quanz",
+    "stated": true
+   },
+   {
+    "a": "Alexander Wilhelm Fischer",
+    "rel": "spouse of",
+    "b": "Barbara Elisabeth Daube",
+    "words": "Zweck der Eheschließung",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Alexander Wilhelm Fischer": "b. 2 Sept 1868 Fulda; Hilfsbremser; Catholic; Bockenheim",
+   "Barbara Elisabeth Daube": "b. 30 July 1867 Oberstoppel; cook; Protestant; Frankfurt",
+   "Adolf Fischer": "Maschinenwärter; dead; last in Fulda",
+   "Maria Anna Reiz": "dead; last in Fulda",
+   "Lorenz Daube": "joiner; died at Oberstoppel",
+   "Barbara Quanz[?]": "living at Burghaun"
+  },
+  "informant": "The couple, before the registrar",
+  "doubts": "Mother-in-law's maiden name could be Quanz or Quang: the last letter has a loop below the line that could be z or g. Bride's surname has a mark over the first syllable: likely the u-hook, so Daube, but Däube is possible. Sheet number cut off. Signature page not shown."
+ },
+ "en-106.jpg": {
+  "what": "Civil birth record (Haupt-Register) no. 108, Erfurt, 15 January 1900; birth 12 January 1900",
+  "is_original": "handwritten original",
+  "text": "Erfurt am 15. Januar 1900. ... auf Grund der Eheschließungs-Bescheinigung anerkannt, der Schlossergeselle Karl Gustav Alexander Undeutsch, wohnhaft in Erfurt, Thalstraße 4, evangelischer Religion, und zeigte an, daß von der Dorothea Marie Undeutsch geborenen Lätsch, seiner Ehefrau, evangelischer Religion, wohnhaft bei ihm, zu Erfurt in seiner Wohnung am zwölften Januar des Jahres tausend neunhundert Nachmittags um ein ein viertel Uhr ein Knabe geboren worden sei und daß das Kind die Vornamen \"Karl Wilhelm\" erhalten habe. Vorgelesen, genehmigt und unterschrieben. Karl Undeutsch. Der Standesbeamte. In Vertretung: Przygode[?].",
+  "english": "Journeyman locksmith Karl Gustav Alexander Undeutsch, identified by his marriage certificate, living in Erfurt, Thalstrasse 4, Protestant, reported that Dorothea Marie Undeutsch née Lätsch, his wife, Protestant, living with him, gave birth to a boy in his home in Erfurt on 12 January 1900 at a quarter past one in the afternoon, and that the child was named Karl Wilhelm.",
+  "relations": [
+   {
+    "a": "Karl Wilhelm",
+    "rel": "child of",
+    "b": "Dorothea Marie Undeutsch geb. Lätsch",
+    "words": "von der Dorothea Marie Undeutsch geborenen Lätsch ... ein Knabe geboren worden sei",
+    "stated": true
+   },
+   {
+    "a": "Karl Wilhelm",
+    "rel": "child of",
+    "b": "Karl Gustav Alexander Undeutsch",
+    "words": "the informant: '... Lätsch, seiner Ehefrau'",
+    "stated": true
+   },
+   {
+    "a": "Karl Gustav Alexander Undeutsch",
+    "rel": "spouse of",
+    "b": "Dorothea Marie geb. Lätsch",
+    "words": "seiner Ehefrau",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Karl Wilhelm": "b. 12 Jan 1900, 1:15 pm, Erfurt",
+   "Karl Gustav Alexander Undeutsch": "Schlossergeselle; Thalstrasse 4; Protestant; signs Karl Undeutsch",
+   "Dorothea Marie Lätsch": "Protestant"
+  },
+  "informant": "Karl Gustav Alexander Undeutsch, the father",
+  "doubts": "House number 4 fairly clear. Rufname 'Wilhelm' has a short stroke under it, perhaps underlining. Registrar's name uncertain. Handwriting looks like the entry itself, signature possibly the same hand as the text."
+ },
+ "en-080.jpg": {
+  "what": "Church register of banns and marriages, 'Aufgebotene und Getraute im Monat Septbr 1848', p. 47[?], entry 140[?]. Married 24 September. No town named on the image.",
+  "is_original": "handwritten original",
+  "text": "140[?]. J.[?] P. 48. | Gottlob Louis Undeutsch, Schneider. Behren Str. No 24. Procl.[?] am 12t. post Trinit. | [father] Der zu Schkölen verstorbene Mühlenpächter Gottlob Undeutsch | 29 Jahr | [consent: blank] | Nie. || Johanne Charlotte Jennius[?] | Der zu Luckenwalde verstorbene Gürtler Jennius[?]. ehel. Tochter. | 27 Jahr | Die Mutter hat schriftl. consentirt. | Nie | Der Vier u. zwanzigste 24ste Septbr | Hr C. Rath Benene[?]",
+  "english": "Groom Gottlob Louis Undeutsch, tailor, Behrenstrasse 24, banns on the 12th Sunday after Trinity; father: the mill leaseholder Gottlob Undeutsch, who died at Schkölen; aged 29; never married. Bride Johanne Charlotte Jennius[?], legitimate daughter of the belt-maker (Gürtler) Jennius[?], who died at Luckenwalde; aged 27; her mother consented in writing; never married. Married 24 September.",
+  "relations": [
+   {
+    "a": "Gottlob Louis Undeutsch",
+    "rel": "child of",
+    "b": "Gottlob Undeutsch",
+    "words": "column 'Vor- und Zunamen auch Stand und Wohnort des Vaters'",
+    "stated": true
+   },
+   {
+    "a": "Johanne Charlotte Jennius[?]",
+    "rel": "child of",
+    "b": "[no first name] Jennius[?]",
+    "words": "column 'des Vaters der Braut'; 'ehel. Tochter'",
+    "stated": true
+   },
+   {
+    "a": "Gottlob Louis Undeutsch",
+    "rel": "spouse of",
+    "b": "Johanne Charlotte Jennius[?]",
+    "words": "Getraute; Tag der Copulation 24 Septbr",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Gottlob Louis Undeutsch": "29; tailor; Behrenstr. 24",
+   "Johanne Charlotte Jennius[?]": "27",
+   "Gottlob Undeutsch": "Mühlenpächter; died at Schkölen",
+   "Jennius[?] (father)": "Gürtler; died at Luckenwalde",
+   "bride's mother": "alive (consented in writing); not named",
+   "groom's mother": "not mentioned"
+  },
+  "informant": "",
+  "doubts": "Bride's surname first letter is uncertain: Jennius, Tennius or Sennius; the initial is unlike the J in Johanne, and like the T in Trinit. and the S in Schneider. Entry number 140 or 146. Letters after '29 Jahr' and '27 Jahr' look like repeated initials (e. T. / l. T.?), unread. Clergyman's name uncertain (Beneke?). Image is a header strip joined to one row."
+ },
+ "de-095.jpg": {
+  "what": "Church marriage register entry no. 696, no date or place in crop",
+  "is_original": "handwritten original",
+  "text": "696. Adolph Fischer, Färbergehilfe, lediger ehlicher Sohn des verstorbenen Franz Wilhelm Fischer Maurers von hier und seiner noch lebenden zweiten Frau und Witwe Anna Barbara Therese zu Dammersbach gebornen Kircher, hier am 24. October 1845 geboren | Maria Anna Reiz, ledige, ehliche hier am 15. Mai 1847 geborene Tochter des Taglöhners Simon Reiz und der Maria Anna geborenen Ulmicher",
+  "english": "Adolph Fischer, dyer's assistant, single, legitimate son of the late Franz Wilhelm Fischer, mason, of here, and his still living second wife and widow Anna Barbara Therese née Kircher, born at Dammersbach; born here 24 Oct 1845. Maria Anna Reiz, single, legitimate daughter, born here 15 May 1847, of the day laborer Simon Reiz and Maria Anna née Ulmicher.",
+  "relations": [
+   {
+    "a": "Adolph Fischer",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "ehlicher Sohn des verstorbenen Franz Wilhelm Fischer Maurers von hier",
+    "stated": true
+   },
+   {
+    "a": "Adolph Fischer",
+    "rel": "child of",
+    "b": "Anna Barbara Therese geb. Kircher",
+    "words": "und seiner noch lebenden zweiten Frau und Witwe Anna Barbara Therese ... gebornen Kircher",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna Reiz",
+    "rel": "child of",
+    "b": "Simon Reiz",
+    "words": "ehliche ... Tochter des Taglöhners Simon Reiz",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna Reiz",
+    "rel": "child of",
+    "b": "Maria Anna geb. Ulmicher",
+    "words": "und der Maria Anna geborenen Ulmicher",
+    "stated": true
+   },
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "spouse of",
+    "b": "Anna Barbara Therese Kircher",
+    "words": "seiner ... zweiten Frau und Witwe",
+    "stated": true
+   },
+   {
+    "a": "Adolph Fischer",
+    "rel": "spouse of",
+    "b": "Maria Anna Reiz",
+    "words": "facing groom and bride columns; the wedding date and headings are not in the crop",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Adolph Fischer": "b. 24 Oct 1845 'hier'; Färbergehilfe",
+   "Maria Anna Reiz": "b. 15 May 1847 'hier'",
+   "Franz Wilhelm Fischer": "mason; dead",
+   "Anna Barbara Therese Kircher": "alive; widow; born at Dammersbach",
+   "Simon Reiz": "day laborer; not called dead",
+   "Maria Anna Ulmicher": "not called dead"
+  },
+  "informant": "",
+  "doubts": "Marriage date and place are outside the crop. Written 'Damersbach' with a doubling stroke. '15.' Mai could be 16."
+ },
+ "de-114.jpg": {
+  "what": "Church baptism register, entry no. 371, born 2 September; no year in the entry itself (next entry has a death note of 10 November 1868)",
+  "is_original": "handwritten original",
+  "text": "371. | D. XVII. No 905. [Zengsfelder? / Dengsfelder?] Gemeinde in Mieth | den zweiten September früh acht Uhr | den folgenden Tag | Alexander Wilhelm Fischer, Sohn des | Adolph Fischer, Färbergehilfen und der Maria Anna Reiz kopulirt am 22. dieses Monats | Alexander Wilhelm Reiz Bruder der Mutter | 2. K. der Mutter 1. des Vaters",
+  "english": "District XVII, no. 905, renting. Born 2 September at eight in the morning, baptized the next day. Alexander Wilhelm Fischer, son of Adolph Fischer, dyer's assistant, and Maria Anna Reiz, married on the 22nd of this month. Godfather Alexander Wilhelm Reiz, the mother's brother. Second child of the mother, first of the father.",
+  "relations": [
+   {
+    "a": "Alexander Wilhelm Fischer",
+    "rel": "child of",
+    "b": "Adolph Fischer",
+    "words": "Sohn des Adolph Fischer, Färbergehilfen",
+    "stated": true
+   },
+   {
+    "a": "Alexander Wilhelm Fischer",
+    "rel": "child of",
+    "b": "Maria Anna Reiz",
+    "words": "und der Maria Anna Reiz",
+    "stated": true
+   },
+   {
+    "a": "Adolph Fischer",
+    "rel": "spouse of",
+    "b": "Maria Anna Reiz",
+    "words": "kopulirt am 22. dieses Monats",
+    "stated": true
+   },
+   {
+    "a": "Alexander Wilhelm Reiz",
+    "rel": "brother of",
+    "b": "Maria Anna Reiz",
+    "words": "Bruder der Mutter",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Alexander Wilhelm Fischer": "b. 2 Sept, 8 am; baptized 3 Sept; House XVII no. 905",
+   "Adolph Fischer": "Färbergehilfe",
+   "Maria Anna Reiz": "this is her 2nd child"
+  },
+  "informant": "",
+  "doubts": "The parents married on the 22nd of the month, about three weeks AFTER the birth; the entry says 'Sohn', where the next one says 'ehlicher Sohn'. The remark '2. K. der Mutter 1. des Vaters' is small but reads that way: she had an earlier child not counted as his. Name of the parish quarter doubtful. Column headings not in crop. Day '22.' fairly clear."
+ },
+ "de-117.jpg": {
+  "what": "Church marriage register entry no. 32, no date or place in crop",
+  "is_original": "handwritten original",
+  "text": "32. Franz Wilhelm Fischer, Maurergesell, Wittwer der verstorbenen Barbara Krah, Sohn der verstorbenen Eheleute Anton Fischer und Katharina Kremer[?], 60 Jahre alt, katholisch und dahier wohnhaft. | Anna Barbara Therese Kirche[r - cut off] von Dammersbach, eheliche Tochter des verstorbenen Valentin Kirch[er - cut off] und der Josepha geb. Dimmerling[?], geboren am 25. Juli 1815, katholisch und bisher dahier in Diensten.",
+  "english": "Franz Wilhelm Fischer, journeyman mason, widower of the late Barbara Krah, son of the late couple Anton Fischer and Katharina Kremer[?], 60 years old, Catholic, living here. Anna Barbara Therese Kirche[r] of Dammersbach, legitimate daughter of the late Valentin Kirch[er] and Josepha née Dimmerling[?], born 25 July 1815, Catholic, until now in service here.",
+  "relations": [
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "child of",
+    "b": "Anton Fischer",
+    "words": "Sohn der verstorbenen Eheleute Anton Fischer",
+    "stated": true
+   },
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "child of",
+    "b": "Katharina Kremer[?]",
+    "words": "und Katharina Kremer",
+    "stated": true
+   },
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "spouse of",
+    "b": "Barbara Krah",
+    "words": "Wittwer der verstorbenen Barbara Krah",
+    "stated": true
+   },
+   {
+    "a": "Anna Barbara Therese Kirche[r]",
+    "rel": "child of",
+    "b": "Valentin Kirch[er]",
+    "words": "eheliche Tochter des verstorbenen Valentin Kirch..",
+    "stated": true
+   },
+   {
+    "a": "Anna Barbara Therese Kirche[r]",
+    "rel": "child of",
+    "b": "Josepha geb. Dimmerling[?]",
+    "words": "und der Josepha geb. Dimmerling",
+    "stated": true
+   },
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "spouse of",
+    "b": "Anna Barbara Therese Kirche[r]",
+    "words": "facing groom and bride columns; the date column is not in the crop",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Franz Wilhelm Fischer": "60; Maurergesell; widower; Catholic",
+   "Anna Barbara Therese Kirche[r]": "b. 25 July 1815; of Dammersbach; in service",
+   "Anton Fischer": "dead; no trade",
+   "Katharina Kremer[?]": "dead",
+   "Valentin Kirch[er]": "dead; no trade",
+   "Josepha Dimmerling[?]": "not called dead"
+  },
+  "informant": "",
+  "doubts": "Kremer or Kramer: a and e look alike in this hand. Dimmerling: could be Diemerling. Right edge cuts the ends of the bride's words. No marriage date in crop."
+ },
+ "en-113.jpg": {
+  "what": "Parish family register, p. 167, Dist. XIII, Haus No 661, Straße Eichsfeld; family I",
+  "is_original": "handwritten original",
+  "text": "Columns: Der Großeltern | Der Eltern | Der Kinder | Bemerkungen bezüglich der Kinder. Grandparents: Fischer Anton Maurer von hier; Kramer[?] Katharina / Krah Christoph Taglöhner; Müller Margarita / Kircher Valentin Wirth in u. aus Dammersbach; Diemerling Josepha aus Haras[?]. Parents: I. Fischer Franz Wilhelm Maurer geb. [day doubtful, 18. or 28.; 'Aug.' then 'April'] 1784 gest. 10. April 1851. 1, kopulirt 18[?]. Dezemb. 181[0?]. Krah Barbara geb. zu Oberfeld[?] gest. am 30. September 1842. 2, kopulirt 20 Juni 1844. + Kircher Anna Barbara Therese geb. zu Dammersbach am 25[?]. Juli 1815. gest. 10. Mai 1883. Children: 1, Johann Christoph b. 13[?] Juli 1812, + 30[?] Mai 1842; 2, Philipp b. 11 Dezember 1813, + 12 Dezember 1813; 3, Johann Adam b. 3 Februar 1815, + 12[?] Februar 1815; 4, Johann Georg twin, b. 15 Dezember 1815, + 19 April 1816; 5, Johann Adam twin, b. 15 Dezember 1815, + 16 April 1847[?]; 6, Adolph b. 24 October 1845; cop. sieh Bd. B[?]. S. 130. VI; 7, Johanna[?] Juliana Gertrud b. 6 Mai 1847, + 12[?] Januar 1849[?]; 8, Konrad b. 5 Juli 1849; cop. sieh Bd. B[?]. S. 129. V[?]; 9, Maria Margarita b. 16 Juni 1851; cop. sieh Bd. B[?]. S. 50?[illegible] unten ('II Ehe' stands above no. 6). Below: II. durch Concursverkauf 1853[?]",
+  "english": "House register: grandparents, parents and children. Franz Wilhelm Fischer, mason, married (1) Barbara Krah, five children, and (2) on 20 June 1844 Anna Barbara Therese Kircher, four children. Family II took the house by a bankruptcy sale.",
+  "relations": [
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "child of",
+    "b": "Anton Fischer",
+    "words": "Der Großeltern column, beside Fischer",
+    "stated": true
+   },
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "child of",
+    "b": "Katharina Kramer[?]",
+    "words": "Der Großeltern column, beside Fischer",
+    "stated": true
+   },
+   {
+    "a": "Barbara Krah",
+    "rel": "child of",
+    "b": "Christoph Krah",
+    "words": "Der Großeltern column, beside Krah",
+    "stated": true
+   },
+   {
+    "a": "Barbara Krah",
+    "rel": "child of",
+    "b": "Margarita Müller",
+    "words": "Der Großeltern column, beside Krah",
+    "stated": true
+   },
+   {
+    "a": "Anna Barbara Therese Kircher",
+    "rel": "child of",
+    "b": "Valentin Kircher",
+    "words": "Der Großeltern column, beside Kircher",
+    "stated": true
+   },
+   {
+    "a": "Anna Barbara Therese Kircher",
+    "rel": "child of",
+    "b": "Josepha Diemerling",
+    "words": "Der Großeltern column, beside Kircher",
+    "stated": true
+   },
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "spouse of",
+    "b": "Barbara Krah",
+    "words": "1, kopulirt",
+    "stated": true
+   },
+   {
+    "a": "Franz Wilhelm Fischer",
+    "rel": "spouse of",
+    "b": "Anna Barbara Therese Kircher",
+    "words": "2, kopulirt 20 Juni 1844",
+    "stated": true
+   },
+   {
+    "a": "Johann Christoph",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Johann Christoph",
+    "rel": "child of",
+    "b": "Barbara Krah",
+    "words": "Der Kinder column, listed before the heading II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Philipp",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Philipp",
+    "rel": "child of",
+    "b": "Barbara Krah",
+    "words": "Der Kinder column, listed before the heading II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Johann Adam",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Johann Adam",
+    "rel": "child of",
+    "b": "Barbara Krah",
+    "words": "Der Kinder column, listed before the heading II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Johann Georg",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Johann Georg",
+    "rel": "child of",
+    "b": "Barbara Krah",
+    "words": "Der Kinder column, listed before the heading II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Johann Adam",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Johann Adam",
+    "rel": "child of",
+    "b": "Barbara Krah",
+    "words": "Der Kinder column, listed before the heading II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Adolph",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Adolph",
+    "rel": "child of",
+    "b": "Anna Barbara Therese Kircher",
+    "words": "Der Kinder column, under II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Johanna[?] Juliana Gertrud",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Johanna[?] Juliana Gertrud",
+    "rel": "child of",
+    "b": "Anna Barbara Therese Kircher",
+    "words": "Der Kinder column, under II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Konrad",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Konrad",
+    "rel": "child of",
+    "b": "Anna Barbara Therese Kircher",
+    "words": "Der Kinder column, under II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Maria Margarita",
+    "rel": "child of",
+    "b": "Franz Wilhelm Fischer",
+    "words": "Der Kinder column",
+    "stated": true
+   },
+   {
+    "a": "Maria Margarita",
+    "rel": "child of",
+    "b": "Anna Barbara Therese Kircher",
+    "words": "Der Kinder column, under II Ehe",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Franz Wilhelm Fischer": "mason; b. 1784; d. 10 April 1851",
+   "Barbara Krah": "d. 30 Sept 1842",
+   "Anna Barbara Therese Kircher": "b. Dammersbach 25[?] July 1815; d. 10 May 1883",
+   "Anton Fischer": "mason of here",
+   "Christoph Krah": "day laborer",
+   "Valentin Kircher": "innkeeper in and of Dammersbach",
+   "Josepha Diemerling": "of Haras[?]"
+  },
+  "informant": "",
+  "doubts": "The scan is blurred, so single digits are weak. Franz Wilhelm's birth day and month look corrected: 'Aug.' at the line end, then 'April 1784'. First marriage year 1810 or 1811[?]. Kircher birth day could be 23 or 25. A later priest kept this book, so it is a compiled register, not the entries made at the time. Child no. 9 was born after the father died (April 1851 and June 1851)."
+ },
+ "en-072.jpg": {
+  "what": "Parish family register, page with families III and IV; no house number, headings or place in the crop",
+  "is_original": "handwritten original",
+  "text": "III. Grandparents: Ulmicher Johann Adam gest. 12. Juni[?] 1831; Dach Margarita 2te Frau gest. [?]. Febr. 1822[?]; Ehl. Obergemeinde / Quell Niklas; Wehner Dorothea Eheleute Bronnzell. Parents: Ulmicher Heinrich, Zimmermann. zum hl. Geist. + 18[?]. Dez. 1853. kopul. 10. Octob. 1815. Quell Anna Maria gest. 6. Mai 1843. Children: 1, Franz b. 11 Juli 1817; + 19 Juli 1817; 2, Franz b. 8 März 1819; + 12 Juli 1819; 3, Barbara b. 1 Aug 1820; cop. S. 678[?]. I; 4, Maria Anna b. 8 Aug 1824; + 10 Sept 1865. IV. Grandparents: Ulmicher Joh. Adam; Dach Margarita wie vorstehend bei III / Haendler Philipp; Friedrich Anna Margarita Ehl. Bachrain / Schad Georg, Würzburger Bot; Schaefer Maria Anna. Parents: Ulmicher Franz [above line: Paul[?]] Zimmermann. hl. Geist gest. 19. Aug. 1860. 1, kopul. 22. Januar 1820 Haendler Margarita von Bachrain gest. 26. Februar 1831. 2, kopul. 5. Juli 1831. Schad Maria Barbara gest. 12. März 1851. Children, I Ehe: 1, Valentin b. Stadtpf. 23 Sept 1819; cop. 26 Sept 1843 mit Maria Katharina Schwarz; 2, Maria Anna b. 12 Juli 1821; cop. sieh dies. Bd. S. 503. II; 3, Maria Anna genannt Therese b. 29[?] Aug 1823; deßgl. sieh Bd. I[?] S. 627. VI; + 11[?] Dezember 1863; 4, Elisabeth b. 28 Octob. 1825; cop. sieh diesen Bd. S. 298. I; 5, Elisabeth b. 10 Juni 1829; + 12[?] April 1831; 6, Therese b. 23 Juni 1832; + 29 Aug 1851; 7, Barbara Therese b. 4 Nov 1833; deßgl. S. 627 VII; cop. S. 648 II; 8, Johann Adam b. 17 Aug 1837; cop. sieh unten VI dies. S. ('II Ehe' stands above no. 6)",
+  "english": "Family IV: Franz Ulmicher, carpenter, d. 19 Aug 1860, son of Johann Adam Ulmicher and his second wife Margarita Dach ('as above at III'); married (1) 22 Jan 1820 Margarita Haendler of Bachrain, daughter of Philipp Haendler and Anna Margarita Friedrich, five children; (2) 5 July 1831 Maria Barbara Schad, daughter of Georg Schad, the Würzburg messenger, and Maria Anna Schaefer, three children. Family III is his brother Heinrich's.",
+  "relations": [
+   {
+    "a": "Franz Ulmicher",
+    "rel": "child of",
+    "b": "Johann Adam Ulmicher",
+    "words": "grandparents' place beside family IV: 'wie vorstehend bei III'",
+    "stated": true
+   },
+   {
+    "a": "Franz Ulmicher",
+    "rel": "child of",
+    "b": "Margarita Dach",
+    "words": "same",
+    "stated": true
+   },
+   {
+    "a": "Heinrich Ulmicher",
+    "rel": "child of",
+    "b": "Johann Adam Ulmicher",
+    "words": "grandparents' place beside family III",
+    "stated": true
+   },
+   {
+    "a": "Heinrich Ulmicher",
+    "rel": "child of",
+    "b": "Margarita Dach",
+    "words": "same; '2te Frau'",
+    "stated": true
+   },
+   {
+    "a": "Johann Adam Ulmicher",
+    "rel": "spouse of",
+    "b": "Margarita Dach",
+    "words": "2te Frau; Ehl.",
+    "stated": true
+   },
+   {
+    "a": "Margarita Haendler",
+    "rel": "child of",
+    "b": "Philipp Haendler",
+    "words": "grandparents' place; Ehl. Bachrain",
+    "stated": true
+   },
+   {
+    "a": "Margarita Haendler",
+    "rel": "child of",
+    "b": "Anna Margarita Friedrich",
+    "words": "same",
+    "stated": true
+   },
+   {
+    "a": "Maria Barbara Schad",
+    "rel": "child of",
+    "b": "Georg Schad",
+    "words": "grandparents' place",
+    "stated": true
+   },
+   {
+    "a": "Maria Barbara Schad",
+    "rel": "child of",
+    "b": "Maria Anna Schaefer",
+    "words": "grandparents' place",
+    "stated": true
+   },
+   {
+    "a": "Anna Maria Quell",
+    "rel": "child of",
+    "b": "Niklas Quell",
+    "words": "grandparents' place",
+    "stated": true
+   },
+   {
+    "a": "Anna Maria Quell",
+    "rel": "child of",
+    "b": "Dorothea Wehner",
+    "words": "grandparents' place",
+    "stated": true
+   },
+   {
+    "a": "Franz Ulmicher",
+    "rel": "spouse of",
+    "b": "Margarita Haendler",
+    "words": "1, kopul. 22. Januar 1820",
+    "stated": true
+   },
+   {
+    "a": "Franz Ulmicher",
+    "rel": "spouse of",
+    "b": "Maria Barbara Schad",
+    "words": "2, kopul. 5. Juli 1831",
+    "stated": true
+   },
+   {
+    "a": "Heinrich Ulmicher",
+    "rel": "spouse of",
+    "b": "Anna Maria Quell",
+    "words": "kopul. 10. Octob. 1815",
+    "stated": true
+   },
+   {
+    "a": "Valentin (b. Stadtpf. 23 Sept 1819)",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "children's place, family IV",
+    "stated": true
+   },
+   {
+    "a": "Valentin (b. Stadtpf. 23 Sept 1819)",
+    "rel": "child of",
+    "b": "Margarita Haendler",
+    "words": "under I Ehe",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna (b. 12 Juli 1821)",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "children's place, family IV",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna (b. 12 Juli 1821)",
+    "rel": "child of",
+    "b": "Margarita Haendler",
+    "words": "under I Ehe",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna genannt Therese (b. 29[?] Aug 1823)",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "children's place, family IV",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna genannt Therese (b. 29[?] Aug 1823)",
+    "rel": "child of",
+    "b": "Margarita Haendler",
+    "words": "under I Ehe",
+    "stated": true
+   },
+   {
+    "a": "Elisabeth (b. 28 Octob. 1825)",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "children's place, family IV",
+    "stated": true
+   },
+   {
+    "a": "Elisabeth (b. 28 Octob. 1825)",
+    "rel": "child of",
+    "b": "Margarita Haendler",
+    "words": "under I Ehe",
+    "stated": true
+   },
+   {
+    "a": "Elisabeth (b. 10 Juni 1829)",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "children's place, family IV",
+    "stated": true
+   },
+   {
+    "a": "Elisabeth (b. 10 Juni 1829)",
+    "rel": "child of",
+    "b": "Margarita Haendler",
+    "words": "under I Ehe",
+    "stated": true
+   },
+   {
+    "a": "Therese (b. 23 Juni 1832)",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "children's place, family IV",
+    "stated": true
+   },
+   {
+    "a": "Therese (b. 23 Juni 1832)",
+    "rel": "child of",
+    "b": "Maria Barbara Schad",
+    "words": "under II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Barbara Therese (b. 4 Nov 1833)",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "children's place, family IV",
+    "stated": true
+   },
+   {
+    "a": "Barbara Therese (b. 4 Nov 1833)",
+    "rel": "child of",
+    "b": "Maria Barbara Schad",
+    "words": "under II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Johann Adam (b. 17 Aug 1837)",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "children's place, family IV",
+    "stated": true
+   },
+   {
+    "a": "Johann Adam (b. 17 Aug 1837)",
+    "rel": "child of",
+    "b": "Maria Barbara Schad",
+    "words": "under II Ehe",
+    "stated": true
+   },
+   {
+    "a": "Franz (b. 11 Juli 1817)",
+    "rel": "child of",
+    "b": "Heinrich Ulmicher",
+    "words": "children's place, family III",
+    "stated": true
+   },
+   {
+    "a": "Franz (b. 11 Juli 1817)",
+    "rel": "child of",
+    "b": "Anna Maria Quell",
+    "words": "children's place, family III",
+    "stated": true
+   },
+   {
+    "a": "Franz (b. 8 März 1819)",
+    "rel": "child of",
+    "b": "Heinrich Ulmicher",
+    "words": "children's place, family III",
+    "stated": true
+   },
+   {
+    "a": "Franz (b. 8 März 1819)",
+    "rel": "child of",
+    "b": "Anna Maria Quell",
+    "words": "children's place, family III",
+    "stated": true
+   },
+   {
+    "a": "Barbara (b. 1 Aug 1820)",
+    "rel": "child of",
+    "b": "Heinrich Ulmicher",
+    "words": "children's place, family III",
+    "stated": true
+   },
+   {
+    "a": "Barbara (b. 1 Aug 1820)",
+    "rel": "child of",
+    "b": "Anna Maria Quell",
+    "words": "children's place, family III",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna (b. 8 Aug 1824)",
+    "rel": "child of",
+    "b": "Heinrich Ulmicher",
+    "words": "children's place, family III",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna (b. 8 Aug 1824)",
+    "rel": "child of",
+    "b": "Anna Maria Quell",
+    "words": "children's place, family III",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Franz Ulmicher": "carpenter; d. 19 Aug 1860",
+   "Margarita Haendler": "of Bachrain; d. 26 Feb 1831",
+   "Johann Adam Ulmicher": "d. 12 June[?] 1831; Obergemeinde",
+   "Margarita Dach": "second wife; d. Feb 1822[?]"
+  },
+  "informant": "",
+  "doubts": "Column headings are not in this crop: roles are read from the layout (I Ehe, II Ehe, 'wie vorstehend'). First child Valentin was born 23 Sept 1819, four months before the marriage of 22 Jan 1820, yet stands under 'I Ehe'. Johann Adam's death month could be Juni or Juli. Margarita Dach's death day unread and the year 1822 or 1829. The word above Franz may be Paul. 'Würzburger Bot' could be read Münzburger. Two living daughters share the name Maria Anna; the second is 'genannt Therese'. Compiled register, not made at the time of the events."
+ },
+ "de-030.png": {
+  "what": "Latin church marriage entry, '22 Januarii'; year not in crop",
+  "is_original": "handwritten original",
+  "text": "22 Januarii post binam proclamationem nullumque neque hic neque in paroecia Florae-montana matrimonio a me conjuncti sunt Franciscus Ulmicher lignarius, J. Adami Ulmicher mercenarii et Margaritae n. Dach in coetu superiori conjugum filius legitimus et Margarita, Philippi Haendler p. m. accolae et A. Margaritae n. Friederich in Bachrain conjugum filia legitima. - Testes fuerunt Valentinus Ulmicher sponsi frater et Petrus Helferich ex Kässig[?].",
+  "english": "22 January, after two callings of banns and none [no objection found] either here or in the parish of Florenberg, I joined in marriage Franz Ulmicher, carpenter, legitimate son of the couple Johann[?] Adam Ulmicher, day laborer, and Margarita née Dach in the upper parish (Obergemeinde), and Margarita, legitimate daughter of the couple Philipp Haendler, of blessed memory, cottager/resident, and A. Margarita née Friederich in Bachrain. Witnesses: Valentin Ulmicher, the groom's brother, and Peter Helferich of Kässig[?].",
+  "relations": [
+   {
+    "a": "Franciscus Ulmicher",
+    "rel": "child of",
+    "b": "J. Adam Ulmicher",
+    "words": "J. Adami Ulmicher mercenarii et ... conjugum filius legitimus",
+    "stated": true
+   },
+   {
+    "a": "Franciscus Ulmicher",
+    "rel": "child of",
+    "b": "Margarita n. Dach",
+    "words": "et Margaritae n. Dach ... conjugum filius legitimus",
+    "stated": true
+   },
+   {
+    "a": "Margarita Haendler",
+    "rel": "child of",
+    "b": "Philipp Haendler",
+    "words": "Philippi Haendler p. m. accolae ... conjugum filia legitima",
+    "stated": true
+   },
+   {
+    "a": "Margarita Haendler",
+    "rel": "child of",
+    "b": "A. Margarita n. Friederich",
+    "words": "et A. Margaritae n. Friederich in Bachrain conjugum filia legitima",
+    "stated": true
+   },
+   {
+    "a": "Franciscus Ulmicher",
+    "rel": "spouse of",
+    "b": "Margarita Haendler",
+    "words": "matrimonio a me conjuncti sunt",
+    "stated": true
+   },
+   {
+    "a": "Valentinus Ulmicher",
+    "rel": "brother of",
+    "b": "Franciscus Ulmicher",
+    "words": "sponsi frater",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Franciscus Ulmicher": "lignarius (carpenter / woodworker)",
+   "J. Adam Ulmicher": "mercenarius (day laborer); in coetu superiori; not called dead",
+   "Margarita Dach": "not called dead",
+   "Philipp Haendler": "accola; dead (p. m.); Bachrain",
+   "A. Margarita Friederich": "Bachrain; not called dead"
+  },
+  "informant": "",
+  "doubts": "Year not shown. The priest left out the word for 'impediment'. Witness's home: first letter doubtful (Kässig, Nüssig, Sässig?)."
+ },
+ "en-068.jpg": {
+  "what": "Church marriage register entry no. 76, Fulda (court: Landgericht Fulda, 10 August 1846); married 8 September in the cathedral",
+  "is_original": "handwritten original",
+  "text": "76. Simon Reiz ledig, Taglöhner, ehelicher Sohn des verlebten Franz Reiz Tuchmachers und der verlebten Franziska, gebornen Merz; geboren 28. September 1821, katholisch und dahier wohnhaft. | Maria Anna Ulmicher, ledig, eheliche Tochter des Zimmermanns Franz Ulmicher und der verlebten Margretha, geb. Händler; geboren 12. Juli 1821, katholisch, dahier wohnhaft. | Landgericht Fulda, 10ten August 1846. | Am 12ten, 13ten und 14ten Sonntage nach Pfingsten. | am achten September in der Domkirche, vor den Zeugen: Peter Lomb Schuhmacher und Franz Ulmicher Zimmermann, von dahier. | Durch diese [cut off] wurde das [cut off] 28. Octob. 18[cut off] geborne Ki[nd - cut off] Valentin Jos[cut off] legitimirt",
+  "english": "Simon Reiz, single, day laborer, legitimate son of the late Franz Reiz, clothmaker, and the late Franziska née Merz, born 28 Sept 1821, Catholic, living here. Maria Anna Ulmicher, single, legitimate daughter of the carpenter Franz Ulmicher and the late Margretha née Händler, born 12 July 1821, Catholic, living here. Court permit Fulda 10 Aug 1846. Banns 12th to 14th Sundays after Pentecost. Married 8 September in the cathedral before Peter Lomb, shoemaker, and Franz Ulmicher, carpenter. Margin: by this [marriage] the child Valentin Jos[eph?], born 28 Oct 18.., was made legitimate.",
+  "relations": [
+   {
+    "a": "Simon Reiz",
+    "rel": "child of",
+    "b": "Franz Reiz",
+    "words": "ehelicher Sohn des verlebten Franz Reiz Tuchmachers",
+    "stated": true
+   },
+   {
+    "a": "Simon Reiz",
+    "rel": "child of",
+    "b": "Franziska geb. Merz",
+    "words": "und der verlebten Franziska, gebornen Merz",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna Ulmicher",
+    "rel": "child of",
+    "b": "Franz Ulmicher",
+    "words": "eheliche Tochter des Zimmermanns Franz Ulmicher",
+    "stated": true
+   },
+   {
+    "a": "Maria Anna Ulmicher",
+    "rel": "child of",
+    "b": "Margretha geb. Händler",
+    "words": "und der verlebten Margretha, geb. Händler",
+    "stated": true
+   },
+   {
+    "a": "Simon Reiz",
+    "rel": "spouse of",
+    "b": "Maria Anna Ulmicher",
+    "words": "am achten September in der Domkirche, vor den Zeugen",
+    "stated": true
+   },
+   {
+    "a": "Valentin Jos[eph?]",
+    "rel": "child of",
+    "b": "Simon Reiz and Maria Anna Ulmicher",
+    "words": "Durch diese ... wurde das ... geborne Ki.. legitimirt (cut off)",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Simon Reiz": "b. 28 Sept 1821; day laborer; Catholic",
+   "Maria Anna Ulmicher": "b. 12 July 1821; Catholic",
+   "Franz Reiz": "clothmaker; dead",
+   "Franziska Merz": "dead",
+   "Franz Ulmicher": "carpenter; not called dead; a Franz Ulmicher, carpenter, also witnessed",
+   "Margretha Händler": "dead"
+  },
+  "informant": "",
+  "doubts": "Wedding year is not written in the date cell; 1846 comes from the court permit. The legitimation note is cut off at the right edge, so the child's surname and birth year are missing. Groom's birth day 28 has a mark over it but reads 28."
+ },
+ "de-033.jpg": {
+  "what": "Church register 'Lit. B. Aufgebotene und Getrauete Ao. 1810 in der Gemeinde Abtlöbnitz und Mollschütz', entry III, married 20 May",
+  "is_original": "handwritten original",
+  "text": "III | Den zwanzigsten Mai wurde getrauet, | in Abtlöbniz | mit den Seegen | nach dreimaligen [Aufgebo]te Dom. Misericordias Dom. e[t s]equenti[bus?] in der Kirche zu Ab[tlöbniz] und Pausa | Johann Gottlob Undeutsch Knappe in der Mühle zu Mollschütz, weil. Mstr. Carl Heinrich Undeutschens gewesner Bürger und Tischlers zu Pausa in Voigtlande, Müllers, und Besitzers der Mühle zu Oberreichenau, hinterlaßner jüngster Sohn, ein Junggeselle. | und Jgfr. Dorothea Heinrietta Försterin Hr. Johann Adolph Försters Schuldieners, in Abtlöbniz und Lachstädt ehel. zweite Tochter",
+  "english": "Married 20 May [1810] in Abtlöbnitz with the blessing, after three callings of banns from Misericordias Domini Sunday on, in the churches of Abtlöbnitz and Pausa: Johann Gottlob Undeutsch, journeyman miller in the mill at Mollschütz, a bachelor, youngest son left by the late Master Carl Heinrich Undeutsch, former citizen and joiner at Pausa in the Vogtland, miller and owner of the mill at Oberreichenau; and Miss Dorothea Heinrietta Förster, legitimate second daughter of Mr. Johann Adolph Förster, schoolmaster in Abtlöbnitz and Lachstädt.",
+  "relations": [
+   {
+    "a": "Johann Gottlob Undeutsch",
+    "rel": "child of",
+    "b": "Carl Heinrich Undeutsch",
+    "words": "weil. Mstr. Carl Heinrich Undeutschens ... hinterlaßner jüngster Sohn",
+    "stated": true
+   },
+   {
+    "a": "Dorothea Heinrietta Försterin",
+    "rel": "child of",
+    "b": "Johann Adolph Förster",
+    "words": "Hr. Johann Adolph Försters Schuldieners ... ehel. zweite Tochter",
+    "stated": true
+   },
+   {
+    "a": "Johann Gottlob Undeutsch",
+    "rel": "spouse of",
+    "b": "Dorothea Heinrietta Försterin",
+    "words": "Den zwanzigsten Mai wurde getrauet",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Johann Gottlob Undeutsch": "miller's journeyman at Mollschütz; bachelor; youngest son",
+   "Dorothea Heinrietta Förster": "unmarried; second daughter",
+   "Carl Heinrich Undeutsch": "master; citizen and joiner at Pausa; miller and owner of the mill at Oberreichenau; dead",
+   "Johann Adolph Förster": "Schuldiener in Abtlöbnitz and Lachstädt; not called dead",
+   "mothers": "neither is named"
+  },
+  "informant": "",
+  "doubts": "The gutter hides a few letters of the banns column. No ages given. The mothers are not named. Other entries on the page: I Seidler / Grunert, II Lindner / Nelkenbrecher, IV Göpel / Grosch, V Pfeifer / Dietzsch."
+ }
+}

@@ -1,0 +1,1318 @@
+{
+ "en-036.jpg": {
+  "what": "U.S. passport application, form for native citizen, Tarrant County, Texas; sworn 5 Nov 1920, issued Nov 23 [?] 1920, no. 4329. With identification page, photograph and a typed letter of the Foreign Mission Board, Southern Baptist Convention, Richmond, Va., July 15, 1920",
+  "is_original": "handwritten original on a printed form, plus typed letter",
+  "text": "I, Alice Anne Bagby, a native and loyal citizen ... I was born at Rio de Janeiro, Brazil, in the State of Rio de Janeiro, on or about the 20 day of June, 1896; that my father W. B. Bagby, was born in Coryelle [?] County Tex. and is now residing at temporarily at Fort Worth, Texas ... resided outside the United States ... Brazil from 1896 to 1913 ... permanent residence Fort Worth, Tex. ... occupation of Student ... Brazil ... Missionary Work ... leave from New York, N.Y. sailing on board the SS Vestris November 27, 1920. (Signed) Alice Anne Bagby. || Letter: 'Miss Alice Anne Bagby is a regularly appointed missionary of the Foreign Mission Board, Southern Baptist Convention, assigned to service in Sao Paulo, Brazil. ... She was born of American parents who, at the time of her birth, were serving as our missionaries in Brazil.' T B Ray, Associate Secretary. || Typed at foot: 'Proofs of my American citizenship were sent to the State Dept. with my application for a passport.'",
+  "english": "",
+  "relations": [
+   {
+    "a": "W. B. Bagby",
+    "rel": "father of",
+    "b": "Alice Anne Bagby",
+    "words": "'my father W. B. Bagby was born in ...' ('husband' struck out)",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Alice Anne Bagby": "age 24, born 20 June 1896 Rio de Janeiro, Brazil; student; 5 ft 4, brown eyes, brown hair",
+   "W. B. Bagby": "born Coryell(e) County, Texas; temporarily at Fort Worth 1920"
+  },
+  "informant": "Alice Anne Bagby herself, under oath; identifying witness Elizabeth Miller, ticket agent, 400 Main St, Fort Worth, who had known her four years",
+  "doubts": "First name faint in the opening line but clear in the signature. County looks like 'Coryelle' or 'Coryelles'. Issue day may be 23 or 28. The mother is not named anywhere; the letter only says 'American parents'."
+ },
+ "en-119.jpg": {
+  "what": "U.S. passport application, Tarrant County, Texas; sworn 9 Aug 1923, issued Aug 13 1923; with photograph of a couple and a parents' affidavit sworn in Hunt County, Texas, June 25 1923",
+  "is_original": "typed original on a printed form with handwritten signatures",
+  "text": "I, Harley Smith, ... apply ... for a passport for my self and wife, Alice Bagby Smith. We were married August 3rd 1922. ... born at Utopia, in the State of Texas, on or about the 8th day of September, 1891; that my father J.M.Smith, was born in Mississippi and is now residing at Quinlan, Texas ... permanent residence Gorman, Texas ... occupation of Minister ... Brazil, religious work ... New York, S.S.Vasari, Sept 13th 1923. (Signed) Harley Smith. || Affidavit: 'The State of Texas County of Hunt. We solemly swear that our son, Harley Smith, was born at [Vanderpool struck out; handwritten in margin ...pia, cut off], Bandera County Texas September 8, 1891. He has resided in the States since that date of his birth and served his country as a soldier during the world war. Father Signed J M Smith / Mother L J Smith. Sworn to and Subscribed before me this June 25 1923 J L Hurst J P & Exofficio Notary Public Hunt County Texas'",
+  "english": "",
+  "relations": [
+   {
+    "a": "J.M.Smith",
+    "rel": "father of",
+    "b": "Harley Smith",
+    "words": "'my father J.M.Smith'; affidavit 'our son, Harley Smith' signed 'Father J M Smith'",
+    "stated": true
+   },
+   {
+    "a": "L J Smith",
+    "rel": "mother of",
+    "b": "Harley Smith",
+    "words": "affidavit 'our son, Harley Smith' signed 'Mother L J Smith'",
+    "stated": true
+   },
+   {
+    "a": "Harley Smith",
+    "rel": "spouse of",
+    "b": "Alice Bagby Smith",
+    "words": "'my self and wife, Alice Bagby Smith. We were married August 3rd 1922'",
+    "stated": true
+   },
+   {
+    "a": "J M Smith",
+    "rel": "spouse of",
+    "b": "L J Smith",
+    "words": "sign together as Father and Mother of 'our son'; marriage not stated in words",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Harley Smith": "age 31, born 8 Sept 1891 Utopia, Texas (affidavit: Bandera County); minister, Gorman, Texas; soldier in the world war",
+   "J.M.Smith": "born Mississippi; living Quinlan, Texas 1923",
+   "Alice Bagby Smith": "wife, married 3 Aug 1922"
+  },
+  "informant": "Harley Smith under oath; both parents by affidavit; witness R. M. Adney, meat cutter, Fort Worth, had known him 9 years",
+  "doubts": "Mother's first initial shaky, L J. The first letter of the typed 'Harley' is poorly struck but the signature is clear. Margin word is cut off, only '-pia' visible (fits Utopia on the form)."
+ },
+ "en-046.jpg": {
+  "what": "Newspaper obituary, headed QUINLAN, March 10 (Special). Caption added below the clipping: Greenville (Texas) Evening Banner, Sun, 11 Mar 1951, section 1, page 7",
+  "is_original": "newspaper",
+  "text": "J. M. Smith Dies At Quinlan; Last Rites are Pending. QUINLAN, March 10 (Special)- J M. Smith, 85, well known citizen of the Quinlan community for the last 34 years, died Saturday afternoon at 3 o'clock at his home here. He had been in ill health three years. ... A retired farmer, Mr. Smith was a native of Smith county, Mississippi where he was born on May 1, 1866. He was the son of the late Rev. and Mrs. S. D. Smith and came to Texas with his parents to make his home in 1883. ... member of the Baptist church ... He was married to Louisa Jane Lindsey on October 7, 1888 and she survives. Other survivors include seven sons, George D. Smith and Paul Smith of Austin; Rev. Harley Smith of Porto Alegra, Brazil; Bert Smith of Snyder; Ray Smith of Brady; Rev. Lee B. Smith of Tyler, and Beal Smith of Longview; four daughters, Miss Jessie Smith, Mrs. J M. Lindsey and Mrs. Mason Moore of Quinlan; Mrs. Annie Cottrell of Greenville. One sister, Mrs. Beulah McCartney; 26 grandchildren and 19 great grandchildren.",
+  "english": "",
+  "relations": [
+   {
+    "a": "J. M. Smith",
+    "rel": "child of",
+    "b": "Rev. S. D. Smith",
+    "words": "'He was the son of the late Rev. and Mrs. S. D. Smith'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "child of",
+    "b": "Mrs. S. D. Smith",
+    "words": "same words; her own name is not given",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "spouse of",
+    "b": "Louisa Jane Lindsey",
+    "words": "'He was married to Louisa Jane Lindsey on October 7, 1888'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "George D. Smith",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Paul Smith",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Rev. Harley Smith",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Bert Smith",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Ray Smith",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Rev. Lee B. Smith",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Beal Smith",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Miss Jessie Smith",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Mrs. J M. Lindsey",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Mrs. Mason Moore",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "J. M. Smith",
+    "rel": "father of",
+    "b": "Mrs. Annie Cottrell",
+    "words": "'Other survivors include seven sons ... four daughters'",
+    "stated": true
+   },
+   {
+    "a": "Mrs. Beulah McCartney",
+    "rel": "sister of",
+    "b": "J. M. Smith",
+    "words": "'One sister, Mrs. Beulah McCartney'",
+    "stated": true
+   }
+  ],
+  "details": {
+   "J. M. Smith": "85, born 1 May 1866 Smith county, Mississippi; retired farmer; to Texas 1883; died Saturday 10 March [1951] Quinlan",
+   "Louisa Jane Lindsey": "married 7 Oct 1888, surviving"
+  },
+  "informant": "not stated",
+  "doubts": "Age 85 does not fit the birth date given (84 on 10 March 1951). Year comes only from the added caption. Children are listed as his; the text does not say in words that Louisa is their mother."
+ },
+ "en-066.jpg": {
+  "what": "Texas Certificate of Death, state file no. 95589, McLennan County; death November 29, 1976",
+  "is_original": "typed original certificate",
+  "text": "Harley Smith. Died November 29, 1976, 9:40 p.m., Veterans Administration Hospital, Waco. Residence 1733 S. 10th St., Waco. Male, White, Widowed. Born September 8, 1891, age 85, Texas. Missionary / Ministry. Father's name: James M. Smith. Mother's maiden name: Louiza Lindsey. Armed forces: Yes, WWI. Informant: Veterans Administration Hospital Records. Cause: Arteriosclerotic cardio-vascular Disease, acute, myocordial infarction; due to Asteriosclerosis, generalized. Burial 12-2-1976 Oakwood Cemetery, Waco.",
+  "english": "",
+  "relations": [
+   {
+    "a": "James M. Smith",
+    "rel": "father of",
+    "b": "Harley Smith",
+    "words": "box 13 FATHER'S NAME",
+    "stated": true
+   },
+   {
+    "a": "Louiza Lindsey",
+    "rel": "mother of",
+    "b": "Harley Smith",
+    "words": "box 14 MOTHER'S MAIDEN NAME",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Harley Smith": "85, born 8 Sept 1891 Texas; missionary; widowed; WWI veteran; died 29 Nov 1976 Waco"
+  },
+  "informant": "Veterans Administration Hospital Records",
+  "doubts": "Form has no box for the parents' birthplaces. Wife not named. The war is typed 'WWT' or 'WWI'. The Social Security box is blacked out."
+ },
+ "en-084.jpg": {
+  "what": "Texas Certificate of Death, state file no. 14021, Hunt County; death Mar. 10, 1951",
+  "is_original": "typed original certificate with handwritten signatures",
+  "text": "James Marion Smith. Died Mar. 10, 1951, 3:10 [?] p.m., Quinlan, Hunt County; length of stay 34 yrs. Male, White, Married. Born May 1, 1866, age 84 years 10 months 9 days, Mississippi. Retired farmer. Father's name: Rev. S.D. Smith, birthplace USA. Mother's maiden name: Unknown, birthplace blank. Informant's signature: Annie Cottrell. Cause: Gangrene and hardening of arteries, 6 mo. Burial Mar. 11, 1951 East Mount, Greenville, Texas. Signed W S Robinson JP, 3-14-1951.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Rev. S.D. Smith",
+    "rel": "father of",
+    "b": "James Marion Smith",
+    "words": "box 12 FATHER'S NAME",
+    "stated": true
+   }
+  ],
+  "details": {
+   "James Marion Smith": "84y 10m 9d, born 1 May 1866 Mississippi; retired farmer; married; died 10 Mar 1951 Quinlan"
+  },
+  "informant": "Annie Cottrell (signature; relationship not stated)",
+  "doubts": "Mother is 'Unknown'. Wife not named. Minutes of the hour of death unclear (3:10 or 3:00)."
+ },
+ "en-015.jpg": {
+  "what": "Two Texas Certificates of Death for one person, state file no. 29079, Hunt County; death 4-23-54. The first received Jun 24 1954; the second stamped DUPLICATE FILED FOR CORRECTION AND COMPLETION, received Jul 2 1954",
+  "is_original": "typed original certificates with handwritten entries",
+  "text": "Louisa Jane Smith. Died 4-23-54, Home, Quinlan, Texas. Female, White, Widow. Born 5-23-1870, age 83 years 11 months 0 days, Mississippi. Housewife. Father's name: G. W. Lindsey, birthplace U.S.A. Mother's maiden name: Amanda Gray Lindsey, birthplace U.S.A. Informant: Mrs. J. M. Lindsey. Cause: Gastro-enteritis acute, 4 weeks; other conditions Generalized arteriosclerosis severe; Atrophic arthritis, severe. Burial 4-24-54 East Mount Cemetery, Greenville. Frank J. Little M.D., 27 Apr. 54.",
+  "english": "",
+  "relations": [
+   {
+    "a": "G. W. Lindsey",
+    "rel": "father of",
+    "b": "Louisa Jane Smith",
+    "words": "box 12 FATHER'S NAME",
+    "stated": true
+   },
+   {
+    "a": "Amanda Gray Lindsey",
+    "rel": "mother of",
+    "b": "Louisa Jane Smith",
+    "words": "box 13 MOTHER'S MAIDEN NAME",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Louisa Jane Smith": "83y 11m 0d, born 23 May 1870 Mississippi; widow; died 23 Apr 1954 Quinlan"
+  },
+  "informant": "Mrs. J. M. Lindsey (signature on the first, typed on the second; relationship not stated)",
+  "doubts": "The maiden-name box holds 'Amanda Gray Lindsey', so it is unclear whether Gray is a middle name or her maiden name. Both copies agree. The year 1870 is overtyped on the first and clean on the second. Husband not named."
+ },
+ "en-110.jpg": {
+  "what": "Texas Standard Certificate of Death no. 19821, Devine, Medina County; death April 21st 1939",
+  "is_original": "typed original certificate with handwritten medical part",
+  "text": "Florence Amanda Lindsey. Residence Devine, Texas, 45 years. Female, White, Married. Husband/wife of: Geo. W. Lindsey. Born Feb. 13th. 1851, age 88 years 2 months 7 days, Alabama. Father: Jesse Maddison, birthplace Alabama. Mother maiden name: Louisa Bullard, birthplace Alabama. Informant: Mrs. J.H.Kellough, Devine Texas. Cause: General Paresis [?]; contributory Senility. Burial Devine Cem. April 21st. 1939. F. S. Woods [?] M.D.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Jesse Maddison",
+    "rel": "father of",
+    "b": "Florence Amanda Lindsey",
+    "words": "box 13 FATHER NAME",
+    "stated": true
+   },
+   {
+    "a": "Louisa Bullard",
+    "rel": "mother of",
+    "b": "Florence Amanda Lindsey",
+    "words": "box 15 MOTHER MAIDEN NAME",
+    "stated": true
+   },
+   {
+    "a": "Florence Amanda Lindsey",
+    "rel": "spouse of",
+    "b": "Geo. W. Lindsey",
+    "words": "box 5A 'HUSBAND OF (OR) WIFE OF'",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Florence Amanda Lindsey": "88y 2m 7d, born 13 Feb 1851 Alabama; married; died 21 Apr 1939 Devine",
+   "Jesse Maddison": "born Alabama",
+   "Louisa Bullard": "born Alabama"
+  },
+  "informant": "Mrs. J.H.Kellough, Devine Texas (relationship not stated)",
+  "doubts": "Faint type: Maddison and Kellough read clearly enough; the first letter of Maddison is weak. Cause handwritten, looks like 'General Paresis'. Age days are 7 though the dates give 8."
+ },
+ "en-087.jpg": {
+  "what": "Texas Standard Certificate of Death no. 4594, Devine, Medina County; death Jan. 20th 1944",
+  "is_original": "typed original certificate with handwritten medical part",
+  "text": "George W. Lindsey. Residence Devine, 50 [?] years. Male, White, Widowed. Born Dec. 14th. 1849, age 94 years 1 month 6 days, Miss. Father: James M. Lindsey, birthplace Unknown. Mother maiden name: Tobathy Mackey, birthplace Unknown. Informant: Mrs. John Killough, Devine. Cause: Cystitis; contributory Senility. Burial Evergreen Cem. Devine, Jan. 21st. 1944.",
+  "english": "",
+  "relations": [
+   {
+    "a": "James M. Lindsey",
+    "rel": "father of",
+    "b": "George W. Lindsey",
+    "words": "box 10 FATHER NAME",
+    "stated": true
+   },
+   {
+    "a": "Tobathy Mackey",
+    "rel": "mother of",
+    "b": "George W. Lindsey",
+    "words": "box 12 MOTHER MAIDEN NAME",
+    "stated": true
+   }
+  ],
+  "details": {
+   "George W. Lindsey": "94y 1m 6d, born 14 Dec 1849 Mississippi; widowed; died 20 Jan 1944 3:10 a.m. Devine"
+  },
+  "informant": "Mrs. John Killough, Devine (relationship not stated)",
+  "doubts": "'Tobathy' is typed clearly. Length of residence overstruck (50 or 5-something). Wife not named."
+ },
+ "en-079.jpg": {
+  "what": "Texas Certificate of Death, state file no. 79806, Ector County; death 11-24-66",
+  "is_original": "typed original certificate with handwritten medical part",
+  "text": "BEULAH AVIS MC CARTNEY. Died 11-24-66, 3:40 p.m., Deering's of Odessa, Odessa; usual residence Winters, Runnels County. Female, White, Widowed. Born 12-13-1891, age 74, Bandera, Texas. Housewife. Father's name: David S. Smith. Mother's maiden name: Sarah Wedgworth. Informant: Lois Brooker - Daughter. Cause: Cerebral arteriosclerosis, one yr. Removal 11-25-66, Eden Cemetery, Eden, Texas.",
+  "english": "",
+  "relations": [
+   {
+    "a": "David S. Smith",
+    "rel": "father of",
+    "b": "Beulah Avis Mc Cartney",
+    "words": "box 13 FATHER'S NAME",
+    "stated": true
+   },
+   {
+    "a": "Sarah Wedgworth",
+    "rel": "mother of",
+    "b": "Beulah Avis Mc Cartney",
+    "words": "box 14 MOTHER'S MAIDEN NAME",
+    "stated": true
+   },
+   {
+    "a": "Lois Brooker",
+    "rel": "child of",
+    "b": "Beulah Avis Mc Cartney",
+    "words": "box 17 INFORMANT 'Lois Brooker - Daughter'",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Beulah Avis Mc Cartney": "74, born 13 Dec 1891 Bandera, Texas; widowed; died 24 Nov 1966 Odessa"
+  },
+  "informant": "Lois Brooker - Daughter",
+  "doubts": "Form has no box for the parents' birthplaces. The father's name is typed David S., in that order. Husband not named. The Social Security box is blacked out."
+ },
+ "en-022.jpg": {
+  "what": "U.S. census 1850, Schedule I Free Inhabitants, District No 6, Itawamba County, Mississippi, 1st [?] Nov 1850, W W Gaither [?] Ass't Marshal. Crop: header and lines 10-24",
+  "is_original": "handwritten original",
+  "text": "Dwelling 916, family 923: Josiah Lindsey, 44, M, N C or Me or Mo [?]; farmer; real estate 1000; Kitty, 43, F, Ten; Winny [?] L, 26, F, Ala; Nancy J [?], 19, F, Ten; Mary M, 18, F, Ten; Lemuel, 15 or 18, M, Ten; farmer; attended school; Rhoda K, 13, F, Miss; Cinderella E, 9, F, Miss; attended school; Martha, 5, F, Miss; Zilpha [?] E, 3, F, Miss; Robt F, 9/12, M, Miss. || Dwelling 917, family 924: James Lindsey, 24, M, Ten; farmer; Tabitha, 20, F, Ten; John T [?], 3, M, Miss; George W, 10/12, M, Miss. Surname written once, then ditto marks.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Josiah Lindsey",
+    "rel": "spouse of (suggested)",
+    "b": "Kitty",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Winny [?] L",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Nancy J [?]",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Mary M",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Lemuel",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Rhoda K",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Cinderella E",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Martha",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Zilpha [?] E",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Robt F",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James Lindsey",
+    "rel": "spouse of (suggested)",
+    "b": "Tabitha",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "John T [?]",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "George W",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "next door to",
+    "b": "James Lindsey",
+    "words": "consecutive dwellings 916 and 917; no relationship written",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Josiah Lindsey (household 1)": "44, M, N C or Me or Mo [?]; farmer; real estate 1000",
+   "Kitty (household 1)": "43, F, Ten",
+   "Winny [?] L (household 1)": "26, F, Ala",
+   "Nancy J [?] (household 1)": "19, F, Ten",
+   "Mary M (household 1)": "18, F, Ten",
+   "Lemuel (household 1)": "15 or 18, M, Ten; farmer; attended school",
+   "Rhoda K (household 1)": "13, F, Miss",
+   "Cinderella E (household 1)": "9, F, Miss; attended school",
+   "Martha (household 1)": "5, F, Miss",
+   "Zilpha [?] E (household 1)": "3, F, Miss",
+   "Robt F (household 1)": "9/12, M, Miss",
+   "James Lindsey (household 2)": "24, M, Ten; farmer",
+   "Tabitha (household 2)": "20, F, Ten",
+   "John T [?] (household 2)": "3, M, Miss",
+   "George W (household 2)": "10/12, M, Miss"
+  },
+  "informant": "not stated",
+  "doubts": "No relationships, parents' birthplaces or years married on this form. Josiah's birthplace is a scrawl: could be N C, Me or Mo. Winny could be Minny; Zilpha is written like Jelpha. Lemuel's age 15 or 18; Martha's 5 (written like a 0 with a tail). Josiah's sex F overwritten with M. Family number 924 written like 9E4. The household continues below only possibly: crop ends at George W, line 24. A cut-off person above line 10 is unreadable."
+ },
+ "en-028.jpg": {
+  "what": "U.S. census 1860, Schedule 1 Free Inhabitants, Itawamba County, Mississippi, page 199, 17th August 1860, post office Campbellton [?], W. H. H. Tison marshal. Crop: header and lines 1-17",
+  "is_original": "handwritten original",
+  "text": "Line 1, end of an earlier household: Tison Nabors, 1, M, Miss. || Dwelling 1312, family 1312: James M. Lindsey, 38, M, Tenn; farmer; 1,600 real, 500 personal; Tabitha C, 30, F, Tenn (ditto); John T, 12, M, Miss; at school; George W, 10, M, Miss; at school; Mary E, 9, F, Miss; at school; Zilpha A, 7, F, Miss; James T [?], 1, M, Miss; Zilpha E. Thigpen, 15, F, Ala. || Dwelling 1313, family 1313: Josiah Lindsey, 56, M, N.C.; farmer; 1,600 real, 4,555 personal; Henrietta, 52, F, Tenn; Winny L, 36, F, Ala; cannot read/write mark; Emaline, 18, F, Miss; Martha A, 16, F, Miss; at school; Zilpha E, 13, F, Miss; at school; Robert F, 11, M, Miss; at school; William Tobe [?], 18, M, Tenn; farm laborer (line 17, bottom edge cut).",
+  "english": "",
+  "relations": [
+   {
+    "a": "James M. Lindsey",
+    "rel": "spouse of (suggested)",
+    "b": "Tabitha C",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James M. Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "John T",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James M. Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "George W",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James M. Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Mary E",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James M. Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Zilpha A",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James M. Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "James T [?]",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "spouse of (suggested)",
+    "b": "Henrietta",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Winny L",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Emaline",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Martha A",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Zilpha E",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Josiah Lindsey",
+    "rel": "parent of (suggested)",
+    "b": "Robert F",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "James M. Lindsey",
+    "rel": "next door to",
+    "b": "Josiah Lindsey",
+    "words": "consecutive dwellings 1312 and 1313; no relationship written",
+    "stated": false
+   }
+  ],
+  "details": {
+   "James M. Lindsey (household 1)": "38, M, Tenn; farmer; 1,600 real, 500 personal",
+   "Tabitha C (household 1)": "30, F, Tenn (ditto)",
+   "John T (household 1)": "12, M, Miss; at school",
+   "George W (household 1)": "10, M, Miss; at school",
+   "Mary E (household 1)": "9, F, Miss; at school",
+   "Zilpha A (household 1)": "7, F, Miss",
+   "James T [?] (household 1)": "1, M, Miss",
+   "Zilpha E. Thigpen (household 1)": "15, F, Ala",
+   "Josiah Lindsey (household 2)": "56, M, N.C.; farmer; 1,600 real, 4,555 personal",
+   "Henrietta (household 2)": "52, F, Tenn",
+   "Winny L (household 2)": "36, F, Ala; cannot read/write mark",
+   "Emaline (household 2)": "18, F, Miss",
+   "Martha A (household 2)": "16, F, Miss; at school",
+   "Zilpha E (household 2)": "13, F, Miss; at school",
+   "Robert F (household 2)": "11, M, Miss; at school",
+   "William Tobe [?] (household 2)": "18, M, Tenn; farm laborer"
+  },
+  "informant": "not stated",
+  "doubts": "No relationships on this form. James M.'s age reads 38. The youngest boy's initial could be T, J, I or D: this hand makes them alike. The laborer's surname could be Tobe or Jobe. Winny could be read Minny in shape but W matches William."
+ },
+ "en-074.jpg": {
+  "what": "U.S. census 1870, Schedule 1 Inhabitants, Kaufman County, Texas, page 58 [?], 29 July 1870, post office Kaufman, James Brown Ass't Marshal",
+  "is_original": "handwritten original",
+  "text": "571/586: Lindsey James M, 44, M, Alabama; farmer; 1000 real, 500 personal; Tobitha [?] C, 40, F, Alabama (ditto); keeping house; Zelphia [?] A, 16, F, Miss; Thomas M, 11, M, Miss; at school, cannot read, cannot write marks struck through; Robert, 9, M, Miss; Lemuel A, 6, M, Miss; Alma [?], 4, F, Miss; Luetta, 1, F, Miss; Johnson Moses, 12, M, Miss. || 572/587: Wilson Wm J, 25, M, Miss; farmer; personal 100; Mary E., 19, F, Miss; keeping house. || 573/588: Lindsey Jno T, 22, M, Miss; farmer; personal 100; Susan, 21, F, Ala; keeping house; Willie Iola [?], 1, M, Texas. || 574/589: Lindsey Jno W [?], 21, M, Miss; farmer; Amanda, 17 or 19, F, Miss (ditto); keeping house; Louisa [?], 2/12, F, Texas; born in month My [May]. All marked W, except that Willie's color letter looks like M.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Lindsey James M",
+    "rel": "spouse of (suggested)",
+    "b": "Tobitha [?] C",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey James M",
+    "rel": "parent of (suggested)",
+    "b": "Zelphia [?] A",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey James M",
+    "rel": "parent of (suggested)",
+    "b": "Thomas M",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey James M",
+    "rel": "parent of (suggested)",
+    "b": "Robert",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey James M",
+    "rel": "parent of (suggested)",
+    "b": "Lemuel A",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey James M",
+    "rel": "parent of (suggested)",
+    "b": "Alma [?]",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey James M",
+    "rel": "parent of (suggested)",
+    "b": "Luetta",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Wilson Wm J",
+    "rel": "spouse of (suggested)",
+    "b": "Mary E.",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey Jno T",
+    "rel": "spouse of (suggested)",
+    "b": "Susan",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey Jno T",
+    "rel": "parent of (suggested)",
+    "b": "Willie Iola [?]",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey Jno W [?]",
+    "rel": "spouse of (suggested)",
+    "b": "Amanda",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey Jno W [?]",
+    "rel": "parent of (suggested)",
+    "b": "Louisa [?]",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Lindsey James M",
+    "rel": "near neighbor of",
+    "b": "Lindsey Jno T and Lindsey Jno W",
+    "words": "dwellings 571, 573, 574; no relationship written",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Lindsey James M (household 1)": "44, M, Alabama; farmer; 1000 real, 500 personal",
+   "Tobitha [?] C (household 1)": "40, F, Alabama (ditto); keeping house",
+   "Zelphia [?] A (household 1)": "16, F, Miss",
+   "Thomas M (household 1)": "11, M, Miss; at school, cannot read, cannot write marks struck through",
+   "Robert (household 1)": "9, M, Miss",
+   "Lemuel A (household 1)": "6, M, Miss",
+   "Alma [?] (household 1)": "4, F, Miss",
+   "Luetta (household 1)": "1, F, Miss",
+   "Johnson Moses (household 1)": "12, M, Miss",
+   "Wilson Wm J (household 2)": "25, M, Miss; farmer; personal 100",
+   "Mary E. (household 2)": "19, F, Miss; keeping house",
+   "Lindsey Jno T (household 3)": "22, M, Miss; farmer; personal 100",
+   "Susan (household 3)": "21, F, Ala; keeping house",
+   "Willie Iola [?] (household 3)": "1, M, Texas",
+   "Lindsey Jno W [?] (household 4)": "21, M, Miss; farmer",
+   "Amanda (household 4)": "17 or 19, F, Miss (ditto); keeping house",
+   "Louisa [?] (household 4)": "2/12, F, Texas; born in month My [May]"
+  },
+  "informant": "not stated",
+  "doubts": "No relationships on this form. The head in 574 looks like 'Jno W' or 'Jnw W', the same shape as the Jno in 573; it could possibly be meant for Geo, but that is not what the letters show. The baby is written like 'Lourisa' or 'Sowisa'. Amanda's age 17 or 19. Alma could be Alma or Alvira. Luetta could be Suetta. The house and family numbers were altered. Parents 'of foreign birth' columns blank."
+ },
+ "en-018.jpg": {
+  "what": "U.S. census 1880, Schedule 1, Precinct No 3, Bandera County, Texas, page 13, E.D. 8, 11 June 1880, R. H. Thomson enumerator",
+  "is_original": "handwritten original",
+  "text": "End of an earlier household whose head is cut off: Grace, 10, F, relation: Daughter, born Massachusetts, father born England, mother born Maine; Bessie, 7, F, relation: \" [Daughter], born Mass, father born Eng, mother born Me; Mary, 5, F, relation: \" [Daughter], born Mass, father born Eng, mother born Me; Hellen, 2, F, relation: \" [Daughter], born Mass, father born Eng, mother born Me; Allice, 4/12, born Feb, F, relation: \" [Daughter], born Texas, father born Eng, mother born Me. || Dwelling 61, family 61: Lindsey G. W., 30, M, relation: [relation blank], born Missippi, father born Tennisee, mother born Missippi; F. A., 28, F, relation: Wife, born Alabama, father born Alabama, mother born Ala; L. J., 10, F, relation: Daughter, born Texas, father born Miss, mother born Ala; Peter L [?], 8, M, relation: Son, born Missippi, father born Miss, mother born Ala; L. D. [?], 3, F, relation: Daughter, born Texas, father born Miss, mother born Ala; J. M. [?], 1, M, relation: Son, born Tex, father born Miss, mother born Ala. G. W. farmer, F. A. keeping house, L. J. at home.",
+  "english": "",
+  "relations": [
+   {
+    "a": "G. W. Lindsey",
+    "rel": "spouse of",
+    "b": "F. A.",
+    "words": "relation column: Wife",
+    "stated": true
+   },
+   {
+    "a": "G. W. Lindsey",
+    "rel": "father of",
+    "b": "L. J.",
+    "words": "relation to head: Daughter",
+    "stated": true
+   },
+   {
+    "a": "G. W. Lindsey",
+    "rel": "father of",
+    "b": "Peter L",
+    "words": "relation to head: Son",
+    "stated": true
+   },
+   {
+    "a": "G. W. Lindsey",
+    "rel": "father of",
+    "b": "L. D.",
+    "words": "relation to head: Daughter",
+    "stated": true
+   },
+   {
+    "a": "G. W. Lindsey",
+    "rel": "father of",
+    "b": "J. M.",
+    "words": "relation to head: Son",
+    "stated": true
+   },
+   {
+    "a": "F. A.",
+    "rel": "mother of",
+    "b": "L. J.",
+    "words": "child of the head and she is his wife; column does not say her child. Mother's birthplace Ala matches",
+    "stated": false
+   },
+   {
+    "a": "F. A.",
+    "rel": "mother of",
+    "b": "Peter L",
+    "words": "child of the head and she is his wife; column does not say her child. Mother's birthplace Ala matches",
+    "stated": false
+   },
+   {
+    "a": "F. A.",
+    "rel": "mother of",
+    "b": "L. D.",
+    "words": "child of the head and she is his wife; column does not say her child. Mother's birthplace Ala matches",
+    "stated": false
+   },
+   {
+    "a": "F. A.",
+    "rel": "mother of",
+    "b": "J. M.",
+    "words": "child of the head and she is his wife; column does not say her child. Mother's birthplace Ala matches",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Lindsey G. W.": "30, M, [relation blank], born Missippi; father born Tennisee; mother born Missippi",
+   "F. A.": "28, F, Wife, born Alabama; father born Alabama; mother born Ala",
+   "L. J.": "10, F, Daughter, born Texas; father born Miss; mother born Ala",
+   "Peter L [?]": "8, M, Son, born Missippi; father born Miss; mother born Ala",
+   "L. D. [?]": "3, F, Daughter, born Texas; father born Miss; mother born Ala",
+   "J. M. [?]": "1, M, Son, born Tex; father born Miss; mother born Ala",
+   "Grace": "10, F, Daughter, born Massachusetts; father born England; mother born Maine",
+   "Bessie": "7, F, \" [Daughter], born Mass; father born Eng; mother born Me",
+   "Mary": "5, F, \" [Daughter], born Mass; father born Eng; mother born Me",
+   "Hellen": "2, F, \" [Daughter], born Mass; father born Eng; mother born Me",
+   "Allice": "4/12, born Feb, F, \" [Daughter], born Texas; father born Eng; mother born Me"
+  },
+  "informant": "not stated",
+  "doubts": "This hand's J, I, S and P look alike: L. J. could be L. I. or L. S.; J. M. could be I. M. or S. M. Peter's initial L, D or S. L. D. could be L. O. Mississippi is misspelled each time. A mark in the disability columns stands by Peter, probably 'maimed, crippled, bedridden'. The page may go on below the crop."
+ },
+ "en-078.jpg": {
+  "what": "U.S. census 1900 (Twelfth Census), Justice Pre. No 4, Bandera County, Texas, S.D. 5, E.D. 4, sheet 8 [and 4] A, stamped 263",
+  "is_original": "handwritten original",
+  "text": "Dwelling 60, family 60: Smith Marion, relation: Head, May 1866, 34, married 12 years, born Mississippi, father born blank, mother born blank; Louie [?] (Louis/Louise), relation: Wife, May 1870, 30, married 12 years; mother of 5, 5 living, born Texas, father born Alabama, mother born Alaba[ma, cut off]; George D [?], relation: Son, Aug 1890, 10 corrected to 9, S, born Texas, father born Mississippi, mother born Texas; Harley, relation: Son, Sep 1891, 8, S, born Texas, father born Mississippi, mother born Texas; Jewel M, relation: Daughter, Dec 1893, 6, S, born Texas, father born Mississippi, mother born Texas; Jessie, relation: Daughter, Nov 1895, 5 corrected to 4, S, born Texas, father born Mississippi, mother born Texas; Thomas B, relation: Son, Aug 1897, 2, S, born Texas, father born Mississippi, mother born Texas. Lines above and below cut off.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Smith Marion",
+    "rel": "spouse of",
+    "b": "Louie [?] (Louis/Louise)",
+    "words": "relation column: Wife",
+    "stated": true
+   },
+   {
+    "a": "Smith Marion",
+    "rel": "father of",
+    "b": "George D [?]",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith Marion",
+    "rel": "father of",
+    "b": "Harley",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith Marion",
+    "rel": "father of",
+    "b": "Jewel M",
+    "words": "relation column: Daughter",
+    "stated": true
+   },
+   {
+    "a": "Smith Marion",
+    "rel": "father of",
+    "b": "Jessie",
+    "words": "relation column: Daughter",
+    "stated": true
+   },
+   {
+    "a": "Smith Marion",
+    "rel": "father of",
+    "b": "Thomas B",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Louie [?] (Louis/Louise)",
+    "rel": "mother of",
+    "b": "George D [?]",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louie [?] (Louis/Louise)",
+    "rel": "mother of",
+    "b": "Harley",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louie [?] (Louis/Louise)",
+    "rel": "mother of",
+    "b": "Jewel M",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louie [?] (Louis/Louise)",
+    "rel": "mother of",
+    "b": "Jessie",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louie [?] (Louis/Louise)",
+    "rel": "mother of",
+    "b": "Thomas B",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Smith Marion": "Head; May 1866, 34; married 12 years; born Mississippi; father born blank; mother born blank",
+   "Louie [?] (Louis/Louise)": "Wife; May 1870, 30; married 12 years; mother of 5, 5 living; born Texas; father born Alabama; mother born Alaba[ma, cut off]",
+   "George D [?]": "Son; Aug 1890, 10 corrected to 9; S; born Texas; father born Mississippi; mother born Texas",
+   "Harley": "Son; Sep 1891, 8; S; born Texas; father born Mississippi; mother born Texas",
+   "Jewel M": "Daughter; Dec 1893, 6; S; born Texas; father born Mississippi; mother born Texas",
+   "Jessie": "Daughter; Nov 1895, 5 corrected to 4; S; born Texas; father born Mississippi; mother born Texas",
+   "Thomas B": "Son; Aug 1897, 2; S; born Texas; father born Mississippi; mother born Texas"
+  },
+  "informant": "not stated",
+  "doubts": "The head's line is faint, squeezed in, with a tally note written over it: 'Marion' is faint and may be followed by a letter; no first name or initial James is visible. His parents' birthplaces are blank. The wife's name reads Louie, Louis or Louise. Some birth years are rough: Jewel's looks like 1893 or 1898 (age 6 fits 1893), Thomas's like 1897 or 1899 (age 2 fits 1897). Right edge is cut in the mother's birthplace column."
+ },
+ "en-091.jpg": {
+  "what": "U.S. census, no header in the crop; the columns (M1, years married, children born and living, language) are those of the 1910 form. Place not shown",
+  "is_original": "handwritten original",
+  "text": "Line above, end of another household: Dorsey, Son, M, W, 5, S, born Oklahoma, father born Missouri, mother born Texas. || Dwelling 150, family 150: Smith, James M., relation: Head, 43, M1, 21 years, born Mississippi, father born Alabama, mother born Mississippi; Louisa J., relation: wife, 39 (could be 37), M1, 21 years; mother of 9, 9 living, born Texas, father born Mississippi, mother born Mississippi; Harley, relation: Son, 18, S, born Texas, father born Mississippi, mother born Texas; Jewell, relation: Daughter, 16, S, born Texas, father born Mississippi, mother born Texas; Jessie, relation: Daughter, 14, S, born Texas, father born Mississippi, mother born Texas; Bert, relation: Son, 12, S, born Texas, father born Mississippi, mother born Texas; Paul, relation: Son, 9, S, born Texas, father born Mississippi, mother born Texas; Ray, relation: Son, 6 (altered), S, born Texas, father born Mississippi, mother born Texas; Annie, relation: Daughter, 4, S, born Texas, father born Mississippi, mother born Texas.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Smith, James M.",
+    "rel": "spouse of",
+    "b": "Louisa J.",
+    "words": "relation column: Wife",
+    "stated": true
+   },
+   {
+    "a": "Smith, James M.",
+    "rel": "father of",
+    "b": "Harley",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith, James M.",
+    "rel": "father of",
+    "b": "Jewell",
+    "words": "relation column: Daughter",
+    "stated": true
+   },
+   {
+    "a": "Smith, James M.",
+    "rel": "father of",
+    "b": "Jessie",
+    "words": "relation column: Daughter",
+    "stated": true
+   },
+   {
+    "a": "Smith, James M.",
+    "rel": "father of",
+    "b": "Bert",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith, James M.",
+    "rel": "father of",
+    "b": "Paul",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith, James M.",
+    "rel": "father of",
+    "b": "Ray",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith, James M.",
+    "rel": "father of",
+    "b": "Annie",
+    "words": "relation column: Daughter",
+    "stated": true
+   },
+   {
+    "a": "Louisa J.",
+    "rel": "mother of",
+    "b": "Harley",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louisa J.",
+    "rel": "mother of",
+    "b": "Jewell",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louisa J.",
+    "rel": "mother of",
+    "b": "Jessie",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louisa J.",
+    "rel": "mother of",
+    "b": "Bert",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louisa J.",
+    "rel": "mother of",
+    "b": "Paul",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louisa J.",
+    "rel": "mother of",
+    "b": "Ray",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Louisa J.",
+    "rel": "mother of",
+    "b": "Annie",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Smith, James M.": "Head; 43; M1, 21 years; born Mississippi; father born Alabama; mother born Mississippi",
+   "Louisa J.": "wife; 39 (could be 37); M1, 21 years; mother of 9, 9 living; born Texas; father born Mississippi; mother born Mississippi",
+   "Harley": "Son; 18; S; born Texas; father born Mississippi; mother born Texas",
+   "Jewell": "Daughter; 16; S; born Texas; father born Mississippi; mother born Texas",
+   "Jessie": "Daughter; 14; S; born Texas; father born Mississippi; mother born Texas",
+   "Bert": "Son; 12; S; born Texas; father born Mississippi; mother born Texas",
+   "Paul": "Son; 9; S; born Texas; father born Mississippi; mother born Texas",
+   "Ray": "Son; 6 (altered); S; born Texas; father born Mississippi; mother born Texas",
+   "Annie": "Daughter; 4; S; born Texas; father born Mississippi; mother born Texas"
+  },
+  "informant": "not stated",
+  "doubts": "Year and place are not on the image. The wife's age 39 or 37; the 9 has a small top. Household probably goes on below the crop: 9 children born and living but only 7 shown here."
+ },
+ "en-116.jpg": {
+  "what": "U.S. census 1880, Schedule 1, District No 1, Smith County, Mississippi, page 42, S.D. 2, E.D. 103, 28th June 1880, W. H. Jones enumerator",
+  "is_original": "handwritten original",
+  "text": "Line above, cut off: Oline [?] C, W, F, 2. || Dwelling 380 [?], family 382: Smith Solomon, 38, M, relation: Husb, born Ala, father born N C, mother born Ga; Sarah A, 30, F, relation: Wife, born Miss, father born S C, mother born Ala; James M, 14, M, relation: Son, born Miss (ditto), father born Ala, mother born Miss; Sarah C, 11, F, relation: Dau, born Miss (ditto), father born Ala, mother born Miss; Mollie A, 9, F, relation: Dau (ditto), born Miss (ditto), father born Ala, mother born Miss; Josephin, 7, F, relation: Dau (ditto), born Miss (ditto), father born Ala, mother born Miss; Thomas, 5, M, relation: Son, born Miss (ditto), father born Ala, mother born Miss; John H, 3, M, relation: Son (ditto), born Miss (ditto), father born Ala, mother born Miss; Minnie F, 1, F, relation: Dau, born Miss (ditto), father born Ala, mother born Miss. Solomon farmer, Sarah A housekeeper. || Next: Scott Parthena, W, F, 42, widowed, relation blank, housekeeper, born Ala, father born S C, mother born S C; the lines after her are cut off.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Smith Solomon",
+    "rel": "spouse of",
+    "b": "Sarah A",
+    "words": "relation column: Wife",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon",
+    "rel": "father of",
+    "b": "James M",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon",
+    "rel": "father of",
+    "b": "Sarah C",
+    "words": "relation column: Dau",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon",
+    "rel": "father of",
+    "b": "Mollie A",
+    "words": "relation column: Dau (ditto)",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon",
+    "rel": "father of",
+    "b": "Josephin",
+    "words": "relation column: Dau (ditto)",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon",
+    "rel": "father of",
+    "b": "Thomas",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon",
+    "rel": "father of",
+    "b": "John H",
+    "words": "relation column: Son (ditto)",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon",
+    "rel": "father of",
+    "b": "Minnie F",
+    "words": "relation column: Dau",
+    "stated": true
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "James M",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Sarah C",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Mollie A",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Josephin",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Thomas",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "John H",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Minnie F",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Smith Solomon": "38, M, Husb, born Ala; father born N C; mother born Ga",
+   "Sarah A": "30, F, Wife, born Miss; father born S C; mother born Ala",
+   "James M": "14, M, Son, born Miss (ditto); father born Ala; mother born Miss",
+   "Sarah C": "11, F, Dau, born Miss (ditto); father born Ala; mother born Miss",
+   "Mollie A": "9, F, Dau (ditto), born Miss (ditto); father born Ala; mother born Miss",
+   "Josephin": "7, F, Dau (ditto), born Miss (ditto); father born Ala; mother born Miss",
+   "Thomas": "5, M, Son, born Miss (ditto); father born Ala; mother born Miss",
+   "John H": "3, M, Son (ditto), born Miss (ditto); father born Ala; mother born Miss",
+   "Minnie F": "1, F, Dau, born Miss (ditto); father born Ala; mother born Miss",
+   "Scott Parthena": "42, F, widowed, housekeeper, born Ala; parents born S C"
+  },
+  "informant": "not stated",
+  "doubts": "The head is written 'Husb', not head. Sarah A at 30 would have been about 16 when James M (14) was born; the column gives his relation to the head only, so she need not be his mother, though the sheet gives his mother's birthplace as Miss, like hers. No middle initial for Solomon. Parthena Scott has no dwelling or family number of her own on the line."
+ },
+ "en-124.jpg": {
+  "what": "U.S. census 1870, Schedule 1 Inhabitants, Center Beat, Jasper County, Mississippi, page 72, 17 June 1870, post office Paulding, Jno T Meeks [?] Ass't Marshal",
+  "is_original": "handwritten original",
+  "text": "Line 5, end of an earlier household: Elizar, 11, F, W, Mississippi. || Dwelling 490, family 488: Smith Solomon D [?], 27, M, Alabama; farmer; 100 real, 175 personal; Ama [?] C, 26, F, Alabama; keeping house; cannot read, cannot write; James M, 4, M, Mississippi; Sarah C, 1, F, Mississippi; Mary, 70, F, Georgia; occupation column: Living with son. || Dwelling 491, family 489: Smith Thomas J, 25, M, W, farmer, 150 real, 250 personal, Alabama (rest of household cut off).",
+  "english": "",
+  "relations": [
+   {
+    "a": "Mary",
+    "rel": "mother of",
+    "b": "Smith Solomon D",
+    "words": "occupation column by Mary: 'Living with son' (she is in Solomon's household)",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "spouse of (suggested)",
+    "b": "Ama C",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "parent of (suggested)",
+    "b": "James M",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "parent of (suggested)",
+    "b": "Sarah C",
+    "words": "1850/1860/1870 form has no relationship column; shared household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Mary",
+    "rel": "parent of (suggested)",
+    "b": "Smith Thomas J",
+    "words": "next dwelling, same surname only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Smith Solomon D [?]": "27, M, Alabama; farmer; 100 real, 175 personal",
+   "Ama [?] C": "26, F, Alabama; keeping house; cannot read, cannot write",
+   "James M": "4, M, Mississippi",
+   "Sarah C": "1, F, Mississippi",
+   "Mary": "70, F, Georgia; occupation column: Living with son"
+  },
+  "informant": "not stated",
+  "doubts": "Solomon's last initial looks like a looped D, Q or R. The wife's name is Ama, Amu or Anna, with initial C. The only relation written is 'Living with son'; it does not name the son, but the head is the only adult man in the house. James M and Sarah C are children by household only."
+ },
+ "en-031.jpg": {
+  "what": "U.S. census 1900 (Twelfth Census), Justice Pre. No 4, Bandera County, Texas, S.D. 5, E.D. 4, sheet 8 [and 4] B, 19 June 1900, James A Tegart [?] enumerator, lines 92-100",
+  "is_original": "handwritten original",
+  "text": "Line 92, end of an earlier household: Annie L, Daughter, W, F, Sep 1899, 8/12, born Texas, father born Texas, mother born Mississippi. || Dwelling 76, family 76: Smith Solomon D, relation: Head, May 1843, 57 [?], married 39 [?] years; farmer, born Alabama, father born Virginia, mother born Georgia; Sarah A, relation: Wife, Dec 1850, 49, married 29 years; mother of 11, 8 living, born Mississippi, father born Alabama, mother born Mississippi; Thomas J [?], relation: Son, Sep 1874, 25 (year altered), S; farm laborer, born Mississippi, father born Alabama, mother born Mississippi; John H, relation: Son, Dec 1876, 23, S; farm laborer, born Mississippi, father born Alabama, mother born Mississippi; Charley, relation: Son, Jan 1884, 16, S; farm laborer, born Texas, father born Alabama, mother born Mississippi; Rosy [?] L, relation: Daughter, Oct 1886, 13, S; at school, born Texas, father born Alabama, mother born Mississippi; Georgie E, relation: Daughter, Dec 1888, 11, S; at school, born Texas, father born Alabama, mother born Mississippi; Bula A, relation: Daughter, Dec 1891, 8, S, born Texas, father born Alabama, mother born Mississippi.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Smith Solomon D",
+    "rel": "spouse of",
+    "b": "Sarah A",
+    "words": "relation column: Wife",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "father of",
+    "b": "Thomas J [?]",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "father of",
+    "b": "John H",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "father of",
+    "b": "Charley",
+    "words": "relation column: Son",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "father of",
+    "b": "Rosy [?] L",
+    "words": "relation column: Daughter",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "father of",
+    "b": "Georgie E",
+    "words": "relation column: Daughter",
+    "stated": true
+   },
+   {
+    "a": "Smith Solomon D",
+    "rel": "father of",
+    "b": "Bula A",
+    "words": "relation column: Daughter",
+    "stated": true
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Thomas J [?]",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "John H",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Charley",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Rosy [?] L",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Georgie E",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   },
+   {
+    "a": "Sarah A",
+    "rel": "mother of",
+    "b": "Bula A",
+    "words": "wife of the head; column gives relation to the head only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Smith Solomon D": "Head; May 1843, 57 [?]; married 39 [?] years; farmer; born Alabama; father born Virginia; mother born Georgia",
+   "Sarah A": "Wife; Dec 1850, 49; married 29 years; mother of 11, 8 living; born Mississippi; father born Alabama; mother born Mississippi",
+   "Thomas J [?]": "Son; Sep 1874, 25 (year altered); S; farm laborer; born Mississippi; father born Alabama; mother born Mississippi",
+   "John H": "Son; Dec 1876, 23; S; farm laborer; born Mississippi; father born Alabama; mother born Mississippi",
+   "Charley": "Son; Jan 1884, 16; S; farm laborer; born Texas; father born Alabama; mother born Mississippi",
+   "Rosy [?] L": "Daughter; Oct 1886, 13; S; at school; born Texas; father born Alabama; mother born Mississippi",
+   "Georgie E": "Daughter; Dec 1888, 11; S; at school; born Texas; father born Alabama; mother born Mississippi",
+   "Bula A": "Daughter; Dec 1891, 8; S; born Texas; father born Alabama; mother born Mississippi"
+  },
+  "informant": "not stated",
+  "doubts": "Solomon's line is smudged: birth year 1843 or 1845, age 57 or 47 (overwritten), years married 39 against his wife's 29. A tally note is written over his middle initial, which reads D. The children column says Sarah had 11 children, 8 living. Rosy could be Rosa or Roxy. Page ends at line 100, so the household could run onto the next sheet."
+ }
+}

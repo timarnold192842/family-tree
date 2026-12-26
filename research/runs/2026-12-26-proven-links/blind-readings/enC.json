@@ -1,0 +1,916 @@
+{
+ "en-108.jpg": {
+  "what": "Will of Henry Yarborough, Cass County, Georgia, dated 10th May 1852; proved November term, 2 Nov 1857; recorded Jany 15th 1858. Court will book, page 166 is the third section",
+  "is_original": "handwritten original (clerk's copy in the court will book, not the signed paper)",
+  "text": "I Henry Yarborough of the County and State aforesaid being of advanced age ... | Item 3d - After the Payment of my Just Debts and Funeral Expenses I give to my beloved wife Agness Yarborough in Bar and lue of Dower all my Estate both real and Personal for and during her Natural life. | Item 4th After the death of my wife I direct my Executors to raise by Sale of Property the Sum of Seven Hundred Dollars which I direct them to retain in Trust for the use and benefit of my Two Grand Children Angeline and Elizabeth Yarborough Children of my Daughter Mary Deceased to be Paid to Said Children when they Shall arive at the age of Twenty one or Marry to be eaqueally divided between them | Item 5th I give to James Milner Esqr John Yarborough and George Yarborough in trust for the Sole use and benefit of my Daughter Melinda Smith wife of Charles Smith the following Shares Towit Hannah and her Children Caroline and Harriett and Amanda and one Horse of the Value of Sixty Dollars or his equivalent in money and a Cow & Calf the Said Property to be in Possession of my Said Daughter the Legal Title resting in Said Trustees not Subjects to debts of her husband Charles Smith or any future husband And at the death of my Daughter Malinda to be Eaquely divided amongst the Children of her Body and [in] Case of her death without a living Child or Children then to be Eaquelly divided my Surviving Children and the Children of Such as may be dead | Item 6th The whole of the residue of my estate after the Payments of the Debts and Legacies hereinbefore mentioned I give to my Sons George John and Henry to be Eaqueally divided between them as they may think best ... | Item 7th It is my will that James Powell the Husband of my Deceased Daughter Deceased whose name was Stacy and James Madison Yarborough Husband of my Daughter Mary Decd shall have no further Lot or part in my Estate | Item 8th I hereby appoint James Milner Esqr and my Sons John & George Executors ... This the 10th day of May 1852. Henry Yarborough (seal). Witnesses John H Rice, Jno W Burke, J D Phillips, John E. Glenn. | George Yarborough, John Yarborough sworn 2nd day of November 1857.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Agness Yarborough",
+    "rel": "spouse of",
+    "b": "Henry Yarborough",
+    "words": "my beloved wife Agness Yarborough",
+    "stated": true
+   },
+   {
+    "a": "Mary",
+    "rel": "child of",
+    "b": "Henry Yarborough",
+    "words": "my Daughter Mary Deceased",
+    "stated": true
+   },
+   {
+    "a": "Angeline Yarborough",
+    "rel": "child of",
+    "b": "Mary",
+    "words": "my Two Grand Children Angeline and Elizabeth Yarborough Children of my Daughter Mary Deceased",
+    "stated": true
+   },
+   {
+    "a": "Elizabeth Yarborough",
+    "rel": "child of",
+    "b": "Mary",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Angeline and Elizabeth Yarborough",
+    "rel": "grandchildren of",
+    "b": "Henry Yarborough",
+    "words": "my Two Grand Children",
+    "stated": true
+   },
+   {
+    "a": "James Madison Yarborough",
+    "rel": "spouse of",
+    "b": "Mary",
+    "words": "James Madison Yarborough Husband of my Daughter Mary Decd",
+    "stated": true
+   },
+   {
+    "a": "James Madison Yarborough",
+    "rel": "father of",
+    "b": "Angeline and Elizabeth Yarborough",
+    "words": "only implied: husband of Mary, their mother; same surname. The will does not say he is their father",
+    "stated": false
+   },
+   {
+    "a": "Melinda (also Malinda) Smith",
+    "rel": "child of",
+    "b": "Henry Yarborough",
+    "words": "my Daughter Melinda Smith wife of Charles Smith",
+    "stated": true
+   },
+   {
+    "a": "Charles Smith",
+    "rel": "spouse of",
+    "b": "Melinda Smith",
+    "words": "wife of Charles Smith",
+    "stated": true
+   },
+   {
+    "a": "Stacy",
+    "rel": "child of",
+    "b": "Henry Yarborough",
+    "words": "James Powell the Husband of my Deceased Daughter Deceased whose name was Stacy",
+    "stated": true
+   },
+   {
+    "a": "James Powell",
+    "rel": "spouse of",
+    "b": "Stacy",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "George, John and Henry",
+    "rel": "children of",
+    "b": "Henry Yarborough",
+    "words": "my Sons George John and Henry",
+    "stated": true
+   },
+   {
+    "a": "Caroline, Harriett, Amanda",
+    "rel": "children of",
+    "b": "Hannah",
+    "words": "Hannah and her Children Caroline and Harriett and Amanda",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Henry Yarborough": "of Cass County, 'of advanced age'; professed religion 'for ten years and more'; will 10 May 1852; dead by 2 Nov 1857",
+   "Angeline and Elizabeth": "under 21 and unmarried when the will was written",
+   "Hannah, Caroline, Harriett, Amanda": "listed as property with a horse, cow and calf: evidently enslaved, though the word 'slave' or 'negro' is not written"
+  },
+  "informant": "Henry Yarborough himself",
+  "doubts": "Will year read 1852; in the first date the 5 is overwritten or oddly shaped, 1832 is just conceivable by shape. 'Harriett' has a looped ending. 'Amanda' could or could not be one of Hannah's children: the grammar allows both. Whether the heir's surname is spelled Yarborough or Yarboroughe is only the clerk's flourish. Agnes is not said to be the mother of any child."
+ },
+ "en-121.jpg": {
+  "what": "Letters testamentary, Cass County, Georgia, 2 November 1857; recorded Nov 19th 1857; page 26",
+  "is_original": "handwritten original (court record book)",
+  "text": "Know Ye that on the 2nd day of November 1857, the last Will and Testament of Henry Yarborough late of said County, deceased, was exhibited in Open Court, and in common form of law proven, and admitted to record ... administration of the Estate, real and personal of said deceased, was granted to George and John Yarborough, the Executors, in and by said Will, named and appointed ... James W Watts, Ordinary",
+  "english": "",
+  "relations": [
+   {
+    "a": "George Yarborough",
+    "rel": "executor of",
+    "b": "Henry Yarborough",
+    "words": "the Executors, in and by said Will",
+    "stated": true
+   },
+   {
+    "a": "John Yarborough",
+    "rel": "executor of",
+    "b": "Henry Yarborough",
+    "words": "the Executors, in and by said Will",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Henry Yarborough": "deceased by 2 Nov 1857"
+  },
+  "informant": "Court",
+  "doubts": "No family relationship is stated on this page."
+ },
+ "en-071.jpg": {
+  "what": "Minutes, Bartow Superior Court (Georgia), Sept (2nd) Term 1872; page number at top cut off (400 or 406[?])",
+  "is_original": "handwritten original",
+  "text": "J. R. Parrott vs George Yarbrough, Henry Yarbrough, John Yarbrough. Complaint. It appearing to the Court that J.R. Parrott the plaintiff in the above stated case is dead and his death being suggested of record. it is ordered by the Court upon consent of parties that Mary M. Parrott the Executrix be be and she is hereby made a party in said case and that the same proceed in her name. Sept 2nd 1872 C.D. McCutchen J.S.C.C.C. [Other cases: J.W. Stokes vs Lewis Tumlin; Leroy Napier vs Samuel Akers; Milo Hatch for the use of J.W. Stokes vs Wm T Wofford]",
+  "english": "",
+  "relations": [
+   {
+    "a": "George Yarbrough",
+    "rel": "co-defendant with",
+    "b": "Henry Yarbrough and John Yarbrough",
+    "words": "listed together as defendants; no kinship given",
+    "stated": false
+   }
+  ],
+  "details": {},
+  "informant": "Court",
+  "doubts": "No relationship stated among the three Yarbroughs."
+ },
+ "en-019.jpg": {
+  "what": "Court of Ordinary minutes [Cass County, Georgia; county not written on these pages], January Term (the 9th) 1860 and February Term (6th) 1860",
+  "is_original": "handwritten original",
+  "text": "[Jan] Andrew J Jones having applied at this Term of the Court for letters of Guardianship, over the person and property of Angeline Yarborough, a minor over fourteen years of age, she signifying her consent thereto, and no objection being made, It is ordered that letters issue ... | Upon the petition of Andrew J Jones in right of his wife and as Guardian for Angeline Yarborough. It is ordered that John & George Yarborough Extrs of Henry Yarborough decd, appear in the Court of Ordinary, on the first Monday in Feby next and prove in solemn form, the will of said decd. James W Watts ord. | [Feb] George & John Yarborough, Executors of Henry Yarborough propounders vs Andrew J Jones & Wife Angeline Yarborough by her Guardian Andrew J Jones Caveators ... | George & John Yarborough Executors and propounders of the last will of Henry Yarborough Decd vs Andrew J Jones & his wife & Angeline Yarborough by her Guardian Andrew J Jones. Caveat to will and motion to prove the same & solemn form. We the parties to the above stated case do hereby agree to transfer the same to the appeal in the superior Court ... James Milner & Warren Akin Counsel for propounders, W.T. Wofford atty for Caveators ... Nathan Land Ordinary",
+  "english": "",
+  "relations": [
+   {
+    "a": "Andrew J Jones",
+    "rel": "spouse of",
+    "b": "[wife, not named]",
+    "words": "in right of his wife; Andrew J Jones & his wife",
+    "stated": true
+   },
+   {
+    "a": "Andrew J Jones",
+    "rel": "guardian of",
+    "b": "Angeline Yarborough",
+    "words": "Guardian for Angeline Yarborough",
+    "stated": true
+   },
+   {
+    "a": "Andrew J Jones's wife",
+    "rel": "heir of (kin to)",
+    "b": "Henry Yarborough",
+    "words": "'in right of his wife' shows she had a claim in the estate; kinship not stated",
+    "stated": false
+   },
+   {
+    "a": "John & George Yarborough",
+    "rel": "executors of",
+    "b": "Henry Yarborough",
+    "words": "Extrs of Henry Yarborough decd",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Angeline Yarborough": "a minor over fourteen in Jan 1860"
+  },
+  "informant": "Court",
+  "doubts": "The first February heading has no '&' or comma between 'Wife' and 'Angeline', so on its own it could read as if Angeline were Jones's wife. The January entry and the second February heading ('his wife & Angeline Yarborough') show they are two people. Jones's wife is not named. No parent is named. Jones's middle initial looks like J or I."
+ },
+ "en-057.jpg": {
+  "what": "Letters of guardianship, Cass County, Georgia, Cassville, Jany 9th 1860; page 54",
+  "is_original": "handwritten original (court record book)",
+  "text": "To Andrew J. Jones of said County Greeting Whereas Ann Yarborough minor (over 14 years of age) is possessed in her own right of a considerable Estate ... I do hereby Commit the Care and Guardianship of the said Minor to you the said A J Jones ... appoint you the said Andrew J Jones Guardian of the aforesaid Ann Yarborough during her minority Given under my hand and seal of Office at Cassville in said County this Jany 9th 1860 James W Watts ordy",
+  "english": "",
+  "relations": [
+   {
+    "a": "Andrew J. Jones",
+    "rel": "guardian of",
+    "b": "Ann Yarborough",
+    "words": "Guardian of the aforesaid Ann Yarborough during her minority",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Ann Yarborough": "minor over 14 on 9 Jan 1860"
+  },
+  "informant": "Court",
+  "doubts": "First name is clearly 'Ann' each time, not Angeline. No parent or other kin named."
+ },
+ "en-128.jpg": {
+  "what": "Executors' annual return for 1857, estate of Henry Yarborough, [Georgia,] Cass County; sworn May 7th 1858; recorded August 19th[?] 1858; page 450[?]",
+  "is_original": "handwritten original (court record book)",
+  "text": "George and John Yarborough Executors of Henry Yarborough in account for the year 1857. 1857 Decr 31 To Cash on hand at death of Testator 50.00; recd of S V[?] Sheats[?] for 3/4[?] of 18[?] Bal Cotton 261.83; Mitchel & Willyford [ditto] 311.44; 623.27. Cr ... Nov 2 paid James W Watts ordy 5.38; W G Smith 28.70; J L Peers[?] 22.21; Mitchel & Conyers 19.98; N H Eddy agent 16.25; Phillips & Milam 68.24; J W Tinsley 7.47; 168.23; Bal 455.04 ... Vo No 6 Recd of J.J & George Yarborough Executors of the Estate Henry Yarborough Decd ... Before me James W. Watts Ordinary for said County personally came George and John Yarborough Executors of Henry Yarborough deceased who being duly sworn say that the above return is just and true",
+  "english": "",
+  "relations": [
+   {
+    "a": "George Yarborough",
+    "rel": "executor of",
+    "b": "Henry Yarborough",
+    "words": "Executors of Henry Yarborough",
+    "stated": true
+   },
+   {
+    "a": "John (J.J.) Yarborough",
+    "rel": "executor of",
+    "b": "Henry Yarborough",
+    "words": "Recd of J.J & George Yarborough Executors",
+    "stated": true
+   }
+  ],
+  "details": {
+   "John Yarborough": "called 'J.J' in vouchers 6 and 7"
+  },
+  "informant": "George and John Yarborough under oath",
+  "doubts": "No family relationship stated. Several merchants' names doubtful. Voucher 6 has the date 31st Decr 1858, evidently for 1857."
+ },
+ "en-102.jpg": {
+  "what": "Marriage book, Cass County, Georgia, pages 16-17, licences June-December 1853, recorded 31 March and 13 April 1854",
+  "is_original": "handwritten original (clerk's register)",
+  "text": "COUPLES: 1. William M. Goss & Sarah Ann Johnson, licence 27 June 1853, married 27[?] June 1853 by Calyer[?] Shaw JP. 2. J. Berry Turner & Elizabeth Ann Morris, licence 15 Sept 1853, married 15 October 1853 by Wm L. Crow J.P. 3. Elisha J. Hart & Nancy Wilson, licence 15 Sept 1853, married 18 Septr 1854[as written] by Jarrett Addington JP. 4. John F. Countryman & Margaret Crow (below). 5. Alexander Furgerson & Eliza Knight, licence 9 Dec 1853, married 9 Dec 1853 by Joseph Castner JP. 6. Thomas E. Zant[?] & Mary J. Randall, licence 27 Dec 1853, married 29 Dec 1853 by Wm L. Crow JP. || FULL ENTRY: State of Georgia Cass County To any Ordained Minister of the Gospel, Judge of the Superior Court, Justice of the Inferior Court, or Justice of the Peace. You are hereby authorized to join John F. Countryman, and Margaret Crow, in lawful bonds of matrimony, agreeably to the constitution and laws of this State. Given under my hand and seal of office, this 23rd day of November, 1853. Thomas A. Word, Ordinary. State of Georgia Cass County I hereby certify, that the marriage of the persons named in the above License, actually took place, and was duly solemnized before me, this 24th day of November, 1854. Wm. L. Crow JP Recorded 13th April, 1854. T.A. Word Ordinary.",
+  "english": "",
+  "relations": [
+   {
+    "a": "John F. Countryman",
+    "rel": "spouse of",
+    "b": "Margaret Crow",
+    "words": "authorized to join John F. Countryman, and Margaret Crow ... actually took place",
+    "stated": true
+   }
+  ],
+  "details": {
+   "John F. Countryman and Margaret Crow": "licence 23 Nov 1853; married 24 Nov, year written 1854"
+  },
+  "informant": "Wm. L. Crow JP certified the marriage",
+  "doubts": "The marriage year is squeezed in and reads 1854, but the entry was recorded 13 April 1854 under an 1853 licence, so it must be a slip for 1853. Middle initial F. (heavily written, with a second stroke; could be mistaken for H or W). Ordinary's surname Word or Ward. No parents named. The JP shares the bride's surname; no kinship is stated."
+ },
+ "en-003.jpg": {
+  "what": "1870 US census, Subdivision No 5, Bartow County, Georgia, post office Cartersville, page 254, 4 Aug[t] 1870, Aaron Collins",
+  "is_original": "handwritten original",
+  "text": "HEADS: [Popham] (lines 1-2 John 3, Susan E 3/12, carried over); Cockram[?] John M 53; More Yeland[?] 54; Anderson Elim[?] 22; Brown Arch 53; Adams Gabrel 56; Adams Lou 18; Tailor Kennedy 48; Kennedy Wain[?] 23; Countryman Margaret 30; Anderson Charley 35. || Dwelling [23]59 family [23]39, lines 33-37: Countryman Margaret ['Margaret' inserted above line with caret], 30, f, w, Keeping house, Ga | Lara, 15, f, w, In School, Ga, attended school | James M, 12, m, w, In School, Ga, attended school | John S[?], 8, m, w, Ga, attended school | Robert L, 4, m, w, Ga",
+  "english": "",
+  "relations": [
+   {
+    "a": "Margaret Countryman",
+    "rel": "mother of",
+    "b": "Lara Countryman",
+    "words": "listed in one household; the 1870 census has no relationship column",
+    "stated": false
+   },
+   {
+    "a": "Margaret Countryman",
+    "rel": "mother of",
+    "b": "James M Countryman",
+    "words": "listed in one household; the 1870 census has no relationship column",
+    "stated": false
+   },
+   {
+    "a": "Margaret Countryman",
+    "rel": "mother of",
+    "b": "John S[?] Countryman",
+    "words": "listed in one household; the 1870 census has no relationship column",
+    "stated": false
+   },
+   {
+    "a": "Margaret Countryman",
+    "rel": "mother of",
+    "b": "Robert L Countryman",
+    "words": "listed in one household; the 1870 census has no relationship column",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Margaret Countryman": "30, Ga, keeping house, no property value",
+   "Lara": "15",
+   "James M": "12",
+   "John S": "8",
+   "Robert L": "4"
+  },
+  "informant": "not stated",
+  "doubts": "No adult man in the household. 'Lara' could be Sara or Laura miswritten. John's initial is a looped letter, S likeliest. Relationships are not stated."
+ },
+ "en-055.jpg": {
+  "what": "1860 US census, 17th District, Cass County, Georgia, post office Stilesboro, page 64[?], 23rd July 1860, W T Goldsmith",
+  "is_original": "handwritten original",
+  "text": "HEADS: (Milam, carried over); E Barrott 33; J Shaw 38; R Phillips 30; J Pettingall[?] 40; J Brooks 40; J Countryman 26; W Smith 38; Z[?] Freeman 26. || Dwelling 456 family 437, lines 24-27: J Countryman 26 M Farmer, b. ditto [Ga] | M \" 23 F, ditto | J \" 8 F, ditto | B[?] \" 4 M, ditto. Nobody of another surname in the household.",
+  "english": "",
+  "relations": [
+   {
+    "a": "M Countryman",
+    "rel": "spouse of",
+    "b": "J Countryman",
+    "words": "same household only",
+    "stated": false
+   },
+   {
+    "a": "J Countryman (8 F)",
+    "rel": "child of",
+    "b": "J and M Countryman",
+    "words": "same household only",
+    "stated": false
+   },
+   {
+    "a": "B[?] Countryman (4 M)",
+    "rel": "child of",
+    "b": "J and M Countryman",
+    "words": "same household only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "J Countryman": "26, farmer, Ga, no property value",
+   "M": "23, Ga",
+   "J (F)": "8 [or 5?], Ga",
+   "B[?]": "4, Ga"
+  },
+  "informant": "not stated",
+  "doubts": "Initials only. The 4-year-old's initial looks like B, could be R. The girl's age is an open 8; if 8 she was born about 1852. Birthplace is by ditto marks running up to 'Ga' at line 21. No relationships stated."
+ },
+ "en-088.jpg": {
+  "what": "1850 US census, The 12 Division, Cass County, Georgia, 21 Aug 1850, page 115 (229), Alexr Stroup",
+  "is_original": "handwritten original",
+  "text": "HEADS: (Brown, carried over); C F Shellman 23; Joseph Jolly 63; Martin Childers 58; Benj. F Childers 25; Thomas Atwood 48; Robert Gorden 31; Nancy Crow 34. || Dwelling 222 family 222, lines 40-42 (last on page): Nancy Crow 34[?] F, S.C | Eli M \" 18 M, Ga | Margaret \" 14[?] F, Ga. The household may go on to the next page.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Nancy Crow",
+    "rel": "mother of",
+    "b": "Eli M Crow",
+    "words": "same household and surname only",
+    "stated": false
+   },
+   {
+    "a": "Nancy Crow",
+    "rel": "mother of",
+    "b": "Margaret Crow",
+    "words": "same household and surname only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Nancy Crow": "34 [36?], F, born S.C., no occupation or real estate, no husband listed",
+   "Eli M Crow": "18, M, Ga, no occupation",
+   "Margaret Crow": "14 [16?], F, Ga"
+  },
+  "informant": "not stated",
+  "doubts": "The second digit of Nancy's and Margaret's ages is an open 4, matching other 4s on the page, but could be read 6. The clerk's 4 and 6 are close. If Nancy was 34, she was about 16 at Eli's birth. Eli's middle initial is M (could be W). Only the first three members are visible."
+ },
+ "en-025.jpg": {
+  "what": "1880 US census, North half of the 851 M.D., Bartow County, Georgia, E.D. 3, page 33, 22 & 23 June 1880, J C Stephens",
+  "is_original": "handwritten original",
+  "text": "HEADS: (Phillips, carried over); Cook Annie 60; Land Polly 55[?]; Willis[?] Charles 23; Cowan Jane A 51; Yarborough W D 27; Watson James 59[?]; Davis Lidia 30; Baty[?] Amanda 29; Milam Della 28[?]; Puckett[?] W E 34[?]; Tumlin S T 46; James Ca 53; McCary[?] T H 64; Countryman J M 21; Countryman J S 18; Phillips John L 24. || Dwelling 224 family 349: Countryman J M, w, m, 21, single, Farmer, cannot write, b. Georgia, father Ga, mother Ga | Margarett, w, F, 43, Mother, married, Keeps House, cannot write, b. Georgia, father SC, mother SC | Robbert, w, m, 13, Brother, single, work on Farm, cannot write, b. Georgia, father Ga, mother SC || Dwelling 225[?] family 350: Countryman J S, w, m, 18, married, Farmer, b. Georgia, father Ga, mother SC | Mary, w, F, 17, wife, married, Keeps House, b. Georgia, father SC, mother Ga | Phillips John L, w, m, 24, married, Laborer, b. S Carolina, parents SC, SC [no relationship written; heads or begins the next household or lives here]",
+  "english": "",
+  "relations": [
+   {
+    "a": "Margarett Countryman",
+    "rel": "mother of",
+    "b": "J M Countryman",
+    "words": "relationship column: Mother",
+    "stated": true
+   },
+   {
+    "a": "Robbert Countryman",
+    "rel": "brother of",
+    "b": "J M Countryman",
+    "words": "relationship column: Brother",
+    "stated": true
+   },
+   {
+    "a": "Margarett Countryman",
+    "rel": "mother of",
+    "b": "Robbert Countryman",
+    "words": "follows from 'Mother' and 'Brother' of the same head; not directly stated",
+    "stated": false
+   },
+   {
+    "a": "Mary Countryman",
+    "rel": "spouse of",
+    "b": "J S Countryman",
+    "words": "relationship column: wife",
+    "stated": true
+   },
+   {
+    "a": "J S Countryman",
+    "rel": "brother of",
+    "b": "J M Countryman",
+    "words": "next household and surname only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "J M Countryman": "21, single, farmer",
+   "Margarett Countryman": "43, b. Ga, parents b. SC, marked married (not widowed)",
+   "Robbert Countryman": "13",
+   "J S Countryman": "18, farmer, married",
+   "Mary Countryman": "17"
+  },
+  "informant": "not stated",
+  "doubts": "Margarett's tick is in the 'married' column, not 'widowed'. No husband is listed. Mother's birthplace disagrees: Ga for J M, SC for Robbert and J S, while Margarett herself is given as born in Georgia. Robbert's age 13 has a smudged 1. Several faint head names doubtful."
+ },
+ "en-120.jpg": {
+  "what": "Certificate of Death, Georgia Department of Public Health, no. 32-20786, Bartow County, Adairsville; died Aug 28 1932, filed Oct 7 1932",
+  "is_original": "handwritten original (filled-in state form)",
+  "text": "Full name James Madison Countryman; Bartow, militia district 856 Adairsville; Adairsville Ga R.F.D.; Male, White, Married; date of birth blank; age 75 years 8 months 2 days; Mechanic; birthplace Euharlee Ga; father John F Countryman, birthplace N.C.; mother's maiden name Margaret Crow, birthplace Rayburn Co. Ga; informant J.E. Countryman, Cass Station, Ga; burial Cassville Cemetery, Cassville Ga, Aug 29-1932; undertaker John W. Jones, Cartersville Ga; death Aug 28 1932 at 12: P. M; attended 1929 to Aug 15 32[?]; cause Arterio Scleros[is]; contributory Mitral Regurg[itation], Decompensation; signed [initials illegible] H Dellinger[?] M.D., Rome[?] Ga; registrar J.H. Ward",
+  "english": "",
+  "relations": [
+   {
+    "a": "John F Countryman",
+    "rel": "father of",
+    "b": "James Madison Countryman",
+    "words": "FATHER 10. NAME",
+    "stated": true
+   },
+   {
+    "a": "Margaret Crow",
+    "rel": "mother of",
+    "b": "James Madison Countryman",
+    "words": "MOTHER 12. MAIDEN NAME",
+    "stated": true
+   }
+  ],
+  "details": {
+   "James Madison Countryman": "75y 8m 2d, which counts back to about 26 Dec 1856; born Euharlee, Ga; mechanic; married (wife not named)",
+   "John F Countryman": "born N.C.",
+   "Margaret Crow": "born Rayburn [as written; Rabun?] Co., Ga"
+  },
+  "informant": "J.E. Countryman, Cass Station, Ga (relationship not given)",
+  "doubts": "Doctor's writing is poor. Middle initial of father is F, written over the printed line."
+ },
+ "en-053.jpg": {
+  "what": "Probate summary of the will of Robert Grigg, St Dennis, Cornwall, yeoman, ref AP/G/7071; will 3 Aug 1755, proved 12 Dec 1755",
+  "is_original": "typed transcript (modern abstract by Kylie Boddy, Victoria County History; not the will itself)",
+  "text": "Sons Robert, Joseph and Isaac all testator's right, title, interest, claims and demands to a pair of Tin work bounds called the Cukko Mill Bounds in the parish of St Dennis. | Sons Robert, Richard, Abraham, Joseph and Isaac and daughters Mary and Elizabeth, and son in law Andrew Elvins half of testator's goods and chattels and effects, except the Tin bounds and one feather bed, furnished, for the use of testator's wife. This said half of effects to be divided equally between testator's children. | All the rest of testator's goods, chattels and money or monies to wife Temperance upon the condition that she shall lodge or leave the same in the hands of testator's son Robert. After her death any money that remains is to be equally between testator's seven children, Andrew Elvins excepted. | Executors: wife Temperance | Witnesses: signature of Antho: Truscott Junr, mark of John Osburn",
+  "english": "",
+  "relations": [
+   {
+    "a": "Robert",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "Sons Robert, Richard, Abraham, Joseph and Isaac",
+    "stated": true
+   },
+   {
+    "a": "Richard",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "Sons Robert, Richard, Abraham, Joseph and Isaac",
+    "stated": true
+   },
+   {
+    "a": "Abraham",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "Sons Robert, Richard, Abraham, Joseph and Isaac",
+    "stated": true
+   },
+   {
+    "a": "Joseph",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "Sons Robert, Richard, Abraham, Joseph and Isaac",
+    "stated": true
+   },
+   {
+    "a": "Isaac",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "Sons Robert, Richard, Abraham, Joseph and Isaac",
+    "stated": true
+   },
+   {
+    "a": "Mary",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "daughters Mary and Elizabeth",
+    "stated": true
+   },
+   {
+    "a": "Elizabeth",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "daughters Mary and Elizabeth",
+    "stated": true
+   },
+   {
+    "a": "Temperance",
+    "rel": "spouse of",
+    "b": "Robert Grigg (testator)",
+    "words": "wife Temperance",
+    "stated": true
+   },
+   {
+    "a": "Andrew Elvins",
+    "rel": "son-in-law of",
+    "b": "Robert Grigg (testator)",
+    "words": "son in law Andrew Elvins",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Robert Grigg": "yeoman, St Dennis; 'Weak in Body' 3 Aug 1755; dead by 12 Dec 1755; signed his name"
+  },
+  "informant": "Robert Grigg himself, through a modern abstract",
+  "doubts": "Abstract, only partly quoted. It does not say which daughter Andrew Elvins married, nor whether that daughter was dead. Temperance is not said to be the children's mother. 'Son in law' could then also mean stepson."
+ },
+ "en-001.jpg": {
+  "what": "Probate summary of the will of Robert Grigg, St Dennis, Cornwall, yeoman, ref AP/G/7582; will 27 Feb 1819, further paper 27 Mar 1819, proved 26 Jun 1819",
+  "is_original": "typed transcript (modern abstract by Jane Varker, Victoria County History; not the will itself)",
+  "text": "\"First having already settled an annuity on my dearly beloved Wife I hereby only give her one bed complete ... it is my will and desire that my said Wife do remain together with my Son Jacob and Daughter Mary in my house at Menawollas until the twenty ninth day of September next after my decease ...\" [Wife not named in will] | To son Joseph \"now in America\" five shillings to be paid on his return to England. | To sons Robert and Isaac in equal shares as tenants in common two leasehold tenements in Carbean in St Austell parish. | To sons Robert and Jacob in equal shares \"all the rest residue and remainder of my goods and chattels ...\" | Executors: Robert Grigg, son; Jacob Grigg, son | Witnesses: signatures of Saml Lawry, Jacob Grigg Senior || Paper 27 Mar 1819: To son Joseph Grigg £50 to be paid after testator's decease in five years at £10 per year \"if he should so long live\". £40 to be paid by son Robert Grigg and £10 by son Jacob Grigg. | To \"my dear wife\" [not named] \"the bed in which I now lie furniched\" | To son Jacob Grigg the \"shelves and drawers now standing up stairs and the steed [stead] with hangings which my brother Jacob sleep in and the beeding which my son Jacob sleep in\" | To son Robert \"the bedsteed in which my son Jacob sleeps\" | To daughter Mary \"the beed furniched [furnished] in which she now sleeps\". Also £20 to be paid to her by Robert and Jacob, £10 six months after testator's death and £10 twelve months after his death. | Witnesses: Jacob Grigg, Stone Cut[ter], Nancy Kent",
+  "english": "",
+  "relations": [
+   {
+    "a": "Joseph Grigg",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "son Joseph \"now in America\"",
+    "stated": true
+   },
+   {
+    "a": "Robert Grigg",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "son Robert Grigg",
+    "stated": true
+   },
+   {
+    "a": "Isaac",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "sons Robert and Isaac",
+    "stated": true
+   },
+   {
+    "a": "Jacob Grigg",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "my Son Jacob",
+    "stated": true
+   },
+   {
+    "a": "Mary",
+    "rel": "child of",
+    "b": "Robert Grigg (testator)",
+    "words": "Daughter Mary",
+    "stated": true
+   },
+   {
+    "a": "Jacob [Grigg]",
+    "rel": "brother of",
+    "b": "Robert Grigg (testator)",
+    "words": "my brother Jacob",
+    "stated": true
+   },
+   {
+    "a": "[wife, not named]",
+    "rel": "spouse of",
+    "b": "Robert Grigg (testator)",
+    "words": "my dearly beloved Wife",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Robert Grigg": "yeoman, St Dennis, house at Menawollas; dead by 26 Jun 1819",
+   "Joseph Grigg": "in America, Feb 1819"
+  },
+  "informant": "Robert Grigg himself, through a modern abstract",
+  "doubts": "Wife not named. Abstract, partly quoted. The abstractor only says the March paper was 'possibly written by Jacob Grigg the witness'. That the brother Jacob is the witness Jacob Grigg Senior is likely but not stated."
+ },
+ "en-097.jpg": {
+  "what": "Two pages (326, 324; shown out of order) of a printed genealogy headed 'Genealogy with Brief Sketches', Chap. III. Book title and date not shown",
+  "is_original": "printed book",
+  "text": "p.324: Elizabeth3 Trabue, m. Fenelon R. Willson, (p. 264). Issue: I. Rev. John Slater4 Willson; Pastor of the First Baptist Church of Louisville, Ky.; b. July 12, 1795; d. Aug. 28, 1835; m., May 11, 1818, Martha Waggener, b. Mar. 6, 1796; d. Aug., 1844. II. Leatitia4 Willson, b. May 2, 1797; d. in infancy. III. Olympia4 Willson, b. Nov. 20, 1798; d. Dec. 2, 1860; m., Nov. 20, 1816, Haskins D4. Trabue (p. 319). || Rev. John S4. Willson, m. Martha Waggener,-above. Issue: I. Ermina Slater5 Willson, b. Aug. 5, 1819; d. July 31, 1869; m., Jan. 1, 1840, Isaac N. Halbert, b. Feb. 14, 1814; d. Jan. 7, 1851. Issue: i. Martha W6. b. July 12, 1841; d. Nov. 18, 1876. Never married. || p.326: Rev. John S4. Willson, m. Martha Waggener, (p. 324). Issue-Continued: (i) Annie7. (ii) Blanche7. (iii) Artumea7. ii. Bettie May6, b. Sept. 27, 1843; m., Feb. 15, 1869, W. E. Collard (Judge ...); b. Oct. 3, 1839. Issue: Hallie Garnett7, b. Apr. 7, 1874; Roger Lee7, b. Oct. 1, 1876, m. Florence King; Willie E7., b. Jan. 9, 1879. iii. Leatitia6. III. Luther M5. Willson, b. Mar. 18, 1822; d. Oct. 14, 1835. IV. Mary Franklin5 Willson, b. Jan. 31, 1824; d. Oct. 22, 1883; m., Mar. 18, 1843, James H. Bagby. Issue: Henry Dudley6, b. Feb. 11, 1844, d. in battle May 18, 1864; Luther William6, b. Aug., 1846; Ermine C6., b. Dec. 16, 1848, m. Jan. 23, 1879 John S. Carrington, M.D.; Rev. Wm. Buck6, Missionary of the Baptist Church to Brazil since 1880, b. Nov. 11, 1855, m. 1880 Anne Luther, b. Mar. 20, 2856 [misprint]; James Franklin6, b. Aug. 14, 1857, m. Mar. 4, 1885 Sallie Rowe. || p.324 also: Aaron4 Trabue, m. 2d. Martha Cheatham (p. 319). Issue: VIII. Harriet N5., b. Nov. 23, 1836. IX. Letitia5, b. July 27, 1838; m. Oct. 19, 1857 Jacob S. Darby. X. Martha G5., b. Apr. 29, 1840; d. Oct. 5, 1877; m. Nov. 22, 1860 A. Todd Linberger. XI. Maviah N5., b. Apr. 18, 1843. XII. Flavius J5., b. Feb. 12, 1846. XIII. Aaron5, b. Sept. 3, 1848; d. June 10, 1862. XIV. Roselyn5, b. Mar. 13, 1851. XV. Ellen F5., b. June 19, 1855; m. Oct. 19, 1875 John H. Simmons.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Elizabeth Trabue",
+    "rel": "spouse of",
+    "b": "Fenelon R. Willson",
+    "words": "Elizabeth Trabue, m. Fenelon R. Willson",
+    "stated": true
+   },
+   {
+    "a": "Rev. John Slater Willson",
+    "rel": "child of",
+    "b": "Elizabeth Trabue and Fenelon R. Willson",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Leatitia Willson",
+    "rel": "child of",
+    "b": "Elizabeth Trabue and Fenelon R. Willson",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Olympia Willson",
+    "rel": "child of",
+    "b": "Elizabeth Trabue and Fenelon R. Willson",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Olympia Willson",
+    "rel": "spouse of",
+    "b": "Haskins D. Trabue",
+    "words": "m., Nov. 20, 1816, Haskins D. Trabue (p. 319)",
+    "stated": true
+   },
+   {
+    "a": "Rev. John Slater Willson",
+    "rel": "spouse of",
+    "b": "Martha Waggener",
+    "words": "m., May 11, 1818, Martha Waggener",
+    "stated": true
+   },
+   {
+    "a": "Ermina Slater Willson",
+    "rel": "child of",
+    "b": "Rev. John S. Willson and Martha Waggener",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Luther M. Willson",
+    "rel": "child of",
+    "b": "Rev. John S. Willson and Martha Waggener",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Mary Franklin Willson",
+    "rel": "child of",
+    "b": "Rev. John S. Willson and Martha Waggener",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Mary Franklin Willson",
+    "rel": "spouse of",
+    "b": "James H. Bagby",
+    "words": "m., Mar. 18, 1843",
+    "stated": true
+   },
+   {
+    "a": "Aaron Trabue",
+    "rel": "spouse of",
+    "b": "Martha Cheatham",
+    "words": "m. 2d. Martha Cheatham",
+    "stated": true
+   },
+   {
+    "a": "Harriet N. Trabue",
+    "rel": "child of",
+    "b": "Aaron Trabue and Martha Cheatham",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Letitia Trabue",
+    "rel": "child of",
+    "b": "Aaron Trabue and Martha Cheatham",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Martha G. Trabue",
+    "rel": "child of",
+    "b": "Aaron Trabue and Martha Cheatham",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Maviah N. Trabue",
+    "rel": "child of",
+    "b": "Aaron Trabue and Martha Cheatham",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Flavius J. Trabue",
+    "rel": "child of",
+    "b": "Aaron Trabue and Martha Cheatham",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Aaron Trabue",
+    "rel": "child of",
+    "b": "Aaron Trabue and Martha Cheatham",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Roselyn Trabue",
+    "rel": "child of",
+    "b": "Aaron Trabue and Martha Cheatham",
+    "words": "Issue:",
+    "stated": true
+   },
+   {
+    "a": "Ellen F. Trabue",
+    "rel": "child of",
+    "b": "Aaron Trabue and Martha Cheatham",
+    "words": "Issue:",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Olympia Willson": "b. Nov. 20, 1798; d. Dec. 2, 1860; m. Nov. 20, 1816"
+  },
+  "informant": "compiler of the book; no source cited on these pages",
+  "doubts": "Page 325 is missing, so child II of John S. Willson is not visible. Small raised numbers are generations. '2856' is a misprint in the book."
+ },
+ "hu-021.jpg": {
+  "what": "Civil birth register entry no. 18, Németkeresztur, Hungary, 26 February 1904",
+  "is_original": "handwritten original (printed form; signatures marked s.k., so this is the official second copy, certified by the registrar)",
+  "text": "18 szám. Kelt Németkereszturott 1904 (ezer kilencszáznégy) évi február hó 26 (huszonhatodik) napján. Megjelent ... Stockmayer Antalné Sommer Teréz, bába, lakóhelye Németkeresztur ... A törvényes atya: néhai Böhm István, római katholikus, napszámos, lakóhelye Németkeresztur, születéshelye Németkeresztur, életkora 33 éves. Az anya: özvegy Böhm Istvánné Pultz Teréz, római-katholikus, napszámosnő, lakóhelye Németkeresztur, születéshelye Németkeresztur, 30 éves. A születés: Németkeresztur, 1904 február 25 délelőtt ½10 (fél tíz) óra. A gyermek: leány, római-katholikus, Zsuzsanna. Megjegyzés: Bejelentő bába kijelenti, hogy a szülésnél közreműködött. A törvényes atya 1903 (ezerkilencszázhárom) évi szeptember hó 17 (tizenhetikén) halt meg. Halálesete ezen anyakönyvi kerület halotti anyakönyvének 1903 évi 99 száma alatt van bejegyezve. Woditsch Károly s.k. anyakönyvvezető; Theresia Stockmayer s.k. bejelentő.",
+  "english": "No. 18. Németkeresztur, 26 Feb 1904. Teréz Sommer, wife of Antal Stockmayer, midwife, of Németkeresztur, reported this birth. Legitimate father: the late István Böhm, Roman Catholic, day labourer, lived and born in Németkeresztur, 33. Mother: Teréz Pultz, widow of István Böhm, Roman Catholic, woman day labourer, lived and born in Németkeresztur, 30. Birth: Németkeresztur, 25 Feb 1904, half past nine in the morning. Child: girl, Roman Catholic, Zsuzsanna. Note: the midwife says she helped at the birth. The legitimate father died 17 Sept 1903; his death is entered as no. 99 of 1903 in this district's death register.",
+  "relations": [
+   {
+    "a": "Böhm István",
+    "rel": "father of",
+    "b": "Zsuzsanna [Böhm]",
+    "words": "A törvényes atya: néhai Böhm István",
+    "stated": true
+   },
+   {
+    "a": "Pultz Teréz",
+    "rel": "mother of",
+    "b": "Zsuzsanna [Böhm]",
+    "words": "Az anya: özvegy Böhm Istvánné Pultz Teréz",
+    "stated": true
+   },
+   {
+    "a": "Pultz Teréz",
+    "rel": "spouse of",
+    "b": "Böhm István",
+    "words": "özvegy Böhm Istvánné (widow of)",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Zsuzsanna": "born 25 Feb 1904, 9:30 am, after her father's death",
+   "Böhm István": "33, day labourer, died 17 Sept 1903",
+   "Pultz Teréz": "30, born Németkeresztur"
+  },
+  "informant": "Stockmayer Antalné Sommer Teréz, midwife",
+  "doubts": "Names are clear."
+ },
+ "hu-132.jpg": {
+  "what": "Civil death register entry no. 99, Németkeresztur, Hungary, 17 September 1903",
+  "is_original": "handwritten original (printed form; signatures marked s.k., official second copy certified by the registrar)",
+  "text": "99 szám. Kelt Németkereszturott 1903 szeptember hó 17 napján. Megjelent ... Pultz Mihály, kisbirtokos, lakóhelye Németkeresztur ... Az elhunyt: Böhm István, római-katholikus, kisbirtokos, lakóhelye Németkeresztur, születéshelye Németkeresztur, életkora 33 (harminczhárom) éves; házastársának neve: Böhm Istvánné Pultz Teréz; atyjának: Böhm István kisbirtokos néhai - Németkeresztur; anyjának: özvegy Böhm Istvánné Schöller Zsuzsanna Németkeresztur. A halál: Németkeresztur, 1903 szeptember 17 délelőtt 7 óra; oka: tüdőgyuladás. Megjegyzés: Bejelentőnek a halálesetről közvetlen tudomása van, és a bejelentéssel megbizatott. Woditsch Károly s.k.; Pultz Michael s.k. bejelentő.",
+  "english": "No. 99. Németkeresztur, 17 Sept 1903. Mihály Pultz, smallholder, of Németkeresztur, reported this death. Dead: István Böhm, Roman Catholic, smallholder, lived and born in Németkeresztur, 33. Spouse: Teréz Pultz. Father: the late István Böhm, smallholder, Németkeresztur. Mother: Zsuzsanna Schöller, widow of István Böhm, Németkeresztur. Died 17 Sept 1903 at 7 in the morning, of pneumonia. Note: the informant knows of the death directly and was asked to report it.",
+  "relations": [
+   {
+    "a": "Böhm István (late, smallholder)",
+    "rel": "father of",
+    "b": "Böhm István (died 1903)",
+    "words": "atyjának családi és utóneve: Böhm István kisbirtokos néhai",
+    "stated": true
+   },
+   {
+    "a": "Schöller Zsuzsanna",
+    "rel": "mother of",
+    "b": "Böhm István (died 1903)",
+    "words": "anyjának családi és utóneve: özvegy Böhm Istvánné Schöller Zsuzsanna",
+    "stated": true
+   },
+   {
+    "a": "Schöller Zsuzsanna",
+    "rel": "spouse of",
+    "b": "Böhm István (father)",
+    "words": "özvegy Böhm Istvánné (widow of)",
+    "stated": true
+   },
+   {
+    "a": "Pultz Teréz",
+    "rel": "spouse of",
+    "b": "Böhm István (died 1903)",
+    "words": "házastársának: Böhm Istvánné Pultz Teréz",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Böhm István": "33, smallholder (kisbirtokos), died 17 Sept 1903, 7 am, pneumonia",
+   "Schöller Zsuzsanna": "widow, alive 1903 by the wording, Németkeresztur"
+  },
+  "informant": "Pultz Mihály (signed Michael Pultz), smallholder; kinship to the dead man or his wife not stated",
+  "doubts": "Schöller is clear. The o has two dots."
+ },
+ "hu-010.jpg": {
+  "what": "Baptism register entry no. 53 of 1895, Németkeresztur house 395, May 1895. Cut from a wider page in two strips, column headings not visible",
+  "is_original": "handwritten original",
+  "text": "53. | 1895 Május 5. | 6. | Teréz | - | nő | törvényes | - || Pőhm István napszámos és Pultz Teréz neje; mindkettő róm. kath. | Német-Keresztur 395. | Fennesz János gazda és Gansrigler Teréz neje; róm. kath. | Ugyanaz.",
+  "english": "No. 53. May 1895, 5th [born], 6th [baptised]. Teréz, female, legitimate. István Pőhm, day labourer, and his wife Teréz Pultz, both Roman Catholic. Németkeresztur 395. János Fennesz, farmer, and his wife Teréz Gansrigler, Roman Catholic. 'The same.'",
+  "relations": [
+   {
+    "a": "Pőhm István",
+    "rel": "father of",
+    "b": "Teréz",
+    "words": "named in the parents' place of the entry, with 'törvényes' (legitimate); the heading is not in the image",
+    "stated": true
+   },
+   {
+    "a": "Pultz Teréz",
+    "rel": "mother of",
+    "b": "Teréz",
+    "words": "same",
+    "stated": true
+   },
+   {
+    "a": "Pultz Teréz",
+    "rel": "spouse of",
+    "b": "Pőhm István",
+    "words": "neje (his wife)",
+    "stated": true
+   },
+   {
+    "a": "Fennesz János and Gansrigler Teréz",
+    "rel": "godparents of",
+    "b": "Teréz",
+    "words": "second couple in the row; godparents by position, heading not visible",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Teréz": "5 May 1895 [birth] and 6 May 1895 [baptism]; house 395",
+   "Pőhm István": "day labourer"
+  },
+  "informant": "not stated",
+  "doubts": "Surname begins with P: Pőhm. Mother's surname has an odd ending, 'Pultz' or 'Pultzy/Pulty[?]'. Fennesz could be Fennesz or Femesz; Gansrigler could be Gansriegler. That the two dates are birth and baptism, and that the second couple are godparents, is from position only."
+ },
+ "hu-052.jpg": {
+  "what": "Civil marriage register entry no. 9, Sopronkeresztur, Hungary, 16 September 1917",
+  "is_original": "handwritten original (signatures marked s.k., so the official second copy)",
+  "text": "9. Sopronkeresztur 1917 szeptember 16. | Artner István őrvezető a cs. és kir. 5. számu árkász zászlóaljban Komárom, ács segéd, r. kath, szül. 1895. junius 2. Katonai állomáshelye: Komárom. | Artner András, néhai Kremsner Katalin. | Böhm Mária földm. napszámos r. kath szül. 1898 január 2. lakhelye: Sopronkeresztur. | néhai Böhm István özv. Pultz Terézia. | Kremsner János Sopronkeresztur, Böhm József Sopronkeresztur. || Johann Kremsner sk. tanu; Böhm Josef sk. tanu; Stefan Artner sk. férj; Mária Böhm sk. feleség; Udvardy Ferencz sk. anyakönyvvezető",
+  "english": "No. 9. Sopronkeresztur, 16 Sept 1917. István Artner, lance corporal in the Imperial and Royal 5th Sapper Battalion, Komárom, journeyman carpenter, Roman Catholic, born 2 June 1895, stationed at Komárom. His parents: András Artner, the late Katalin Kremsner. Mária Böhm, farm day labourer, Roman Catholic, born 2 Jan 1898, lives in Sopronkeresztur. Her parents: the late István Böhm, widow Terézia Pultz. Witnesses: János Kremsner and József Böhm, both of Sopronkeresztur.",
+  "relations": [
+   {
+    "a": "Artner István",
+    "rel": "spouse of",
+    "b": "Böhm Mária",
+    "words": "signed as férj (husband) and feleség (wife)",
+    "stated": true
+   },
+   {
+    "a": "Artner András",
+    "rel": "father of",
+    "b": "Artner István",
+    "words": "parents' column next to the groom",
+    "stated": true
+   },
+   {
+    "a": "Kremsner Katalin",
+    "rel": "mother of",
+    "b": "Artner István",
+    "words": "parents' column next to the groom",
+    "stated": true
+   },
+   {
+    "a": "Böhm István",
+    "rel": "father of",
+    "b": "Böhm Mária",
+    "words": "parents' column next to the bride: néhai Böhm István",
+    "stated": true
+   },
+   {
+    "a": "Pultz Terézia",
+    "rel": "mother of",
+    "b": "Böhm Mária",
+    "words": "parents' column next to the bride: özv. Pultz Terézia",
+    "stated": true
+   },
+   {
+    "a": "Böhm József",
+    "rel": "witness; kin to",
+    "b": "Böhm Mária",
+    "words": "surname only",
+    "stated": false
+   }
+  ],
+  "details": {
+   "Artner István": "born 2 June 1895, carpenter's journeyman, lance corporal",
+   "Böhm Mária": "born 2 Jan 1898, farm day labourer",
+   "Böhm István": "dead by 1917",
+   "Pultz Terézia": "widow in 1917"
+  },
+  "informant": "the couple",
+  "doubts": "Column headings are not in the image; the parents' columns are clear from layout. Birthplaces are not given here."
+ }
+}
