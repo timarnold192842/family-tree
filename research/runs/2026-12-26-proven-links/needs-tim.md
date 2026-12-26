@@ -5,3 +5,5 @@
 3. **FamilySearch, Henrico County, Virginia, 1729 to 1731:** the will of Magdalene Chastain. Should name John James Trabue as her son, the weakest step in that line.
 4. **FamilySearch, Goochland County, Virginia, May 1743:** the will of Bartholomew Dupuy. And **Cumberland County, February 1775:** John James Dupuy.
 5. **Internet Archive, borrow for an hour (needs your sign-in):** Leslie Luther, *The Luther Family in America* (1976), entry 1033, Joseph Hill Luther of Warren. It should name his parents. https://archive.org/details/lutherfamilyinam00luth
+6. **FamilySearch, 1900 census, Greene County, Mississippi:** Charles M. Hillman with Joseph, about 7. With the typed Byrd history this should prove h16.
+7. **Portal to Texas History, by hand (it bars programs like this one):** S. D. Smith, 1900 to 1925, Bandera and Uvalde; G. W. Lindsey, January and February 1944.

@@ -8879,5 +8879,67 @@
   "url": "https://archive.org/details/ourfamilycirclec00mill",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᐬ",
+  "name": "\"Clarke Memorial College Alumni,\" The Baptist Record (Mississippi), September 2, 1915, page 3",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1915-09-02",
+  "viewed": "December 26, 2026",
+  "doc": "1915-09-02-joseph-hillman-teacher-neely",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h8"
+  ],
+  "url": "https://archive.org/details/19150902_201709",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐭ",
+  "name": "Elbert County sheriff's sales, Daily Chronicle & Sentinel (Augusta, Georgia), March 31, 1852, page 3",
+  "kind": "record",
+  "publisher": "Georgia Historic Newspapers",
+  "date": "1852-03-31",
+  "viewed": "December 26, 2026",
+  "doc": "1852-03-31-sheriff-sale-george-s-butler",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h36"
+  ],
+  "url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015215/1852-03-31/ed-1/seq-3/",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐮ",
+  "name": "Ruth White and Sue Cain, Hezekiah Byrd and Descendants, page 28, no. 188",
+  "kind": "source",
+  "publisher": "Pascagoula Public Library, on the Internet Archive",
+  "date": "No date",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Joseph L. \"Bud\" Hillman, December 23, 1892, to January 12, 1972, was the son of Charles and Virginia Hillman.",
+   "He married Carrie Harvison, who was born January 27, 1897, and died February 11, 1920.",
+   "Her parents were John C. Harvison, a Confederate veteran wounded at Atlanta, and his second wife, Jane Byrd.",
+   "Both are buried at Washington Church Cemetery, Neely.",
+   "A typed family history. It gives no source for this entry."
+  ],
+  "people": [
+   "h8",
+   "h16",
+   "h17"
+  ],
+  "url": "https://archive.org/details/byrd_20240508",
+  "note": "",
+  "covers": []
  }
 ]

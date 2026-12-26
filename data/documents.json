@@ -3694,6 +3694,32 @@
   "u": ""
  },
  {
+  "id": "c-55dce6",
+  "f": "documents/c-55dce6.jpg",
+  "t": "documents/c-55dce6.jpg",
+  "w": 1260,
+  "h": 981,
+  "d": "",
+  "y": 0,
+  "title": "Ruth White and Sue Cain, Hezekiah Byrd and Descendants, page 28, no. 188",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "h8",
+   "h16",
+   "h17"
+  ],
+  "place": "",
+  "src": "Ruth White and Sue Cain, Hezekiah Byrd and Descendants, page 28, no. 188, Pascagoula Public Library, on the Internet Archive, No date",
+  "url": "https://archive.org/details/byrd_20240508",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
   "id": "c-905223",
   "f": "documents/c-905223.jpg",
   "t": "documents/c-905223.jpg",
@@ -9156,6 +9182,39 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1852-03-31-sheriff-sale-george-s-butler",
+  "f": "documents/1852-03-31-sheriff-sale-george-s-butler.jpg",
+  "t": "thumbs/1852-03-31-sheriff-sale-george-s-butler.webp",
+  "w": 1000,
+  "h": 980,
+  "d": "1852-03-31",
+  "y": 1852,
+  "title": "A girl named Marth, to be sold for a debt",
+  "kind": "Newspaper",
+  "g": "Records",
+  "text": "The sheriff of Elbert County, Georgia, announced a sale. Among the things to go was \"one Negro Girl by the name of MARTH, as the property of George S. Butler,\" to pay a debt he owed Martin Deadwyler. The line comes after store goods, a buggy and a sofa that belonged to another man. The notice doesn't say how old she was, and we don't know if she was sold or to whom.",
+  "p": [
+   "h36"
+  ],
+  "place": "Elbert County, Georgia",
+  "src": "Elbert County sheriff's sales, Daily Chronicle & Sentinel (Augusta, Georgia), March 31, 1852, page 3",
+  "url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015215/1852-03-31/ed-1/seq-3/",
+  "lic": "Published 1852, public domain. Page image from Georgia Historic Newspapers.",
+  "r": [
+   [
+    "Marth",
+    "To be sold for George S. Butler's debt.",
+    0.012,
+    0.8172,
+    0.9639,
+    0.1828
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "This is probably our George Snellings Butler, who was born in Elbert County and was 43 or 44. But another George S. Butler there isn't ruled out."
  },
  {
   "id": "1852-05-10-will-henry-yarborough",
@@ -16189,6 +16248,39 @@
   "o": "",
   "e": "",
   "u": "The name Sturm is hard to read here."
+ },
+ {
+  "id": "1915-09-02-joseph-hillman-teacher-neely",
+  "f": "documents/1915-09-02-joseph-hillman-teacher-neely.jpg",
+  "t": "thumbs/1915-09-02-joseph-hillman-teacher-neely.webp",
+  "w": 1100,
+  "h": 1322,
+  "d": "1915-09-02",
+  "y": 1915,
+  "title": "Joseph Hillman, teacher at Neely",
+  "kind": "Newspaper",
+  "g": "Records",
+  "text": "The Baptist Record of Mississippi listed what the graduates of Clarke Memorial College were doing. In the class of 1914-15 is \"Jos. L. Hillman, Teacher, Neely, Miss.\" Bud Hillman was 22. Neely was home, and he taught school for years.",
+  "p": [
+   "h8"
+  ],
+  "place": "Neely, Greene County, Mississippi",
+  "src": "\"Clarke Memorial College Alumni,\" The Baptist Record (Mississippi), September 2, 1915, page 3",
+  "url": "https://archive.org/details/19150902_201709",
+  "lic": "Published 1915, in the public domain in the United States. Page image from the Internet Archive.",
+  "r": [
+   [
+    "Joseph L. Hillman",
+    "Teacher at Neely.",
+    0.0563,
+    0.6989,
+    0.8028,
+    0.0484
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "No parents or age are given. The name, the work and the place all fit him."
  },
  {
   "id": "1915-hamilton-champion-paper-mill",

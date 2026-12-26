@@ -21,3 +21,4 @@ Started 2026-12-26 15:07. Limit 3 hours. Branch run/2026-12-26-proven-links.
 - 15:45 Q5 done. h46 to h23 now rests on two printed sources that say so. New record: the 1895 Jaudon biography. Added h190 Thomas Polhill (probable) and h191 Thirza Lawton (possible). No record found for Joseph Hill Luther's parents. The Samuel Luther claim was in print by 1872 but nobody gives the steps, so it stays off the tree.
 - Library of Congress answered 503 to the Luther search. Newspapers there were not searched for them.
 - 15:45 Started: Undeutsch before 1583, in the free Plauen journal.
+- 15:55 Q4, partly. No obituary found. New: Bud Hillman's first wife, Carrie Harvison; his college and first school; a sheriff's notice of 1852. The Library of Congress server failed all afternoon, so Chronicling America counts as not searched. The Portal to Texas History bars this kind of program by name, so it was left alone.

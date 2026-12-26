@@ -9190,5 +9190,59 @@
   "original": "",
   "english": "",
   "unsure": "It is a story told to encourage readers. The names and the relationship are plain."
+ },
+ {
+  "file": "1915-09-02-joseph-hillman-teacher-neely.jpg",
+  "date": "1915-09-02",
+  "title": "Joseph Hillman, teacher at Neely",
+  "kind": "Newspaper",
+  "text": "The Baptist Record of Mississippi listed what the graduates of Clarke Memorial College were doing. In the class of 1914-15 is \"Jos. L. Hillman, Teacher, Neely, Miss.\" Bud Hillman was 22. Neely was home, and he taught school for years.",
+  "people": [
+   "h8"
+  ],
+  "place": "Neely, Greene County, Mississippi",
+  "source": "\"Clarke Memorial College Alumni,\" The Baptist Record (Mississippi), September 2, 1915, page 3",
+  "url": "https://archive.org/details/19150902_201709",
+  "licence": "Published 1915, in the public domain in the United States. Page image from the Internet Archive.",
+  "regions": [
+   {
+    "label": "Joseph L. Hillman",
+    "note": "Teacher at Neely.",
+    "x": 0.0563,
+    "y": 0.6989,
+    "w": 0.8028,
+    "h": 0.0484
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "No parents or age are given. The name, the work and the place all fit him."
+ },
+ {
+  "file": "1852-03-31-sheriff-sale-george-s-butler.jpg",
+  "date": "1852-03-31",
+  "title": "A girl named Marth, to be sold for a debt",
+  "kind": "Newspaper",
+  "text": "The sheriff of Elbert County, Georgia, announced a sale. Among the things to go was \"one Negro Girl by the name of MARTH, as the property of George S. Butler,\" to pay a debt he owed Martin Deadwyler. The line comes after store goods, a buggy and a sofa that belonged to another man. The notice doesn't say how old she was, and we don't know if she was sold or to whom.",
+  "people": [
+   "h36"
+  ],
+  "place": "Elbert County, Georgia",
+  "source": "Elbert County sheriff's sales, Daily Chronicle & Sentinel (Augusta, Georgia), March 31, 1852, page 3",
+  "url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015215/1852-03-31/ed-1/seq-3/",
+  "licence": "Published 1852, public domain. Page image from Georgia Historic Newspapers.",
+  "regions": [
+   {
+    "label": "Marth",
+    "note": "To be sold for George S. Butler's debt.",
+    "x": 0.012,
+    "y": 0.8172,
+    "w": 0.9639,
+    "h": 0.1828
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "This is probably our George Snellings Butler, who was born in Elbert County and was 43 or 44. But another George S. Butler there isn't ruled out."
  }
 ]
