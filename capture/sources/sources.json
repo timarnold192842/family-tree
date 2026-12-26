@@ -8769,5 +8769,46 @@
   "url": "https://www.familysearch.org/search/catalog/127714",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᐧ",
+  "name": "Will of John James Trabue, Chesterfield County Will Book 3, page 79, printed in Lillie DuPuy VanCulin Harper, Colonial Men and Times (Philadelphia, 1916), pages 215 to 217",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1775-10-10",
+  "viewed": "December 26, 2026",
+  "doc": "1775-10-10-will-john-james-trabue",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h362",
+   "h363",
+   "h181",
+   "h726"
+  ],
+  "url": "https://archive.org/details/colonialmentimes00harp/page/n508/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐨ",
+  "name": "Will of John James Dupuy, proved in Cumberland County, February 27, 1775, printed in B. H. Dupuy, The Huguenot Bartholomew Dupuy and his Descendants (Louisville, 1908), pages 157 to 162",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1775-02-09",
+  "viewed": "December 26, 2026",
+  "doc": "1775-02-09-will-john-james-dupuy",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h726",
+   "h363",
+   "h727"
+  ],
+  "url": "https://archive.org/details/huguenotbartholo00dupu/page/158/mode/1up",
+  "note": "",
+  "covers": []
  }
 ]

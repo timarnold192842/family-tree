@@ -1,0 +1,443 @@
+[
+ {
+  "image": "1853-06-23-harburg-passenger-list.jpg",
+  "field": "unsure",
+  "ours": "First names are abbreviated, so the full forms are our reading.",
+  "page_says": "Six Zills in a row with ages and sex. No relationship is written.",
+  "fix": "First names are abbreviated, so the full forms are our reading. The list doesn't say how the six are related. Father, wife and children are our reading of the ages and order.",
+  "confidence": "sure",
+  "why": "Relationships are stated as fact, but the list has no column for them."
+ },
+ {
+  "image": "1853-06-23-harburg-zill-family.jpg",
+  "field": "unsure",
+  "ours": "First names are abbreviated.",
+  "page_says": "No relationships are written.",
+  "fix": "First names are abbreviated. The list doesn't say how the six are related. That is our reading of the ages and order.",
+  "confidence": "sure",
+  "why": "Same point as the full page."
+ },
+ {
+  "image": "1870-06-10-census-bangor-zill.jpg",
+  "field": "original",
+  "ours": "25 Zill, Friedrick, 63, M, W; occupation unclear; Bavaria",
+  "page_says": "Occupation reads 'Boot & Shoemaker', faint. Real estate and personal property look like 400 and 400.",
+  "fix": "25 Zill, Friedrick, 63, M, W; boot & shoemaker (?); 400 (?); 400 (?); Bavaria",
+  "confidence": "likely",
+  "why": "Enlarged, 'Bo..' then a dark overwritten sign then 'Shoemak..' can be made out."
+ },
+ {
+  "image": "1870-06-10-census-bangor-zill.jpg",
+  "field": "unsure",
+  "ours": "Friedrich's occupation, the first names",
+  "page_says": "Looks like 'Boot & Shoemaker'.",
+  "fix": "Friedrich's occupation looks like boot and shoemaker, but it is faint. The first names",
+  "confidence": "likely",
+  "why": "The trade can be partly read. Keeps the doubt."
+ },
+ {
+  "image": "1870-06-10-census-zill-family.jpg",
+  "field": "original",
+  "ours": "25 Zill, Friedrick, 63, M, W; occupation unclear; Bavaria",
+  "page_says": "Occupation reads 'Boot & Shoemaker', faint. Real estate and personal property look like 400 and 400.",
+  "fix": "25 Zill, Friedrick, 63, M, W; boot & shoemaker (?); 400 (?); 400 (?); Bavaria",
+  "confidence": "likely",
+  "why": "Enlarged, 'Bo..' then a dark overwritten sign then 'Shoemak..' can be made out."
+ },
+ {
+  "image": "1870-06-10-census-zill-family.jpg",
+  "field": "unsure",
+  "ours": "Friedrich's occupation, the first names",
+  "page_says": "Looks like 'Boot & Shoemaker'.",
+  "fix": "Friedrich's occupation looks like boot and shoemaker, but it is faint. The first names",
+  "confidence": "likely",
+  "why": "The trade can be partly read. Keeps the doubt."
+ },
+ {
+  "image": "1870-06-11-census-bangor-arnold.jpg",
+  "field": "original",
+  "ours": "16 Arnold, George, age unreadable,",
+  "page_says": "The age looks like 42. The 2 is clear, the first digit is faint.",
+  "fix": "16 Arnold, George, 42 (?),",
+  "confidence": "likely",
+  "why": "Fits his age of 51 in June 1880."
+ },
+ {
+  "image": "1870-06-11-census-bangor-arnold.jpg",
+  "field": "original",
+  "ours": "17 Barbara, age unreadable,",
+  "page_says": "The age looks like 42. The 4 is visible, the second digit is faint.",
+  "fix": "17 Barbara, 42 (?),",
+  "confidence": "likely",
+  "why": "Fits her age of 52 in June 1880 and her 1828 birth."
+ },
+ {
+  "image": "1870-06-11-census-arnold-family.jpg",
+  "field": "original",
+  "ours": "16 Arnold, George, age unreadable,",
+  "page_says": "The age looks like 42. The 2 is clear, the first digit is faint.",
+  "fix": "16 Arnold, George, 42 (?),",
+  "confidence": "likely",
+  "why": "Fits his age of 51 in June 1880."
+ },
+ {
+  "image": "1870-06-11-census-arnold-family.jpg",
+  "field": "original",
+  "ours": "17 Barbara, age unreadable,",
+  "page_says": "The age looks like 42. The 4 is visible, the second digit is faint.",
+  "fix": "17 Barbara, 42 (?),",
+  "confidence": "likely",
+  "why": "Fits her age of 52 in June 1880 and her 1828 birth."
+ },
+ {
+  "image": "1870-06-11-census-bangor-arnold.jpg",
+  "field": "unsure",
+  "ours": "Most ages are too faint to read.",
+  "page_says": "The 1870 form has no relationship column.",
+  "fix": "Most ages are too faint to read. The 1870 form does not say how people were related, so \"children\" is our reading.",
+  "confidence": "sure",
+  "why": "The text says 'seven children' as if the page did. The Zill record already carries this caution."
+ },
+ {
+  "image": "1880-06-28-census-monitor-kolb.jpg",
+  "field": "text",
+  "ours": "and his parents Mike and Kate in the next house.",
+  "page_says": "House 326: Meike, 52, head, and Kate, 62, wife. Nothing links them to Thomas in house 325.",
+  "fix": "and Mike and Kate Kolb in the next house. We think they were his parents, but the page doesn't say so. The census taker marked all four adults as unable to read or write.",
+  "confidence": "sure",
+  "why": "An 1880 census gives relationships only to the head of the same house. Columns 22 and 23 (cannot read, cannot write) are ticked for Thomas, Margaret, Mike and Kate; the ticks for the children are crossed out."
+ },
+ {
+  "image": "1880-06-28-census-monitor-kolb.jpg",
+  "field": "region label",
+  "ours": "Thomas's parents, next door.",
+  "page_says": "No relationship between the houses is written.",
+  "fix": "Next door. Probably Thomas's parents, though the page doesn't say.",
+  "confidence": "sure",
+  "why": "Relationship not on the page."
+ },
+ {
+  "image": "1880-06-28-census-kolb-families.jpg",
+  "field": "region label",
+  "ours": "Thomas's parents.",
+  "page_says": "No relationship between the houses is written.",
+  "fix": "Probably Thomas's parents, though the page doesn't say.",
+  "confidence": "sure",
+  "why": "Relationship not on the page."
+ },
+ {
+  "image": "1880-06-28-census-kolb-families.jpg",
+  "field": "text",
+  "ours": "numbered 325 and 326 in the order the census taker visited.",
+  "page_says": "Cannot read and cannot write are ticked for Thomas, Margaret, Mike and Kate.",
+  "fix": "numbered 325 and 326 in the order the census taker visited. All four adults are marked as unable to read or write.",
+  "confidence": "sure",
+  "why": "Hard fact left out."
+ },
+ {
+  "image": "1914-03-27-death-caroline-rezek-draves.jpg",
+  "field": "text",
+  "ours": "The clerk wrote her name as Caroline Kraft, probably mishearing Draves.",
+  "page_says": "Full name Caroline Kraft. Marital status: Married, not widowed.",
+  "fix": "The certificate calls her Caroline Kraft and says she was married, not widowed. The tree says August Draves died in 1895, so she may have married again, to a man named Kraft. Or the clerk may have misheard Draves. We don't know yet.",
+  "confidence": "likely",
+  "why": "The name and status are sure. A second marriage is a guess, but it explains both better than a mishearing does. Look for a Kraft marriage in Bay County after 1895, and Caroline Kraft in the 1900 and 1910 censuses."
+ },
+ {
+  "image": "1914-03-27-death-caroline-rezek-draves.jpg",
+  "field": "text",
+  "ours": "Her son Herman gave the details, and named",
+  "page_says": "Informant: Herman Drave(s), Beaver. No relationship is given.",
+  "fix": "Herman Draves, her son by our tree, gave the details, and named",
+  "confidence": "sure",
+  "why": "The page does not say he was her son."
+ },
+ {
+  "image": "1915-08-10-death-anna-barbara-zill-arnold.jpg",
+  "field": "text",
+  "ours": "The cause was heart weakness and old age.",
+  "page_says": "Birthplace: Berlin Germany.",
+  "fix": "The cause was heart weakness and old age. It gives her birthplace as Berlin, Germany, though the 1870 and 1880 censuses say Bavaria.",
+  "confidence": "sure",
+  "why": "A birthplace that conflicts with the other records is left out."
+ },
+ {
+  "image": "1929-01-21-death-william-m-grigg.jpg",
+  "field": "text",
+  "ours": "He had been sick for 17 days.",
+  "page_says": "Marital status: Widowed.",
+  "fix": "He had been sick for 17 days. The certificate calls him widowed, but Martha outlived him by nine months.",
+  "confidence": "sure",
+  "why": "The page conflicts with Martha's own certificate of October 14, 1929, at the same address."
+ },
+ {
+  "image": "1920-01-17-census-aragon-lee-countryman.jpg",
+  "field": "text",
+  "ours": "with no mortgage.",
+  "page_says": "Can read: no. Can write: no.",
+  "fix": "with no mortgage. She couldn't read or write.",
+  "confidence": "sure",
+  "why": "Hard fact left out. The 1910 census says she could do both."
+ },
+ {
+  "image": "1991-05-30-divorce-case-barbara-robert-lee.jpg",
+  "field": "region label",
+  "ours": "The county clerk should be able",
+  "page_says": "The authority named is the District Clerk.",
+  "fix": "The district clerk should be able",
+  "confidence": "sure",
+  "why": "The page names the District Clerk, not the county clerk."
+ },
+ {
+  "image": "1900-06-04-census-wolf-pen-lee.jpg",
+  "field": "region label",
+  "ours": "William Lee, 21, newly married",
+  "page_says": "Born July 1878, age 20.",
+  "fix": "William Lee, written down as 20 but born in July 1878, which makes him 21, newly married",
+  "confidence": "sure",
+  "why": "The age column says 20."
+ },
+ {
+  "image": "1900-06-14-census-cedartown-countryman.jpg",
+  "field": "text",
+  "ours": "with his wife, Mary, and three children.",
+  "page_says": "Mary: mother of 4 children, 3 living.",
+  "fix": "with his wife, Mary, and three children. Mary had had four children, so one had died.",
+  "confidence": "sure",
+  "why": "A child's death is left out."
+ },
+ {
+  "image": "1910-04-16-census-aragon-countryman.jpg",
+  "field": "text",
+  "ours": "May L., 13, was in school.",
+  "page_says": "Mary L., 13.",
+  "fix": "Mary L., 13, was in school.",
+  "confidence": "likely",
+  "why": "The word is formed the same way as 'Mary' for the mother two lines above."
+ },
+ {
+  "image": "1910-04-16-census-aragon-countryman.jpg",
+  "field": "region label",
+  "ours": "Then Howard, 15, May L., 13,",
+  "page_says": "Mary L., 13.",
+  "fix": "Then Howard, 15, Mary L., 13,",
+  "confidence": "likely",
+  "why": "Same as above."
+ },
+ {
+  "image": "1910-04-16-census-aragon-countryman.jpg",
+  "field": "region label",
+  "ours": "with his wife, Ida, and daughter, Josie.",
+  "page_says": "Ida: mother of 3 children, 1 living.",
+  "fix": "with his wife, Ida, and daughter, Josie. Ida had had three children, and only Josie was living.",
+  "confidence": "sure",
+  "why": "Two children's deaths are left out."
+ },
+ {
+  "image": "1910-04-25-census-wolf-pen-lee-brothers.jpg",
+  "field": "region label",
+  "ours": "his wife and four children, and Grady V., 16, brother.",
+  "page_says": "Will: M2, married 3 years. Wife: M1, 3 years, 2 children, 2 living. Children are 9, 6, 2 and 1. Grady: cannot read or write.",
+  "fix": "his wife and four children, and Grady V., 16, brother. It was Will's second marriage, three years old. His wife had two children of her own, so Jessie, 9, and the girl of 6 were probably from his first marriage. Grady couldn't read or write.",
+  "confidence": "sure",
+  "why": "A second marriage is on the page and left out. The children's mother is inferred from the counts, so it stays 'probably'."
+ },
+ {
+  "image": "1910-04-25-census-wolf-pen-lee-brothers.jpg",
+  "field": "region label",
+  "ours": "widowed, a farm laborer.",
+  "page_says": "Can read: no. Can write: no.",
+  "fix": "widowed, a farm laborer. He couldn't read or write.",
+  "confidence": "sure",
+  "why": "Literacy left out."
+ },
+ {
+  "image": "1951-09-29-obituary-maria-arnold.jpg",
+  "field": "text",
+  "ours": "Maria was born in Monitor Township and lived there all her life.",
+  "page_says": "'lifelong resident of bay county ... Born in Monitor township'",
+  "fix": "Maria was born in Monitor Township and lived in Bay County all her life.",
+  "confidence": "sure",
+  "why": "The obituary says lifelong resident of the county, not the township."
+ },
+ {
+  "image": "1879-12-31-marriage-countryman-yarbrough.jpg",
+  "field": "text",
+  "ours": "This is the page that proves Mary's maiden name.",
+  "page_says": "Names only: John Countryman and Mary Yarbrough. No ages or parents.",
+  "fix": "This page gives Mary's maiden name, as long as this is our couple, and the date and county fit.",
+  "confidence": "likely",
+  "why": "'Proves' is too strong. The page has nothing but the two names, and the tree does not grade this link as proven."
+ },
+ {
+  "image": "1880-06-22-census-bartow-yarbrough.jpg",
+  "field": "text",
+  "ours": "She was probably John's wife, counted twice.",
+  "page_says": "House 211, two houses on: Oliver Yarborough, Black, 33, laborer, born in South Carolina, with son Jerry, 9.",
+  "fix": "She was probably John's wife, counted twice. Two houses on is Oliver Yarborough, a Black laborer of 33, born in South Carolina, with his son Jerry, 9. The Yarbroughs came from South Carolina and enslaved people, so he may have been one of them. The page doesn't say.",
+  "confidence": "likely",
+  "why": "The entry is sure. The slavery link is only a guess from the shared name, place and birth state."
+ },
+ {
+  "image": "1931-05-27-death-mary-grigg-thompson.jpg",
+  "field": "text",
+  "ours": "at 53, of heart disease",
+  "page_says": "Born Feb 23, 1877. Age 54 years, 3 months, 4 days.",
+  "fix": "at 54, of heart disease",
+  "confidence": "sure",
+  "why": "The age box says 54, and the birth and death dates agree."
+ },
+ {
+  "image": "1820-census-york-countryman.jpg",
+  "field": "text",
+  "ours": "John Countryman, 45 or older, was farming ten lines down.",
+  "page_says": "John Countryman: males 2 under 10, 1 aged 10-15, 1 aged 16-25, 1 aged 26-44, and none in the 45-and-over column. Females 2 under 10, 1 aged 16-25, 1 aged 26-44, 1 aged 45 or over. Total 10.",
+  "fix": "John Countryman was farming ten lines down. The oldest man in his house was between 26 and 44. A woman there was 45 or older.",
+  "confidence": "sure",
+  "why": "The 45-and-over mark is in the women's columns. The men's 45-and-over column is blank on his line."
+ },
+ {
+  "image": "1921-04-08-death-john-gerhauser.jpg",
+  "field": "text",
+  "ours": "The cause was diabetes.",
+  "page_says": "Occupation: \"Indigent.\" Place of death: Saginaw County Home. Residence: Richland Township. Husband of Anna Gerhauser.",
+  "fix": "The cause was diabetes. In the space for his work, someone wrote \"Indigent,\" which means he had no money to live on.",
+  "confidence": "sure",
+  "why": "A hard fact on the page that was left out."
+ },
+ {
+  "image": "1921-04-08-death-john-gerhauser.jpg",
+  "field": "unsure",
+  "ours": "An undertaker gave the details, so they may be shaky.",
+  "page_says": "\"How long in U.S., if of foreign birth\" has a blurred two-digit number of years. It may be 50 or 30. It does not look like 67 or 68.",
+  "fix": "An undertaker gave the details, so they may be shaky. The number of years he'd been in the United States is blurred. It may be 50 or 30, and either one would mean he came after 1853.",
+  "confidence": "can't tell",
+  "why": "Bears on whether he is the John on the Celle, who would have been here almost 68 years. The scan is too small to settle the number."
+ },
+ {
+  "image": "1860-06-08-census-cassville-posey.jpg",
+  "field": "text",
+  "ours": "He and his wife had come from North Carolina and had seven children at home.",
+  "page_says": "Line 15, Sarah J., 13: \"Deaf caused ...\" with the rest lost in the fold. The same note was first written on line 14, for Sarah C., and crossed out.",
+  "fix": "He and his wife had come from North Carolina and had seven children at home. Sarah J., 13, was deaf. The clerk started to write the cause, but the rest is lost in the fold of the book.",
+  "confidence": "sure",
+  "why": "Disability column left out."
+ },
+ {
+  "image": "1870-07-15-census-bartow-posey.jpg",
+  "field": "text",
+  "ours": "In 1860 John owned land worth $4,000. Now the property columns are blank.",
+  "page_says": "\"Deaf\" in the disability column on the line of Sarah J., 22, smudged or struck through. The page total at the bottom also counts \"Deaf 1.\"",
+  "fix": "In 1860 John owned land worth $4,000. Now the property columns are blank. Sarah J., 22, was marked as deaf, as she was in 1860.",
+  "confidence": "likely",
+  "why": "Disability column left out. The word is smudged or struck, but the page total counts one deaf person and the 1860 census agrees."
+ },
+ {
+  "image": "1918-09-12-draft-card-homer-lee.jpg",
+  "field": "region label",
+  "ours": "His closest relative is his wife, Mary Lee.",
+  "page_says": "Nearest relative: Mary Lee, R.F.D. 5, Cedartown. No relationship is given.",
+  "fix": "His nearest relative is Mary Lee, at the same address. The card doesn't say how they were related, but his wife was Mary Lou.",
+  "confidence": "likely",
+  "why": "The card gives only a name and address. \"Wife\" comes from other records."
+ },
+ {
+  "image": "1925-03-02-death-william-kleinert.jpg",
+  "field": "text",
+  "ours": "His wife, Hilda, gave the family details.",
+  "page_says": "Marital status: married. The space for the wife's name is blank. Informant: Mrs. Hilda Kleinert, Munger, Route 2.",
+  "fix": "Mrs. Hilda Kleinert, probably his wife, gave the family details.",
+  "confidence": "likely",
+  "why": "The certificate never says how Hilda was related to him. Keep \"his wife\" if another record shows it."
+ },
+ {
+  "image": "1868-09-29-crow-estate-receipts.jpg",
+  "field": "text",
+  "ours": "His estate was shared out in sixty-dollar portions, and every child signed for one. The names are Leroy, Harriett, Hassie and Linton, who were young enough to need their mother Susan as guardian, and Nancy H. Crow, and C. J. Crow, and Martha J., whose husband R. L. Griffin signed for her.",
+  "page_says": "1867 (p. 210-211): Susan Crow, widow, signs as guardian for Hassaltine A., L. L., Linton and Nancy H., all minors. 1868 (p. 501): the 'four minor children' are Leroy, Harriett, Hassie and Linton. J. L. Luther signs as guardian for C. J. Crow. The full scans (p. 210, 499, 502) also show shares for W. P. Crow, S. J. (or T. J.) Crow, John F. Crow, J. L. and M. A. Luther, and M. F. Crow, under Luther's guardianship in 1867 and signing as M. F. Jones with J. P. Jones in 1868.",
+  "fix": "His estate was shared out in sixty-dollar portions, one round from his goods in 1867 and another from his land in 1868. Four children were young enough to need Susan, his widow, as guardian: Leroy, Harriett, Hassie and Linton. Harriett is probably the Nancy H. of the 1867 receipt. C. J. Crow was also under age and had J. L. Luther as guardian. R. L. Griffin signed for his wife, Martha J. Other pages of the same accounts, not shown here, give shares to W. P. Crow, S. J. Crow, John F. Crow, J. L. and M. A. Luther, and M. F. Crow, who was under age in 1867 and signed as M. F. Jones in 1868.",
+  "confidence": "sure",
+  "why": "The list leaves out at least five people who took shares, counts Nancy H. as a separate grown child when she was a minor under Susan and is probably Harriett, and doesn't say C. J. had a guardian. The minors didn't sign for themselves. That Nancy H. is Harriett is a likely reading, not stated. Checked on the full scans in research/bartow-round3/01-william-crow-returns-m. No Margaret Crow or Countryman is there, so the conclusion stands."
+ },
+ {
+  "image": "1868-09-29-crow-estate-receipts.jpg",
+  "field": "text",
+  "ours": "William Crow of Bartow County died about 1866.",
+  "page_says": "The court's bill on p. 211 charges for recording the sale of personal property on January 21, 1866, and for the estate's return for 1865.",
+  "fix": "William Crow of Bartow County died by January 1866, and probably in 1865 or before.",
+  "confidence": "likely",
+  "why": "An estate with a return for 1865 means he was already dead that year. The bill is on the full scan of p. 211; our image cuts off after its first line."
+ },
+ {
+  "image": "1868-09-29-crow-estate-receipts.jpg",
+  "field": "region label",
+  "ours": "R. L. Griffin and his wife, M. S. Griffin, taking her share as a legatee.",
+  "page_says": "Our image ends just before the signatures. The full scan of p. 501 does show 'R. L. Griffin, M. S. Griffin, Legatees of the Estate of William Crow.'",
+  "fix": "R. L. Griffin and his wife, M. S. Griffin, taking her share as a legatee. Their signatures are just below where this picture ends.",
+  "confidence": "sure",
+  "why": "The fact is right, but a reader can't see either name in the picture. Better still, re-crop the image from 03b_ReturnsV_M_p500-501 to take in the signatures."
+ },
+ {
+  "image": "1868-06-return-andrew-countryman.jpg",
+  "field": "unsure",
+  "ours": "The day in June is hard to read.",
+  "page_says": "'Sworn to and subscribed before me this the 20th June 1868' and 'filed in office June 20th 1868'. The 1880 settlement counts interest 'from 20th June 1868'.",
+  "fix": "The day is June 20.",
+  "confidence": "sure",
+  "why": "The clerk writes his zeros as two short strokes (see '10.20' and '255.00' on the same page), so it is 20, and the 1880 page confirms it. The date field can become 1868-06-20."
+ },
+ {
+  "image": "1908-dupuy-book-dupuy.jpg",
+  "field": "text",
+  "ours": "who married Susanna Levilain about 1728.",
+  "page_says": "'His estate at death included 2380 acres of land and not less than 35 negroes.'",
+  "fix": "who married Susanna Levilain about 1728. The book says he left 2,380 acres and at least 35 enslaved people.",
+  "confidence": "sure",
+  "why": "Slavery stated plainly on the page and left out."
+ },
+ {
+  "image": "1908-dupuy-book-dupuy.jpg",
+  "field": "unsure",
+  "ours": "Bartholomew's own wife, two generations earlier, is called Susanne Lavillon.",
+  "page_says": "John James is Bartholomew's child, so Bartholomew's wife is one generation above Susanna Levilain: her mother-in-law.",
+  "fix": "Bartholomew's own wife, one generation earlier, is called Susanne Lavillon.",
+  "confidence": "sure",
+  "why": "John James is listed under the heading 'Bartholomew Dupuy's Children'. Two generations is the distance to Olympia, not to Susanna."
+ },
+ {
+  "image": "1729-11-12-birth-olympia-dupuy.jpg",
+  "field": "text",
+  "ours": "He was her mother's father, or possibly her mother's brother, who had the same name.",
+  "page_says": "'had for godfather, Jean Levilain'. No relationship is given, and the mother is only 'Susane Dupui'.",
+  "fix": "The register doesn't say how he was related. He was probably her mother's father, or her mother's brother, who had the same name.",
+  "confidence": "sure",
+  "why": "A relationship stated as fact that the page doesn't give. The 1908 Dupuy book, too, says only 'probably a daughter of John Levilain, Sen.'"
+ },
+ {
+  "image": "1533-urban-hadlach-pausa.jpg",
+  "field": "text",
+  "ours": "In 1533 Urban Hadlach of Pausa stabbed his brother to death from behind.",
+  "page_says": "'1533 Urban Hadlach, der seinen Bruder hinterwärts totgestochen, auf Verhandlung des Rats zu Pausa ...' Pausa is where the council sat. His home isn't given.",
+  "fix": "In 1533 Urban Hadlach stabbed his brother to death from behind.",
+  "confidence": "sure",
+  "why": "The page doesn't say he lived in Pausa."
+ },
+ {
+  "image": "1533-urban-hadlach-pausa.jpg",
+  "field": "unsure",
+  "ours": "Urban had the same surname as our farmers and lived close by.",
+  "page_says": "His home isn't given, only that the Pausa council settled the case.",
+  "fix": "Urban had the same surname as our farmers, and his case was settled in Pausa, close by. This page doesn't say where he lived.",
+  "confidence": "sure",
+  "why": "Same point as in the text."
+ },
+ {
+  "image": "1535-soldier-at-unterreichenau.jpg",
+  "field": "text",
+  "ours": "for breaking into houses at Unterreichenau and going after the women.",
+  "page_says": "'auch frawen nottzerren wollen': he also tried to rape women.",
+  "fix": "for breaking into houses at Unterreichenau and trying to rape women.",
+  "confidence": "sure",
+  "why": "The text softens what the page says. Our own translation already has it right."
+ }
+]

@@ -6139,7 +6139,7 @@
   "title": "The price of a brother",
   "kind": "Book page",
   "g": "Records",
-  "text": "In 1533 Urban Hadlach of Pausa stabbed his brother to death from behind. The town council settled it, and he paid one silver schock and 20 groschen. The historian who found it in the accounts was surprised it was so little. On the same scale, hitting a man on the head with a spear cost 2 schock 20.",
+  "text": "In 1533 Urban Hadlach stabbed his brother to death from behind. The town council settled it, and he paid one silver schock and 20 groschen. The historian who found it in the accounts was surprised it was so little. On the same scale, hitting a man on the head with a spear cost 2 schock 20.",
   "p": [
    "49164",
    "98328"
@@ -6160,7 +6160,7 @@
   ],
   "o": "… aber was noch verwunderlicher ist, daß 1533 Urban Hadlach, der seinen Bruder „hinterwärts“ totgestochen, auf Verhandlung des Rats zu Pausa mit nur einem silbernen Schock 20 Gr. zu büßen hatte.",
   "e": "… but what is stranger still is that in 1533 Urban Hadlach, who had stabbed his brother to death from behind, had to pay a fine of only one silver schock and 20 groschen, by arrangement of the council at Pausa.",
-  "u": "Urban had the same surname as our farmers and lived close by. We don't know that he was family."
+  "u": "Urban had the same surname as our farmers, and his case was settled in Pausa, close by. This page doesn't say where he lived. We don't know that he was family."
  },
  {
   "id": "1535-soldier-at-unterreichenau",
@@ -6173,7 +6173,7 @@
   "title": "The soldier who climbed in",
   "kind": "Book page",
   "g": "Records",
-  "text": "On May 22, 1535, a wandering soldier named Hans Süß was locked up for breaking into houses at Unterreichenau and going after the women. He sat in the Pausa jail for nearly six weeks on three meals a day and plenty of beer. Under questioning he admitted to burning barns and helping to set fires in Plauen, and he was put to death. The accounts list what it all cost, down to the hangman's bar bills.",
+  "text": "On May 22, 1535, a wandering soldier named Hans Süß was locked up for breaking into houses at Unterreichenau and trying to rape women. He sat in the Pausa jail for nearly six weeks on three meals a day and plenty of beer. Under questioning he admitted to burning barns and helping to set fires in Plauen, and he was put to death. The accounts list what it all cost, down to the hangman's bar bills.",
   "p": [
    "49164",
    "24580"
@@ -6395,7 +6395,7 @@
   "title": "Olimpe Dupui",
   "kind": "Birth register",
   "g": "Records",
-  "text": "The parish register of the French at Manakin Town has Olympia: born November 12, 1729, daughter of Jean Jaque Dupui and Susane. Her godfather was Jean Levilain. He was her mother's father, or possibly her mother's brother, who had the same name.",
+  "text": "The parish register of the French at Manakin Town has Olympia: born November 12, 1729, daughter of Jean Jaque Dupui and Susane. Her godfather was Jean Levilain. The register doesn't say how he was related. He was probably her mother's father, or her mother's brother, who had the same name.",
   "p": [
    "h363",
    "h726",
@@ -6643,6 +6643,57 @@
   "u": "The same book has three more children of Nikolaus: Johann in 1747, Johann Valentin in 1750 and Anna Elisabeth in 1753. In 1750 the priest calls the mother Margaretha. That is either a slip or another wife."
  },
  {
+  "id": "1775-02-09-will-john-james-dupuy",
+  "f": "documents/1775-02-09-will-john-james-dupuy.jpg",
+  "t": "thumbs/1775-02-09-will-john-james-dupuy.webp",
+  "w": 1442,
+  "h": 2200,
+  "d": "1775-02-09",
+  "y": 1775,
+  "title": "John James Dupuy's will",
+  "kind": "Will",
+  "g": "Records",
+  "text": "John James Dupuy made his will on February 9, 1775. It was proved on February 27, so he died in between. He gives \"my daughter Olimph Trabue\" 200 acres in Amelia County, a feather bed, and four enslaved people: Stephen, a girl named Temp, a woman named Bettie, and Bettie's daughter Jene. He gives his granddaughter Susanna Trabue 30 pounds. In all he hands more than a dozen people to his children by name.",
+  "p": [
+   "h726",
+   "h363",
+   "h727"
+  ],
+  "place": "Cumberland County, Virginia",
+  "src": "Will of John James Dupuy, proved in Cumberland County, February 27, 1775, printed in B. H. Dupuy, The Huguenot Bartholomew Dupuy and his Descendants (Louisville, 1908), pages 157 to 162",
+  "url": "https://archive.org/details/huguenotbartholo00dupu/page/158/mode/1up",
+  "lic": "Public domain. Page images from the Internet Archive.",
+  "r": [
+   [
+    "His daughter Olympia",
+    "200 acres, and Stephen, Temp and Bettie.",
+    0.06,
+    0.0059,
+    0.89,
+    0.1419
+   ],
+   [
+    "Bettie's daughter Jene",
+    "Given to Olympia too, with \"their future increase.\"",
+    0.09,
+    0.1658,
+    0.79,
+    0.1005
+   ],
+   [
+    "His granddaughter Susanna Trabue",
+    "The 30 pounds her father later passed on.",
+    0.06,
+    0.2842,
+    0.81,
+    0.0883
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "This is printed from a clerk's copy. We haven't seen the will book itself. These are the parts about Olympia and the end. The whole will runs from page 157 to 162."
+ },
+ {
   "id": "1775-07-11-marriage-anton-fischer-dehler-fulda",
   "f": "documents/1775-07-11-marriage-anton-fischer-dehler-fulda.jpg",
   "t": "documents/1775-07-11-marriage-anton-fischer-dehler-fulda.jpg",
@@ -6666,6 +6717,66 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1775-10-10-will-john-james-trabue",
+  "f": "documents/1775-10-10-will-john-james-trabue.jpg",
+  "t": "thumbs/1775-10-10-will-john-james-trabue.webp",
+  "w": 1064,
+  "h": 2200,
+  "d": "1775-10-10",
+  "y": 1775,
+  "title": "John James Trabue's will",
+  "kind": "Will",
+  "g": "Records",
+  "text": "John James Trabue made his will on October 10, 1775, \"being weak of body.\" By December 21 he was dead, and his goods were being listed. He leaves his wife, Olymp, the upper part of the land they lived on. He names fourteen children, and Elizabeth is one of the four youngest. He also passes on 30 pounds left to his daughter Susannah by her grandfather, John James Duprey. The same gift is in the Dupuy will from that February, so the two wills back each other up. He held people in slavery and shared them out among his wife and children along with the horses and feather beds. The will counts them but gives none of their names.",
+  "p": [
+   "h362",
+   "h363",
+   "h181",
+   "h726"
+  ],
+  "place": "Chesterfield County, Virginia",
+  "src": "Will of John James Trabue, Chesterfield County Will Book 3, page 79, printed in Lillie DuPuy VanCulin Harper, Colonial Men and Times (Philadelphia, 1916), pages 215 to 217",
+  "url": "https://archive.org/details/colonialmentimes00harp/page/n508/mode/1up",
+  "lic": "Public domain. Page images from the Internet Archive.",
+  "r": [
+   [
+    "His wife",
+    "\"My beloved Wife Olymp.\"",
+    0.09,
+    0.1921,
+    0.72,
+    0.0602
+   ],
+   [
+    "Elizabeth",
+    "She shares \"the rest of the slaves\" with Samuel, Judith and Susannah.",
+    0.09,
+    0.5498,
+    0.72,
+    0.0531
+   ],
+   [
+    "The 30 pounds",
+    "Left to Susannah by her grandfather, John James Duprey.",
+    0.09,
+    0.5958,
+    0.72,
+    0.0602
+   ],
+   [
+    "He was dead by December",
+    "The inventory was taken on December 21, 1775.",
+    0.09,
+    0.9116,
+    0.71,
+    0.0743
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "This is a printed extract, and dots show where words were left out. We haven't seen the will book itself."
  },
  {
   "id": "1776-09-24-marriage-anton-fischer-jahn-fulda",
@@ -7381,7 +7492,7 @@
   "title": "Andrew Countryman in York District",
   "kind": "Census",
   "g": "Records",
-  "text": "Andrew Countryman was between 26 and 44, with a wife about the same age, three boys and three girls. Our Andrew was about 35 that year, and was in Georgia by 1830. John Countryman, 45 or older, was farming ten lines down.",
+  "text": "Andrew Countryman was between 26 and 44, with a wife about the same age, three boys and three girls. Our Andrew was about 35 that year, and was in Georgia by 1830. John Countryman was farming ten lines down. The oldest man in his house was between 26 and 44. A woman there was 45 or older.",
   "p": [
    "k100"
   ],
@@ -9336,7 +9447,7 @@
   ],
   "o": "88 Joh: Geo: Fr Zill, 46, male\n89 Anna Barb: do, 47, female\n90 Elisabeth do, 22, do\n91 Marg: Barb: do, 13, do\n92 Leo: Geo: do, 12, male\n93 John do, 9, do",
   "e": "",
-  "u": "First names are abbreviated, so the full forms are our reading. The faint line in the occupation column is not clear for this family."
+  "u": "First names are abbreviated, so the full forms are our reading. The list doesn't say how the six are related. Father, wife and children are our reading of the ages and order. The faint line in the occupation column is not clear for this family."
  },
  {
   "id": "1853-06-23-harburg-zill-family",
@@ -9386,7 +9497,7 @@
   ],
   "o": "88 Joh: Geo: Fr Zill, 46, male\n89 Anna Barb: do, 47, female\n90 Elisabeth do, 22, do\n91 Marg: Barb: do, 13, do\n92 Leo: Geo: do, 12, male\n93 John do, 9, do",
   "e": "",
-  "u": "First names are abbreviated."
+  "u": "First names are abbreviated. The list doesn't say how the six are related. That is our reading of the ages and order."
  },
  {
   "id": "1853-11-24-marriage-countryman-crow",
@@ -9883,7 +9994,7 @@
   "title": "The Poseys of Cassville",
   "kind": "Census",
   "g": "Records",
-  "text": "John Posey had a farm worth $4,000 at Cassville, the county seat. He and his wife had come from North Carolina and had seven children at home. The one that matters to us is on line 19, a five-year-old the clerk wrote down as \"Aaron C.\" Ten years later the child of that age in this family is a girl, Ann C.",
+  "text": "John Posey had a farm worth $4,000 at Cassville, the county seat. He and his wife had come from North Carolina and had seven children at home. Sarah J., 13, was deaf. The clerk started to write the cause, but the rest is lost in the fold of the book. The one that matters to us is on line 19, a five-year-old the clerk wrote down as \"Aaron C.\" Ten years later the child of that age in this family is a girl, Ann C.",
   "p": [
    "k98",
    "k99",
@@ -10286,7 +10397,7 @@
   "t": "thumbs/1868-06-return-andrew-countryman.webp",
   "w": 1631,
   "h": 2200,
-  "d": "1868-06",
+  "d": "1868-06-20",
   "y": 1868,
   "title": "Still alive in June 1868",
   "kind": "Estate accounts",
@@ -10319,7 +10430,7 @@
   ],
   "o": "",
   "e": "",
-  "u": "There was a younger Andrew in the county in 1850, so we can't be sure which one this was. The day in June is hard to read."
+  "u": "There was a younger Andrew in the county in 1850, so we can't be sure which one this was. The day is June 20."
  },
  {
   "id": "1868-09-02-baptism-alexander-fischer",
@@ -10429,7 +10540,7 @@
   "title": "The Crows share out sixty dollars each",
   "kind": "Estate accounts",
   "g": "Records",
-  "text": "William Crow of Bartow County died about 1866. His estate was shared out in sixty-dollar portions, and every child signed for one. The names are Leroy, Harriett, Hassie and Linton, who were young enough to need their mother Susan as guardian, and Nancy H. Crow, and C. J. Crow, and Martha J., whose husband R. L. Griffin signed for her. We came looking for Kelly's Margaret Crow among them. She isn't there, and neither is her married name. So this William was not her father.",
+  "text": "William Crow of Bartow County died by January 1866, and probably in 1865 or before. His estate was shared out in sixty-dollar portions, one round from his goods in 1867 and another from his land in 1868. Four children were young enough to need Susan, his widow, as guardian: Leroy, Harriett, Hassie and Linton. Harriett is probably the Nancy H. of the 1867 receipt. C. J. Crow was also under age and had J. L. Luther as guardian. R. L. Griffin signed for his wife, Martha J. Other pages of the same accounts, not shown here, give shares to W. P. Crow, S. J. Crow, John F. Crow, J. L. and M. A. Luther, and M. F. Crow, who was under age in 1867 and signed as M. F. Jones in 1868. We came looking for Kelly's Margaret Crow among them. She isn't there, and neither is her married name. So this William was not her father.",
   "p": [
    "k101"
   ],
@@ -10456,7 +10567,7 @@
    ],
    [
     "A son-in-law signs",
-    "R. L. Griffin and his wife, M. S. Griffin, taking her share as a legatee. A married daughter still got her sixty dollars, which is why Margaret should be here if she were one.",
+    "R. L. Griffin and his wife, M. S. Griffin, taking her share as a legatee. Their signatures are just below where this picture ends. A married daughter still got her sixty dollars, which is why Margaret should be here if she were one.",
     0.0408,
     0.8785,
     0.9388,
@@ -10513,9 +10624,9 @@
     0.0575
    ]
   ],
-  "o": "25 Zill, Friedrick, 63, M, W; occupation unclear; Bavaria\n26 Anna, 63, F, W, keeping house\n27 John, 27, M, W, farmer\n28 Mary, 26, F, W, at home\n29 Leonard (?), 6 or 8, M, W, Michigan\n30 Anna, 6, F, W\n31 John, 3, M, W\n32 George (?), under 1, M, W, born May",
+  "o": "25 Zill, Friedrick, 63, M, W; boot & shoemaker (?); 400 (?); 400 (?); Bavaria\n26 Anna, 63, F, W, keeping house\n27 John, 27, M, W, farmer\n28 Mary, 26, F, W, at home\n29 Leonard (?), 6 or 8, M, W, Michigan\n30 Anna, 6, F, W\n31 John, 3, M, W\n32 George (?), under 1, M, W, born May",
   "e": "",
-  "u": "Very faint pencil. Friedrich's occupation, the first names on lines 29 and 32, the age on line 29 and the first digit of John's age are not certain."
+  "u": "Very faint pencil. Friedrich's occupation looks like boot and shoemaker, but it is faint. The first names on lines 29 and 32, the age on line 29 and the first digit of John's age are not certain."
  },
  {
   "id": "1870-06-10-census-zill-family",
@@ -10563,9 +10674,9 @@
     0.2751
    ]
   ],
-  "o": "25 Zill, Friedrick, 63, M, W; occupation unclear; Bavaria\n26 Anna, 63, F, W, keeping house\n27 John, 27, M, W, farmer\n28 Mary, 26, F, W, at home\n29 Leonard (?), 6 or 8, M, W, Michigan\n30 Anna, 6, F, W\n31 John, 3, M, W\n32 George (?), under 1, M, W, born May",
+  "o": "25 Zill, Friedrick, 63, M, W; boot & shoemaker (?); 400 (?); 400 (?); Bavaria\n26 Anna, 63, F, W, keeping house\n27 John, 27, M, W, farmer\n28 Mary, 26, F, W, at home\n29 Leonard (?), 6 or 8, M, W, Michigan\n30 Anna, 6, F, W\n31 John, 3, M, W\n32 George (?), under 1, M, W, born May",
   "e": "",
-  "u": "Very faint pencil. Friedrich's occupation, the first names on lines 29 and 32, the age on line 29 and the first digit of John's age are not certain."
+  "u": "Very faint pencil. Friedrich's occupation looks like boot and shoemaker, but it is faint. The first names on lines 29 and 32, the age on line 29 and the first digit of John's age are not certain."
  },
  {
   "id": "1870-06-11-census-bangor-arnold",
@@ -10622,9 +10733,9 @@
     0.0615
    ]
   ],
-  "o": "16 Arnold, George, age unreadable, M, W, farmer, Bavaria\n17 Barbara, age unreadable, F, W, keeping house\n18 Maggie, 13 (?), F, W, at home, Michigan\n19 Balser (?), 12, M, W (bracketed \"twins\")\n20 Barbara, 12, F, W (bracketed \"twins\")\n21 George, 9 (?), M, W\n22 Mary, F, W\n23 Annie (?), F, W\n24 Michael, 2, M, W",
+  "o": "16 Arnold, George, 42 (?), M, W, farmer, Bavaria\n17 Barbara, 42 (?), F, W, keeping house\n18 Maggie, 13 (?), F, W, at home, Michigan\n19 Balser (?), 12, M, W (bracketed \"twins\")\n20 Barbara, 12, F, W (bracketed \"twins\")\n21 George, 9 (?), M, W\n22 Mary, F, W\n23 Annie (?), F, W\n24 Michael, 2, M, W",
   "e": "",
-  "u": "Most ages are too faint to read. The names on lines 19 and 23 are best guesses. George's property figures are partly lost."
+  "u": "Most ages are too faint to read. The 1870 form does not say how people were related, so \"children\" is our reading. The names on lines 19 and 23 are best guesses. George's property figures are partly lost."
  },
  {
   "id": "1870-06-11-census-arnold-family",
@@ -10673,7 +10784,7 @@
     0.1381
    ]
   ],
-  "o": "16 Arnold, George, age unreadable, M, W, farmer, Bavaria\n17 Barbara, age unreadable, F, W, keeping house\n18 Maggie, 13 (?), F, W, at home, Michigan\n19 Balser (?), 12, M, W (bracketed \"twins\")\n20 Barbara, 12, F, W (bracketed \"twins\")\n21 George, 9 (?), M, W\n22 Mary, F, W\n23 Annie (?), F, W\n24 Michael, 2, M, W",
+  "o": "16 Arnold, George, 42 (?), M, W, farmer, Bavaria\n17 Barbara, 42 (?), F, W, keeping house\n18 Maggie, 13 (?), F, W, at home, Michigan\n19 Balser (?), 12, M, W (bracketed \"twins\")\n20 Barbara, 12, F, W (bracketed \"twins\")\n21 George, 9 (?), M, W\n22 Mary, F, W\n23 Annie (?), F, W\n24 Michael, 2, M, W",
   "e": "",
   "u": "Most ages are too faint to read. The names on lines 19 and 23 are best guesses. George's property figures are partly lost."
  },
@@ -10808,7 +10919,7 @@
   "title": "Celia Posey at 15",
   "kind": "Census",
   "g": "Records",
-  "text": "This is the same Posey family, ten years and a war later. The last name on the page is Ann C., 15. Celia's gravestone listing calls her Celia Ann, born in October 1855, the daughter of John T. and Susan Caroline Posey. Here are John, Susan C. and Ann C., so we think this is her. In 1860 John owned land worth $4,000. Now the property columns are blank.",
+  "text": "This is the same Posey family, ten years and a war later. The last name on the page is Ann C., 15. Celia's gravestone listing calls her Celia Ann, born in October 1855, the daughter of John T. and Susan Caroline Posey. Here are John, Susan C. and Ann C., so we think this is her. In 1860 John owned land worth $4,000. Now the property columns are blank. Sarah J., 22, was marked as deaf, as she was in 1860.",
   "p": [
    "k98",
    "k99",
@@ -11461,7 +11572,7 @@
   "title": "A New Year's Eve wedding",
   "kind": "Marriage",
   "g": "Records",
-  "text": "John Countryman and Mary Yarbrough married in Bartow County on December 31, 1879. He was about to turn 18 and she was 16. This is the page that proves Mary's maiden name.",
+  "text": "John Countryman and Mary Yarbrough married in Bartow County on December 31, 1879. He was about to turn 18 and she was 16. This page gives Mary's maiden name, as long as this is our couple, and the date and county fit.",
   "p": [
    "k50",
    "k51"
@@ -11833,7 +11944,7 @@
   "title": "George Yarbrough's family",
   "kind": "Census",
   "g": "Records",
-  "text": "George Yarbrough was a farmer from South Carolina. His daughter Mary was 17, the same age as John Countryman's new wife, and she's on the page right before theirs. George had a daughter Mary, 7, in 1870 too. She was probably John's wife, counted twice.",
+  "text": "George Yarbrough was a farmer from South Carolina. His daughter Mary was 17, the same age as John Countryman's new wife, and she's on the page right before theirs. George had a daughter Mary, 7, in 1870 too. She was probably John's wife, counted twice. Two houses on is Oliver Yarborough, a Black laborer of 33, born in South Carolina, with his son Jerry, 9. The Yarbroughs came from South Carolina and enslaved people, so he may have been one of them. The page doesn't say.",
   "p": [
    "k51",
    "k102"
@@ -12009,7 +12120,7 @@
   "title": "Two Kolb farms in Monitor Township",
   "kind": "Census",
   "g": "Records",
-  "text": "The 1880 census page with Thomas and Margaret Kolb and three children, and his parents Mike and Kate in the next house. Their daughter Maria Katharina, who was about 9, is not on this page.",
+  "text": "The 1880 census page with Thomas and Margaret Kolb and three children, and Mike and Kate Kolb in the next house. We think they were his parents, but the page doesn't say so. The census taker marked all four adults as unable to read or write. Their daughter Maria Katharina, who was about 9, is not on this page.",
   "p": [
    "34",
    "35",
@@ -12031,7 +12142,7 @@
    ],
    [
     "Mike and Kate Kolb",
-    "Thomas's parents, next door.",
+    "Next door. Probably Thomas's parents, though the page doesn't say.",
     0.0911,
     0.895,
     0.5638,
@@ -12069,7 +12180,7 @@
   "title": "Kolb family lines, close up",
   "kind": "Census",
   "g": "Records",
-  "text": "A close-up of the two Kolb households, numbered 325 and 326 in the order the census taker visited.",
+  "text": "A close-up of the two Kolb households, numbered 325 and 326 in the order the census taker visited. All four adults are marked as unable to read or write.",
   "p": [
    "34",
    "35",
@@ -12091,7 +12202,7 @@
    ],
    [
     "Mike and Kate",
-    "Thomas's parents.",
+    "Probably Thomas's parents, though the page doesn't say.",
     0.0447,
     0.6454,
     0.5585,
@@ -13662,7 +13773,7 @@
    ],
    [
     "The eighth child",
-    "William Lee, 21, newly married, is on the next line. The 1910 census calls Grady his brother, so he's John and Celia's son too. He worked in the iron mine as well.",
+    "William Lee, written down as 20 but born in July 1878, which makes him 21, newly married, is on the next line. The 1910 census calls Grady his brother, so he's John and Celia's son too. He worked in the iron mine as well.",
     0.1,
     0.597,
     0.879,
@@ -13727,7 +13838,7 @@
   "title": "The Countrymans, and the neighbors",
   "kind": "Census",
   "g": "Records",
-  "text": "John S. Countryman, 38, rented a farm near Cedartown with his wife, Mary, and three children. The youngest was Mary L., two years old. She's the Mary Lou who married Homer Lee.",
+  "text": "John S. Countryman, 38, rented a farm near Cedartown with his wife, Mary, and three children. Mary had had four children, so one had died. The youngest was Mary L., two years old. She's the Mary Lou who married Homer Lee.",
   "p": [
    "k50",
    "k51",
@@ -14966,7 +15077,7 @@
    ],
    [
     "Olympia Dupuy",
-    "Born in King William Parish, Virginia, November 12, 1729; married John James Trabue, born 1722, died December 23, 1803.",
+    "Born in King William Parish, Virginia, November 12, 1729; married John James Trabue. The book says he died December 23, 1803. That was his son James. He died in 1775.",
     0.0093,
     0.6204,
     0.9069,
@@ -14991,7 +15102,7 @@
   ],
   "o": "",
   "e": "",
-  "u": "The book says Olympia died aged 93 at her son Edward's house in Woodford County, Kentucky, which would put her death about 1822, but it gives no date."
+  "u": "The book says Olympia died aged 93 at her son Edward's house in Woodford County, Kentucky, which would put her death about 1822, but it gives no date. It gives John James Trabue's death as December 23, 1803, which is wrong. His will and the list of his goods show he died in late 1775."
  },
  {
   "id": "1908-dupuy-book-dupuy",
@@ -15004,7 +15115,7 @@
   "title": "Bartholomew Dupuy's children",
   "kind": "Book",
   "g": "Records",
-  "text": "Page 179 lists the children of Bartholomew Dupuy, the Huguenot of the book's title. The third is John James Dupuy, for many years a church warden and vestryman of King William Parish, born probably in 1698 and dead between the 9th and the 27th of February 1775 in Cumberland County, Virginia, who married Susanna Levilain about 1728. Their daughter Olympia, on page 259, married John James Trabue.",
+  "text": "Page 179 lists the children of Bartholomew Dupuy, the Huguenot of the book's title. The third is John James Dupuy, for many years a church warden and vestryman of King William Parish, born probably in 1698 and dead between the 9th and the 27th of February 1775 in Cumberland County, Virginia, who married Susanna Levilain about 1728. The book says he left 2,380 acres and at least 35 enslaved people. Their daughter Olympia, on page 259, married John James Trabue.",
   "p": [
    "h726",
    "h727",
@@ -15035,7 +15146,7 @@
   ],
   "o": "",
   "e": "",
-  "u": "The book gives this Susanna's name as Levilain and thinks she was a daughter of John Levilain, Sen. Bartholomew's own wife, two generations earlier, is called Susanne Lavillon."
+  "u": "The book gives this Susanna's name as Levilain and thinks she was a daughter of John Levilain, Sen. Bartholomew's own wife, one generation earlier, is called Susanne Lavillon."
  },
  {
   "id": "1908-04-15-death-emma-kleinert-grigg",
@@ -15175,7 +15286,7 @@
   "title": "A farm of their own",
   "kind": "Census",
   "g": "Records",
-  "text": "Ten years on, John and Mary Countryman owned their farm at Aragon with no mortgage. Four children were at home, and May L., 13, was in school. She's Mary Lou. This is the last record we have of John.",
+  "text": "Ten years on, John and Mary Countryman owned their farm at Aragon with no mortgage. Four children were at home, and Mary L., 13, was in school. She's Mary Lou. This is the last record we have of John.",
   "p": [
    "k50",
    "k51",
@@ -15188,7 +15299,7 @@
   "r": [
    [
     "The household",
-    "John S. and Mary, both given as 50, married 32 years. Then Howard, 15, May L., 13, James, 9, and Robert, 6. Mary had had six children, and five were living.",
+    "John S. and Mary, both given as 50, married 32 years. Then Howard, 15, Mary L., 13, James, 9, and Robert, 6. Mary had had six children, and five were living.",
     0.074,
     0.426,
     0.832,
@@ -15196,7 +15307,7 @@
    ],
    [
     "The oldest son",
-    "Coley Countryman, 26, two doors down with his wife, Ida, and daughter, Josie. He's the William C. of 1900, and he's still next door to his mother in 1920.",
+    "Coley Countryman, 26, two doors down with his wife, Ida, and daughter, Josie. Ida had had three children, and only Josie was living. He's the William C. of 1900, and he's still next door to his mother in 1920.",
     0.074,
     0.576,
     0.832,
@@ -15308,7 +15419,7 @@
   "r": [
    [
     "Will and Grady",
-    "J. Will Lee, 33, foreman at the ore mine, his wife and four children, and Grady V., 16, brother.",
+    "J. Will Lee, 33, foreman at the ore mine, his wife and four children, and Grady V., 16, brother. It was Will's second marriage, three years old. His wife had two children of her own, so Jessie, 9, and the girl of 6 were probably from his first marriage. Grady couldn't read or write.",
     0.068,
     0.603,
     0.8,
@@ -15316,7 +15427,7 @@
    ],
    [
     "Sims",
-    "Sim Lee, about 30, widowed, a farm laborer.",
+    "Sim Lee, about 30, widowed, a farm laborer. He couldn't read or write.",
     0.068,
     0.784,
     0.8,
@@ -15697,7 +15808,7 @@
   "title": "Caroline, written down as Kraft",
   "kind": "Death certificate",
   "g": "Records",
-  "text": "The clerk wrote her name as Caroline Kraft, probably mishearing Draves. Her son Herman gave the details, and named her father as Carl Rezek. She died of pneumonia, and no doctor had been treating her.",
+  "text": "The certificate calls her Caroline Kraft and says she was married, not widowed. The tree says August Draves died in 1895, so she may have married again, to a man named Kraft. Or the clerk may have misheard Draves. We don't know yet. Herman Draves, her son by our tree, gave the details, and named her father as Carl Rezek. She died of pneumonia, and no doctor had been treating her.",
   "p": [
    "37",
    "74",
@@ -15915,7 +16026,7 @@
   "title": "Anna Barbara Arnold, 87",
   "kind": "Death certificate",
   "g": "Records",
-  "text": "John G. Arnold's widow lived to 87. Her daughter Anna Leinberger gave the details, and named her grandparents as G. F. Zill and A. B. Sturm. The cause was heart weakness and old age.",
+  "text": "John G. Arnold's widow lived to 87. Her daughter Anna Leinberger gave the details, and named her grandparents as G. F. Zill and A. B. Sturm. The cause was heart weakness and old age. It gives her birthplace as Berlin, Germany, though the 1870 and 1880 censuses say Bavaria.",
   "p": [
    "33",
    "66",
@@ -16820,7 +16931,7 @@
   "r": [
    [
     "His mark",
-    "\"Homer X Lee.\" His closest relative is his wife, Mary Lee.",
+    "\"Homer X Lee.\" His nearest relative is Mary Lee, at the same address. The card doesn't say how they were related, but his wife was Mary Lou.",
     0.03,
     0.72,
     0.36,
@@ -16984,7 +17095,7 @@
   "title": "A widow's farm on the Cedartown road",
   "kind": "Census",
   "g": "Records",
-  "text": "Mary Countryman, a widow of 55, owned her farm on the road from Cedartown to Rome, with no mortgage. Her daughter Mary Lou lived with her, along with Mary Lou's husband, Homer Lee, and their two babies. Robert was 2 years and 2 months old on January 1, so he was born in November 1917.",
+  "text": "Mary Countryman, a widow of 55, owned her farm on the road from Cedartown to Rome, with no mortgage. She couldn't read or write. Her daughter Mary Lou lived with her, along with Mary Lou's husband, Homer Lee, and their two babies. Robert was 2 years and 2 months old on January 1, so he was born in November 1917.",
   "p": [
    "k51",
    "k24",
@@ -17207,7 +17318,7 @@
   "title": "John Gerhauser, who may have been on the Celle",
   "kind": "Death record",
   "g": "Records",
-  "text": "John died at the Saginaw County Home on April 8, 1921, at 85. The cause was diabetes. He was born in Germany on March 21, 1836, and his father was named Andrew. A John Gerhäuser, 16, came over with Andreas and Anna on the Celle in June 1853. The age is close, so this may be him.",
+  "text": "John died at the Saginaw County Home on April 8, 1921, at 85. The cause was diabetes. In the space for his work, someone wrote \"Indigent,\" which means he had no money to live on. He was born in Germany on March 21, 1836, and his father was named Andrew. A John Gerhäuser, 16, came over with Andreas and Anna on the Celle in June 1853. The age is close, so this may be him.",
   "p": [
    "70"
   ],
@@ -17218,7 +17329,7 @@
   "r": [],
   "o": "",
   "e": "",
-  "u": "He'd have been 17, not 16, when the Celle landed. An undertaker gave the details, so they may be shaky."
+  "u": "He'd have been 17, not 16, when the Celle landed. An undertaker gave the details, so they may be shaky. The number of years he'd been in the United States is blurred. It may be 50 or 30, and either one would mean he came after 1853."
  },
  {
   "id": "1921-08-26-death-robert-grigg-brother",
@@ -17690,7 +17801,7 @@
   "title": "William Kleinert, Emma's brother",
   "kind": "Death record",
   "g": "Records",
-  "text": "William was the son of Frederick and Rosa Kleinert, and he took over their farm in Merritt Township. He died at Mercy Hospital in Bay City on March 2, 1925, at 52. The coroner recorded a gunshot wound to the head, and suicide. His wife, Hilda, gave the family details.",
+  "text": "William was the son of Frederick and Rosa Kleinert, and he took over their farm in Merritt Township. He died at Mercy Hospital in Bay City on March 2, 1925, at 52. The coroner recorded a gunshot wound to the head, and suicide. Mrs. Hilda Kleinert, probably his wife, gave the family details.",
   "p": [
    "46",
    "47",
@@ -17847,7 +17958,7 @@
   "title": "William Grigg, 87",
   "kind": "Death certificate",
   "g": "Records",
-  "text": "William's son gave the details for his death certificate. He didn't know his grandmother's name, or his grandfather's first name, and he said William was born in Canada. The tree says Cornwall. He died of influenza, which turned into pneumonia in both lungs. He had been sick for 17 days.",
+  "text": "William's son gave the details for his death certificate. He didn't know his grandmother's name, or his grandfather's first name, and he said William was born in Canada. The tree says Cornwall. He died of influenza, which turned into pneumonia in both lungs. He had been sick for 17 days. The certificate calls him widowed, but Martha outlived him by nine months.",
   "p": [
    "44"
   ],
@@ -18104,7 +18215,7 @@
   "title": "Mary Grigg Thompson, a niece",
   "kind": "Death record",
   "g": "Records",
-  "text": "Mary was the daughter of Robert Grigg and Matilda Erwin. Her father was probably William Grigg's brother, and her mother was Martha's sister. She died on May 27, 1931, at 53, of heart disease.",
+  "text": "Mary was the daughter of Robert Grigg and Matilda Erwin. Her father was probably William Grigg's brother, and her mother was Martha's sister. She died on May 27, 1931, at 54, of heart disease.",
   "p": [
    "44",
    "45",
@@ -19335,7 +19446,7 @@
   "title": "Maria Arnold dies at 80",
   "kind": "Obituary",
   "g": "Records",
-  "text": "Maria was born in Monitor Township and lived there all her life. She left her husband of 61 years, four sons, 13 grandchildren and 15 great-grandchildren, along with three brothers and two sisters. Her oldest son, John George, had died before her.",
+  "text": "Maria was born in Monitor Township and lived in Bay County all her life. She left her husband of 61 years, four sons, 13 grandchildren and 15 great-grandchildren, along with three brothers and two sisters. Her oldest son, John George, had died before her.",
   "p": [
    "17",
    "16"
@@ -20189,7 +20300,7 @@
    ],
    [
     "Where the decree is",
-    "The decree is 15 pages long, in volume 92B, pages 255 to 269. The county clerk should be able to supply a copy, and the petition may say where they married.",
+    "The decree is 15 pages long, in volume 92B, pages 255 to 269. The district clerk should be able to supply a copy, and the petition may say where they married.",
     0.0,
     0.923,
     0.6,

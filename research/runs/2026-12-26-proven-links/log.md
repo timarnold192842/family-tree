@@ -16,3 +16,5 @@ Started 2026-12-26 15:07. Limit 3 hours. Branch run/2026-12-26-proven-links.
 - Checking 45 links that may be graded too low: some reasons say "no record says" when we hold the marriage record.
 - 13 links raised to proven (12 on the person's own birth or marriage record, 1 on a draft card plus census). All 13 pass check_run.py with a blind second reading. 18 other reasons corrected without changing the grade. Two raises I turned down: k50 and k51, because the certificate calls the father "Dock".
 - Totals now: 99 proven, 162 probable, 91 possible, 56 unresolved.
+- 15:35 Q3 done. New: the 1775 wills of John James Trabue and John James Dupuy, in print. h362 died in late 1775, not 1803, and was not the ensign. The researcher suggested proven for five links. I kept probable: we have printed copies, not the pages.
+- Q6 done: the other 135 family records checked, 49 more fixes. In all, 225 records looked at and 102 fixes.
