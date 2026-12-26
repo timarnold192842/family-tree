@@ -3667,6 +3667,33 @@
   "u": ""
  },
  {
+  "id": "c-9b4891",
+  "f": "documents/c-9b4891.jpg",
+  "t": "documents/c-9b4891.jpg",
+  "w": 1260,
+  "h": 941,
+  "d": "",
+  "y": 0,
+  "title": "Annie Elizabeth Miller, Our Family Circle (1931), pages 155, 156 and 201",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "h94",
+   "h95",
+   "h190",
+   "h191"
+  ],
+  "place": "",
+  "src": "Annie Elizabeth Miller, Our Family Circle (1931), pages 155, 156 and 201, Internet Archive, 1931",
+  "url": "https://archive.org/details/ourfamilycirclec00mill",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
   "id": "c-905223",
   "f": "documents/c-905223.jpg",
   "t": "documents/c-905223.jpg",
@@ -12668,6 +12695,67 @@
   "u": "The surname Reiz might also be spelled Reitz elsewhere."
  },
  {
+  "id": "1895-jaudon-family-missouri",
+  "f": "documents/1895-jaudon-family-missouri.jpg",
+  "t": "thumbs/1895-jaudon-family-missouri.webp",
+  "w": 1696,
+  "h": 2200,
+  "d": "1895",
+  "y": 1895,
+  "title": "Tannie's brother tells the family story",
+  "kind": "Book page",
+  "g": "Records",
+  "text": "This is a sketch of Dr. Benjamin A. Jaudon of Palmyra, Missouri, printed in 1895. He was Matilda's brother. It names their parents, Benjamin and Sarah, and Sarah's father, Thomas Polhill. Among the nine children is \"Annie, who wedded the Rev. John H. Luther, founder of the 'Central Baptist.'\" Their father was a merchant at Robertville, South Carolina. He had six or eight hundred acres and held sixty or seventy people in slavery. In 1858 he took the family to Kansas City. In 1863 the army's Order No. 11 forced them out as Southern sympathizers. Sarah caught pneumonia on the move and died at Quincy, Illinois. Three of the sons fought for the Confederacy.",
+  "p": [
+   "h47",
+   "h94",
+   "h95",
+   "h46",
+   "h190"
+  ],
+  "place": "Palmyra, Missouri",
+  "src": "\"Benjamin A. Jaudon, M.D.,\" Portrait and Biographical Record of Marion, Ralls and Pike Counties, Missouri (Chicago, 1895), page 210",
+  "url": "https://archive.org/details/portraitbiograph00unse_8",
+  "lic": "Public domain. Page images from the Internet Archive.",
+  "r": [
+   [
+    "The parents",
+    "Benjamin, born in 1795, and Sarah, daughter of Thomas Polhill.",
+    0.4946,
+    0.1667,
+    0.4837,
+    0.1222
+   ],
+   [
+    "Sixty or seventy slaves",
+    "And six or eight hundred acres.",
+    0.4946,
+    0.2911,
+    0.4837,
+    0.0622
+   ],
+   [
+    "Driven out in 1863",
+    "Order No. 11, and Sarah's death at Quincy.",
+    0.4946,
+    0.3889,
+    0.4837,
+    0.1389
+   ],
+   [
+    "Annie, who married Luther",
+    "The founder of the Central Baptist.",
+    0.4946,
+    0.6422,
+    0.4837,
+    0.0856
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "The doctor most likely gave the facts himself, from memory. He says his father died in 1873 and his mother was born in 1805. A 1931 genealogy says 1870 and 1809. He calls his sister Annie. Her memorial says Matilda Anne, called Tannie."
+ },
+ {
   "id": "1895-05-06-baptism-theresia-boehm",
   "f": "documents/1895-05-06-baptism-theresia-boehm.jpg",
   "t": "thumbs/1895-05-06-baptism-theresia-boehm.webp",
@@ -14137,6 +14225,57 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1902-06-luther-and-his-daughter",
+  "f": "documents/1902-06-luther-and-his-daughter.jpg",
+  "t": "thumbs/1902-06-luther-and-his-daughter.webp",
+  "w": 1202,
+  "h": 2200,
+  "d": "1902-06",
+  "y": 1902,
+  "title": "\"A little girl led Missouri Baptists\"",
+  "kind": "Magazine",
+  "g": "Records",
+  "text": "In June 1902 a St. Louis minister told how Missouri Baptists began sending missionaries. A young printer had wanted to go to Africa, and his father said no. Years later in St. Louis he baptized his oldest child, a girl of about eleven. He prayed for God to raise up missionaries. A year on, she told him God had called her to be one, and he \"drew back.\" In the end he gave his consent. The last lines give the names: the father was Rev. John Hill Luther, and the daughter was Mrs. W. B. Bagby, of Rio de Janeiro.",
+  "p": [
+   "h46",
+   "h23",
+   "h22"
+  ],
+  "place": "St. Louis, Missouri",
+  "src": "Manly J. Breaker, \"How Foreign Missionaries Began in Missouri,\" The Baptist Missionary Magazine, volume 82, number 6 (June 1902), page 218",
+  "url": "https://archive.org/details/sim_baptist-missionary-magazine_1902-06_82_6",
+  "lic": "Public domain. Page images from the Internet Archive.",
+  "r": [
+   [
+    "The girl of eleven",
+    "He baptized her, his oldest child.",
+    0.026,
+    0.5208,
+    0.9351,
+    0.1042
+   ],
+   [
+    "He drew back",
+    "She told him God had called her.",
+    0.026,
+    0.625,
+    0.9351,
+    0.1875
+   ],
+   [
+    "The names",
+    "Rev. John Hill Luther, and Mrs. W. B. Bagby.",
+    0.026,
+    0.8125,
+    0.9351,
+    0.1354
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "It is a story told to encourage readers. The names and the relationship are plain."
  },
  {
   "id": "1902-06-21-passenger-list-anton-werstler",

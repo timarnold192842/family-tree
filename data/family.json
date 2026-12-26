@@ -3855,6 +3855,18 @@
   "ᐨ": [
    "Will of John James Dupuy, proved in Cumberland County, February 27, 1775, printed in B. H. Dupuy, The Huguenot Bartholomew Dupuy and his Descendants (Louisville, 1908), pages 157 to 162",
    "https://archive.org/details/huguenotbartholo00dupu/page/158/mode/1up"
+  ],
+  "ᐩ": [
+   "\"Benjamin A. Jaudon, M.D.,\" Portrait and Biographical Record of Marion, Ralls and Pike Counties, Missouri (Chicago, 1895), page 210",
+   "https://archive.org/details/portraitbiograph00unse_8"
+  ],
+  "ᐪ": [
+   "Manly J. Breaker, \"How Foreign Missionaries Began in Missouri,\" The Baptist Missionary Magazine, volume 82, number 6 (June 1902), page 218",
+   "https://archive.org/details/sim_baptist-missionary-magazine_1902-06_82_6"
+  ],
+  "ᐫ": [
+   "Annie Elizabeth Miller, Our Family Circle (1931), pages 155, 156 and 201",
+   "https://archive.org/details/ourfamilycirclec00mill"
   ]
  },
  "REC": {
@@ -8081,7 +8093,7 @@
   ],
   "h23": [
    3,
-   "წღჳ"
+   "წღჳᐪ"
   ],
   "h44": [
    2,
@@ -8093,11 +8105,11 @@
   ],
   "h46": [
    3,
-   "ცძფჳ"
+   "ცძფჳᐩᐪ"
   ],
   "h47": [
    2,
-   "ჩძ"
+   "ჩძᐩ"
   ],
   "h92": [
    2,
@@ -8109,11 +8121,11 @@
   ],
   "h94": [
    2,
-   "ჩძ"
+   "ჩძᐩᐫ"
   ],
   "h95": [
-   1,
-   "ჩ"
+   2,
+   "ჩᐩᐫ"
   ],
   "h20": [
    3,
@@ -8542,6 +8554,14 @@
   "55": [
    2,
    "ᐥᒚ"
+  ],
+  "h190": [
+   1,
+   "ᐩᐫ"
+  ],
+  "h191": [
+   1,
+   "ᐫ"
   ]
  },
  "FD": {
@@ -12101,6 +12121,12 @@
   },
   "55": {
    "b": "Austria"
+  },
+  "h190": {
+   "b": "United States"
+  },
+  "h191": {
+   "b": "United States"
   }
  },
  "GR": {
@@ -13499,7 +13525,7 @@
   ],
   "h23": [
    4,
-   "The Bagby family report lists Alice Anne among the children of William Buck Bagby and Anne Ellen Luther, and Baylor, who hold the family's papers, call her Alice Bagby Smith."
+   "The 1908 Dupuy genealogy lists Alice Anne, born June 20, 1896, among the children of William Buck Bagby and Anne Luther. The Bagby family report says the same, and Baylor, who hold the family's papers, call her Alice Bagby Smith."
   ],
   "h44": [
    3,
@@ -13512,7 +13538,7 @@
   ],
   "h46": [
    4,
-   "The Handbook of Texas says Bagby married Anne Luther, daughter of John Luther, president of Baylor at Independence, and Anne's Find a Grave memorial gives the same father."
+   "A Baptist magazine of June 1902 names Rev. John Hill Luther and his daughter, Mrs. W. B. Bagby of Brazil. A Baylor College history of about 1920 also calls Annie Luther his daughter and says she married Dr. W. B. Bagby in 1880."
   ],
   "h47": [
    3,
@@ -13531,13 +13557,13 @@
   ],
   "h94": [
    3,
-   "The Missouri biography says Luther married Anne Jaudon, the daughter of the Benjamin Jaudon in whose house he had boarded, and Matilda's memorial gives her father as Benjamin Anderson Jaudon.",
-   "A South Carolina marriage or estate record naming them."
+   "His son's biography, printed in 1895, names him as the father of Annie, who married the Rev. John H. Luther. Luther's own biography says he married Benjamin Jaudon's daughter.",
+   "A will, census or church record naming her with her father."
   ],
   "h95": [
-   2,
-   "Her daughter's Find a Grave memorial, and nothing else we have read.",
-   "A South Carolina record that names Sarah Polhill as Matilda's mother."
+   3,
+   "Her son's biography, printed in 1895, names her as the mother of Annie, who married the Rev. John H. Luther. Matilda's memorial agrees.",
+   "A census or church record naming Matilda with her mother."
   ],
   "h20": [
    4,
@@ -14046,6 +14072,16 @@
    3,
    "She rests on the same baptism of 1873 as Michael.",
    "The marriage of Stefan Böhm and Theresia Pultz, before May 1895. It should name her father."
+  ],
+  "h190": [
+   3,
+   "His grandson's biography of 1895 calls Sarah the daughter of Thomas Polhill. A 1931 genealogy agrees.",
+   "A will, church record or Bible naming Sarah as his daughter."
+  ],
+  "h191": [
+   2,
+   "A 1931 genealogy names her as the mother, and Sarah's middle name was Thirza. But Sarah's own son put her birth in 1805, before this marriage.",
+   "The Black Swamp church records, or a Polhill Bible, with Sarah's birth."
   ]
  },
  "CK": [
@@ -14398,7 +14434,7 @@
    "John",
    "John Hill Luther",
    "1824–1903",
-   "Born June 21, 1824, at Warren, Rhode Island, apprenticed to a printer in Providence, and then put through Brown University and the Newton Theological Seminary. He taught classics in Savannah, preached in South Carolina, ran a girls' school in Kansas City from 1857, and was driven out of it by the Civil War. He helped found the Missouri Baptist Journal at Palmyra in 1866, edited the Central Baptist in St. Louis, and in 1886 became the first president of Baylor Female College at Belton. He died on July 16, 1903, at his daughter Anne's house in São Paulo, and was brought home to Texas.",
+   "Born June 21, 1824, at Warren, Rhode Island, apprenticed to a printer in Providence, and then put through Brown University and the Newton Theological Seminary. He taught classics in Savannah, preached in South Carolina, ran a girls' school in Kansas City from 1857, and was driven out of it by the Civil War. He helped found the Missouri Baptist Journal at Palmyra in 1866, edited the Central Baptist in St. Louis, and in 1886 became the first president of Baylor Female College at Belton. He died on July 16, 1903, at his daughter Anne's house in São Paulo, and was brought home to Texas. He once wanted to be a missionary in Africa, and his father talked him out of it. When Anne told him, at about twelve, that she was called to go, he held back before he agreed.",
    1
   ],
   [
@@ -14406,7 +14442,7 @@
    "Matilda",
    "Matilda Anne Jaudon",
    "1837–1894",
-   "Called Tannie. John Hill Luther boarded in her father's house in South Carolina and married her there. Of the five children recorded for her, three died small: Mary Norada at two, Charles Melanthon at one, and Sallie at three. Anne Ellen and Alice Zollioffer grew up.",
+   "Called Tannie, and Annie in print. John Hill Luther boarded in her father's house in South Carolina and married her there. Of the five children recorded for her, three died small: Mary Norada at two, Charles Melanthon at one, and Sallie at three. Anne Ellen and Alice Zollioffer grew up.",
    1
   ],
   [
@@ -14550,7 +14586,7 @@
    "Benjamin",
    "Benjamin Anderson Jaudon",
    "1795–1870",
-   "Matilda's father, of South Carolina. The young minister John Hill Luther lodged in his house and married his daughter.",
+   "Matilda's father, a merchant at Robertville, South Carolina. The young minister John Hill Luther lodged in his house and married his daughter. By his son's account he had six or eight hundred acres and held sixty or seventy people in slavery. He moved his family to Kansas City in 1858, and in 1863 the army's Order No. 11 forced them out. His son says he died in 1873. A later genealogy says January 27, 1870.",
    1
   ],
   [
@@ -14558,7 +14594,7 @@
    "Sarah",
    "Sarah Thirza Judith Polhill",
    "1805–1863",
-   "Matilda's mother, by her Find a Grave memorial. We have read nothing else about her.",
+   "Matilda's mother, the daughter of Thomas Polhill. Her son says she was born in South Carolina in 1805 and brought up mostly at New Rochelle, New York. A later genealogy says she was born on August 2, 1809, which fits her parents' marriage in 1806 better. She died in 1863 at Quincy, Illinois, of pneumonia, after Order No. 11 drove the family from Kansas City.",
    1
   ],
   [
@@ -14703,6 +14739,22 @@
    "Elizabeth Trabue",
    "1768–1835",
    "Born February 27, 1768, died August 6, 1835. Through her the Huguenot blood comes in: her father was a Trabue and her mother a Dupuy, and both families had left France within living memory. She was a child of seven when her father's will named her in 1775.",
+   1
+  ],
+  [
+   "h190",
+   "Polhill",
+   "Thomas Polhill",
+   "",
+   "Father of Sarah. A 1931 genealogy says he was the son of Rev. Thomas Polhill, a Baptist preacher in Georgia, and that he married twice: Thirza Lawton in 1806 and Matilda Rebecca Jaudon in 1813.",
+   1
+  ],
+  [
+   "h191",
+   "Lawton",
+   "Thirza Lawton",
+   "c.1787–1811",
+   "Probably Sarah's mother. By a 1931 genealogy she married Thomas Polhill on June 18, 1806, and died on December 3, 1811, aged 24, when Sarah was two.",
    1
   ],
   [

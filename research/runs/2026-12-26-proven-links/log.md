@@ -18,3 +18,6 @@ Started 2026-12-26 15:07. Limit 3 hours. Branch run/2026-12-26-proven-links.
 - Totals now: 99 proven, 162 probable, 91 possible, 56 unresolved.
 - 15:35 Q3 done. New: the 1775 wills of John James Trabue and John James Dupuy, in print. h362 died in late 1775, not 1803, and was not the ensign. The researcher suggested proven for five links. I kept probable: we have printed copies, not the pages.
 - Q6 done: the other 135 family records checked, 49 more fixes. In all, 225 records looked at and 102 fixes.
+- 15:45 Q5 done. h46 to h23 now rests on two printed sources that say so. New record: the 1895 Jaudon biography. Added h190 Thomas Polhill (probable) and h191 Thirza Lawton (possible). No record found for Joseph Hill Luther's parents. The Samuel Luther claim was in print by 1872 but nobody gives the steps, so it stays off the tree.
+- Library of Congress answered 503 to the Luther search. Newspapers there were not searched for them.
+- 15:45 Started: Undeutsch before 1583, in the free Plauen journal.

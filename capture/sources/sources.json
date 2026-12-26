@@ -8810,5 +8810,74 @@
   "url": "https://archive.org/details/huguenotbartholo00dupu/page/158/mode/1up",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᐩ",
+  "name": "\"Benjamin A. Jaudon, M.D.,\" Portrait and Biographical Record of Marion, Ralls and Pike Counties, Missouri (Chicago, 1895), page 210",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1895",
+  "viewed": "December 26, 2026",
+  "doc": "1895-jaudon-family-missouri",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h47",
+   "h94",
+   "h95",
+   "h46",
+   "h190"
+  ],
+  "url": "https://archive.org/details/portraitbiograph00unse_8",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐪ",
+  "name": "Manly J. Breaker, \"How Foreign Missionaries Began in Missouri,\" The Baptist Missionary Magazine, volume 82, number 6 (June 1902), page 218",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1902-06",
+  "viewed": "December 26, 2026",
+  "doc": "1902-06-luther-and-his-daughter",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h46",
+   "h23",
+   "h22"
+  ],
+  "url": "https://archive.org/details/sim_baptist-missionary-magazine_1902-06_82_6",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐫ",
+  "name": "Annie Elizabeth Miller, Our Family Circle (1931), pages 155, 156 and 201",
+  "kind": "source",
+  "publisher": "Internet Archive",
+  "date": "1931",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Thomas Polhill, son of Rev. Thomas Polhill and Rachel Patton, married Thirza Lawton on June 18, 1806.",
+   "Their second child, Sarah Judith, was born on August 2, 1809.",
+   "Thirza died on December 3, 1811, aged 24. He married Matilda Rebecca Jaudon in 1813.",
+   "Benjamin Jaudon, 1795 to 1870, married Sarah Thirza Polhill on May 18, 1826.",
+   "A late family history. It cites no records for these lines."
+  ],
+  "people": [
+   "h94",
+   "h95",
+   "h190",
+   "h191"
+  ],
+  "url": "https://archive.org/details/ourfamilycirclec00mill",
+  "note": "",
+  "covers": []
  }
 ]

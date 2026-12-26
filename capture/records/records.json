@@ -9090,5 +9090,105 @@
   "original": "",
   "english": "",
   "unsure": "This is printed from a clerk's copy. We haven't seen the will book itself. These are the parts about Olympia and the end. The whole will runs from page 157 to 162."
+ },
+ {
+  "file": "1895-jaudon-family-missouri.jpg",
+  "date": "1895",
+  "title": "Tannie's brother tells the family story",
+  "kind": "Book page",
+  "text": "This is a sketch of Dr. Benjamin A. Jaudon of Palmyra, Missouri, printed in 1895. He was Matilda's brother. It names their parents, Benjamin and Sarah, and Sarah's father, Thomas Polhill. Among the nine children is \"Annie, who wedded the Rev. John H. Luther, founder of the 'Central Baptist.'\" Their father was a merchant at Robertville, South Carolina. He had six or eight hundred acres and held sixty or seventy people in slavery. In 1858 he took the family to Kansas City. In 1863 the army's Order No. 11 forced them out as Southern sympathizers. Sarah caught pneumonia on the move and died at Quincy, Illinois. Three of the sons fought for the Confederacy.",
+  "people": [
+   "h47",
+   "h94",
+   "h95",
+   "h46",
+   "h190"
+  ],
+  "place": "Palmyra, Missouri",
+  "source": "\"Benjamin A. Jaudon, M.D.,\" Portrait and Biographical Record of Marion, Ralls and Pike Counties, Missouri (Chicago, 1895), page 210",
+  "url": "https://archive.org/details/portraitbiograph00unse_8",
+  "licence": "Public domain. Page images from the Internet Archive.",
+  "regions": [
+   {
+    "label": "The parents",
+    "note": "Benjamin, born in 1795, and Sarah, daughter of Thomas Polhill.",
+    "x": 0.4946,
+    "y": 0.1667,
+    "w": 0.4837,
+    "h": 0.1222
+   },
+   {
+    "label": "Sixty or seventy slaves",
+    "note": "And six or eight hundred acres.",
+    "x": 0.4946,
+    "y": 0.2911,
+    "w": 0.4837,
+    "h": 0.0622
+   },
+   {
+    "label": "Driven out in 1863",
+    "note": "Order No. 11, and Sarah's death at Quincy.",
+    "x": 0.4946,
+    "y": 0.3889,
+    "w": 0.4837,
+    "h": 0.1389
+   },
+   {
+    "label": "Annie, who married Luther",
+    "note": "The founder of the Central Baptist.",
+    "x": 0.4946,
+    "y": 0.6422,
+    "w": 0.4837,
+    "h": 0.0856
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The doctor most likely gave the facts himself, from memory. He says his father died in 1873 and his mother was born in 1805. A 1931 genealogy says 1870 and 1809. He calls his sister Annie. Her memorial says Matilda Anne, called Tannie."
+ },
+ {
+  "file": "1902-06-luther-and-his-daughter.jpg",
+  "date": "1902-06",
+  "title": "\"A little girl led Missouri Baptists\"",
+  "kind": "Magazine",
+  "text": "In June 1902 a St. Louis minister told how Missouri Baptists began sending missionaries. A young printer had wanted to go to Africa, and his father said no. Years later in St. Louis he baptized his oldest child, a girl of about eleven. He prayed for God to raise up missionaries. A year on, she told him God had called her to be one, and he \"drew back.\" In the end he gave his consent. The last lines give the names: the father was Rev. John Hill Luther, and the daughter was Mrs. W. B. Bagby, of Rio de Janeiro.",
+  "people": [
+   "h46",
+   "h23",
+   "h22"
+  ],
+  "place": "St. Louis, Missouri",
+  "source": "Manly J. Breaker, \"How Foreign Missionaries Began in Missouri,\" The Baptist Missionary Magazine, volume 82, number 6 (June 1902), page 218",
+  "url": "https://archive.org/details/sim_baptist-missionary-magazine_1902-06_82_6",
+  "licence": "Public domain. Page images from the Internet Archive.",
+  "regions": [
+   {
+    "label": "The girl of eleven",
+    "note": "He baptized her, his oldest child.",
+    "x": 0.026,
+    "y": 0.5208,
+    "w": 0.9351,
+    "h": 0.1042
+   },
+   {
+    "label": "He drew back",
+    "note": "She told him God had called her.",
+    "x": 0.026,
+    "y": 0.625,
+    "w": 0.9351,
+    "h": 0.1875
+   },
+   {
+    "label": "The names",
+    "note": "Rev. John Hill Luther, and Mrs. W. B. Bagby.",
+    "x": 0.026,
+    "y": 0.8125,
+    "w": 0.9351,
+    "h": 0.1354
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It is a story told to encourage readers. The names and the relationship are plain."
  }
 ]
