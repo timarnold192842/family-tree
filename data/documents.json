@@ -10619,7 +10619,7 @@
   "id": "1868-09-29-crow-estate-receipts",
   "f": "documents/1868-09-29-crow-estate-receipts.jpg",
   "t": "thumbs/1868-09-29-crow-estate-receipts.webp",
-  "w": 1398,
+  "w": 1274,
   "h": 2200,
   "d": "1868-09-29",
   "y": 1868,
@@ -10639,25 +10639,25 @@
     "Three of the children, 1867",
     "L. L. Crow, Linton Crow and Nancy H. Crow, each sixty dollars, their mother signing as guardian.",
     0.0408,
-    0.0704,
+    0.0642,
     0.9388,
-    0.3631
+    0.3309
    ],
    [
     "The four youngest, 1868",
     "Leroy, Harriett, Hassie and Linton, two hundred and forty dollars between them. Susan E. Crow signed as guardian.",
     0.0408,
-    0.5772,
+    0.526,
     0.9388,
-    0.1263
+    0.1151
    ],
    [
     "A son-in-law signs",
-    "R. L. Griffin and his wife, M. S. Griffin, taking her share as a legatee. Their signatures are just below where this picture ends. A married daughter still got her sixty dollars, which is why Margaret should be here if she were one.",
+    "R. L. Griffin and his wife, M. S. Griffin, taking her share as a legatee. A married daughter still got her sixty dollars, which is why Margaret should be here if she were one.",
     0.0408,
-    0.8785,
+    0.8006,
     0.9388,
-    0.0923
+    0.1944
    ]
   ],
   "o": "",
@@ -15556,13 +15556,13 @@
   "f": "documents/1910-census-smith-brown-county.jpg",
   "t": "thumbs/1910-census-smith-brown-county.webp",
   "w": 1900,
-  "h": 349,
+  "h": 389,
   "d": "1910-04-23",
   "y": 1910,
   "title": "Nine children, all living",
   "kind": "Census",
   "g": "Records",
-  "text": "Ten years on the family is farming in Brown County, in the middle of Texas. The father gives his name as James M. this time and his wife is Louisa J. They have been married 21 years and have had nine children, all living, eight of them at home. The youngest, Lee, a year and nine months old, is on the next line, just below this picture. Harley is 18 and works on the farm with Jewell, Jessie and Bert.",
+  "text": "Ten years on the family is farming in Brown County, in the middle of Texas. The father gives his name as James M. this time and his wife is Louisa J. They have been married 21 years and have had nine children, all living, eight of them at home. The youngest, Lee, is a year and nine months old. Harley is 18 and works on the farm with Jewell, Jessie and Bert.",
   "p": [
    "h10",
    "h20",
@@ -15577,17 +15577,17 @@
     "James M. and Louisa J.",
     "Married 21 years. He was born in Mississippi, she in Texas.",
     0.1168,
-    0.1142,
+    0.1025,
     0.7541,
-    0.1834
+    0.1645
    ],
    [
     "Harley",
     "Son, 18, laborer on the home farm.",
     0.1168,
-    0.3045,
+    0.2732,
     0.7541,
-    0.0934
+    0.0838
    ]
   ],
   "o": "",

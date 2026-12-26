@@ -22,3 +22,6 @@ Started 2026-12-26 15:07. Limit 3 hours. Branch run/2026-12-26-proven-links.
 - Library of Congress answered 503 to the Luther search. Newspapers there were not searched for them.
 - 15:45 Started: Undeutsch before 1583, in the free Plauen journal.
 - 15:55 Q4, partly. No obituary found. New: Bud Hillman's first wife, Carrie Harvison; his college and first school; a sheriff's notice of 1852. The Library of Congress server failed all afternoon, so Chronicling America counts as not searched. The Portal to Texas History bars this kind of program by name, so it was left alone.
+- 16:15 Undeutsch before 1583: nothing earlier than 1539. Jena has a bot check, and SLUB Dresden bars this kind of program by name. Two best books still unread.
+- Q7 and Q9 done: two pictures cropped again.
+- Library of Congress search still failing at 16:10, but single items load. Sent one helper to the Greene County Herald by date.

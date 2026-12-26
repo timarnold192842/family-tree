@@ -1,7 +1,7 @@
 # Record research brief: round 4 (FamilySearch first, Ancestry second)
 **For:** an LLM agent signed in to FamilySearch (free) and, if available, Ancestry, working on the Hillman/Smith side of Tim Arnold's family tree.
 **Updated:** December 25, 2026. Replaces round 3.
-**Dataset:** 409 people, 588 documents. Ids on this side begin with `h`. A person's father is 2n and mother 2n+1.
+**Dataset:** 411 people, 595 documents. Ids on this side begin with `h`. A person's father is 2n and mother 2n+1.
 **Where to look:** try FamilySearch for every item. Use Ancestry only for what FamilySearch does not have or will not show.
 
 ## What round 3 settled
@@ -41,6 +41,8 @@ Then:
 8. James Harder's estate, Itawamba County, Mississippi, about 1841. It could name Rittie Lindsey and Zilpha Mackey as his daughters in one document.
 
 ## Priority 1B: the Hillmans and Butlers, a quick win
+
+**December 26:** a typed Byrd family history calls Bud Hillman the son of Charles and Virginia, with his exact dates. It gives no source. The 1900 census page (item 2) should now be enough to prove it.
 
 Every link below comes from web pages. A handful of census pages could prove most of them. Save each page as an image. All ages are approximate.
 
@@ -99,6 +101,8 @@ Kelly's father's side. Ids begin with `k`. Every end of line is a person born in
 | k46 Nils Johan Svensson | 1844, Låstad | Mariestad town, 1910 |
 | k47 Anna Kristina Larsdotter | 1854, Bällefors | The same household |
 
+**Moved up, December 26:** the birth entries of Frida Linnea Karlsson (May 9, 1902, Husby), Nils Ragnvald Hildebrand Olsson (May 16, 1911, Rudskoga) and Rut Asta Kristina Byfelt (June 12, 1910, Mariestad). Five links fell to probable without them.
+
 Also wanted: **Rut Asta Kristina Byfelt's birth**, June 12, 1910, Mariestad. Is a father named? And the birth entries of k17, k18, k19, k20, k21, k23 and k43, which would prove the parents already on the tree.
 
 There were several Varnum parishes. Ours is most likely the one near Kristinehamn in Värmland, but check.
@@ -128,6 +132,7 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 
 **Needs the Archion pass (to January 22, 2027).** This is where the Arnold side is:
 
+0. **Neuendettelsau, baptisms, August 1828:** Georg Arnold, born August 21, 1828. It would prove John George Arnold's parents (64, 65), who now rest on a typed card.
 1. **Rohr**, near Heilsbronn: Kunigunda Blümlein (65), baptized about February 1, 1795, Seitendorf. Both her parents.
 2. **Neuendettelsau**: Johann Arnold (512) and Anna Maria Ainge (513), married about 1705 to 1715. The Arnolds before him are the oldest open question on that side.
 3. **Heilsbronn**, for Ketteldorf: Riegel, Rohrer, Pirner, Zinsner.
@@ -170,9 +175,13 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 
 **On Archion, with the pass:** Thierbach and Pausa church books, burials 1583, and the marriages of Gallus Undeutsch with Anna Hase, and of Michael Hase with Catharina Hadlich.
 
+**December 26:** no Undeutsch in Raab's Regesten volume 1 (to 1485) or the Leipzig register (to 1559). The Jena site has a bot check, so Tim needs to open this one.
+
 **Free:** the whole journal of the Plauen society to 1916 is at zs.thulb.uni-jena.de. Not yet read: the name index of Das Amt Plauen, 1506 (pages 301 to 331, listed by village).
 
 ## Priority 1G: the Huguenots (Elizabeth's side)
+
+**December 26:** the wills of John James Trabue (Chesterfield County Will Book 3, page 79, 1775), John James Dupuy (Cumberland County, February 1775) and Bartholomew Dupuy (Goochland County, May 1743) have been read in print. We want the will book pages. The weakest step is Anthony to John James Trabue. Magdalene Chastain's will (item 3) could settle it.
 
 **What we have.** Trabuc at Montauban, Verreuil at Rouen and The Hague, Prudhomme and Tevenin at The Hague, Levilain from Essey in lower Normandy. Most of it is quoted from modern books. We want the records.
 
@@ -189,6 +198,8 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 **h23 Anne Luther** (1859–1942), the missionary's wife, is the daughter of **h46 Rev. John Hill Luther** (1824–1903), born June 21, 1824, at Warren, Rhode Island. Published biographies give his parents as **Joseph Hill Luther** and **Nancy Marvell**, and go no further.
 
 The Luthers of Warren, Rhode Island, descend from **Rev. Samuel Luther (1636–1716)**, pastor of the First Baptist Church of Swansea, son of Capt. John Luther who was killed in Delaware Bay in 1645. If Joseph Hill Luther belongs to that family, this line reaches back to the first generation of American Baptists — which would be a remarkable thing to be able to say, given where it ends up in Brazil. **Nobody has yet shown the link, and we are not assuming it.**
+
+**December 26:** the claim was in print by 1872, but nobody gives the steps. No birth or marriage turned up in Arnold's printed Vital Record for Bristol County. Leslie Luther's book has an entry, no. 1033, for Joseph Hill Luther of Warren. Borrow it and read that first.
 
 **Do this:**
 1. Find Joseph Hill Luther and Nancy Marvell in Warren, Rhode Island: town birth, marriage and death records, and the 1820 to 1850 censuses. Who were his parents?

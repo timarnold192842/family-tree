@@ -14,7 +14,8 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 ## Leads found along the way
 
 - [x] **Q6. Finish Q2.** Done for every family record. 22 maps, photographs and views were left out.
-- [ ] **Q7. Crop the 1910 Smith census again** so that Lee, the youngest, is in the picture. Full scan: `research/helen-smith-round1/h10_1910_census_brown-tx_ancestry.jpg`.
+- [x] **Q7. Crop the 1910 Smith census again** so that Lee, the youngest, is in the picture. Full scan: `research/helen-smith-round1/h10_1910_census_brown-tx_ancestry.jpg`.
 - [ ] **Q8. Did Caroline Rezek Draves (37) marry again?** Her 1914 certificate says Caroline Kraft, married. Look for a Kraft marriage in Bay County, 1895 to 1914.
-- [ ] **Q9. Crop the 1868 Crow receipts again** to show the Griffin signatures. Scans in `research/bartow-round3/01-william-crow-returns-m/`.
+- [x] **Q9. Crop the 1868 Crow receipts again** to show the Griffin signatures. Scans in `research/bartow-round3/01-william-crow-returns-m/`.
 - [ ] **Q10. Anthony Trabue's sons.** An old list dated about 1714 gives him three already, so was John James (h362) born before 1714 and not in 1722?
+- [ ] **Q11. The Mühltroff settlement of 1523** as background for Jobst Undeutsch: millers owed 14 days on new buildings, with food. Pages in `research/runs/2026-12-26-proven-links/undeutsch/`. Needs a second reading and an English version first. It does not name Wallengrün as a party.

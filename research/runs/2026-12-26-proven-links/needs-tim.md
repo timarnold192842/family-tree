@@ -7,3 +7,4 @@
 5. **Internet Archive, borrow for an hour (needs your sign-in):** Leslie Luther, *The Luther Family in America* (1976), entry 1033, Joseph Hill Luther of Warren. It should name his parents. https://archive.org/details/lutherfamilyinam00luth
 6. **FamilySearch, 1900 census, Greene County, Mississippi:** Charles M. Hillman with Joseph, about 7. With the typed Byrd history this should prove h16.
 7. **Portal to Texas History, by hand (it bars programs like this one):** S. D. Smith, 1900 to 1925, Bandera and Uvalde; G. W. Lindsey, January and February 1944.
+8. **Das Amt Plauen, name index, about pages 301 to 331,** https://zs.thulb.uni-jena.de/ (search the title). Look for Undeutsch at Wallengrün, Thierbach, Pausa and Unterreichenau in 1506.

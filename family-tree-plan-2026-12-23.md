@@ -132,6 +132,19 @@ Tim's helper brought back 12 register pages. Eight records added, four new peopl
 - **Misread in the helper's notes, fixed:** the hour of Susanna's birth (half past nine), the godparents in 1895 (Fennesz, Gansrigler). The helper had also left house 395 as unconfirmed for Teréz of 1873. The page is clear.
 - **Next:** section 1H of the brief.
 
+### December 26, evening: a long run over the whole tree
+
+Everything is in `research/runs/2026-12-26-proven-links/`. Start with `report.md`.
+
+- **Every proven link was checked against its scan.** 13 fell to probable and 13 others rose to proven. The Swedish marriage extracts of 1924 and 1934 name no parents, though our reasons said they did.
+- **Every family record was compared with its picture.** 102 corrections, several of them hard facts we had left out.
+- **John James Trabue (h362) died in late 1775, not 1803,** and wasn't the ensign. His will and his father-in-law's are on the site, from printed copies.
+- **John Hill Luther (h46) to Anne (h23)** now rests on a magazine of 1902 and a Baylor College history of about 1920.
+- **New people:** h190 Thomas Polhill (probable) and h191 Thirza Lawton (possible).
+- **Bud Hillman (h8)** had a first wife, Carrie Harvison, who died in 1920.
+- **Undeutsch before 1539:** none in Raab's Regesten, volume 1 (1350 to 1485, whole U index read), or the Leipzig University register to 1559. Not yet read: Das Amt Plauen (1506) and Raab, volume 2.
+- **The rule used:** a typed or printed copy, or an index, is probable at best until we see the page. A death certificate alone is probable. With a record from the person's own youth, it can be proven.
+
 ## How well proved it is (added December 23, 2026)
 
 Tim asked for the tree to be judged by the Genealogical Proof Standard and for the grade to show. Every link from a person to their child now has one, in `GR` in `data/family.json`.

@@ -6258,25 +6258,25 @@
     "label": "Three of the children, 1867",
     "note": "L. L. Crow, Linton Crow and Nancy H. Crow, each sixty dollars, their mother signing as guardian.",
     "x": 0.0408,
-    "y": 0.0704,
+    "y": 0.0642,
     "w": 0.9388,
-    "h": 0.3631
+    "h": 0.3309
    },
    {
     "label": "The four youngest, 1868",
     "note": "Leroy, Harriett, Hassie and Linton, two hundred and forty dollars between them. Susan E. Crow signed as guardian.",
     "x": 0.0408,
-    "y": 0.5772,
+    "y": 0.526,
     "w": 0.9388,
-    "h": 0.1263
+    "h": 0.1151
    },
    {
     "label": "A son-in-law signs",
-    "note": "R. L. Griffin and his wife, M. S. Griffin, taking her share as a legatee. Their signatures are just below where this picture ends. A married daughter still got her sixty dollars, which is why Margaret should be here if she were one.",
+    "note": "R. L. Griffin and his wife, M. S. Griffin, taking her share as a legatee. A married daughter still got her sixty dollars, which is why Margaret should be here if she were one.",
     "x": 0.0408,
-    "y": 0.8785,
+    "y": 0.8006,
     "w": 0.9388,
-    "h": 0.0923
+    "h": 0.1944
    }
   ],
   "original": "",
@@ -6325,7 +6325,7 @@
   "date": "1910-04-23",
   "title": "Nine children, all living",
   "kind": "Census",
-  "text": "Ten years on the family is farming in Brown County, in the middle of Texas. The father gives his name as James M. this time and his wife is Louisa J. They have been married 21 years and have had nine children, all living, eight of them at home. The youngest, Lee, a year and nine months old, is on the next line, just below this picture. Harley is 18 and works on the farm with Jewell, Jessie and Bert.",
+  "text": "Ten years on the family is farming in Brown County, in the middle of Texas. The father gives his name as James M. this time and his wife is Louisa J. They have been married 21 years and have had nine children, all living, eight of them at home. The youngest, Lee, is a year and nine months old. Harley is 18 and works on the farm with Jewell, Jessie and Bert.",
   "people": [
    "h10",
    "h20",
@@ -6340,17 +6340,17 @@
     "label": "James M. and Louisa J.",
     "note": "Married 21 years. He was born in Mississippi, she in Texas.",
     "x": 0.1168,
-    "y": 0.1142,
+    "y": 0.1025,
     "w": 0.7541,
-    "h": 0.1834
+    "h": 0.1645
    },
    {
     "label": "Harley",
     "note": "Son, 18, laborer on the home farm.",
     "x": 0.1168,
-    "y": 0.3045,
+    "y": 0.2732,
     "w": 0.7541,
-    "h": 0.0934
+    "h": 0.0838
    }
   ],
   "original": "",
