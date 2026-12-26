@@ -12,3 +12,7 @@ Started 2026-12-26 15:07. Limit 3 hours. Branch run/2026-12-26-proven-links.
 - 15:15 Q1 done. 85 links checked: 72 stay proven, 13 lowered to probable, 12 of the 72 got a corrected reason. Details in audit.csv, blind readings in blind-readings/. Build and tests pass.
 - The worst error: seven Swedish links said a marriage extract "names" the parents. Those pages have no parents on them at all.
 - Next: Q2, comparing our transcriptions with the blind readings.
+- Q2, first part done. 76 transcriptions compared with a blind reading, 53 corrections or additions made (text-fixes-1 and -2, with my changes in overrides). The other 161 records have not been checked yet.
+- Checking 45 links that may be graded too low: some reasons say "no record says" when we hold the marriage record.
+- 13 links raised to proven (12 on the person's own birth or marriage record, 1 on a draft card plus census). All 13 pass check_run.py with a blind second reading. 18 other reasons corrected without changing the grade. Two raises I turned down: k50 and k51, because the certificate calls the father "Dock".
+- Totals now: 99 proven, 162 probable, 91 possible, 56 unresolved.

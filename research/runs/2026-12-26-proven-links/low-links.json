@@ -1,0 +1,710 @@
+[
+ {
+  "parent_id": "18",
+  "now": 2,
+  "should_be": 2,
+  "words": "No page we hold names a parent for Alma. The 1944 license says only \"mother's maiden name was Alma Draves\".",
+  "image": "capture/records/1916-map-beaver-township.jpg",
+  "second_image": "",
+  "matches": [
+   "Surname Draves",
+   "A Herman \"Drevs\" farmed in Beaver Township, Bay County, in 1916"
+  ],
+  "reason": "No record we have seen names Alma's father. Ancestry's index of the 1900 and 1910 censuses lists her in Herman's house, but we haven't seen the pages.",
+  "settle": "The 1900 or 1910 census page for Beaver Township, or the full 1917 marriage record of John Arnold and Alma Draves.",
+  "note": "The people note for Herman cites the 1900 and 1910 census index; our_reason leaves that out."
+ },
+ {
+  "parent_id": "37",
+  "now": 3,
+  "should_be": 3,
+  "words": "1914: FULL NAME \"Caroline Kraft\"; NAME OF FATHER \"Carl Rezek\"; Informant \"Herman Draves\", Beaver. No relationship is given. 1941, Bertha Kussro: father \"Draves\", mother \"Caroline Rezech\".",
+  "image": "capture/records/1914-03-27-death-caroline-rezek-draves.jpg",
+  "second_image": "capture/records/1941-03-09-death-bertha-draves-kussro.jpg",
+  "matches": [
+   "Herman Draves of Beaver Township was the informant",
+   "Maiden name Rezek agrees with Bertha Draves's certificate",
+   "She was 27 when Herman was born"
+  ],
+  "reason": "Herman Draves gave the details for Caroline's death certificate in 1914, but it doesn't say how they were related. Bertha Draves's certificate names Caroline Rezek as her mother, which fits Herman being her son too.",
+  "settle": "Herman's marriage or death record, naming his mother.",
+  "note": "Borderline 3: no page states the link. The certificate calls her Caroline Kraft and 'married'. It could be a mishearing of Draves, or a second husband named Kraft. That should be checked. It also isn't shown by a record we hold that Bertha and Herman were brother and sister."
+ },
+ {
+  "parent_id": "44",
+  "now": 3,
+  "should_be": 3,
+  "words": "1880 census: \"Grigg William ... 39 ... Farmer\"; \"Ernst W M 4 Son\", born Mich., father born England, mother born Canada.",
+  "image": "capture/records/1880-06-17-census-grigg-family.jpg",
+  "second_image": "capture/records/1880-06-17-census-merritt-grigg.jpg",
+  "matches": [
+   "Age 4 fits birth in 1876",
+   "Merritt Township, Bay County",
+   "Born in Michigan"
+  ],
+  "reason": "The 1880 census lists Ernest, 4, as the son of William Grigg. We have no second record that names his father.",
+  "settle": "Ernest's death or marriage record, naming his parents.",
+  "note": "William's 1929 death certificate doesn't name Ernest; its informant was Wm J. Grigg. Birthplace is England in 1880 but Canada on that certificate."
+ },
+ {
+  "parent_id": "45",
+  "now": 3,
+  "should_be": 3,
+  "words": "1880 census: \"Martha W F 34 Wife\"; \"Ernst W M 4 Son\" (of William, the head); mother's birthplace Canada.",
+  "image": "capture/records/1880-06-17-census-grigg-family.jpg",
+  "second_image": "",
+  "matches": [
+   "Age 4 fits birth in 1876",
+   "Merritt Township",
+   "Mother born in Canada, like Martha"
+  ],
+  "reason": "Martha was William Grigg's wife in the 1880 census, with Ernest, 4, in the house. The census gives his relationship to William only.",
+  "settle": "Ernest's death or marriage record, naming his mother.",
+  "note": "Mary Grigg Thompson's 1931 certificate is for another couple, Robert Grigg and Matilda Erwin. It doesn't support this link."
+ },
+ {
+  "parent_id": "46",
+  "now": 3,
+  "should_be": 3,
+  "words": "Emma Grigg, 1908: NAME OF FATHER \"Fred Kleinert\", born Germany.",
+  "image": "capture/records/1908-04-15-death-emma-kleinert-grigg.jpg",
+  "second_image": "",
+  "matches": [
+   "Husband and informant Ernest Grigg",
+   "Born April 3, 1882, in Michigan",
+   "Parents' names match the Merritt Township couple in 1880"
+  ],
+  "reason": "Emma's 1908 death certificate names Fred Kleinert as her father. Her husband gave the details. We have no record from her childhood.",
+  "settle": "Emma's birth or marriage record, or the 1884 or 1900 census page.",
+  "note": "Emma was born after the 1880 census, so it can't show her. William Kleinert's 1925 certificate names the same couple, but for William only."
+ },
+ {
+  "parent_id": "47",
+  "now": 3,
+  "should_be": 3,
+  "words": "Emma Grigg, 1908: MAIDEN NAME OF MOTHER \"Rosa Showers\", born Germany.",
+  "image": "capture/records/1908-04-15-death-emma-kleinert-grigg.jpg",
+  "second_image": "",
+  "matches": [
+   "Husband and informant Ernest Grigg",
+   "Born April 3, 1882, in Michigan",
+   "Mother Rosa, father Fred, as in the 1880 household"
+  ],
+  "reason": "Emma's 1908 death certificate names her mother as Rosa Showers, a spelling of Schauer. It is the only record we have that ties Emma to her.",
+  "settle": "Emma's birth or marriage record.",
+  "note": "William's 1925 certificate has 'Rosa Shauer', which supports the name but not Emma's link."
+ },
+ {
+  "parent_id": "66",
+  "now": 3,
+  "should_be": 3,
+  "words": "Anna Barbara Arnold, 1915: NAME OF FATHER \"G. F. Zill\", born Germany.",
+  "image": "capture/records/1915-08-10-death-anna-barbara-zill-arnold.jpg",
+  "second_image": "",
+  "matches": [
+   "Widow of an Arnold in Monitor Township",
+   "Born March 2, 1828",
+   "Initials match Joh. Geo. Fr. Zill on the 1853 ship list"
+  ],
+  "reason": "Anna's 1915 death certificate names her father as G. F. Zill. Her daughter gave the details.",
+  "settle": "Anna's baptism, or her marriage to John G. Arnold.",
+  "note": "The 1853 Harburg list has the Zills but not Anna. The certificate says she was born in Berlin, while the 1870 and 1880 censuses say Bavaria."
+ },
+ {
+  "parent_id": "67",
+  "now": 3,
+  "should_be": 3,
+  "words": "Anna Barbara Arnold, 1915: MAIDEN NAME OF MOTHER \"A. B. Sterins\" (last letters unclear), born Germany.",
+  "image": "capture/records/1915-08-10-death-anna-barbara-zill-arnold.jpg",
+  "second_image": "capture/sources/1899-03-31-death-margaretta-zill-newinger.jpg",
+  "matches": [
+   "Initials A. B. match Anna Barb. Zill, 47, on the 1853 ship list",
+   "Father G. F. Zill on the same certificate"
+  ],
+  "reason": "Anna's 1915 death certificate names her mother as A. B., with a maiden name that is hard to read. The initials match Anna Barbara Zill on the 1853 ship list.",
+  "settle": "Anna's baptism in Bavaria.",
+  "note": "The surname isn't settled. This certificate looks like Sterins or Sterine, not clearly Sturm. Sister Margaretta's reads Pfeifer or similar. They may have had different mothers."
+ },
+ {
+  "parent_id": "69",
+  "now": 3,
+  "should_be": 3,
+  "words": "Thomas G. Kolb, 1915: NAME OF FATHER \"Mike Kolb\"; MAIDEN NAME OF MOTHER \"Katherine Reusing\".",
+  "image": "capture/records/1915-02-24-death-thomas-kolb.jpg",
+  "second_image": "capture/originals/1870-census-monitor-michael-kolb-closeup.jpg",
+  "matches": [
+   "Farmer in Monitor Township",
+   "Born in Germany about 1845 or 1846",
+   "In 1870 a Thomas, 24, was in the house of Michael and Kate Kolb"
+  ],
+  "reason": "Thomas's 1915 death certificate names his mother as Katherine Reusing. In 1870 he was in the house with Michael and Kate Kolb, but that census doesn't say how people were related.",
+  "settle": "Thomas's baptism in Germany, or his marriage record.",
+  "note": "The certificate reads closer to Reusing than Reussing. Informant: Fred Haberland. Kate looks like 57 in 1870 but 62 in 1880."
+ },
+ {
+  "parent_id": "70",
+  "now": 3,
+  "should_be": 3,
+  "words": "Margaretta Kolb, 1912: NAME OF FATHER \"Andrew Gerheiser\", born Germany.",
+  "image": "capture/records/1912-02-23-death-margaretta-gerhauser-kolb.jpg",
+  "second_image": "",
+  "matches": [
+   "Husband and informant Thomas G. Kolb",
+   "Born October 4, 1852, in Germany"
+  ],
+  "reason": "Her 1912 death certificate names her father as Andrew Gerheiser. Her husband gave the details.",
+  "settle": "Her baptism in Germany, or her marriage to Thomas Kolb.",
+  "note": "She was said to be born in Germany in October 1852, but no baby is with Andreas and Anna on the June 1853 ship list. George Gerhauser's 1938 certificate names Andrew too, but for George."
+ },
+ {
+  "parent_id": "71",
+  "now": 3,
+  "should_be": 3,
+  "words": "Margaretta Kolb, 1912: MAIDEN NAME OF MOTHER \"Margaretta Reidel\", born Germany.",
+  "image": "capture/records/1912-02-23-death-margaretta-gerhauser-kolb.jpg",
+  "second_image": "capture/sources/1938-12-10-death-george-gerhauser.jpg",
+  "matches": [
+   "Husband and informant Thomas G. Kolb",
+   "Father Andrew Gerheiser on the same certificate"
+  ],
+  "reason": "Her 1912 death certificate names her mother as Margaretta Reidel. The surname fits Roedel, but the first name doesn't match Anna Barbara.",
+  "settle": "Her baptism, or a marriage or burial record for Andreas Gerhäuser's wife.",
+  "note": "The first name disagrees with the tree. The 1853 ship list says Anna, 25. George's 1938 certificate gives only the surname Roedel."
+ },
+ {
+  "parent_id": "74",
+  "now": 3,
+  "should_be": 3,
+  "words": "Caroline \"Kraft\", 1914: NAME OF FATHER \"Carl Rezek\", born Germany; mother \"Not Known\".",
+  "image": "capture/records/1914-03-27-death-caroline-rezek-draves.jpg",
+  "second_image": "",
+  "matches": [
+   "Informant Herman Draves of Beaver",
+   "Maiden name Rezek agrees with Bertha Draves Kussro's certificate"
+  ],
+  "reason": "Caroline's 1914 death certificate names her father as Carl Rezek. It is the only record of him we have.",
+  "settle": "Caroline's baptism or marriage record in Germany.",
+  "note": "Bertha's 1941 certificate supports the maiden name, not Carl himself. The certificate's surname for her is Kraft."
+ },
+ {
+  "parent_id": "90",
+  "now": 3,
+  "should_be": 3,
+  "words": "Martha Grigg, 1929: NAME OF FATHER \"George Erwin\", born England.",
+  "image": "capture/records/1929-10-14-death-martha-erwin-grigg.jpg",
+  "second_image": "capture/sources/1942-08-16-death-matilda-erwin-grigg.jpg",
+  "matches": [
+   "Born March 25, 1846, in Canada",
+   "Widow at 308 Fraser, the address where William M. Grigg died",
+   "Informant W. J. Grigg"
+  ],
+  "reason": "Martha's 1929 death certificate names George Erwin as her father. Matilda Grigg's 1942 certificate names the same couple, but it doesn't mention Martha.",
+  "settle": "The 1851 or 1861 census of Caradoc, Ontario, or Martha's marriage record.",
+  "note": "Matilda's certificate is for Matilda only, so it isn't a second statement about Martha. George's birthplace is England on one and Ireland on the other."
+ },
+ {
+  "parent_id": "91",
+  "now": 3,
+  "should_be": 3,
+  "words": "Martha Grigg, 1929: MAIDEN NAME OF MOTHER \"Jane McIntyre\", born Scotland.",
+  "image": "capture/records/1929-10-14-death-martha-erwin-grigg.jpg",
+  "second_image": "capture/sources/1942-08-16-death-matilda-erwin-grigg.jpg",
+  "matches": [
+   "Born March 25, 1846, in Canada",
+   "Widow at 308 Fraser, the address where William M. Grigg died",
+   "Informant W. J. Grigg"
+  ],
+  "reason": "Martha's 1929 death certificate names Jane McIntyre as her mother. Matilda Grigg's 1942 certificate names the same couple, but it doesn't mention Martha.",
+  "settle": "The 1851 or 1861 census of Caradoc, Ontario, or Martha's marriage record.",
+  "note": "Matilda's certificate is for Matilda only, so it isn't a second statement about Martha."
+ },
+ {
+  "parent_id": "94",
+  "now": 3,
+  "should_be": 3,
+  "words": "Rosie Klinert, 1903: Name of father \"Geo. Shauer\", born Germany.",
+  "image": "capture/records/1903-05-13-death-rosie-schauer-kleinert.jpg",
+  "second_image": "",
+  "matches": [
+   "Died in Merritt Township",
+   "Reported by William Kleinert of Munger, the name of her son"
+  ],
+  "reason": "Rosa's 1903 death certificate names George Schauer as her father. It is the only record we have that does.",
+  "settle": "Rosa's baptism or marriage record in Germany.",
+  "note": "The certificate makes her born in October 1839; the 1880 census makes her 43, so about 1837."
+ },
+ {
+  "parent_id": "95",
+  "now": 3,
+  "should_be": 3,
+  "words": "Rosie Klinert, 1903: Maiden name of mother \"Louise Schlip\", born Germany.",
+  "image": "capture/records/1903-05-13-death-rosie-schauer-kleinert.jpg",
+  "second_image": "",
+  "matches": [
+   "Died in Merritt Township",
+   "Reported by William Kleinert of Munger, the name of her son"
+  ],
+  "reason": "Rosa's 1903 death certificate names Louise Schlip as her mother. It is the only record we have that does.",
+  "settle": "Rosa's baptism or marriage record in Germany.",
+  "note": "The certificate makes her born in October 1839; the 1880 census makes her 43, so about 1837."
+ },
+ {
+  "parent_id": "114",
+  "now": 3,
+  "should_be": 4,
+  "words": "\"Maria Anna Reiz, ledige, eheliche hier am 15. Mai 1847 geborene Tochter des Taglöhners Simon Reiz und der Maria Anna gebornen Ulmicher\"",
+  "image": "capture/records/1868-09-22-marriage-fischer-reiz.jpg",
+  "second_image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "matches": [
+   "Married Adolph Fischer in Fulda in September 1868",
+   "Born in Fulda on May 15, 1847",
+   "Parents married in the same parish on September 8, 1846; he is a day laborer in both"
+  ],
+  "reason": "Maria Anna's own 1868 marriage entry names Simon Reiz as her father. It calls her their legitimate daughter, born in Fulda on May 15, 1847.",
+  "settle": "",
+  "note": ""
+ },
+ {
+  "parent_id": "115",
+  "now": 3,
+  "should_be": 4,
+  "words": "\"Maria Anna Reiz, ledige, eheliche hier am 15. Mai 1847 geborene Tochter des Taglöhners Simon Reiz und der Maria Anna gebornen Ulmicher\"",
+  "image": "capture/records/1868-09-22-marriage-fischer-reiz.jpg",
+  "second_image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "matches": [
+   "Married Adolph Fischer in Fulda in September 1868",
+   "Born in Fulda on May 15, 1847",
+   "Parents married in the same parish on September 8, 1846; he is a day laborer in both"
+  ],
+  "reason": "Maria Anna's own 1868 marriage entry names Maria Anna Ulmicher as her mother. It calls her their legitimate daughter, born in Fulda on May 15, 1847.",
+  "settle": "",
+  "note": ""
+ },
+ {
+  "parent_id": "228",
+  "now": 3,
+  "should_be": 4,
+  "words": "\"Simon Reiz ledig, Taglöhner, ehelicher Sohn des verlebten Franz Reiz Tuchmachers und der verlebten Franziska, gebornen Merz; geboren 28. September 1821\"",
+  "image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "second_image": "capture/records/1814-07-12-marriage-reiz-merz.png",
+  "matches": [
+   "Franz Reiz was a cloth maker in 1846 and a master cloth weaver in 1814",
+   "Wife Franziska Merz in both entries",
+   "Same Fulda parish; married 1814, Simon born 1821"
+  ],
+  "reason": "Simon's own 1846 marriage entry names Franz Reiz, a cloth maker, as his father. It calls him the couple's legitimate son.",
+  "settle": "",
+  "note": ""
+ },
+ {
+  "parent_id": "229",
+  "now": 3,
+  "should_be": 4,
+  "words": "\"Simon Reiz ledig, Taglöhner, ehelicher Sohn des verlebten Franz Reiz Tuchmachers und der verlebten Franziska, gebornen Merz; geboren 28. September 1821\"",
+  "image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "second_image": "capture/records/1814-07-12-marriage-reiz-merz.png",
+  "matches": [
+   "Franz Reiz was a cloth maker in 1846 and a master cloth weaver in 1814",
+   "Wife Franziska Merz in both entries",
+   "Same Fulda parish; married 1814, Simon born 1821"
+  ],
+  "reason": "Simon's own 1846 marriage entry names Franziska Merz as his mother. It calls him the couple's legitimate son.",
+  "settle": "",
+  "note": ""
+ },
+ {
+  "parent_id": "456",
+  "now": 3,
+  "should_be": 4,
+  "words": "\"Franciscus Adamus Reiz, pannitextorum magister in coetu Lengsfeld, p. m. Michaëlis Reiz operarum in manufactura lanaria magistri et Barbarae n. Lorus in urbe hujate conjugum filius legitimus\"",
+  "image": "capture/records/1814-07-12-marriage-reiz-merz.png",
+  "second_image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "matches": [
+   "Spouse: Franz Adam Reiz married Franziska Merz",
+   "Cloth weaver in 1814, cloth maker in his son's 1846 entry",
+   "Fulda cathedral parish"
+  ],
+  "reason": "Franz Adam's own 1814 marriage entry names Michael Reiz as his father. It says he was their legitimate son.",
+  "settle": "",
+  "note": ""
+ },
+ {
+  "parent_id": "457",
+  "now": 3,
+  "should_be": 4,
+  "words": "\"Franciscus Adamus Reiz, pannitextorum magister in coetu Lengsfeld, p. m. Michaëlis Reiz operarum in manufactura lanaria magistri et Barbarae n. Lorus in urbe hujate conjugum filius legitimus\"",
+  "image": "capture/records/1814-07-12-marriage-reiz-merz.png",
+  "second_image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "matches": [
+   "Spouse: Franz Adam Reiz married Franziska Merz",
+   "Cloth weaver in 1814, cloth maker in his son's 1846 entry",
+   "Fulda cathedral parish"
+  ],
+  "reason": "Franz Adam's own 1814 marriage entry names Barbara Lorus as his mother. It says he was their legitimate son.",
+  "settle": "",
+  "note": "The surname reads Lorus. The spelling should be checked in another entry."
+ },
+ {
+  "parent_id": "458",
+  "now": 3,
+  "should_be": 4,
+  "words": "\"Francisca Merz in hospitali, p. m. Andreae Merz militis fuldensis et Elisabeth n. Händler conjugum ibidem filia legitima\"",
+  "image": "capture/records/1814-07-12-marriage-reiz-merz.png",
+  "second_image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "matches": [
+   "Spouse: Franz Adam Reiz married Franziska Merz",
+   "Cloth weaver in 1814, cloth maker in his son's 1846 entry",
+   "Fulda cathedral parish"
+  ],
+  "reason": "Franziska's own 1814 marriage entry names Andreas Merz, a Fulda soldier, as her father. It says she was their legitimate daughter.",
+  "settle": "",
+  "note": ""
+ },
+ {
+  "parent_id": "459",
+  "now": 3,
+  "should_be": 4,
+  "words": "\"Francisca Merz in hospitali, p. m. Andreae Merz militis fuldensis et Elisabeth n. Händler conjugum ibidem filia legitima\"",
+  "image": "capture/records/1814-07-12-marriage-reiz-merz.png",
+  "second_image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "matches": [
+   "Spouse: Franz Adam Reiz married Franziska Merz",
+   "Cloth weaver in 1814, cloth maker in his son's 1846 entry",
+   "Fulda cathedral parish"
+  ],
+  "reason": "Franziska's own 1814 marriage entry names Elisabeth Händler as her mother. It says she was their legitimate daughter.",
+  "settle": "",
+  "note": ""
+ },
+ {
+  "parent_id": "k8",
+  "now": 2,
+  "should_be": 4,
+  "words": "No. 58, born \"sept 18\", \"Stig Alvar\"; \"Fader: Erik August Johansson, hem.äg. Bergsgärde\", born 98 6/1; \"Moder: h.h. Frida Linnea f. Karlsson\", married 24 31/1, born 02 9/5",
+  "image": "capture/records/1933-09-18-birth-stig-husby.jpg",
+  "second_image": "capture/records/1924-01-31-marriage-johansson-karlsson.jpg",
+  "matches": [
+   "Birth date September 18, 1933, matches his obituary",
+   "Both first names, Stig Alvar",
+   "Husby, where the family says he grew up on a farm",
+   "Parents' birth dates match their January 31, 1924, marriage entry"
+  ],
+  "reason": "Stig's entry in the 1933 Husby birth book names Erik August Johansson as his father. The date matches his obituary.",
+  "settle": "",
+  "note": "The page is the parish's own yearly extract from its birth book, handwritten then. The surname changed later from Johansson to Annestrand; we rely on date, names, place and family knowledge for that."
+ },
+ {
+  "parent_id": "k9",
+  "now": 2,
+  "should_be": 4,
+  "words": "No. 58, born \"sept 18\", \"Stig Alvar\"; \"Fader: Erik August Johansson, hem.äg. Bergsgärde\", born 98 6/1; \"Moder: h.h. Frida Linnea f. Karlsson\", married 24 31/1, born 02 9/5",
+  "image": "capture/records/1933-09-18-birth-stig-husby.jpg",
+  "second_image": "capture/records/1924-01-31-marriage-johansson-karlsson.jpg",
+  "matches": [
+   "Birth date September 18, 1933, matches his obituary",
+   "Both first names, Stig Alvar",
+   "Husby, where the family says he grew up on a farm",
+   "Parents' birth dates match their January 31, 1924, marriage entry"
+  ],
+  "reason": "Stig's entry in the 1933 Husby birth book names Frida Linnea Karlsson as his mother. The date matches his obituary.",
+  "settle": "",
+  "note": "The page is the parish's own yearly extract from its birth book, handwritten then. The surname changed later from Johansson to Annestrand; we rely on date, names, place and family knowledge for that."
+ },
+ {
+  "parent_id": "k10",
+  "now": 2,
+  "should_be": 4,
+  "words": "No. 25, born \"april 5\", \"Britta Vivi-Ann\"; \"Fader: Nils Ragnvald Hildebrand Olsson\", born 1911 16/5; \"Moder: Rut Asta Kristina Byfelt från Nysund\", married 34 16/6, born 1910 12/6; \"Nedkomstort Nysund. Avis till Nysund 21/7 1934\"",
+  "image": "capture/records/1934-04-05-birth-britta-amneharad.jpg",
+  "second_image": "capture/records/1934-06-16-marriage-olsson-byfelt.jpg",
+  "matches": [
+   "Birth date April 5, 1934, matches her obituary",
+   "Full first names, Britta Vivi-Ann",
+   "Parents' birth dates match their June 16, 1934, marriage entry"
+  ],
+  "reason": "Britta's entry in the 1934 Amnehärad birth book names Nils Ragnvald Hildebrand Olsson as her father. The date and her full first names match her obituary.",
+  "settle": "",
+  "note": "Her parents married on June 16, 1934, ten weeks after she was born. The entry was written after that. It is struck through in part because the birth was counted in Nysund, where she was born, not because it was wrong. The original Nysund entry would be good to have."
+ },
+ {
+  "parent_id": "k11",
+  "now": 3,
+  "should_be": 4,
+  "words": "No. 25, born \"april 5\", \"Britta Vivi-Ann\"; \"Fader: Nils Ragnvald Hildebrand Olsson\", born 1911 16/5; \"Moder: Rut Asta Kristina Byfelt från Nysund\", married 34 16/6, born 1910 12/6; \"Nedkomstort Nysund. Avis till Nysund 21/7 1934\"",
+  "image": "capture/records/1934-04-05-birth-britta-amneharad.jpg",
+  "second_image": "capture/records/1934-06-16-marriage-olsson-byfelt.jpg",
+  "matches": [
+   "Birth date April 5, 1934, matches her obituary",
+   "Full first names, Britta Vivi-Ann",
+   "Parents' birth dates match their June 16, 1934, marriage entry"
+  ],
+  "reason": "Britta's entry in the 1934 Amnehärad birth book names Rut Asta Kristina Byfelt as her mother. The date and her full first names match her obituary.",
+  "settle": "",
+  "note": "Her parents married on June 16, 1934, ten weeks after she was born. The entry was written after that. It is struck through in part because the birth was counted in Nysund, where she was born, not because it was wrong. The original Nysund entry would be good to have."
+ },
+ {
+  "parent_id": "k12",
+  "now": 3,
+  "should_be": 3,
+  "words": "1950 census: \"Lee, Robert O Head 32\"; \"Bobby Son 13\".",
+  "image": "capture/records/1950-03-31-census-dade-lee.jpg",
+  "second_image": "",
+  "matches": [
+   "Age 13 fits birth on February 15, 1937",
+   "Dade County, Georgia",
+   "Brother Alton in the house"
+  ],
+  "reason": "The 1950 census lists Bobby, 13, as the son of Robert O. Lee. An index to Bob's 1955 draft card also calls R. O. Lee his father, but we haven't seen the card.",
+  "settle": "The image of Bob's 1955 draft card, or his birth certificate.",
+  "note": "One step from proven. The draft card, if seen, would be a second record that states it."
+ },
+ {
+  "parent_id": "k13",
+  "now": 3,
+  "should_be": 3,
+  "words": "1950 census: \"Mollie L Wife 33\"; \"Bobby Son 13\" (of Robert, the head).",
+  "image": "capture/records/1950-03-31-census-dade-lee.jpg",
+  "second_image": "",
+  "matches": [
+   "Age 13 fits birth in February 1937",
+   "Wife of Robert O. Lee; full name Mallie Lucille on his 1967 certificate"
+  ],
+  "reason": "Mallie was Robert's wife in the 1950 census, with Bobby, 13, in the house. The census gives his relationship to Robert only.",
+  "settle": "Bob's birth certificate or military file, naming his mother.",
+  "note": ""
+ },
+ {
+  "parent_id": "k24",
+  "now": 3,
+  "should_be": 4,
+  "words": "1940 draft card: \"Mr. Homer Eugene Lee ... father\". 1967 death certificate: father's name \"Homer Lee\". 1930 census: \"Lee, Homer Head\"; \"Robert Son 12\".",
+  "image": "capture/records/1940-10-16-draft-card-robert-owen-lee.jpg",
+  "second_image": "capture/records/1930-04-02-census-pine-log-lee.jpg",
+  "matches": [
+   "Born November 6 near Cedartown, Georgia",
+   "Full name Robert Owen Lee",
+   "Homer at Sulphur Springs, where the family is buried"
+  ],
+  "reason": "Robert's 1940 draft card names Homer Eugene Lee as his father. The 1930 census lists Robert, 12, as Homer's son, and his 1967 death certificate names Homer Lee too.",
+  "settle": "",
+  "note": "The draft card gives the birth year as 1918, but age 22, which fits 1917. The 1967 certificate is a third record: capture/records/1967-12-30-death-robert-owen-lee.jpg."
+ },
+ {
+  "parent_id": "k25",
+  "now": 3,
+  "should_be": 3,
+  "words": "1930 census: \"Mary L. Wife\"; \"Robert Son 12\" (of Homer, the head). 1967 death certificate: MOTHER'S MAIDEN NAME \"Mary Farr\".",
+  "image": "capture/records/1930-04-02-census-pine-log-lee.jpg",
+  "second_image": "capture/records/1967-12-30-death-robert-owen-lee.jpg",
+  "matches": [
+   "Homer Lee and Mary Lou married January 8, 1917; Robert was born that November",
+   "Robert, 2, was in the house with them in January 1920"
+  ],
+  "reason": "Robert was in the house with Homer and Mary Lou in 1920 and 1930, and was born ten months after they married. But his 1967 death certificate gives his mother's maiden name as Mary Farr, not Countryman.",
+  "settle": "Robert's birth certificate or Social Security application, naming his mother.",
+  "note": "Real conflict. In 1920 Robert and his sister are also written as 'nephew' and 'niece' of Mary Countryman, where we'd expect grandchildren. That is probably the census taker's mistake, and Farr may be Alton's, but no page we hold names Mary Lou as his mother."
+ },
+ {
+  "parent_id": "k27",
+  "now": 3,
+  "should_be": 3,
+  "words": "1942, Maude Stalvey: \"mother, Mrs. Callie Powell, Rising Fawn; three sisters, Mrs. Robert Lee, Misses Delilah and Bessie Powell\".",
+  "image": "capture/records/1942-06-18-obituary-maude-powell-stalvey.jpg",
+  "second_image": "capture/records/1920-02-06-census-dade-powell.jpg",
+  "matches": [
+   "Married to Robert Lee",
+   "Rising Fawn, Dade County",
+   "Lucile M., 3, in the Powell house in 1920"
+  ],
+  "reason": "Maude Stalvey's 1942 obituary names Callie Powell as her mother and Mrs. Robert Lee as her sister. In 1920 Lucile, 3, was in the house as Ed Powell's daughter and Callie was his wife.",
+  "settle": "Mallie's birth or death certificate, naming her mother.",
+  "note": "The obituary states it for Maude, and for Mallie only through 'sister'."
+ },
+ {
+  "parent_id": "k48",
+  "now": 3,
+  "should_be": 3,
+  "words": "1900 census: \"Lee, John Head\"; \"Homer Son\", born 1898, age 1.",
+  "image": "capture/records/1900-06-04-census-wolf-pen-lee.jpg",
+  "second_image": "",
+  "matches": [
+   "Age 1 fits birth in 1898",
+   "Bartow County, Georgia"
+  ],
+  "reason": "The 1900 census lists Homer, 1, as the son of John Lee. We have no second record that names his father.",
+  "settle": "Homer's death certificate from 1985, or his Social Security application.",
+  "note": "The census gives his birth as June 1898. Later records say December 27, 1898. The tie between this baby and the Homer who married in 1917 rests on name, age and area."
+ },
+ {
+  "parent_id": "k49",
+  "now": 3,
+  "should_be": 3,
+  "words": "1900 census: \"Celia Wife\", 8 children born, 8 living; \"Homer Son\" (of John, the head).",
+  "image": "capture/records/1900-06-04-census-wolf-pen-lee.jpg",
+  "second_image": "",
+  "matches": [
+   "Married 22 years, so well before Homer was born",
+   "All 8 of her children were living"
+  ],
+  "reason": "Celia was John Lee's wife in the 1900 census, with Homer, 1, in the house. She had been married 22 years, but the census gives his relationship to John only.",
+  "settle": "Homer's death certificate from 1985, or his Social Security application.",
+  "note": ""
+ },
+ {
+  "parent_id": "k50",
+  "now": 3,
+  "should_be": 4,
+  "words": "1900 census: \"Countryman John S. Head\"; \"Mary L. Daughter\", 2. 1910 census: \"May L. Daughter\", 13. 1936 death certificate: father \"Dock Countryman\", mother \"Mary Yarborough\".",
+  "image": "capture/records/1900-06-14-census-cedartown-countryman.jpg",
+  "second_image": "capture/records/1936-12-27-death-mary-lou-lee.jpg",
+  "matches": [
+   "Born in January in both the census and the certificate",
+   "Mother Mary Yarbrough, whom John Countryman married in 1879",
+   "Father born in Bartow County",
+   "Husband Homer Lee was the informant"
+  ],
+  "reason": "The 1900 and 1910 censuses list Mary Lou as John S. Countryman's daughter. Her 1936 death certificate names her father as Dock Countryman, husband of Mary Yarbrough, which was John's wife's name.",
+  "settle": "",
+  "note": "The certificate says Dock, not John. No page we hold says outright that Dock was John's nickname. The wife's name, birthplace and surname carry it. In 1923 the same informant, Homer Lee, named Coley Countryman's parents as J. S. Countryman and Mary Yarbrough."
+ },
+ {
+  "parent_id": "k51",
+  "now": 3,
+  "should_be": 4,
+  "words": "1920 census: \"Countryman Mary T. head\"; \"Lee Mary Lou daughter\". 1936 death certificate: MAIDEN NAME of mother \"Mary Yarborough\".",
+  "image": "capture/records/1920-01-17-census-aragon-lee-countryman.jpg",
+  "second_image": "capture/records/1936-12-27-death-mary-lou-lee.jpg",
+  "matches": [
+   "Husband Homer Lee in both records",
+   "Polk County, Georgia",
+   "John Countryman married Mary Yarbrough in 1879"
+  ],
+  "reason": "In the 1920 census Mary Countryman is head of the house and Mary Lou Lee is her daughter. Mary Lou's 1936 death certificate names her mother as Mary Yarborough.",
+  "settle": "",
+  "note": "Mary Lou was 21 in 1920, not a child, so this rests on two records that both state it, 16 years apart. Homer lived in the house in 1920 and was the 1936 informant, so they may not be fully independent. The 1900 and 1910 censuses have her as a child in Mary's house."
+ },
+ {
+  "parent_id": "k53",
+  "now": 3,
+  "should_be": 3,
+  "words": "1920 census: \"Powell Ed G. Head 37\"; \"Mary Mauther 65\", widowed.",
+  "image": "capture/records/1920-02-06-census-dade-powell.jpg",
+  "second_image": "",
+  "matches": [
+   "Edward G. with wife Callie and daughter Lucile",
+   "Dade County, Georgia"
+  ],
+  "reason": "The 1920 census lists Mary, 65 and widowed, as Edward Powell's mother. It is the only record we have of her.",
+  "settle": "Edward's 1941 death certificate, naming his parents.",
+  "note": ""
+ },
+ {
+  "parent_id": "k54",
+  "now": 3,
+  "should_be": 3,
+  "words": "1900 census: \"Slaton John C. Head\"; \"Callie G. Daughter\", born Nov 1888, age 11.",
+  "image": "capture/records/1900-06-07-census-dade-slaton.jpg",
+  "second_image": "capture/records/1909-01-31-marriage-powell-slaton.jpg",
+  "matches": [
+   "Name Callie G. Slaton",
+   "Dade County",
+   "Age fits 30 in 1920 and 61 in 1950"
+  ],
+  "reason": "The 1900 census lists Callie, 11, as the daughter of John C. Slaton. We have no second record that names her father.",
+  "settle": "Callie's death certificate from 1988, naming her parents.",
+  "note": ""
+ },
+ {
+  "parent_id": "k55",
+  "now": 3,
+  "should_be": 3,
+  "words": "1900 census: \"Laura L. Wife\", 8 children born, 8 living; \"Callie G. Daughter\" (of John, the head).",
+  "image": "capture/records/1900-06-07-census-dade-slaton.jpg",
+  "second_image": "",
+  "matches": [
+   "Married 21 years, before Callie was born",
+   "8 of her children living and 8 children in the house"
+  ],
+  "reason": "Laura was John Slaton's wife in the 1900 census. She had eight living children, and eight were in the house, with Callie, 11, among them.",
+  "settle": "Callie's death certificate from 1988, naming her mother.",
+  "note": "Very strong, since the count of children matches, but the census states the relationship to John only."
+ },
+ {
+  "parent_id": "k102",
+  "now": 3,
+  "should_be": 2,
+  "words": "1880 census: \"Yarborough George 66\"; \"Mary W F 17 Daugh\", single. Mary Countryman's 1928 death certificate: father \"Yarbrough\", no first name.",
+  "image": "capture/records/1880-06-22-census-bartow-yarbrough.jpg",
+  "second_image": "capture/records/1928-04-13-death-mary-yarbrough-countryman.jpg",
+  "matches": [
+   "Surname Yarbrough",
+   "Age 7 in 1870 and 17 in 1880",
+   "Same part of Bartow County"
+  ],
+  "reason": "George had a daughter Mary, 17, in the 1880 census. But she is listed as single at home, the day before Mary Countryman, 17, is listed as John's wife. They may be one person counted twice, or two people.",
+  "settle": "A will or estate paper of George Yarbrough that names Mary Countryman.",
+  "note": "Strict reading of the rule on identity. If several clues that agree are enough, it could stay at 3. Mary's 1900 census entry has her father born in South Carolina, like George, but her death certificate says Georgia."
+ },
+ {
+  "parent_id": "h12",
+  "now": 3,
+  "should_be": 3,
+  "words": "1930 census: \"Werstler William J. Head\"; \"James Son\", 3. 1950 census: \"Werstler, William J head\"; \"James W son 23\".",
+  "image": "capture/records/1950-04-13-census-werstler-champaign.jpg",
+  "second_image": "capture/records/1930-04-22-census-werstler-champaign.jpg",
+  "matches": [
+   "Age fits birth on July 7, 1926",
+   "Champaign, Illinois",
+   "Father a florist"
+  ],
+  "reason": "The 1930 and 1950 censuses list James as William Werstler's son. A copied index of his 1952 marriage names William Joseph Werstler as his father, but we haven't seen the record.",
+  "settle": "An image of the 1952 marriage record in Porter County, Indiana.",
+  "note": "One step from proven. Two censuses state it, but the marriage is a copied index. The 2017 obituary of William Jr. names James as a brother; we hold only a card for it."
+ },
+ {
+  "parent_id": "h13",
+  "now": 3,
+  "should_be": 3,
+  "words": "1950 census: \"Edna wife 46\"; \"James W son 23\" (of William, the head).",
+  "image": "capture/records/1950-04-13-census-werstler-champaign.jpg",
+  "second_image": "",
+  "matches": [
+   "Edna Stipes married William in Champaign on November 6, 1920",
+   "James born in 1926"
+  ],
+  "reason": "Edna was William's wife in both censuses with James in the house. A copied index of James's 1952 marriage names Edna Genevieve Stipes as his mother, but we haven't seen the record.",
+  "settle": "An image of the 1952 marriage record in Porter County, Indiana.",
+  "note": "William Jr.'s 2017 obituary names Edna Stipes as his mother and James as his brother; we hold only a card for it."
+ },
+ {
+  "parent_id": "h15",
+  "now": 3,
+  "should_be": 3,
+  "words": "1940 census: \"Cody Caroline Head 31\"; \"Dorthey daughter 9\".",
+  "image": "capture/records/1940-05-09-census-cody-river-falls.jpg",
+  "second_image": "",
+  "matches": [
+   "Age 9 fits birth on October 4, 1930",
+   "Born in Wisconsin"
+  ],
+  "reason": "The 1940 census lists Dorothy, 9, as the daughter of Caroline Cody, head of the house. A copied index of her 1952 marriage names Caroline Frances Pechacek, but we haven't seen the record.",
+  "settle": "An image of the 1952 marriage record in Porter County, Indiana.",
+  "note": "One step from proven. Caroline is the head here, so 'daughter' does count for her."
+ },
+ {
+  "parent_id": "h25",
+  "now": 3,
+  "should_be": 3,
+  "words": "1910 census: \"Werstler Anton head\"; \"Amelia wife\", married 14 years, 1 child born, 1 living; \"Joseph W son 13\". 1920: \"William J. Son 21\".",
+  "image": "capture/records/1910-04-26-census-werstler-chicago.jpg",
+  "second_image": "capture/records/1920-01-09-census-werstler-chicago.jpg",
+  "matches": [
+   "One child born and living, and one child in the house",
+   "Married about 1896; William born August 1897",
+   "1920 gives his mother's language as Polish, the same as Amelia's"
+  ],
+  "reason": "In 1910 Amelia had been married 14 years and had one child, and the only child in the house was Joseph W., 13. The census gives his relationship to Anton only.",
+  "settle": "William's 1897 baptism at Kolomea.",
+  "note": "His 1959 death certificate gives his mother's maiden name as unknown. Amelia's age wanders: 31 in 1910, 38 in 1920."
+ }
+]

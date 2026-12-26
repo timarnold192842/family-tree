@@ -1,0 +1,200 @@
+[
+ {
+  "image": "capture/records/1755-08-03-will-robert-grigg.jpg",
+  "field": "text",
+  "ours": "but their son Robert was to hold it",
+  "page_says": "in the hands of testator's son Robert",
+  "fix": "but his son Robert was to hold it",
+  "confidence": "sure",
+  "why": "The will calls Robert the testator's son. It never says Temperance was the mother of any of the children."
+ },
+ {
+  "image": "capture/records/1785-03-12-baptism-josepha-dimmerling.jpg",
+  "field": "text",
+  "ours": "and Eva Koch.",
+  "page_says": "natae [first letters blotted and written over]..hin",
+  "fix": "and Eva, whose maiden name looks like Koch. The first letters are blotted.",
+  "confidence": "can't tell",
+  "why": "Only the ending is clear. Kochin fits, but Rothin or Kothin can't be ruled out from this page. Another baptism of one of their children should settle it. The doubt should be stated."
+ },
+ {
+  "image": "capture/records/1810-05-20-marriage-johann-gottlob-undeutsch.jpg",
+  "field": "text",
+  "ours": "He had been a citizen and carpenter at Pausa",
+  "page_says": "gewesner Bürger und Tischlers zu Pausa",
+  "fix": "He had been a citizen and cabinetmaker at Pausa",
+  "confidence": "sure",
+  "why": "Tischler is a joiner or cabinetmaker. A carpenter would be Zimmermann, the word other records here use."
+ },
+ {
+  "image": "capture/records/1810-05-20-marriage-johann-gottlob-undeutsch.jpg",
+  "field": "english",
+  "ours": "formerly a citizen and carpenter at Pausa",
+  "page_says": "gewesner Bürger und Tischlers zu Pausa",
+  "fix": "formerly a citizen and cabinetmaker at Pausa",
+  "confidence": "sure",
+  "why": "Tischler is a joiner or cabinetmaker. A carpenter would be Zimmermann, the word other records here use."
+ },
+ {
+  "image": "capture/records/1816-03-12-baptism-ernst-undeutsch.jpg",
+  "field": "text",
+  "ours": "The first godfather was Dorothea's only brother, Johann Gottlob Adolph Förster. He's called the son of the late schoolmaster at Abtlöbnitz, so her father had died by then.",
+  "page_says": "Johann Gottlob Adolph Förster, juven., weil. Herrn Johann Gottlob Adolph Försters, gewesenen Schullehrers zu Abtlöbnitz einziger Sohn",
+  "fix": "The first godfather was Johann Gottlob Adolph Förster, the only son of the late schoolmaster at Abtlöbnitz. He was almost certainly Dorothea's brother, though the page doesn't say so. If he was, her father had died by then.",
+  "confidence": "sure",
+  "why": "No kinship between godfather and mother is written. The page also names the dead schoolmaster Johann Gottlob Adolph, while the 1810 marriage calls Dorothea's father Johann Adolph."
+ },
+ {
+  "image": "capture/records/1816-03-12-baptism-ernst-undeutsch.jpg",
+  "field": "region label",
+  "ours": "His uncle, the godfather",
+  "page_says": "as above; no kinship to the child is stated",
+  "fix": "The godfather, probably his uncle",
+  "confidence": "sure",
+  "why": "Same point: uncle is an inference, though a good one."
+ },
+ {
+  "image": "capture/records/1820-01-22-marriage-ulmicher-haendler.png",
+  "field": "original",
+  "ours": "Petrus Helferich ex Bässig",
+  "page_says": "Petrus Helferich ex Nüssig [or Nässig]",
+  "fix": "Petrus Helferich ex Nüssig [?]",
+  "confidence": "likely",
+  "why": "The capital is not like the B in Bachrain two lines up. It looks like N. The vowel is unclear."
+ },
+ {
+  "image": "capture/records/1827-07-01-marriage-card-arnold-maurer.jpg",
+  "field": "text",
+  "ours": "The church book explains it. She was a widow, and Maurer was her first husband's name.",
+  "page_says": "Church book: Kunigunda Barbara Maurerin, verwittibten Standes. This card: Mädchenname Maurer",
+  "fix": "The church book helps explain it. It calls her a widow, so Maurer was probably her first husband's name.",
+  "confidence": "sure",
+  "why": "The church book says only Maurer and widow. It doesn't say whose name Maurer was. That comes from putting it beside the other card and the tree."
+ },
+ {
+  "image": "capture/records/1828-08-21-birth-card-john-george-arnold.jpg",
+  "field": "text",
+  "ours": "and lived six days.",
+  "page_says": "(- - 5)",
+  "fix": "and died on January 22. The card gives his age as five days.",
+  "confidence": "sure",
+  "why": "The card has his age in brackets: no years, no months, 5 days. The dates are six days apart. src/book.md also says six days."
+ },
+ {
+  "image": "capture/records/1828-08-21-birth-card-john-george-arnold.jpg",
+  "field": "original",
+  "ours": "2. Gg. Leonhard * 16.1.1832 in Neuendettelsau † 22.1.1832",
+  "page_says": "2. Gg Leonhard * 16.1.1832 in Neuendettelsau (- - 5) † 22.1.1832 in N",
+  "fix": "2. Gg. Leonhard * 16.1.1832 in Neuendettelsau (- - 5) † 22.1.1832 in N.",
+  "confidence": "sure",
+  "why": "The age and place of death were left out."
+ },
+ {
+  "image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "field": "text",
+  "ours": "Her father, the carpenter Franz Ulmicher, was a witness.",
+  "page_says": "Durch diese [Ehe] wurde das [..] 28. Octob. 184[.] geborne Ki[nd] Valentin Jos[eph] legitimirt",
+  "fix": "Her father, the carpenter Franz Ulmicher, was a witness. They already had a son, Valentin Joseph, born on October 28 in the early 1840s. The marriage made him legitimate.",
+  "confidence": "sure",
+  "why": "LEFT OUT of the description and translation. The remark column names a child born before the marriage. The edge cuts off the end of the year: 184 can be read, so 1840 to 1845. By this marriage he was made legitimate, so the couple are treated as his parents."
+ },
+ {
+  "image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "field": "original",
+  "ours": "[remark, cut off at the edge: by this marriage a child born 28 October 18?? was legitimized]",
+  "page_says": "Durch diese [Ehe] wurde das [..] 28. Octob. 184[.] geborne Ki[nd] Valentin Jos[eph] legitimirt",
+  "fix": "[Remark, cut off at the edge:] Durch diese [Ehe] wurde das [...] 28. Octob. 184[.] geborne Ki[nd] Valentin Jos[eph] legitimirt.",
+  "confidence": "sure",
+  "why": "The child's name and the 184 can be read. Joseph is cut off after Jos."
+ },
+ {
+  "image": "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+  "field": "english",
+  "ours": "Franz Ulmicher, carpenter.",
+  "page_says": "Durch diese [Ehe] wurde das [..] 28. Octob. 184[.] geborne Ki[nd] Valentin Jos[eph] legitimirt",
+  "fix": "Franz Ulmicher, carpenter. Remark: by this marriage the child Valentin Joseph, born 28 October 184?, was made legitimate.",
+  "confidence": "sure",
+  "why": "LEFT OUT of the description and translation. The remark column names a child born before the marriage. The edge cuts off the end of the year: 184 can be read, so 1840 to 1845. By this marriage he was made legitimate, so the couple are treated as his parents."
+ },
+ {
+  "image": "capture/records/1852-05-10-will-henry-yarborough.jpg",
+  "field": "text",
+  "ours": "This is the proof that George was Henry and Agnes's son.",
+  "page_says": "my beloved wife Agness Yarborough ... my sons George, John and Henry",
+  "fix": "This is the proof that George was Henry's son. Henry calls Agnes his wife, but the will doesn't say she was George's mother.",
+  "confidence": "sure",
+  "why": "Agnes is never called the mother of any child in this will."
+ },
+ {
+  "image": "capture/records/1852-05-10-will-henry-yarborough.jpg",
+  "field": "text",
+  "ours": "He named three daughters too: Melinda, the wife of Charles Smith, and Mary and Stacy, who had both died.",
+  "page_says": "for ... my Daughter Melinda Smith ... Hannah and her Children Caroline and Harriett and Amanda and one Horse ... the Said Property",
+  "fix": "He named three daughters too: Melinda, the wife of Charles Smith, and Mary and Stacy, who had both died. He left Melinda four enslaved people, Hannah, Caroline, Harriet and Amanda, listed with a horse and a cow.",
+  "confidence": "sure",
+  "why": "The marked region says this plainly, but the main description says nothing about slavery."
+ },
+ {
+  "image": "capture/records/1854-family-book-fischer-house-661.jpg",
+  "field": "text",
+  "ours": "The children of both marriages are listed, nine in all, Adolph among them.",
+  "page_says": "gest. 10. April 1851 / 9, Maria Margarita geb. 16. Juni 1851 / II durch Concursverkauf 1853",
+  "fix": "The children of both marriages are listed, nine in all, Adolph among them. The youngest, Maria Margarita, was born on June 16, 1851, two months after her father died. The next entry says the house changed hands in a bankruptcy sale in 1853.",
+  "confidence": "sure",
+  "why": "LEFT OUT here, though the project says both elsewhere. The last digit of 1853 is blurred but matches the project's other image of the page."
+ },
+ {
+  "image": "capture/records/1854-family-book-ulmicher-fulda.jpg",
+  "field": "text",
+  "ours": "He married Margaretha Händler on January 22, 1820.",
+  "page_says": "I. Ehe. 1, Valentin geb. Stadtpf. 23. Sept. 1819 / kopul. 22. Januar 1820",
+  "fix": "He married Margaretha Händler on January 22, 1820. Their first child, Valentin, had been born four months before, on September 23, 1819.",
+  "confidence": "sure",
+  "why": "LEFT OUT: a child born before the marriage. He is listed as no. 1 under the first marriage."
+ },
+ {
+  "image": "capture/records/1854-family-book-ulmicher-fulda.jpg",
+  "field": "region label",
+  "ours": "Margaretha Dach, his second wife, died in February 1829.",
+  "page_says": "gest. 2[?]. Febr. 182[2 or 9]",
+  "fix": "Margaretha Dach, his second wife, died in February 1829, or possibly 1822.",
+  "confidence": "can't tell",
+  "why": "The last digit is a small blurred loop squeezed between lines. It could be 2 or 9. The note of doubt mentions only the day. The death register would settle it."
+ },
+ {
+  "image": "capture/records/1868-09-02-baptism-alexander-fischer.jpg",
+  "field": "text",
+  "ours": "The priest came back later to add that his parents had married on the 22nd.",
+  "page_says": "kopulirt am 22. dieses Monats",
+  "fix": "The entry says his parents married on the 22nd of the same month, so it was finished after the wedding. He was his mother's second child and his father's first.",
+  "confidence": "likely",
+  "why": "It is in the same hand and pen, with no sign of a later addition. The whole entry may have been written up after the 22nd. The mother's earlier child is in the translation but not in the description."
+ },
+ {
+  "image": "capture/records/1870-07-29-census-lindsey-kaufman.jpg",
+  "field": "text",
+  "ours": "In the next three houses are their daughter Mary with her husband William Wilson, their son John, and their son George, 21, with Amanda, 17, and a baby.",
+  "page_says": "Wilson Wm J 25, Mary E. 19; Lindsey Jno T 22, Susan 21; Lindsey Jno W 21, Amanda 17",
+  "fix": "In the next three houses are Mary E. and William J. Wilson, John T. Lindsey with Susan, and George, 21, with Amanda, 17, and a baby. The 1870 census doesn't say how people were related, but the names and ages fit James and Tabitha's children Mary, John and George.",
+  "confidence": "sure",
+  "why": "No relationship is written on this form. The match to the 1860 household is good, but it is an inference."
+ },
+ {
+  "image": "capture/records/1870-08-04-census-bartow-countryman.jpg",
+  "field": "text",
+  "ours": "This page answers who John S. Countryman's mother was. Margaret Countryman was raising four children alone near Cartersville:",
+  "page_says": "Countryman Margaret 30 keeping house; Lara 15; James M 12; John S 8; Robert L 4 [no relationship column]",
+  "fix": "This page is strong evidence for who John S. Countryman's mother was, but the 1870 census doesn't say how people were related. Margaret Countryman was keeping house near Cartersville with four children and no other adult:",
+  "confidence": "sure",
+  "why": "The page puts them in one household. It doesn't call her his mother."
+ },
+ {
+  "image": "capture/records/1880-06-11-census-lindsey-bandera.jpg",
+  "field": "text",
+  "ours": "After her come Peter, 8, born in Mississippi,",
+  "page_says": "a stroke on Peter's line in the third narrow Health column",
+  "fix": "After her come Peter, 8, born in Mississippi, whom the census taker marked in the column headed \"Idiotic,\" the word then used for a severe mental disability,",
+  "confidence": "likely",
+  "why": "LEFT OUT. The five narrow Health columns on the 1880 form are blind, deaf and dumb, idiotic, insane, maimed. The stroke is clearly in the third. The blind reader guessed the last, which is wrong. This image cuts off the heading words, so check the full page before publishing."
+ }
+]

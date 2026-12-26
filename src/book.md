@@ -97,7 +97,7 @@ Their daughter [[33|Anna]] wasn't listed with them, so she must have come anothe
 
 !1851-castle-garden-new-york||Castle Garden, at the tip of Manhattan, in 1851. In 1853 it was still a concert hall. Two years later it became the city's landing station for immigrants.
 
-[^jgbirth]: [Family card](https://www.ancestry.com/search/collections/60913/records/11351869) copied from the Neuendettelsau church books. It lists one more son, who lived six days in 1832.
+[^jgbirth]: [Family card](https://www.ancestry.com/search/collections/60913/records/11351869) copied from the Neuendettelsau church books. It lists one more son, who died in January 1832, five days old by the card.
 [^gutler]: [Neuendettelsau marriage book](https://www.archion.de/de/viewer/churchRegister/290818), 1827, no. 4.
 [^maurer]: The church book calls her Maurer and a widow. A [card](https://www.ancestry.com/search/collections/60913/records/11351864) calls her Blümlein, from Seitendorf. The Maurer children, born from 1819 to 1825, are in Kevin's Ancestry tree. We haven't seen their records.
 [^loehe]: [Löhe and the Michigan settlements](https://archiv.hdbg.de/auswanderung/docs/lutz_bio_e.pdf); [Frankenlust historical marker](https://historicalmarkerproject.com/markers/HM2JRW_back-to-HM2JRW.html).

@@ -1900,7 +1900,7 @@
   "date": "1910-12-31",
   "title": "The farm where Johansson began",
   "kind": "Census",
-  "text": "Stig Annestrand's father, Erik August, was 12 when this page was written. He's listed with his parents, his brothers and sisters, and his mother's parents on the Lars Ols farm near Hedemora, Sweden.",
+  "text": "Stig Annestrand's father, Erik August, was 12 when this page was written. He's listed with his parents, his brothers and sisters, and an older couple, Erik Jansson and Anna Andersdotter, on the Lars Ols farm. The page doesn't say who they were to him. The 1890 census shows they were his mother's parents. They were living near Hedemora, Sweden.",
   "people": [
    "k8",
    "k16",
@@ -1930,7 +1930,7 @@
     "h": 0.045774647887323945
    },
    {
-    "label": "Anna Erika's parents",
+    "label": "The older couple, Anna Erika's parents by the 1890 census",
     "note": "Erik Jansson, born 1844, and his wife, Anna Andersdotter, born 1847.",
     "x": 0,
     "y": 0.4982394366197183,
@@ -2033,7 +2033,7 @@
   "date": "1934-04-05",
   "title": "Britta, crossed out",
   "kind": "Birth",
-  "text": "Britta is written in the Amnehärad book, then crossed out. The note on the right explains why: she was born in Nysund, so Nysund was sent word in July 1934.",
+  "text": "Britta is written in the Amnehärad book, then crossed out. The note on the right explains why: she was born in Nysund, so Nysund was sent word in July 1934. Her parents married ten weeks after she was born, on June 16.",
   "people": [
    "k5",
    "k10",
@@ -2310,7 +2310,7 @@
   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=53",
   "licence": "Church book more than 100 years old. Digital image from Matricula, Diocese of Fulda archives.",
   "regions": [],
-  "original": "22 Januarii ... matrimonio a me conjuncti sunt Franciscus Ulmicher lignarius, J. Adami Ulmicher mercenarii et Margaritae n. Dach in coetu superiori conjugum filius legitimus et Margarita, Philippi Haendler p. m. accolae et A. Margaritae n. Friederich in Bachrain conjugum filia legitima. — Testes fuerunt Valentinus Ulmicher sponsi frater et Petrus Helferich ex Bässig.",
+  "original": "22 Januarii ... matrimonio a me conjuncti sunt Franciscus Ulmicher lignarius, J. Adami Ulmicher mercenarii et Margaritae n. Dach in coetu superiori conjugum filius legitimus et Margarita, Philippi Haendler p. m. accolae et A. Margaritae n. Friederich in Bachrain conjugum filia legitima. — Testes fuerunt Valentinus Ulmicher sponsi frater et Petrus Helferich ex Bässig [or Nüssig].",
   "english": "Married 22 January: Franz Ulmicher, carpenter, legitimate son of the laborer J. Adam Ulmicher and Margarita nee Dach of the upper ward, and Margarita, legitimate daughter of the late cottager Philipp Händler and A. Margarita nee Friederich of Bachrain. Witnesses Valentin Ulmicher, the groom's brother, and Peter Helferich.",
   "unsure": ""
  },
@@ -2359,7 +2359,7 @@
   "date": "1846-09-08",
   "title": "A day laborer and a carpenter's daughter",
   "kind": "Marriage",
-  "text": "Simon Reiz and Maria Anna Ulmicher were both 25 or nearly so when they married in Fulda cathedral on September 8, 1846. Her father, the carpenter Franz Ulmicher, was a witness.",
+  "text": "Simon Reiz and Maria Anna Ulmicher were both 25 or nearly so when they married in Fulda cathedral on September 8, 1846. Her father, the carpenter Franz Ulmicher, was a witness. They already had a son, Valentin Joseph, born on October 28 in the early 1840s. The marriage made him legitimate.",
   "people": [
    114,
    115,
@@ -2390,8 +2390,8 @@
     "h": 0.85
    }
   ],
-  "original": "76. Simon Reiz ledig, Taglöhner, ehelicher Sohn des verlebten Franz Reiz Tuchmachers und der verlebten Franziska, gebornen Merz; geboren 28. September 1821, katholisch und dahier wohnhaft.\nMaria Anna Ulmicher, ledig, eheliche Tochter des Zimmermanns Franz Ulmicher und der verlebten Margretha, geb. Händler; geboren 12. Juli 1821, katholisch, dahier wohnhaft.\n... am achten September in der Domkirche, vor den Zeugen: Peter Lomb Schuhmacher und Franz Ulmicher Zimmermann, von dahier. [remark, cut off at the edge: by this marriage a child born 28 October 18?? was legitimized]",
-  "english": "Simon Reiz, single, day laborer, legitimate son of the late clothmaker Franz Reiz and the late Franziska nee Merz; born 28 September 1821. Maria Anna Ulmicher, single, legitimate daughter of the carpenter Franz Ulmicher and the late Margretha nee Händler; born 12 July 1821. Married 8 September in the cathedral before Peter Lomb, shoemaker, and Franz Ulmicher, carpenter.",
+  "original": "76. Simon Reiz ledig, Taglöhner, ehelicher Sohn des verlebten Franz Reiz Tuchmachers und der verlebten Franziska, gebornen Merz; geboren 28. September 1821, katholisch und dahier wohnhaft.\nMaria Anna Ulmicher, ledig, eheliche Tochter des Zimmermanns Franz Ulmicher und der verlebten Margretha, geb. Händler; geboren 12. Juli 1821, katholisch, dahier wohnhaft.\n... am achten September in der Domkirche, vor den Zeugen: Peter Lomb Schuhmacher und Franz Ulmicher Zimmermann, von dahier. [Remark, cut off at the edge:] Durch diese [Ehe] wurde das [...] 28. Octob. 184[.] geborne Ki[nd] Valentin Jos[eph] legitimirt.",
+  "english": "Simon Reiz, single, day laborer, legitimate son of the late clothmaker Franz Reiz and the late Franziska nee Merz; born 28 September 1821. Maria Anna Ulmicher, single, legitimate daughter of the carpenter Franz Ulmicher and the late Margretha nee Händler; born 12 July 1821. Married 8 September in the cathedral before Peter Lomb, shoemaker, and Franz Ulmicher, carpenter. Remark: by this marriage the child Valentin Joseph, born 28 October 184?, was made legitimate.",
   "unsure": ""
  },
  {
@@ -2399,7 +2399,7 @@
   "date": "1868-09-02",
   "title": "Twenty days before the wedding",
   "kind": "Baptism",
-  "text": "Alexander Fischer was born at eight in the morning on September 2, 1868, and baptized the next day. The priest came back later to add that his parents had married on the 22nd.",
+  "text": "Alexander Fischer was born at eight in the morning on September 2, 1868, and baptized the next day. The entry says his parents married on the 22nd of the same month, about three weeks after he was born. He was his mother's second child and his father's first.",
   "people": [
    28,
    56,
@@ -2602,7 +2602,7 @@
   "date": "1915-02-24",
   "title": "Thomas Kolb and his parents",
   "kind": "Death certificate",
-  "text": "Thomas Kolb's death certificate names his parents as Mike Kolb and Katherine Reussing. That confirms his mother's maiden name. He died of cancer of the right kidney.",
+  "text": "Thomas Kolb's death certificate names his parents as Mike Kolb and Katherine. Her maiden name is hard to read. It looks like Reusing or Rensing, which fits the Reussing in the family tree. He died of cancer of the right kidney. The doctor also noted a growth in his stomach and didn't know what it was.",
   "people": [
    34,
    68,
@@ -2615,7 +2615,7 @@
   "regions": [
    {
     "label": "The parents",
-    "note": "Mike Kolb and Katherine Reussing, both born in Germany.",
+    "note": "Mike Kolb and Katherine, whose surname looks like Reusing or Rensing, both born in Germany.",
     "x": 0,
     "y": 0.58,
     "w": 0.47,
@@ -3247,7 +3247,7 @@
   "date": "1890-05-01",
   "title": "John Michael Arnold marries Maria Kolb",
   "kind": "Marriage",
-  "text": "They married in Bay City on May 1, 1890. He was 21 and she was 19. All four parents are named, though the clerk or the typist struggled with the mothers.",
+  "text": "They married in Bay City on May 1, 1890. He was 21 and she was 19. This is a printed index entry, not the register page, and it calls her Mary Katharina Kolb. All four parents are named, though the clerk or the typist struggled with the mothers.",
   "people": [
    16,
    17,
@@ -3452,7 +3452,7 @@
   "date": "1880-06-23",
   "title": "John and Mary, six months married",
   "kind": "Census",
-  "text": "John S. Countryman was 18 and Mary was 17. They were already farming for themselves. Next door were his mother, Margaret, and his brothers, James and Robert.",
+  "text": "John S. Countryman was 18 and Mary was 17. They were already farming for themselves. Next door were J. M. Countryman, 21, with his mother, Margaret, and his brother Robert. We think they were John's mother and brothers too. The page marks Margaret as married, not widowed, but no husband is listed.",
   "people": [
    "k50",
    "k51"
@@ -3629,7 +3629,7 @@
   "date": "1870-08-04",
   "title": "John at eight, with his mother",
   "kind": "Census",
-  "text": "This page answers who John S. Countryman's mother was. Margaret Countryman was raising four children alone near Cartersville: Lara, 15, James M., 12, John S., 8, and Robert L., 4. Ten years later she lived next door to John with James and Robert.",
+  "text": "This page is strong evidence for who John S. Countryman's mother was, but the 1870 census doesn't say how people were related. Margaret Countryman was keeping house near Cartersville with four children and no other adult: Lara, 15, James M., 12, John S., 8, and Robert L., 4. Ten years later she lived next door to John with James and Robert.",
   "people": [
    "k101",
    "k50"
@@ -3890,9 +3890,9 @@
  {
   "file": "1932-08-28-death-james-madison-countryman.jpg",
   "date": "1932-08-28",
-  "title": "John's brother names their parents",
+  "title": "John's brother, and the parents on his death certificate",
   "kind": "Death record",
-  "text": "James Madison Countryman was the James M. who was 12 in Margaret's house in 1870. His 1932 death certificate names his parents as John F. Countryman, born in North Carolina, and Margaret Crow, born in Rabun County, Georgia. That makes them John S. Countryman's parents too. James died of hardened arteries and heart failure from a leaking valve.",
+  "text": "James Madison Countryman was the James M. who was 12 in Margaret's house in 1870. His 1932 death certificate names his parents as John F. Countryman, born in North Carolina, and Margaret Crow, born in Rabun County, Georgia. If John S. was James's brother, as we think, they were his parents too. James died of hardened arteries and heart failure from a leaking valve.",
   "people": [
    "k100",
    "k101"
@@ -3928,7 +3928,7 @@
   "date": "1810-05-20",
   "title": "The miller's youngest son gets married",
   "kind": "Marriage",
-  "text": "This page ties the family in Thuringia to the old mills near Pausa. Johann Gottlob Undeutsch was working as a journeyman in the mill at Mollschütz. His father, Karl Heinrich, was dead. He had been a citizen and carpenter at Pausa, and a miller who owned the mill at Oberreichenau. The banns were read in Pausa as well.",
+  "text": "This page ties the family in Thuringia to the old mills near Pausa. Johann Gottlob Undeutsch was working as a journeyman in the mill at Mollschütz. His father, Karl Heinrich, was dead. He had been a citizen and cabinetmaker at Pausa, and a miller who owned the mill at Oberreichenau. The banns were read in Pausa as well.",
   "people": [
    192,
    193,
@@ -3966,7 +3966,7 @@
    }
   ],
   "original": "Den zwanzigsten Mai wurde getrauet, in Abtlöbnitz, mit dem Seegen, nach dreimaligen Aufgebot [...] in der Kirche zu Abtlöbnitz und Pausa.\n\nJohann Gottlob Undeutsch, Knappe in der Mühle zu Mollschütz, weil. Mstr. Karl Heinrich Undeutschens, gewesener Bürger und Tischlers zu Pausa im Voigtlande, Müllers und Besitzers der Mühle zu Oberreichenau, hinterlaßner jüngster Sohn, ein Junggeselle,\n\nund Jgfr. Dorothea Heinrietta Försterin, H. Johann Adolph Försters, Schuldieners in Abtlöbnitz und Lachstädt, ehel. zweite Tochter.",
-  "english": "Married on the twentieth of May, in Abtlöbnitz, with the blessing, after the banns were read three times [...] in the church at Abtlöbnitz and at Pausa.\n\nJohann Gottlob Undeutsch, journeyman in the mill at Mollschütz, a bachelor, youngest son left by the late Master Karl Heinrich Undeutsch, formerly a citizen and carpenter at Pausa in the Vogtland, miller, and owner of the mill at Oberreichenau,\n\nand Miss Dorothea Henrietta Förster, second legitimate daughter of Mr. Johann Adolph Förster, schoolmaster at Abtlöbnitz and Lachstädt.",
+  "english": "Married on the twentieth of May, in Abtlöbnitz, with the blessing, after the banns were read three times [...] in the church at Abtlöbnitz and at Pausa.\n\nJohann Gottlob Undeutsch, journeyman in the mill at Mollschütz, a bachelor, youngest son left by the late Master Karl Heinrich Undeutsch, formerly a citizen and cabinetmaker at Pausa in the Vogtland, miller, and owner of the mill at Oberreichenau,\n\nand Miss Dorothea Henrietta Förster, second legitimate daughter of Mr. Johann Adolph Förster, schoolmaster at Abtlöbnitz and Lachstädt.",
   "unsure": "The dates of the banns run into the fold of the book, so we've left them out. The page doesn't mention Schkölen, but Louis's 1819 baptism there names the same wife."
  },
  {
@@ -4417,7 +4417,7 @@
   "date": "1828-08-21",
   "title": "John George Arnold's birthday",
   "kind": "Birth",
-  "text": "John George Arnold, who sailed on the Celle, was born in Neuendettelsau on August 21, 1828. The card calls him just Georg. His parents had one more boy on this card, Georg Leonhard, who was born on January 16, 1832, and lived six days.",
+  "text": "John George Arnold, who sailed on the Celle, was born in Neuendettelsau on August 21, 1828. The card calls him just Georg. His parents had one more boy on this card, Georg Leonhard, who was born on January 16, 1832, and died on January 22. The card gives his age as five days.",
   "people": [
    32,
    64,
@@ -4437,7 +4437,7 @@
     "h": 0.125
    }
   ],
-  "original": "Kinder:\n1. Gg. * 21.8.1828 in Neuendettelsau\n2. Gg. Leonhard * 16.1.1832 in Neuendettelsau † 22.1.1832",
+  "original": "Kinder:\n1. Gg. * 21.8.1828 in Neuendettelsau\n2. Gg. Leonhard * 16.1.1832 in Neuendettelsau (- - 5) † 22.1.1832 in N.",
   "english": "Children:\n1. Georg, born August 21, 1828, in Neuendettelsau\n2. Georg Leonhard, born January 16, 1832, in Neuendettelsau, died January 22, 1832",
   "unsure": "The History of Bay County says two of John's sisters came to Michigan before him. They aren't on this card. They were probably his mother's daughters by her first husband, named Maurer."
  },
@@ -4841,7 +4841,7 @@
   "date": "1942-06-18",
   "title": "The sister who was Mrs. Robert Lee",
   "kind": "Newspaper",
-  "text": "Maude Stalvey was Mallie's older sister. This is the record that shows Mallie was a Powell. It names Maude's mother, Callie Powell, and three sisters: Mrs. Robert Lee, Delilah and Bessie. In the censuses the Powells had four daughters, Maud, Lucile M., Delilah and Bessie. So Lucile was Mrs. Robert Lee, and we know Robert's wife was Mallie Lucille. Robert helped carry the coffin.",
+  "text": "Maude Stalvey was Mallie's older sister. She was only 32 when she died, and left a husband and three children. This is the record that shows Mallie was a Powell. It names Maude's mother, Callie Powell, and three sisters: Mrs. Robert Lee, Delilah and Bessie. In the censuses the Powells had four daughters, Maud, Lucile M., Delilah and Bessie. So Lucile was Mrs. Robert Lee, and we know Robert's wife was Mallie Lucille. Robert helped carry the coffin.",
   "people": [
    "k13",
    "k12",
@@ -4898,7 +4898,7 @@
   "date": "1827-07-01",
   "title": "Two cards, two names",
   "kind": "Marriage",
-  "text": "George Leonhard Arnold and Kunigunda Barbara married on July 1, 1827. Another card for this couple calls her Blümlein, and this one calls her Maurer. The church book explains it. She was a widow, and Maurer was her first husband's name. The family tree gives her Maurer children born between 1819 and 1825. She and George Leonhard died three months apart in 1840, when their son John George was 11.",
+  "text": "George Leonhard Arnold and Kunigunda Barbara married on July 1, 1827. Another card for this couple calls her Blümlein, and this one calls her Maurer. The church book helps explain it. It calls her a widow, so Maurer was probably her first husband's name. The family tree gives her Maurer children born between 1819 and 1825. She and George Leonhard died three months apart in 1840, when their son John George was 11.",
   "people": [
    64,
    65,
@@ -4935,7 +4935,7 @@
   "date": "1816-03-12",
   "title": "Louis's older brother Ernst",
   "kind": "Baptism",
-  "text": "Ernst was born in Schkölen on March 6, 1816, at three in the afternoon. His father was already renting the castle mill, three years before Louis was born there. The first godfather was Dorothea's only brother, Johann Gottlob Adolph Förster. He's called the son of the late schoolmaster at Abtlöbnitz, so her father had died by then.",
+  "text": "Ernst was born in Schkölen on March 6, 1816, at three in the afternoon. His father was already renting the castle mill, three years before Louis was born there. The first godfather was Johann Gottlob Adolph Förster, the only son of the late schoolmaster at Abtlöbnitz. He was almost certainly Dorothea's brother, though the page doesn't say so. If he was, her father had died by then.",
   "people": [
    192,
    193,
@@ -4955,7 +4955,7 @@
     "h": 0.15
    },
    {
-    "label": "His uncle, the godfather",
+    "label": "The godfather, probably his uncle",
     "note": "Johann Gottlob Adolph Förster, unmarried, only son of the late schoolmaster at Abtlöbnitz.",
     "x": 0.58,
     "y": 0.05,
@@ -5206,7 +5206,7 @@
   "date": "1755-08-03",
   "title": "Tin bounds and a feather bed: Robert Grigg's will",
   "kind": "Will",
-  "text": "Robert Grigg of St Dennis made his will on August 3, 1755, and it was proved on December 12. He left his wife, Temperance, a furnished feather bed. Three of his sons, Robert, Joseph and Isaac, got his share in a tin working called the Cukko Mill Bounds. Half of everything else was split among all his children and a son-in-law, Andrew Elvins. Temperance got the rest, but their son Robert was to hold it and pay her small sums for food and clothes.",
+  "text": "Robert Grigg of St Dennis made his will on August 3, 1755, and it was proved on December 12. He left his wife, Temperance, a furnished feather bed. Three of his sons, Robert, Joseph and Isaac, got his share in a tin working called the Cukko Mill Bounds. Half of everything else was split among all his children and a son-in-law, Andrew Elvins. Temperance got the rest, but his son Robert was to hold it and pay her small sums for food and clothes.",
   "people": [
    "1408",
    "1409",
@@ -5679,7 +5679,7 @@
   "date": "1852-05-10",
   "title": "Henry Yarborough's will",
   "kind": "Will",
-  "text": "This is the proof that George was Henry and Agnes's son. Henry left everything to his wife, Agnes, for the rest of her life. After that, most of it went to \"my sons George, John and Henry.\" He named three daughters too: Melinda, the wife of Charles Smith, and Mary and Stacy, who had both died. He made the will in 1852. George and John brought it to court on November 2, 1857, after he died.",
+  "text": "This is the proof that George was Henry's son. Henry calls Agnes his wife, but the will doesn't say she was George's mother. Henry left everything to his wife, Agnes, for the rest of her life. After that, most of it went to \"my sons George, John and Henry.\" He named three daughters too: Melinda, the wife of Charles Smith, and Mary and Stacy, who had both died. He left Melinda four enslaved people, Hannah, Caroline, Harriet and Amanda, listed with a horse and a cow. He made the will in 1852. George and John brought it to court on November 2, 1857, after he died.",
   "people": [
    "k204",
    "k205",
@@ -6285,7 +6285,7 @@
  },
  {
   "file": "1900-06-01-census-smith-bandera.jpg",
-  "date": "1900-06-01",
+  "date": "1900-06-18",
   "title": "Harley at eight",
   "kind": "Census",
   "text": "The Smiths on a farm in Bandera County, Texas. The father is written down as Marion, his middle name, born in Mississippi in May 1866. His wife is Louie, short for Louisa. They had been married twelve years and had five children, all living: George, Harley, Jewell, Jessie and Thomas B., who is called Bert ten years later. Harley was born in September 1891 and is at school.",
@@ -6322,10 +6322,10 @@
  },
  {
   "file": "1910-census-smith-brown-county.jpg",
-  "date": "1910",
+  "date": "1910-04-23",
   "title": "Nine children, all living",
   "kind": "Census",
-  "text": "Ten years on the family is farming in Brown County, in the middle of Texas. The father gives his name as James M. this time and his wife is Louisa J. They have been married 21 years and have had nine children, all living, seven of them at home. Harley is 18 and works on the farm with Jewell, Jessie and Bert.",
+  "text": "Ten years on the family is farming in Brown County, in the middle of Texas. The father gives his name as James M. this time and his wife is Louisa J. They have been married 21 years and have had nine children, all living, eight of them at home. The youngest, Lee, a year and nine months old, is on the next line, just below this picture. Harley is 18 and works on the farm with Jewell, Jessie and Bert.",
   "people": [
    "h10",
    "h20",
@@ -6355,7 +6355,7 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "It gives Louisa's age as 37. The 1900 census had her born in May 1870, which would make her 39 or 40."
+  "unsure": "Louisa's age looks like 37 at first, but it is probably 39. The clerk made his 9s with an open top, as in the two 9s on the same line. That fits the 1900 census, which had her born in May 1870."
  },
  {
   "file": "1917-06-05-draft-card-harley-smith.jpg",
@@ -6488,14 +6488,14 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "His parents' statement was typed with Vanderpool as his birthplace. That was struck out and another name written in the margin, which is cut off in the scan but ends like Utopia. His draft card also says Vanderpool. The two places are close together."
+  "unsure": "On the form itself Harley swore he was born at Utopia. His parents' statement was typed with Vanderpool. That was struck out and another name written in the margin, cut off in the scan but ending in \"pia\", so surely Utopia. His draft card also says Vanderpool. The two places are close together."
  },
  {
   "file": "1976-11-29-death-certificate-harley-smith.jpg",
   "date": "1976-11-29",
   "title": "Missionary",
   "kind": "Death certificate",
-  "text": "Harley died in the Veterans Administration Hospital in Waco, where he had been for a year, at 85. It gives his work as missionary, and it is the only record we have with his mother's maiden name: Louiza Lindsey. His father is James M. Smith. The hospital supplied the details from its own records. He was buried in Oakwood Cemetery, Waco, on December 2.",
+  "text": "Harley died in the Veterans Administration Hospital in Waco, where he had been for a year, at 85, of a heart attack brought on by hardened arteries. It gives his work as missionary, and it also has his mother's maiden name: Louiza Lindsey. His father is James M. Smith. The hospital supplied the details from its own records. He was buried in Oakwood Cemetery, Waco, on December 2.",
   "people": [
    "h10",
    "h20",
@@ -6532,7 +6532,7 @@
   "date": "1908",
   "title": "Mary Franklin Willson and her father",
   "kind": "Book",
-  "text": "Pages 326 and 324 of a Huguenot genealogy printed in Louisville in 1908. Page 326 sets out Mary Franklin Willson, born January 31, 1824, died October 22, 1883, married March 18, 1843, to James H. Bagby, and lists her children: Henry Dudley, killed in battle in May 1864; Luther William; Ermine; and the fourth, Rev. Wm. Buck, missionary of the Baptist Church to Brazil since 1880, whose own children end with Alice Anne, born June 20, 1896. Page 324 gives Mary Franklin's parents: Rev. John Slater Willson, pastor of the First Baptist Church of Louisville, born July 12, 1795, died August 28, 1835, who married Martha Waggener on May 11, 1818; and above them, Elizabeth Trabue and Fenelon R. Willson.",
+  "text": "Pages 326 and 324 of a Huguenot genealogy printed in Louisville in 1908. Page 326 sets out Mary Franklin Willson, born January 31, 1824, died October 22, 1883, married March 18, 1843, to James H. Bagby, and lists her children: Henry Dudley, killed in battle in May 1864; Luther William; Ermine; and the fourth, Rev. Wm. Buck, missionary of the Baptist Church to Brazil since 1880, whose own seven children end with Alice Anne, born June 20, 1896. Two of them died small: Luther, born in 1883, in 1886, and John, born in 1891, in August 1892. Page 324 gives Mary Franklin's parents: Rev. John Slater Willson, pastor of the First Baptist Church of Louisville, born July 12, 1795, died August 28, 1835, who married Martha Waggener on May 11, 1818; and above them, Elizabeth Trabue and Fenelon R. Willson.",
   "people": [
    "h45",
    "h22",
@@ -6565,7 +6565,7 @@
    },
    {
     "label": "Alice",
-    "note": "The last of his nine children: Alice Anne, born June 20, 1896.",
+    "note": "The last of the seven children the book lists: Alice Anne, born June 20, 1896.",
     "x": 0.1769,
     "y": 0.36,
     "w": 0.7169,
@@ -6720,7 +6720,7 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "The notes that came with this scan gave Louisa's age as 8 and swapped her with her brother. The page is clear: she is 10 and he is 8. G. W.'s father is put down as born in Tennessee and his mother in Mississippi."
+  "unsure": "The notes that came with this scan gave Louisa's age as 8 and swapped her with her brother. The page is clear: she is 10 and he is 8. G. W.'s father is put down as born in Tennessee and his mother in Mississippi. There is a mark on Peter's line in the third of the narrow health columns. On the 1880 form that column is headed \"Idiotic,\" the word then used for a severe mental disability. The heading is cut off in our copy, so the full page should be checked."
  },
  {
   "file": "1920-01-15-census-smith-hunt-county.jpg",
@@ -6791,7 +6791,7 @@
   "date": "1951-03-10",
   "title": "Father: Rev. S. D. Smith",
   "kind": "Death certificate",
-  "text": "James Marion Smith died at Quinlan at three in the afternoon on March 10, 1951. He was 84, a retired farmer, and had lived there 34 years. The cause was gangrene and hardening of the arteries. His father is given as Rev. S. D. Smith and his mother's name as unknown. His daughter Annie Cottrell gave the facts, and the justice of the peace signed. He was buried at East Mount, Greenville, the next day.",
+  "text": "James Marion Smith died at Quinlan at about ten past three in the afternoon on March 10, 1951. He was 84, a retired farmer, and had lived there 34 years. The cause was gangrene and hardening of the arteries, which he had had for six months. His father is given as Rev. S. D. Smith and his mother's name as unknown. His daughter Annie Cottrell gave the facts, and the justice of the peace signed. He was buried at East Mount, Greenville, the next day.",
   "people": [
    "h20",
    "h40"
@@ -6835,7 +6835,7 @@
   "date": "1954-04-23",
   "title": "Her parents, by name",
   "kind": "Death certificate",
-  "text": "Louisa Jane Smith died at home in Quinlan on April 23, 1954, a widow, one month short of 84. She was born on May 23, 1870. Her father is G. W. Lindsey and her mother Amanda Gray Lindsey. A daughter, Mrs. J. M. Lindsey, gave the facts. She had been ill with acute gastro-enteritis for four weeks. The state had the form done again, so there are two: the first is by hand in part, the second typed.",
+  "text": "Louisa Jane Smith died at home in Quinlan on April 23, 1954, a widow, one month short of 84. She was born on May 23, 1870. Her father is G. W. Lindsey and her mother Amanda Gray Lindsey. A daughter, Mrs. J. M. Lindsey, gave the facts. She had been ill with acute gastro-enteritis for four weeks. She also had severe hardening of the arteries and severe arthritis. The state had the form done again, so there are two: the first is by hand in part, the second typed.",
   "people": [
    "h21",
    "h42",
@@ -6872,7 +6872,7 @@
   "date": "1951-03-11",
   "title": "J. M. Smith dies at Quinlan",
   "kind": "Obituary",
-  "text": "The Greenville paper says he was born in Smith County, Mississippi, on May 1, 1866, the son of the late Rev. and Mrs. S. D. Smith, and came to Texas with his parents in 1883. He was a Baptist for many years. He married Louisa Jane Lindsey on October 7, 1888. All eleven children outlived him: seven sons, among them Rev. Harley Smith of Porto Alegre, Brazil, and Rev. Lee B. Smith of Tyler, and four daughters. So did one sister, Mrs. Beulah McCartney.",
+  "text": "The Greenville paper says he was born in Smith County, Mississippi, on May 1, 1866, the son of the late Rev. and Mrs. S. D. Smith, and came to Texas with his parents in 1883. He had been in poor health for three years. He was a Baptist for many years. He married Louisa Jane Lindsey on October 7, 1888. All eleven children outlived him: seven sons, among them Rev. Harley Smith of Porto Alegre, Brazil, and Rev. Lee B. Smith of Tyler, and four daughters. So did one sister, Mrs. Beulah McCartney.",
   "people": [
    "h20",
    "h21",
@@ -7040,7 +7040,7 @@
   "date": "1870-07-29",
   "title": "Four houses in a row",
   "kind": "Census",
-  "text": "The Lindseys in Texas, nine months after the wagons. James M., 44, and Tabitha C., 40, have six children at home. In the next three houses are their daughter Mary with her husband William Wilson, their son John, and their son George, 21, with Amanda, 17, and a baby. The baby is Louisa, two months old, born in May in Texas.",
+  "text": "The Lindseys in Texas, nine months after the wagons. James M., 44, and Tabitha C., 40, have six children at home. In the next three houses are Mary E. and William J. Wilson, John T. Lindsey with Susan, and George, 21, with Amanda, 17, and a baby. The 1870 census doesn't say how people were related, but the names and ages fit James and Tabitha's children Mary, John and George. The baby is Louisa, two months old, born in May in Texas.",
   "people": [
    "h84",
    "h85",
@@ -7224,7 +7224,7 @@
   "date": "1939-04-21",
   "title": "Jesse Maddison and Louisa Bullard",
   "kind": "Death certificate",
-  "text": "Florence Amanda Lindsey, wife of George W. Lindsey, died at Devine on April 21, 1939, at 88. She was born in Alabama on February 13, 1851. Her daughter, Mrs. J. H. Killough, gave her father as Jesse Maddison and her mother as Louisa Bullard, both born in Alabama. The doctor wrote general paresis, and senility.",
+  "text": "Florence Amanda Lindsey, wife of George W. Lindsey, died at Devine on April 21, 1939, at 88. She was born in Alabama on February 13, 1851. Mrs. J. H. Kellough of Devine, whom we take to be her daughter, gave her father as Jesse Maddison and her mother as Louisa Bullard, both born in Alabama. The doctor wrote general paresis, and senility. General paresis was the name for a brain disease caused by late syphilis. No test is listed, there was no autopsy, and she was 88, so he may only have meant general weakness. We can't tell.",
   "people": [
    "h43",
    "h86",
@@ -7253,7 +7253,7 @@
   "date": "1944-01-20",
   "title": "George's parents, by name",
   "kind": "Death certificate",
-  "text": "George W. Lindsey died at Devine at ten past three in the morning on January 20, 1944. He was 94 years, a month and six days old. His father is James M. Lindsey and his mother Tobathy Mackey. The cause was cystitis, with old age. His daughter, Mrs. John Killough, gave the facts.",
+  "text": "George W. Lindsey died at Devine at ten past three in the morning on January 20, 1944. He was 94 years, a month and six days old. His father is James M. Lindsey and his mother Tobathy Mackey. The cause was cystitis, with old age. Mrs. John Killough of Devine, whom we take to be his daughter, gave the facts.",
   "people": [
    "h42",
    "h84",
@@ -7282,7 +7282,7 @@
   "date": "1966-11-24",
   "title": "James's sister Beulah",
   "kind": "Death certificate",
-  "text": "Beulah Avis McCartney died at Odessa, Texas, on November 24, 1966. She was born at Bandera on December 13, 1891, and is the Bula of the 1900 census. Her daughter gave her parents as David S. Smith and Sarah Wedgworth.",
+  "text": "Beulah Avis McCartney, a widow of 74, died at Odessa, Texas, on November 24, 1966, at a place called Deering's. She had been in Odessa 11 months. The cause was hardening of the arteries in the brain, which she had had for a year. She was born at Bandera on December 13, 1891, and is the Bula of the 1900 census. Her daughter gave her parents as David S. Smith and Sarah Wedgworth.",
   "people": [
    "h40"
   ],
@@ -7373,7 +7373,7 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "The column for married or single has a ditto under single, though he had a wife and son. The friend's name could be Grosz or Gross. Beside his name someone has penciled what looks like S.I. and 6/27/02, which may mean he was held for questions."
+  "unsure": "The column for married or single has a ditto under single, though he had a wife and son. The friend's name could be Grosz or Gross. The clerk seems to have written $4, as for the men above, and someone added the rest in pencil to make $42.00. Beside his name someone has penciled what looks like S.I. and 6/27/02, which may mean he was held for questions."
  },
  {
   "file": "1910-04-26-census-werstler-chicago.jpg",
@@ -7700,7 +7700,7 @@
   "date": "1959-09-04",
   "title": "Father: Anton Werstler",
   "kind": "Death certificate",
-  "text": "William J. Werstler, florist, died at St. Mary's Hospital in Tucson on September 4, 1959, aged 62, of a stroke. He was born on August 20, 1897, in Austria. His father was Anton Werstler. Edna gave the facts and didn't know his mother's maiden name. He was taken home to Champaign for burial.",
+  "text": "William J. Werstler, florist, died at St. Mary's Hospital in Tucson on September 4, 1959, aged 62, of a stroke, two days after a clot in his brain. He had had diabetes for 25 years, and an ulcer had been bleeding for those last two days. He was born on August 20, 1897, in Austria. His father was Anton Werstler. Edna gave the facts and didn't know his mother's maiden name. He was taken home to Champaign for burial.",
   "people": [
    "h12",
    "h13",
@@ -8056,14 +8056,14 @@
   ],
   "original": "12. In Horas M. Josepha, Conradi Dümmerling fabri ferrarii et Evae natae Kochin conj. f. l.; matrina M. Josepha Götzin conjugata.",
   "english": "The 12th. In Horas, Maria Josepha, legitimate daughter of Conrad Dümmerling, blacksmith, and Eva, born Koch. Godmother Maria Josepha Götz, married.",
-  "unsure": "The index to this book gives three more children of the couple: Elisabeth in 1787, Maria Anna in 1790 and Johann Martin in 1792."
+  "unsure": "The index to this book gives three more children of the couple: Elisabeth in 1787, Maria Anna in 1790 and Johann Martin in 1792. The first letters of Eva's maiden name are blotted. Koch fits best, but Roth or Koth is possible from this page alone."
  },
  {
   "file": "1854-family-book-ulmicher-fulda.jpg",
   "date": "1854",
   "title": "The Ulmicher brothers",
   "kind": "Family book",
-  "text": "The cathedral parish of Fulda kept a book of families, begun in 1854. Entry IV is the carpenter Franz Ulmicher. He married Margaretha Händler on January 22, 1820. She died on February 26, 1831, and in July he married Maria Barbara Schad. He died on August 19, 1860. The left column names his parents, Johann Adam Ulmicher and Margaretha Dach, and hers, Philipp Händler and Anna Margaretha Friedrich. Entry III, for his brother Heinrich, adds when the parents died.",
+  "text": "The cathedral parish of Fulda kept a book of families, begun in 1854. Entry IV is the carpenter Franz Ulmicher. He married Margaretha Händler on January 22, 1820. Their first child, Valentin, had been born four months before, on September 23, 1819. She died on February 26, 1831, and in July he married Maria Barbara Schad. He died on August 19, 1860. The left column names his parents, Johann Adam Ulmicher and Margaretha Dach, and hers, Philipp Händler and Anna Margaretha Friedrich. Entry III, for his brother Heinrich, adds when the parents died.",
   "people": [
    "230",
    "231",
@@ -8113,14 +8113,14 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "The day Margaretha Dach died is hard to read. It could be the 24th or the 27th."
+  "unsure": "The day Margaretha Dach died is hard to read. It could be the 24th or the 27th. The last digit of the year Margaretha Dach died could be a 9 or a 2."
  },
  {
   "file": "1854-family-book-fischer-house-661.jpg",
   "date": "1854",
   "title": "House 661",
   "kind": "Family book",
-  "text": "The Fischers of Eichsfeld street, house 661. Franz Wilhelm, a mason, born April 18, 1784, died April 10, 1851. His first wife, Barbara Krah, came from Oberfeld and died in September 1842. He married Anna Barbara Therese Kircher on June 20, 1844. She was born at Dammersbach in July 1815 and died in May 1883. The children of both marriages are listed, nine in all, Adolph among them.",
+  "text": "The Fischers of Eichsfeld street, house 661. Franz Wilhelm, a mason, born April 18, 1784, died April 10, 1851. His first wife, Barbara Krah, came from Oberfeld and died in September 1842. He married Anna Barbara Therese Kircher on June 20, 1844. She was born at Dammersbach in July 1815 and died in May 1883. The children of both marriages are listed, nine in all, Adolph among them. The youngest, Maria Margarita, was born on June 16, 1851, two months after her father died. The next entry says the house changed hands in a bankruptcy sale in 1853.",
   "people": [
    "112",
    "113",
@@ -8883,8 +8883,8 @@
     "h": 0.2955
    }
   ],
-  "original": "9. Sopronkeresztur, 1917 szeptember 16. Artner István, őrvezető a cs. és kir. 5. számu árkász zászlóaljban, Komárom; ács segéd; r. kath.; szül. 1895 junius 2. Katonai állomás helye: Komárom. Szülei: Artner András, néhai; Kremsner Katalin. Böhm Mária, földm. napszámos, r. kath., szül. 1898 január 2., lakhelye Sopronkeresztur. Szülei: néhai Böhm István; özv. Pultz Terézia. Tanuk: Kremsner János, Böhm József, Sopronkeresztur.",
-  "english": "No. 9. Sopronkeresztúr, September 16, 1917. Stefan Artner, lance corporal in the Imperial and Royal 5th Engineer Battalion, Komárom; journeyman carpenter; Roman Catholic; born June 2, 1895. Stationed at Komárom. Parents: the late Andreas Artner; Katharina Kremsner. Mária Böhm, farm day laborer, Roman Catholic, born January 2, 1898, living in Sopronkeresztúr. Parents: the late Stefan Böhm; the widow Theresia Pultz. Witnesses: Johann Kremsner and Josef Böhm, both of Sopronkeresztúr.",
+  "original": "9. Sopronkeresztur, 1917 szeptember 16. Artner István, őrvezető a cs. és kir. 5. számu árkász zászlóaljban, Komárom; ács segéd; r. kath.; szül. 1895 junius 2. Katonai állomás helye: Komárom. Szülei: Artner András; néhai Kremsner Katalin. Böhm Mária, földm. napszámos, r. kath., szül. 1898 január 2., lakhelye Sopronkeresztur. Szülei: néhai Böhm István; özv. Pultz Terézia. Tanuk: Kremsner János, Böhm József, Sopronkeresztur.",
+  "english": "No. 9. Sopronkeresztúr, September 16, 1917. Stefan Artner, lance corporal in the Imperial and Royal 5th Engineer Battalion, Komárom; journeyman carpenter; Roman Catholic; born June 2, 1895. Stationed at Komárom. Parents: Andreas Artner; the late Katharina Kremsner. Mária Böhm, farm day laborer, Roman Catholic, born January 2, 1898, living in Sopronkeresztúr. Parents: the late Stefan Böhm; the widow Theresia Pultz. Witnesses: Johann Kremsner and Josef Böhm, both of Sopronkeresztúr.",
   "unsure": "A Marie Artner, born Boehm, 1898 to 1980, and a Stephen Artner, 1896 to 1966, both from Deutschkreutz, are buried at St. Stephen's in Hamilton, Ohio. They're very probably this couple."
  },
  {

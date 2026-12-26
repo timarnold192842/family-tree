@@ -1,0 +1,162 @@
+{
+ "z-201.jpg": {
+  "what": "Swedish birth and baptism book page (printed form, nos. 56-66). Parish not named on the page. Entry no. 58, born 18 Sept; year not written in this entry (no. 63 on the same page has 1933)",
+  "is_original": "handwritten original",
+  "text": "58 | sept. | 18 | 1 (Lev. född, m.) | Stig Alvar | Fader: Erik August Johansson, hem.äg. Bergsgårde[?] | 98 6/1 || Moder: h. h. Frida Linnea f. Karlsson | 9 år | g. 24 31/1 | 02 9/5 | Gift: 1 | notes column: blank",
+  "english": "No. 58, 18 September, live-born male, Stig Alvar. Father Erik August Johansson, homestead owner, Bergsgårde[?], born 6 January [18]98. Mother: his wife Frida Linnea, née Karlsson, born 9 May [19]02. Married 31 January [19]24 ('9 years'). Mother married.",
+  "relations": [
+   {
+    "a": "Erik August Johansson",
+    "rel": "father of",
+    "b": "Stig Alvar",
+    "words": "printed 'Fader:' in the Föräldrar column",
+    "stated": true
+   },
+   {
+    "a": "Frida Linnea f. Karlsson",
+    "rel": "mother of",
+    "b": "Stig Alvar",
+    "words": "printed 'Moder:' in the Föräldrar column",
+    "stated": true
+   },
+   {
+    "a": "Frida Linnea f. Karlsson",
+    "rel": "spouse of",
+    "b": "Erik August Johansson",
+    "words": "'h. h.' (hans hustru), 'g. 24 31/1', tick under Gift",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Stig Alvar": "born 18 Sept (1933 by the page), live-born male; no surname given",
+   "Erik August Johansson": "hem.äg. (homestead owner), Bergsgårde[?], born 6/1 98",
+   "Frida Linnea f. Karlsson": "born 9/5 02; married 31/1 24"
+  },
+  "informant": "not stated",
+  "doubts": "End of the place name is cramped: Bergsgårde or Bergsgården. The '2' above Fader and '9 år' look like later statistical marks. The year is inferred from entry 63 and from 9 years after 1924. The mother's note column is blank, so no other birthplace is given."
+ },
+ "z-202.jpg": {
+  "what": "Utdrag ur 1934 års Födelse- och Dopbok för Annehärads[?] församling i Norra Vadsbo kontrakt, Skara stift, Skaraborgs län. Entry no. 25, born 5 April (1934)",
+  "is_original": "certified extract",
+  "text": "25 | april | 5 | dashes in the counting columns | Britta Vivi-Ann | Fader: Nils Ragnvald Hildebrand Olsson arb. fr[?] M[illegible]stad M[?] | 1911 16/5 || Moder: Rut Asta Kristina Byfelt från Nysund | g. 34 16/[?] | 19[1?][?] 12/6 | Gift: 1 | Nedkomstort Nysund / Avis till Nysund 21/7 1934",
+  "english": "No. 25, 5 April, Britta Vivi-Ann. Father Nils Ragnvald Hildebrand Olsson, worker, from/at [doubtful place], born 16 May 1911. Mother Rut Asta Kristina Byfelt from Nysund, born 12 June 19[1?], married 1934, day 16, month unclear. Note: Place of delivery Nysund. Notice sent to Nysund 21 July 1934.",
+  "relations": [
+   {
+    "a": "Nils Ragnvald Hildebrand Olsson",
+    "rel": "father of",
+    "b": "Britta Vivi-Ann",
+    "words": "printed 'Fader:'",
+    "stated": true
+   },
+   {
+    "a": "Rut Asta Kristina Byfelt",
+    "rel": "mother of",
+    "b": "Britta Vivi-Ann",
+    "words": "printed 'Moder:'",
+    "stated": true
+   },
+   {
+    "a": "Rut Asta Kristina Byfelt",
+    "rel": "spouse of",
+    "b": "Nils Ragnvald Hildebrand Olsson",
+    "words": "'g. 34 16/[?]' and tick under Gift",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Britta Vivi-Ann": "born 5 April (1934); sex not ticked, dashes instead",
+   "Nils Ragnvald Hildebrand Olsson": "arb. (worker), born 16/5 1911",
+   "Rut Asta Kristina Byfelt": "från Nysund, born 12/6 19[1?][?], married 1934"
+  },
+  "informant": "not stated",
+  "doubts": "STRIKE-THROUGH: a heavy line runs over the number, month, day and counting columns, just above/through the tops of the figures, and stops at the name column. A second heavy looped stroke runs from the father's birth date down across the marriage date and the mother's birth date. The names and the note at the right are not struck. No reason is written. With the dashes in 'Räknad till församlingen' and the birth at Nysund, it may mean the child was not counted in this parish, but that is an inference. The strokes hide the mother's birth year (1910, 1913 and 1914 all possible) and the marriage month (1 or 6 possible). Father's year reads 1911, 1914 less likely. Father's place could not be read (M...stad M?). Surname Byfelt could be Byfeldt; Olsson has an open O that looks like A, as elsewhere on the page. Parish could be Annehärads or Amnehärads. The entry is out of date order, among July births."
+ },
+ "z-203.png": {
+  "what": "Latin church marriage entry, page 186, heading 1814, 12 July. Parish not named; 'in ecclesia cathedrali'",
+  "is_original": "handwritten original",
+  "text": "12 Julij post binam proclamationem in ecclesia cathedrali nullumque detectum matrimonii impedimentum a me matrimonio conjuncti sunt Franciscus Adamus Reiz, pannitextorum magister in coetu Lengsfeld, p. m. Michaëlis Reiz operarum in manufactura lanaria magistri et Barbarae n. Lorus in urbe hujate conjugum filius legitimus, et Francisca Merz in hospitali, p. m. Andreae Merz militis Fuldensis et Elisabeth n. Händler conjugum ibidem filia legitima. - Testes fuerunt Franciscus Alfermann coriarius in urbe et Franciscus Wigand, pannitextor in hospitali.",
+  "english": "12 July. After two callings of the banns in the cathedral church, and no impediment to the marriage being found, I joined in marriage Franz Adam Reiz, master clothweaver in the community[?] of Lengsfeld, legitimate son of the late Michael Reiz, master of the workers in the wool manufactory, and Barbara née Lorus, married couple in this town; and Francisca Merz, in the hospital, legitimate daughter of the late Andreas Merz, Fulda soldier, and Elisabeth née Händler, married couple of the same place. Witnesses: Franz Alfermann, tanner in the town, and Franz Wigand, clothweaver in the hospital.",
+  "relations": [
+   {
+    "a": "Franciscus Adamus Reiz",
+    "rel": "child of",
+    "b": "Michaëlis Reiz",
+    "words": "'Michaëlis Reiz ... et Barbarae n. Lorus ... conjugum filius legitimus'",
+    "stated": true
+   },
+   {
+    "a": "Franciscus Adamus Reiz",
+    "rel": "child of",
+    "b": "Barbarae n. Lorus",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Francisca Merz",
+    "rel": "child of",
+    "b": "Andreae Merz",
+    "words": "'Andreae Merz ... et Elisabeth n. Händler conjugum ibidem filia legitima'",
+    "stated": true
+   },
+   {
+    "a": "Francisca Merz",
+    "rel": "child of",
+    "b": "Elisabeth n. Händler",
+    "words": "same words",
+    "stated": true
+   },
+   {
+    "a": "Franciscus Adamus Reiz",
+    "rel": "spouse of",
+    "b": "Francisca Merz",
+    "words": "'matrimonio conjuncti sunt'",
+    "stated": true
+   },
+   {
+    "a": "Michaëlis Reiz",
+    "rel": "spouse of",
+    "b": "Barbarae n. Lorus",
+    "words": "'conjugum'",
+    "stated": true
+   },
+   {
+    "a": "Andreae Merz",
+    "rel": "spouse of",
+    "b": "Elisabeth n. Händler",
+    "words": "'conjugum'",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Franciscus Adamus Reiz": "master clothweaver, 'in coetu Lengsfeld'; no age",
+   "Michaëlis Reiz": "p. m. (deceased), master of workers in the wool manufactory",
+   "Barbara n. Lorus": "wife of Michael, in this town",
+   "Francisca Merz": "in hospitali; no age",
+   "Andreas Merz": "p. m. (deceased), soldier of Fulda",
+   "Elisabeth n. Händler": "wife of Andreas"
+  },
+  "informant": "the priest writes in the first person ('a me'); not named",
+  "doubts": "'p. m.' taken as piae memoriae (deceased), and applied to the father it stands before; it does not clearly cover the mothers. 'coetu' is written 'cœtu/cætu' and its sense here is uncertain. Lorus is clear but the r could be n (Lonus)[?]. 'in hospitali' could be a hospital or a district named for it. An underlined Reiz is in the original hand."
+ },
+ "z-204.jpg": {
+  "what": "U.S. Selective Service registration card, D.S.S. Form 1, serial no. 378, order no. 362. Front only; registration date not on this side",
+  "is_original": "handwritten original",
+  "text": "1. Name: Robert Owen Lee. 2. Address: R.F.D. 2, Rising Fawn, Dade, Ga. 3. Telephone: none. 4. Age in years: 22. Date of birth: Nov. 6 1918. 5. Place of birth: Cedartown, Ga. 6. Country of citizenship: U.S.A. 7. Name of person who will always know your address: Mr. Homer Eugene Lee. 8. Relationship of that person: father. 9. Address of that person: Sulphur Springs, Dade, Ga. 10. Employer's name: Self (farmer) E. G. Powell (owner). 11. Place of employment: R.F.D. 2 Rising Fawn, Dade, Ga. Signature: Robert O[overwritten] Lee, with 'Owen' written above.",
+  "english": "",
+  "relations": [
+   {
+    "a": "Mr. Homer Eugene Lee",
+    "rel": "father of",
+    "b": "Robert Owen Lee",
+    "words": "8. Relationship of that person: 'father'",
+    "stated": true
+   }
+  ],
+  "details": {
+   "Robert Owen Lee": "22, born Nov. 6 1918, Cedartown, Ga.; self-employed farmer",
+   "Homer Eugene Lee": "of Sulphur Springs, Dade, Ga."
+  },
+  "informant": "the registrant, who signed that the answers are true",
+  "doubts": "The signature's middle name is overwritten and corrected; the printed name is clear. Nov. 1918 and age 22 mean the card was filled in between Nov. 1940 and Nov. 1941. No other doubts."
+ }
+}

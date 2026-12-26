@@ -13,3 +13,5 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 
 ## Leads found along the way
 
+- [ ] **Q6. Finish Q2.** 161 records in `records.json` still need a blind reading. The 76 done are listed in `research/runs/2026-12-26-proven-links/text-fixes-*.json` and `blind-key.json`.
+- [ ] **Q7. Crop the 1910 Smith census again** so that Lee, the youngest, is in the picture. Full scan: `research/helen-smith-round1/h10_1910_census_brown-tx_ancestry.jpg`.

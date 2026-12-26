@@ -1,0 +1,281 @@
+[
+ {
+  "image": "capture/records/1880-06-23-census-bartow-countryman.jpg",
+  "field": "text",
+  "ours": "Next door were his mother, Margaret, and his brothers, James and Robert.",
+  "page_says": "Countryman J M, 21; Margarett, 43, Mother; Robbert, 13, Brother (dwelling 224). Countryman J S, 18; Mary, 17, wife (dwelling 225)",
+  "fix": "Next door were J. M. Countryman, 21, with his mother, Margaret, and his brother Robert. We think they were John's mother and brothers too. The page marks Margaret as married, not widowed, but no husband is listed.",
+  "confidence": "sure",
+  "why": "\"Mother\" and \"Brother\" are relations to J. M., the head of the other house. The page ties J. S. to them only by surname and address, and the project grades that link probable. Margaret's tick is in column 10, married, in line with those of J. S. and Mary; the widowed column is empty. That matters because nobody knows what became of John F."
+ },
+ {
+  "image": "capture/records/1890-05-01-marriage-john-m-arnold-maria-kolb.jpg",
+  "field": "text",
+  "ours": "They married in Bay City on May 1, 1890. He was 21 and she was 19.",
+  "page_says": "Bride's Name: Mary Katharina Kolb",
+  "fix": "They married in Bay City on May 1, 1890. He was 21 and she was 19. This is a printed index entry, not the register page, and it calls her Mary Katharina Kolb.",
+  "confidence": "sure",
+  "why": "The image is a FamilySearch index printout. Our title says Maria and nothing says the index gives a different form of her name."
+ },
+ {
+  "image": "capture/records/1900-06-01-census-smith-bandera.jpg",
+  "field": "date",
+  "ours": "1900-06-01",
+  "page_says": "Enumerated by me on the 18 day of June, 1900",
+  "fix": "1900-06-18",
+  "confidence": "sure",
+  "why": "The crop cuts off the date line. The full scan, research/helen-smith-round1/h10_1900_census_bandera-tx_ancestry.jpg, has 18. The next side of the sheet is dated the 19th."
+ },
+ {
+  "image": "capture/records/1902-06-21-passenger-list-anton-werstler.jpg",
+  "field": "unsure",
+  "ours": "The friend's name could be Grosz or Gross.",
+  "page_says": "$ 42.00, the 4 in the clerk's hand and \"2 00\" added in pencil",
+  "fix": "The friend's name could be Grosz or Gross. The clerk seems to have written $4, as for the men above, and someone added the rest in pencil to make $42.00.",
+  "confidence": "likely",
+  "why": "The 4 is darker and lines up with the 4s above it. The 2 and the raised, underlined 00 are paler pencil. The $42 is still what the page ends up saying. The 4 on line 1 is also struck through."
+ },
+ {
+  "image": "capture/records/1908-dupuy-book-willson.jpg",
+  "field": "region label",
+  "ours": "The last of his nine children: Alice Anne, born June 20, 1896.",
+  "page_says": "(i) Ermine ... (vii) Alice Anne, b. June 20, 1896",
+  "fix": "The last of the seven children the book lists: Alice Anne, born June 20, 1896.",
+  "confidence": "sure",
+  "why": "The book numbers his children i to vii. If the family had nine, that is from another record."
+ },
+ {
+  "image": "capture/records/1908-dupuy-book-willson.jpg",
+  "field": "text",
+  "ours": "whose own children end with Alice Anne, born June 20, 1896",
+  "page_says": "(ii) Luther H., b. July 10, 1883; d., 1886 ... (v) John T., b. June 10, 1891; d. Aug., 1892",
+  "fix": "whose own seven children end with Alice Anne, born June 20, 1896. Two of them died small: Luther, born in 1883, in 1886, and John, born in 1891, in August 1892",
+  "confidence": "sure",
+  "why": "Left out: two of Alice's brothers died as small children."
+ },
+ {
+  "image": "capture/records/1910-12-31-census-hedemora-jansson.jpg",
+  "field": "text",
+  "ours": "his brothers and sisters, and his mother's parents on the Lars Ols farm",
+  "page_says": "Erik Jansson 44; h. Anna Andersdotter 47; d. Selma Sofia 85 (same bracket, no relation to the family above written)",
+  "fix": "his brothers and sisters, and an older couple, Erik Jansson and Anna Andersdotter, on the Lars Ols farm. The page doesn't say who they were to him. The 1890 census shows they were his mother's parents. They were living",
+  "confidence": "sure",
+  "why": "The page gives no relation. The link itself looks right and comes from the 1890 census. Only the credit to this page is wrong."
+ },
+ {
+  "image": "capture/records/1910-12-31-census-hedemora-jansson.jpg",
+  "field": "region label",
+  "ours": "Anna Erika's parents",
+  "page_says": "Erik Jansson 44; h. Anna Andersdotter 47",
+  "fix": "The older couple, Anna Erika's parents by the 1890 census",
+  "confidence": "sure",
+  "why": "Same point: this page does not state it."
+ },
+ {
+  "image": "capture/records/1910-census-smith-brown-county.jpg",
+  "field": "text",
+  "ours": "seven of them at home",
+  "page_says": "Harley 18, Jewell 16, Jessie 14, Bert 12, Paul 9, Ray 6, Annie 4, Lee, Son, 1 9/12",
+  "fix": "eight of them at home. The youngest is Lee, a year and nine months old",
+  "confidence": "sure",
+  "why": "Our image is cropped just above line 83. The full scan, research/helen-smith-round1/h10_1910_census_brown-tx_ancestry.jpg, shows Lee, and the next household starts after him. He is the Rev. Lee B. Smith of the 1951 obituary. The crop should be made again to include him."
+ },
+ {
+  "image": "capture/records/1910-census-smith-brown-county.jpg",
+  "field": "unsure",
+  "ours": "It gives Louisa's age as 37. The 1900 census had her born in May 1870, which would make her 39 or 40.",
+  "page_says": "39 (the second figure is made like the clerk's 9s)",
+  "fix": "Louisa's age looks like 37 at first, but it is probably 39. The clerk made his 9s with an open top, as in the two 9s on the same line. That fits the 1900 census, which had her born in May 1870.",
+  "confidence": "likely",
+  "why": "His 7s (27, 47, 57, 7) have a flat top with no curl. Louisa's figure curls round at the left and matches the 9 9 for children on her own line and Paul's 9. At 39, turning 40 in May, she fits exactly."
+ },
+ {
+  "image": "capture/records/1910-census-smith-brown-county.jpg",
+  "field": "date",
+  "ours": "1910",
+  "page_says": "Enumerated by me on the 23 day of Apr. 1910",
+  "fix": "1910-04-23",
+  "confidence": "sure",
+  "why": "On the full scan, not on our crop."
+ },
+ {
+  "image": "capture/records/1915-02-24-death-thomas-kolb.jpg",
+  "field": "text",
+  "ours": "names his parents as Mike Kolb and Katherine Reussing. That confirms his mother's maiden name.",
+  "page_says": "Mike Kolb; Katherine Re[...]ing, perhaps Reusing or Rensing",
+  "fix": "names his parents as Mike Kolb and Katherine. Her maiden name is hard to read. It looks like Reusing or Rensing, which fits the Reussing in the family tree.",
+  "confidence": "likely",
+  "why": "After Re there is a run of short strokes with room for only one s. I can't tell u from n. It supports Reussing but can't confirm it on its own."
+ },
+ {
+  "image": "capture/records/1915-02-24-death-thomas-kolb.jpg",
+  "field": "region label",
+  "ours": "Mike Kolb and Katherine Reussing, both born in Germany.",
+  "page_says": "Katherine Re[...]ing",
+  "fix": "Mike Kolb and Katherine, whose surname looks like Reusing or Rensing, both born in Germany.",
+  "confidence": "likely",
+  "why": "Same reading."
+ },
+ {
+  "image": "capture/records/1915-02-24-death-thomas-kolb.jpg",
+  "field": "text",
+  "ours": "He died of cancer of the right kidney.",
+  "page_says": "Carcinoma of right kidney. Growth in the stomach - nature not known",
+  "fix": "He died of cancer of the right kidney. The doctor also noted a growth in his stomach and didn't know what it was.",
+  "confidence": "sure",
+  "why": "Left out. It is a fainter line under the cause."
+ },
+ {
+  "image": "capture/records/1917-09-16-marriage-maria-boehm-stefan-artner.jpg",
+  "field": "english",
+  "ours": "Parents: the late Andreas Artner; Katharina Kremsner.",
+  "page_says": "Artner András / néhai Kremsner Katalin",
+  "fix": "Parents: Andreas Artner; the late Katharina Kremsner.",
+  "confidence": "sure",
+  "why": "The word néhai (the late) stands on its own line under Artner András and just above Kremsner Katalin. This clerk puts it before the name, as in \"néhai Böhm István\" in the next column. So it was the mother who had died, not the father."
+ },
+ {
+  "image": "capture/records/1917-09-16-marriage-maria-boehm-stefan-artner.jpg",
+  "field": "original",
+  "ours": "Artner András, néhai; Kremsner Katalin.",
+  "page_says": "Artner András / néhai / Kremsner Katalin",
+  "fix": "Artner András; néhai Kremsner Katalin.",
+  "confidence": "sure",
+  "why": "The word néhai (the late) stands on its own line under Artner András and just above Kremsner Katalin. This clerk puts it before the name, as in \"néhai Böhm István\" in the next column. So it was the mother who had died, not the father."
+ },
+ {
+  "image": "capture/records/1923-08-09-passport-harley-and-alice.jpg",
+  "field": "unsure",
+  "ours": "His parents' statement was typed with Vanderpool as his birthplace. That was struck out and another name written in the margin, which is cut off in the scan but ends like Utopia.",
+  "page_says": "I solemnly swear that I was born at Utopia, in the State of Texas (application). Van-derpool struck out, \"...pia\" in the margin (parents)",
+  "fix": "On the form itself Harley swore he was born at Utopia. His parents' statement was typed with Vanderpool. That was struck out and another name written in the margin, cut off in the scan but ending in \"pia\", so surely Utopia.",
+  "confidence": "sure",
+  "why": "We leave out that the first page plainly says Utopia, so the margin word isn't a guess."
+ },
+ {
+  "image": "capture/records/1932-08-28-death-james-madison-countryman.jpg",
+  "field": "title",
+  "ours": "John's brother names their parents",
+  "page_says": "Informant J. E. Countryman, Cass Station, Ga.",
+  "fix": "John's brother, and the parents on his death certificate",
+  "confidence": "sure",
+  "why": "James was the one who died. J. E. Countryman named the parents, and the form doesn't say how he was related."
+ },
+ {
+  "image": "capture/records/1932-08-28-death-james-madison-countryman.jpg",
+  "field": "text",
+  "ours": "That makes them John S. Countryman's parents too.",
+  "page_says": "Nothing about John S.",
+  "fix": "If John S. was James's brother, as we think, they were his parents too.",
+  "confidence": "sure",
+  "why": "The certificate says nothing about John S. The project grades that link probable."
+ },
+ {
+  "image": "capture/records/1939-04-21-death-certificate-florence-amanda-lindsey.jpg",
+  "field": "text",
+  "ours": "The doctor wrote general paresis, and senility.",
+  "page_says": "General Paresis; contributory: Senility. Test: blank. Autopsy: no",
+  "fix": "The doctor wrote general paresis, and senility. General paresis was the medical name for brain disease caused by late syphilis. No test is listed and there was no autopsy, and she was 88, so he may only have meant general weakness or paralysis. We can't tell.",
+  "confidence": "sure",
+  "why": "The words are right, but we never say what they mean. This is a hard fact Tim should hear plainly, with the doubt. The reading is sure; what the doctor meant is not."
+ },
+ {
+  "image": "capture/records/1939-04-21-death-certificate-florence-amanda-lindsey.jpg",
+  "field": "text",
+  "ours": "Her daughter, Mrs. J. H. Killough, gave",
+  "page_says": "Informant Mrs. J.H.Kellough, Devine Texas",
+  "fix": "Mrs. J. H. Kellough of Devine, whom we take to be her daughter, gave",
+  "confidence": "likely",
+  "why": "No relation is stated and it is typed Kellough here (Killough in 1944). Keep \"daughter\" if a census or marriage shows it. I found none in a quick search of the project's notes."
+ },
+ {
+  "image": "capture/records/1942-06-18-obituary-maude-powell-stalvey.jpg",
+  "field": "text",
+  "ours": "Maude Stalvey was Mallie's older sister.",
+  "page_says": "Mrs. Maude Inez Stalvey, 32 ... two daughters, Ruth and Marie ... one son, Thedford",
+  "fix": "Maude Stalvey was Mallie's older sister. She was only 32 when she died, and left a husband, Clifford, and three children, Ruth, Marie and Thedford.",
+  "confidence": "sure",
+  "why": "Left out: she died young and left three children. No cause is given."
+ },
+ {
+  "image": "capture/records/1944-01-20-death-certificate-george-w-lindsey.jpg",
+  "field": "text",
+  "ours": "His daughter, Mrs. John Killough, gave the facts.",
+  "page_says": "Mrs. John Killough, Devine",
+  "fix": "Mrs. John Killough of Devine, whom we take to be his daughter, gave the facts.",
+  "confidence": "likely",
+  "why": "No relation is stated on the form."
+ },
+ {
+  "image": "capture/records/1951-03-10-death-certificate-james-marion-smith.jpg",
+  "field": "text",
+  "ours": "at three in the afternoon on March 10, 1951",
+  "page_says": "3:10 P. m.",
+  "fix": "at about ten past three in the afternoon on March 10, 1951",
+  "confidence": "likely",
+  "why": "After the 3 there is a short upright stroke and then a blotted 0. The obituary says 3 o'clock, so it could be a badly made 00."
+ },
+ {
+  "image": "capture/records/1951-03-10-death-certificate-james-marion-smith.jpg",
+  "field": "text",
+  "ours": "The cause was gangrene and hardening of the arteries.",
+  "page_says": "Gangrene and hardening of arteries, 6 mo.",
+  "fix": "The cause was gangrene and hardening of the arteries, which he had had for six months.",
+  "confidence": "sure",
+  "why": "Left out: how long he was ill."
+ },
+ {
+  "image": "capture/records/1951-03-11-obituary-j-m-smith.jpg",
+  "field": "text",
+  "ours": "He was a Baptist for many years.",
+  "page_says": "He had been in ill health three years.",
+  "fix": "He had been in poor health for three years. He was a Baptist for many years.",
+  "confidence": "sure",
+  "why": "Left out: his long illness."
+ },
+ {
+  "image": "capture/records/1954-04-23-death-certificate-louisa-smith.jpg",
+  "field": "text",
+  "ours": "She had been ill with acute gastro-enteritis for four weeks.",
+  "page_says": "Gastro-enteritis acute, 4 weeks. Generalized arteriosclerosis, severe. Atrophic arthritis, severe",
+  "fix": "She had been ill with acute gastro-enteritis for four weeks. She also had severe hardening of the arteries and severe arthritis.",
+  "confidence": "sure",
+  "why": "Left out. Both copies say it."
+ },
+ {
+  "image": "capture/records/1959-09-04-death-certificate-william-werstler.jpg",
+  "field": "text",
+  "ours": "aged 62, of a stroke.",
+  "page_says": "Thrombosis, cerebral, 2 days; Cerebral arteriosclerosis, 3-4 months; Diabetes mellitus, 25 years; Hemorrhage from duodenal ulcer, 2 days. Autopsy yes",
+  "fix": "aged 62, of a stroke, two days after a clot in his brain. He had had diabetes for 25 years, and an ulcer had been bleeding for those last two days.",
+  "confidence": "sure",
+  "why": "Left out: the diabetes and the bleeding ulcer."
+ },
+ {
+  "image": "capture/records/1966-11-24-death-certificate-beulah-mccartney.jpg",
+  "field": "text",
+  "ours": "Beulah Avis McCartney died at Odessa, Texas, on November 24, 1966.",
+  "page_says": "Cerebral arteriosclerosis, one yr. Deering's of Odessa. Length of stay 11 Mo.",
+  "fix": "Beulah Avis McCartney, a widow of 74, died at Odessa, Texas, on November 24, 1966, at a place called Deering's. She had been in Odessa 11 months. The cause was hardening of the arteries in the brain, which she had had for a year.",
+  "confidence": "sure",
+  "why": "Left out: the cause of death."
+ },
+ {
+  "image": "capture/records/1976-11-29-death-certificate-harley-smith.jpg",
+  "field": "text",
+  "ours": "at 85. It gives",
+  "page_says": "Arteriosclerotic cardio-vascular Disease, acute, myocordial infarction; due to Asteriosclerosis, generalized",
+  "fix": "at 85, of a heart attack brought on by hardened arteries. It gives",
+  "confidence": "sure",
+  "why": "Left out: the cause of death."
+ },
+ {
+  "image": "capture/records/1976-11-29-death-certificate-harley-smith.jpg",
+  "field": "text",
+  "ours": "it is the only record we have with his mother's maiden name: Louiza Lindsey.",
+  "page_says": "Mother's maiden name: Louiza Lindsey",
+  "fix": "it is the only record we have that says outright what his mother's maiden name was: Louiza Lindsey.",
+  "confidence": "likely",
+  "why": "The 1951 obituary of his father also names Louisa Jane Lindsey as the wife and Harley as a son."
+ }
+]
