@@ -17406,6 +17406,82 @@
   "u": "Lucile's age in months looks like 3 years and 5 months. Mallie had just turned 3."
  },
  {
+  "id": "1920-02-13-bud-hillman-birth-and-death",
+  "f": "documents/1920-02-13-bud-hillman-birth-and-death.jpg",
+  "t": "thumbs/1920-02-13-bud-hillman-birth-and-death.webp",
+  "w": 1200,
+  "h": 1704,
+  "d": "1920-02-13",
+  "y": 1920,
+  "title": "A boy is born, and his mother dies",
+  "kind": "Newspaper",
+  "g": "Records",
+  "text": "Two notices on one page. On Friday, February 6, 1920, a boy was born to Mr. and Mrs. J. L. Hillman of Neely. The paper says J. L. \"is a son of Mr. and Mrs. C. H. Hillman,\" that people call him Bud, and that he is principal of the Pleasant Hill Consolidated School. A column away, his wife is listed among the deaths. Carrie Harvison Hillman died on Wednesday night, February 11, five days after the birth. She had been dangerously ill ever since.",
+  "p": [
+   "h8",
+   "h16",
+   "h17"
+  ],
+  "place": "Neely, Greene County, Mississippi",
+  "src": "Greene County Herald (Leakesville, Mississippi), February 13, 1920, page 3",
+  "url": "https://www.loc.gov/resource/sn87065327/1920-02-13/ed-1/?sp=3",
+  "lic": "Published 1920, in the public domain in the United States. Page image from the Library of Congress.",
+  "r": [
+   [
+    "His parents",
+    "\"J. L. is a son of Mr. and Mrs. C. H. Hillman.\" They call him Bud.",
+    0.0,
+    0.2029,
+    0.9897,
+    0.1747
+   ],
+   [
+    "Carrie's death",
+    "February 11, 1920, after the birth of the little boy.",
+    0.01,
+    0.6231,
+    0.97,
+    0.362
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "The paper prints C. H. Hillman. Ours is Charles M. It may be a printer's slip, but we haven't shown that. The boy isn't named."
+ },
+ {
+  "id": "1920-04-02-obituary-p-g-hillman-jr",
+  "f": "documents/1920-04-02-obituary-p-g-hillman-jr.jpg",
+  "t": "thumbs/1920-04-02-obituary-p-g-hillman-jr.webp",
+  "w": 900,
+  "h": 1954,
+  "d": "1920-04-02",
+  "y": 1920,
+  "title": "Pink Hillman's son, and \"I am going to rest\"",
+  "kind": "Obituary",
+  "g": "Records",
+  "text": "P. G. Hillman, Jr. was \"the son of Pink Hillman one of Greene Counties oldest gospel preachers.\" So Pinkney, Jimmye's great-grandfather, was a preacher, which we hadn't known. The son was born in October 1866 and died on December 28, 1919, leaving a wife, Mary Turner, and ten children. His last words, his pastor wrote, were \"I am going to rest.\"",
+  "p": [
+   "h32"
+  ],
+  "place": "Greene County, Mississippi",
+  "src": "Greene County Herald (Leakesville, Mississippi), April 2, 1920, page 3",
+  "url": "https://www.loc.gov/resource/sn87065327/1920-04-02/ed-1/?sp=3",
+  "lic": "Published 1920, in the public domain in the United States. Page image from the Library of Congress.",
+  "r": [
+   [
+    "Son of Pink Hillman",
+    "One of the county's oldest gospel preachers.",
+    0.01,
+    0.36,
+    0.98,
+    0.13
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "It says he had brothers and sisters but does not name them, so it does not mention Charles. The paper misprints oldest as \"oldesa.\" The day of his birth is blurred, 10 or 16."
+ },
+ {
   "id": "1920-11-05-passport-alice-bagby",
   "f": "documents/1920-11-05-passport-alice-bagby.jpg",
   "t": "thumbs/1920-11-05-passport-alice-bagby.webp",

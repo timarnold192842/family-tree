@@ -25,3 +25,5 @@ Started 2026-12-26 15:07. Limit 3 hours. Branch run/2026-12-26-proven-links.
 - 16:15 Undeutsch before 1583: nothing earlier than 1539. Jena has a bot check, and SLUB Dresden bars this kind of program by name. Two best books still unread.
 - Q7 and Q9 done: two pictures cropped again.
 - Library of Congress search still failing at 16:10, but single items load. Sent one helper to the Greene County Herald by date.
+- 16:55 Greene County Herald read by date, 1916 to 1922. Birth notice and death notice of February 1920 added. h16 stays probable: the paper prints C. H., not C. M.
+- 17:00 Stopped before the limit. What is left in the queue is small (Q8, Q10, Q11, three newspaper pages) or needs Tim.

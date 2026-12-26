@@ -612,7 +612,7 @@ Neely is Old Washington. The village changed its name and the cemetery kept the 
 
 The land the family farmed from 1935 had belonged to Virginia's people. Her father was [[h34|James Green]], called Tinner, and Jimmye has him down as an Irish settler. We have not found where he came from.
 
-That leaves Jimmye's parents. His father [[h8|Joseph]], called Bud, and his mother [[h9|Agnes Butler]] are named on a memorial, not in any record we have read. One thing about them used to look wrong: a J. L. Hillman married an Agnes Butler in 1922, the right year, but in Wilkes County, Georgia, two states from home.[^hwjw] It turns out Agnes was from there. Her father, [[h18|Benjamin Franklin Butler]], was one of twelve children of a Wilkes County farmer who had married again at 48.[^hwjf] The Butlers go back, by the family's account, to [[h288|Zachariah Butler]], who joined the Revolution in Virginia at 44 and was given land in Georgia for it. None of this is proven yet. Two or three census pages would do most of it.
+That leaves Jimmye's parents. His father [[h8|Joseph]], called Bud, and his mother [[h9|Agnes Butler]] are named as his parents on a memorial, not in any record we have read. Bud had been married before. In February 1920 the county paper announced that a boy was born to him and his wife, Carrie Harvison, and on the same page that she had died, five days after the birth.[^hwgch] One thing about them used to look wrong: a J. L. Hillman married an Agnes Butler in 1922, the right year, but in Wilkes County, Georgia, two states from home.[^hwjw] It turns out Agnes was from there. Her father, [[h18|Benjamin Franklin Butler]], was one of twelve children of a Wilkes County farmer who had married again at 48.[^hwjf] The Butlers go back, by the family's account, to [[h288|Zachariah Butler]], who joined the Revolution in Virginia at 44 and was given land in Georgia for it. None of this is proven yet. Two or three census pages would do most of it.
 
 [^hwjg]: *Hogs, Mules, and Yellow Dogs*, pages 27, 87, 104 and 166. We have read the [opening lines of each chapter](https://www.jstor.org/stable/j.ctt181hz20), not the whole book.
 [^hwjp2]: [24th Mississippi Infantry, Civil War ancestors](https://www.militaryhistoryonline.com/genealogy/regiment/Mississippi/4/2785).
@@ -621,6 +621,7 @@ That leaves Jimmye's parents. His father [[h8|Joseph]], called Bud, and his moth
 [^hwjp]: [Jimmye Hillman's obituary](https://www.legacy.com/us/obituaries/tucson/name/jimmye-hillman-obituary?id=8974067), Arizona Daily Star, June 7, 2015, and the notice at his parish.
 [^hwjc]: The same obituary.
 [^hwjm]: *Hogs, Mules, and Yellow Dogs: Growing Up on a Mississippi Subsistence Farm*, University of Arizona Press, 2012, with a foreword by Robert Hass, his son-in-law.
+[^hwgch]: [*Greene County Herald*](https://www.loc.gov/resource/sn87065327/1920-02-13/ed-1/?sp=3), February 13, 1920, page 3.
 [^hwjw]: [Index to unbound marriage records, Wilkes County, Georgia](https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG257/257-02-008.htm), Georgia Archives.
 
 # The Bagbys of Brazil | 1881

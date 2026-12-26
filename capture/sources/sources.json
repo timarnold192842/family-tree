@@ -8941,5 +8941,43 @@
   "url": "https://archive.org/details/byrd_20240508",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᐯ",
+  "name": "Greene County Herald (Leakesville, Mississippi), February 13, 1920, page 3",
+  "kind": "record",
+  "publisher": "Library of Congress",
+  "date": "1920-02-13",
+  "viewed": "December 26, 2026",
+  "doc": "1920-02-13-bud-hillman-birth-and-death",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h8",
+   "h16",
+   "h17"
+  ],
+  "url": "https://www.loc.gov/resource/sn87065327/1920-02-13/ed-1/?sp=3",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐰ",
+  "name": "Greene County Herald (Leakesville, Mississippi), April 2, 1920, page 3",
+  "kind": "record",
+  "publisher": "Library of Congress",
+  "date": "1920-04-02",
+  "viewed": "December 26, 2026",
+  "doc": "1920-04-02-obituary-p-g-hillman-jr",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h32"
+  ],
+  "url": "https://www.loc.gov/resource/sn87065327/1920-04-02/ed-1/?sp=3",
+  "note": "",
+  "covers": []
  }
 ]

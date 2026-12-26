@@ -1,7 +1,7 @@
 # Record research brief: round 4 (FamilySearch first, Ancestry second)
 **For:** an LLM agent signed in to FamilySearch (free) and, if available, Ancestry, working on the Hillman/Smith side of Tim Arnold's family tree.
 **Updated:** December 25, 2026. Replaces round 3.
-**Dataset:** 411 people, 595 documents. Ids on this side begin with `h`. A person's father is 2n and mother 2n+1.
+**Dataset:** 411 people, 598 documents. Ids on this side begin with `h`. A person's father is 2n and mother 2n+1.
 **Where to look:** try FamilySearch for every item. Use Ancestry only for what FamilySearch does not have or will not show.
 
 ## What round 3 settled
