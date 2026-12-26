@@ -1,0 +1,29 @@
+Ancestry tree 2350174 (Kevin Arnold Family Tree) - Grigg wills - READ ONLY, nothing changed
+
+=== 1755 WILL ===
+Attached to: Robert Grigg (1683 - Aug 1755), St Dennis, Cornwall
+Profile: https://www.ancestry.com/family-tree/person/tree/2350174/person/584624245/gallery
+Item A: "grigg_robert_12_dec_1755__will_ap-g-7071" - Date 12 Dec 1755, Location St Dennis, Cornwall, England; no description.
+  Shared by Kurtis Grigg 28 Dec 2016. Linked to Robert Grigg.
+  URL: https://www.ancestry.com/mediaui-viewer/collection/1030/tree/2350174/person/584624245/media/4679913e-11f1-4a3c-8f7e-7af393fa0ba4
+Item B: same title - Date 12 Dec 1755, no location/description. Shared by camahoney2 11 May 2017.
+  URL: https://www.ancestry.com/mediaui-viewer/collection/1030/tree/2350174/person/584624245/media/75403eb6-f714-44d1-9131-10e649160602
+Both items download as the IDENTICAL 2-page PDF (same MD5) -> saved once:
+  Grigg_will_1755_Robert_Grigg_AP-G-7071.pdf  (text: Grigg_will_1755_transcription.txt)
+Content: Cornwall/VCH Parish Template Study St Dennis probate transcription, Ref AP/G/7071, Robert Grigg yeoman; will 3 Aug 1755, proved 12 Dec 1755; wife Temperance executrix; names sons Robert, Richard, Abraham, Joseph, Isaac, daughters Mary & Elizabeth, son-in-law Andrew Elvins; tin bounds "Cukko Mill Bounds".
+Comment on item A (Ashlee Cagle): "Robert Grigg is my 7 great grandfather"
+
+=== 1819 WILL ===
+Attached to: Robert Grigg (1761 - abt 1820), St Dennis, Cornwall
+Profile: https://www.ancestry.com/family-tree/person/tree/2350174/person/584529959/gallery
+Item 1: "grigg_robert_26_jun_1819_will_ap-g-7582" (2-page PDF) - no date/location/description. Shared by Kurtis Grigg 28 Dec 2016.
+  URL: https://www.ancestry.com/mediaui-viewer/collection/1030/tree/2350174/person/584529959/media/681f2fde-0801-4646-8774-7a642ede6b45
+  Saved: Grigg_will_1819_p1_grigg_robert_26_jun_1819_will_ap-g-7582.pdf  (text: Grigg_will_1819_transcription.txt)
+Item 2: "Will of Robert Grigg 26 Jun 181" (2-page PDF) - shared by Kurtis Grigg 28 Dec 2013.
+  URL: https://www.ancestry.com/mediaui-viewer/collection/1030/tree/2350174/person/584529959/media/f7924fdb-c586-42cb-94db-c3208e2e0a4b
+  Saved: Grigg_will_1819_p2_Will_of_Robert_Grigg_26_Jun_181.pdf (same transcription content as item 1, different file)
+Item 3: "Will of Robert Grigg 26 Jun 1819" (Word .doc, 2 pages, same AP/G/7582 text) - shared by Kurtis Grigg 28 Dec 2013.
+  URL: https://www.ancestry.com/mediaui-viewer/collection/1030/tree/2350174/person/584529959/media/2b14c79a-e269-42e9-967a-603cfecf8da7
+  Saved: Grigg_will_1819_p3_Will_of_Robert_Grigg_26_Jun_1819.doc
+Content: Ref AP/G/7582, will 27 Feb 1819, proved 26 Jun 1819; wife (unnamed), house at Menawollas; son Joseph "now in America"; sons Robert, Isaac, Jacob; daughter Mary; executors sons Robert & Jacob; additional paper 27 Mar 1819.
+Same profile also has non-will items: "DIRECT_ANCESTOR", "Robert Grigg 1761-1819", "Robert Grigg 1761-1819 #2", "Grigg Plot St Deny's Church Yard" (not downloaded).

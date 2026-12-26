@@ -1,0 +1,269 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    90,
+    45,
+    91
+   ],
+   "claim": "George Erwin died July 4, 1908 in Caradoc, Ontario, after four days' paralysis, and is buried at Oakland Cemetery, Delaware.",
+   "grade": "probable",
+   "matches": "Exact death date; wife Jane McIntyre; daughter Martha married William Grigg; burial at Delaware",
+   "conflicts": "Secondary: a compiled tree that cites the records; no record image was opened. The tree puts his death in Bay City, Michigan. Birth is given as 1820, tree 1822.",
+   "source": "James Cobban, Family Tree (compiled Middlesex County, Ontario genealogy), person 6466, citing Ontario death registration 1908-17939 and the Oakland Cemetery transcription, plot 9-1",
+   "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=6466&lang=en-US",
+   "read": "page",
+   "date_of_record": "1908-07-04",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    90,
+    91
+   ],
+   "claim": "George Erwin and Jane McIntyre were in Canada by about 1829 and 1828, as children, not from 1841.",
+   "grade": "lead",
+   "matches": "Consistent with his sister Elizabeth, born in Ontario about 1830",
+   "conflicts": "Secondary: a compiled tree that cites the records; no record image was opened. The site's wording is garbled (it says they immigrated 'to Ireland') and it does not say which record gives the year. The tree says 1841.",
+   "source": "James Cobban, Family Tree (compiled Middlesex County, Ontario genealogy), person 6466 and person 6467",
+   "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=6466&lang=en-US",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    91
+   ],
+   "claim": "Jane McIntyre died May 27, 1911 at lot 14, First Range South, Caradoc, of heart failure, and is buried with George at Oakland Cemetery.",
+   "grade": "probable",
+   "matches": "Exact death date; husband; Caradoc; burial at Delaware",
+   "conflicts": "Secondary: a compiled tree that cites the records; no record image was opened. Birthplace is Ireland, citing the 1861 and 1901 censuses; the tree says Scotland.",
+   "source": "James Cobban, Family Tree (compiled Middlesex County, Ontario genealogy), person 6467, citing Ontario death registration 1911-19825",
+   "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=6467&lang=en-US",
+   "read": "page",
+   "date_of_record": "1911-05-27",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    91,
+    182,
+    183
+   ],
+   "claim": "The Ontario compiler names Jane McIntyre's mother as Jane and does not know her father's first name, which conflicts with the tree's Andrew McIntyre and Margaret Covel.",
+   "grade": "lead",
+   "matches": "Same daughter, exact death date",
+   "conflicts": "Neither version shows a source. Both parents' pages carry no citations. Nothing found supports Andrew, Margaret, or the surname Covel.",
+   "source": "James Cobban, Family Tree (compiled Middlesex County, Ontario genealogy), person 6602 and person 15056",
+   "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=15056&lang=en-US",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    180,
+    181,
+    90
+   ],
+   "claim": "George Erwin Sr. died December 15, 1874 at Delaware after a fall; he and his wife Jane are buried side by side at Tiffany Cemetery, Delaware.",
+   "grade": "probable",
+   "matches": "Exact death dates for both (Jane, September 4, 1877); marriage 1817; son George",
+   "conflicts": "Secondary: a compiled tree that cites the records; no record image was opened. The tree has him dying in Caradoc. No Irish county and no maiden name for Jane.",
+   "source": "James Cobban, Family Tree (compiled Middlesex County, Ontario genealogy), person 8670, citing Ontario death register 1874 no. 04617 and Tiffany Cemetery transcription, plots 4-2 and 4-3",
+   "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=8670&lang=en-US",
+   "read": "page",
+   "date_of_record": "1874-12-15",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    180,
+    181,
+    90
+   ],
+   "claim": "George Erwin Sr. farmed the south half of lot 18, First Range, Caradoc, in 1852. Three more children are listed: Elizabeth (about 1830), Rachel Ann (about 1835-1929) and William (about 1845).",
+   "grade": "probable",
+   "matches": "Same couple; Caradoc in 1852 and 1861 as in the tree",
+   "conflicts": "Secondary: a compiled tree that cites the records; no record image was opened. ",
+   "source": "James Cobban, Family Tree (compiled Middlesex County, Ontario genealogy), person 8670, citing the 1851 and 1861 censuses",
+   "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=8670&lang=en-US",
+   "read": "page",
+   "date_of_record": "1852",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    44,
+    88,
+    89,
+    45
+   ],
+   "claim": "The Ontario compiler also makes William Grigg the son of Robert Grigg (died October 14, 1866) and Mary Ann Megar (died July 28, 1855), not of a Varcoe.",
+   "grade": "probable",
+   "matches": "William married Martha Erwin, daughter of George and Jane; sister Mary's middle name was Megar; Robert's 1866 death year",
+   "conflicts": "Secondary: a compiled tree that cites the records; no record image was opened. The same site says William died in Caradoc in 1920. That is wrong for ours, whose stone in Bay County says 1929; it has probably mixed in another man.",
+   "source": "James Cobban, Family Tree (compiled Middlesex County, Ontario genealogy), person 4571, citing Christ Church, Delaware, cemetery transcription, plot 14-2",
+   "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=4571&lang=en-US",
+   "read": "page",
+   "date_of_record": "1866-10-14",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    66,
+    67,
+    33
+   ],
+   "claim": "The Zills' home, given in the tree as 'Ruppersdorf, Middle Franconia', is most likely the hamlet of Ruppersdorf in Flachslanden: about 59 people in 1818, mostly Lutheran.",
+   "grade": "probable",
+   "matches": "It is the only Ruppersdorf in Bavaria on the German Wikipedia list; the region and Lutheran religion fit",
+   "conflicts": "This identifies the place name only. The tree's place comes from an index of Ansbach Lutheran registers that was not seen. Anna's birthplace 'Altenburger Land, Thuringia' in the tree looks like a wrong map match for the same name. 'Rappersdorf' also appears in the tree; the two Bavarian places of that name are in the Upper Palatinate and Lower Bavaria.",
+   "source": "German Wikipedia, Ruppersdorf (Flachslanden); list of namesakes at https://de.wikipedia.org/wiki/Ruppersdorf",
+   "url": "https://de.wikipedia.org/wiki/Ruppersdorf_(Flachslanden)",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    66,
+    67
+   ],
+   "claim": "Before the later 1800s Ruppersdorf belonged to St. Laurentius parish, Flachslanden, so that is the first register to search for the 1829 Zill-Sturm marriage and both baptisms.",
+   "grade": "probable",
+   "matches": "Parish history covers the marriage year",
+   "conflicts": "No entry read. The parish later changed to Ruegland.",
+   "source": "German Wikipedia, Ruppersdorf (Flachslanden)",
+   "url": "https://de.wikipedia.org/wiki/Ruppersdorf_(Flachslanden)",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    65
+   ],
+   "claim": "Kunigunda Bluemlein's 'Seitendorf' is probably Seitendorf near Heilsbronn.",
+   "grade": "probable",
+   "matches": "Only Middle Franconian Seitendorf on the German Wikipedia list; near Buerglein, Grosshaslach and Neuendettelsau, the tree's other places for her",
+   "conflicts": "Place name only; her birth entry was not seen.",
+   "source": "German Wikipedia, Seitendorf",
+   "url": "https://de.wikipedia.org/wiki/Seitendorf",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    68,
+    69,
+    34
+   ],
+   "claim": "The 1905 history gives Thomas Kolb's parents' birth years (1821 and 1818) and their 1852 arrival, but no first names, maiden name or village.",
+   "grade": "confirmed",
+   "matches": "Re-read",
+   "conflicts": "Offers no support for Reussing.",
+   "source": "History of Bay County, Michigan (1905), Arnold and Kolb sketches, Genealogy Trails transcription",
+   "url": "http://genealogytrails.com/mich/bay/books/History_of_Bay_bio9.html",
+   "read": "page",
+   "date_of_record": "1905",
+   "story_value": 0
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    66,
+    67,
+    33
+   ],
+   "event": "residence",
+   "year": 1829,
+   "name": "Ruppersdorf, Flachslanden, Bavaria",
+   "lat": 49.4,
+   "lon": 10.51,
+   "precision": "region",
+   "basis": "Village identified from https://de.wikipedia.org/wiki/Ruppersdorf_(Flachslanden); point is approximate Flachslanden town centre from general knowledge, not the hamlet"
+  },
+  {
+   "person_ids": [
+    34
+   ],
+   "event": "birth",
+   "year": 1846,
+   "name": "Unterschwaningen, Bavaria",
+   "lat": 49.067,
+   "lon": 10.617,
+   "precision": "village",
+   "basis": "Tree's 'Urierschwaningen', probable reading; coordinates https://en.wikipedia.org/wiki/Unterschwaningen"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    90
+   ],
+   "problem": "Death placed in Bay City, Michigan, with Philadelphia censuses for 1880 and 1900",
+   "evidence": "Ontario death registration 1908-17939 as cited at https://www.jamescobban.net/FamilyTree/Person.php?idir=6466&lang=en-US; he is in Caradoc in 1881, 1891 and 1901 in the tree itself",
+   "suggested_fix": "Death: Caradoc, Ontario. Remove the Philadelphia censuses. The site's line that he 'later moved to Bay City' should go."
+  },
+  {
+   "person_ids": [
+    90
+   ],
+   "problem": "1841 arrival",
+   "evidence": "Compiler gives about 1829, and a sister born in Ontario about 1830: https://www.jamescobban.net/FamilyTree/Person.php?idir=8670&lang=en-US",
+   "suggested_fix": "Do not state 1841; check the 1901 census"
+  },
+  {
+   "person_ids": [
+    91
+   ],
+   "problem": "Birthplace Scotland",
+   "evidence": "Ireland per 1861 and 1901 censuses as cited at https://www.jamescobban.net/FamilyTree/Person.php?idir=6467&lang=en-US",
+   "suggested_fix": "Say 'probably Ireland' until the census is read"
+  },
+  {
+   "person_ids": [
+    182,
+    183
+   ],
+   "problem": "Andrew McIntyre and Margaret Covel are unsupported",
+   "evidence": "A second compiler has a mother named Jane and an unnamed father: https://www.jamescobban.net/FamilyTree/Person.php?idir=15056&lang=en-US",
+   "suggested_fix": "Mark both as unproven"
+  },
+  {
+   "person_ids": [
+    33
+   ],
+   "problem": "Birthplace in Altenburger Land, Thuringia",
+   "evidence": "Her parents' home in the tree is Ruppersdorf, Middle Franconia; https://de.wikipedia.org/wiki/Ruppersdorf_(Flachslanden)",
+   "suggested_fix": "Ruppersdorf near Flachslanden, probable"
+  }
+ ],
+ "stories": [],
+ "new_people": [],
+ "not_found": [
+  "No new ancestor was proved for any priority person.",
+  "66/67 Zill, Sturm: web searches, 1905 history pages 4, 7 (first three quarters) and 9, one burial-index page (Rose Anderson III, rosebkIII_75). No parents named.",
+  "68/69 Kolb: no home village or parents. Rejected: Michael Kolb of Dielheim, Baden (born about 1852, wrong age and place); the Pirmasens Kolbs in an Archion forum thread.",
+  "70/71 Gerhaeuser, Roedel: three searches, no village or parents.",
+  "36/37 Draves, Resech: one search, nothing relevant.",
+  "39 Mueller and 40/41 Arndt: not searched in this pass.",
+  "42/43 Zoellman, Maschke: no parents. westpreussen.de has a database built partly on the Gross Leistenau church book, but it refused access (403).",
+  "46/47 Kleinert, Schauer: a list of Vandsburg-area Schauer records has no Kleinert marriage. Its Rosine Schauer (father Martin, of Wittun) married Johan Schwunne in 1860 and is not shown to be ours. https://www.formycousins.com/schauer.html",
+  "180/181 Erwin: no Irish county or maiden name.",
+  "Refused, left alone: WikiTree, westpreussen.de, GenWiki. Did not load by the page reader and not pursued: Ancestry public page for Margaret Barbara Zill, genealogy.com Schauer thread, usgwarchives Fremont Cemetery page, formycousins Kleinert page. Not tried: Find a Grave memorial pages, online-ofb.de, FamilySearch."
+ ],
+ "leads": [
+  "Flachslanden and Ruegland church books on Archion (paid): marriage of April 5, 1829 Zill-Sturm, which should name both fathers; Zill baptism December 24, 1806 or 1808; Sturm August 10, 1805. https://www.archion.de/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-ansbach/flachslanden and https://www.archion.de/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-ansbach/ruegland",
+  "Free first step: Tim's Ancestry already cites 'Ansbach, Germany, Lutheran Parish Register Extracts' for 65, 66 and 67. Open those images; they may name parents and parish.",
+  "Gross Leistenau: search Zoellmann, baptized 1826 (tree: April 14), in an ordinary browser: https://westpreussen.de/tngeinwohner/showsource.php?sourceID=S4&tree=DB1&ioffset=6170&foffset=917",
+  "Vandsburg Lutheran church books, LDS films 245422 and 245423, for Kleinert-Schauer and Friedrich's baptism of November 5, 1837. Film numbers from https://www.formycousins.com/schauer.html; the tree's 'Marienwerder bei Vansberg' may mean Vandsburg, unproved.",
+  "Michigan death certificates already in Tim's Ancestry for 37 (1914), 39 (1918), 42 and 43 (1910), 46 (1914), 47 (1903): the form has lines for the parents' names. Read each image.",
+  "Ontario death registrations 1874-04617, 1908-17939, 1911-19825 and the 1901 Caradoc census, for birthplace and arrival year.",
+  "St. Paul Lutheran, Frankenlust, burial and marriage registers for Kolb, Gerhaeuser and Roedel."
+ ]
+}

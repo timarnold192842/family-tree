@@ -1,0 +1,528 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    32,
+    70,
+    71
+   ],
+   "claim": "Georg Arnold, 24, and Andreas and Anna Gerhäuser, 28 and 25, are on the same sheet of the same passenger list: they crossed together on the bark Celle, which reached New York on June 13, 1853.",
+   "grade": "confirmed",
+   "matches": "Names; ages fit tree births (Aug 1828 = 24; Nov 1827 = 25; about 1826 = 26-28); Gerhäuser is line 115, Arnold line 145; date and list number match the citations in the tree; Arnold is the 51st name on that sheet, as Ancestry's index says.",
+   "conflicts": "The list says only 'Germany' and gives no home village or destination. The ship sailed from Harburg, not Hamburg as the tree says. The first name is just 'Georg'.",
+   "source": "National Archives microfilm M237, reel 127, New York passenger lists June 4-17, 1853, list 549, Hanoverian bark Celle, Harburg to New York, sworn June 13, 1853 (Allen County Public Library scan, Internet Archive), image n360, lines 115-117 and 145",
+   "url": "https://archive.org/details/passengerlistsoo0127unix/page/n360/mode/1up",
+   "read": "image",
+   "date_of_record": "1853-06-13",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    35,
+    70,
+    71
+   ],
+   "claim": "The Gerhäusers landed on June 13, 1853 with no baby, only a John Gerhäuser aged 16, so a daughter born in August 1853 would have been born in America.",
+   "grade": "probable",
+   "matches": "Couple's names and ages; no infant beside them; the list does record infants, including two babies born at sea",
+   "conflicts": "Relies on the tree's August 1853 birth date; the tree gives Bavaria as birthplace. John, 16, is probably a relative, but the list does not say how.",
+   "source": "National Archives microfilm M237, reel 127, New York passenger lists June 4-17, 1853, list 549, Hanoverian bark Celle, Harburg to New York, sworn June 13, 1853 (Allen County Public Library scan, Internet Archive), image n360, lines 115-117; image n361 for the two babies",
+   "url": "https://archive.org/details/passengerlistsoo0127unix/page/n360/mode/1up",
+   "read": "image",
+   "date_of_record": "1853-06-13",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    66,
+    67
+   ],
+   "claim": "Johann Georg Friedrich Zill, his wife Anna Barbara and four children reached New York ten days after John G. Arnold, on June 23, 1853, on the bark Harburg.",
+   "grade": "confirmed",
+   "matches": "Full three-part forename and surname; wife Anna Barbara, 47 (tree: born Aug 1805); children Elisabeth 22, Leonhard Georg 12 and John 9 fit the tree's Elizabeth b. 1831, Johann Georg Leonhard b. 1841 and Johannes b. 1844; list 596 and line 46 match the tree's citation",
+   "conflicts": "His age is written 46, but the tree's 1800 birth makes him 52. Margaretha Barbara is 13, but the tree has Barbara Margaretha born 1835. Sailed from Harburg, not Hamburg.",
+   "source": "National Archives microfilm M237, reel 128, New York passenger lists June 18-July 16, 1853, list 596, Hanoverian bark Harburg, Capt. C. Meyer, Harburg to New York, sworn June 23, 1853, image n132, lines 88-93 (Internet Archive)",
+   "url": "https://archive.org/details/passengerlistsoo0128unix/page/n132/mode/1up",
+   "read": "image",
+   "date_of_record": "1853-06-23",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    33
+   ],
+   "claim": "Anna Barbara Zill, John G. Arnold's future wife, was not listed with her parents on the bark Harburg, so she came on another ship.",
+   "grade": "probable",
+   "matches": "The family group has no daughter of about 25",
+   "conflicts": "The tree gives a Harburg departure of May 15, 1852, which was not checked; the rest of the Harburg list was read quickly",
+   "source": "M237 reel 128, list 596, image n132, lines 88-93 (Internet Archive)",
+   "url": "https://archive.org/details/passengerlistsoo0128unix/page/n132/mode/1up",
+   "read": "image",
+   "date_of_record": "1853-06-23",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    34,
+    68,
+    69
+   ],
+   "claim": "In June 1870 Thomas Kolb, 24, was living on the Monitor Township farm of Michael Kolb, 49, and Kate, whose age reads as 51: Michael, not George, was his father.",
+   "grade": "confirmed",
+   "matches": "Thomas's age and Bavarian birth; Michael's 49 gives 1821, exactly the birth year the 1905 county history gives for Thomas's father; Kate's age gives about 1818-19, matching the mother's 1818. Farm in Monitor. Census page is the one the family tree already cites (493B).",
+   "conflicts": "The 1870 form does not state relationships, and the surname is faint. The 1880 census has the same couple next door to Thomas.",
+   "source": "1870 U.S. census, Bay County, Michigan, National Archives microfilm M593, reel 662, Monitor Township, p. 493B (schedule page 6), dwelling 35, lines 22-25, June 30, 1870",
+   "url": "https://archive.org/details/populationschedu0662unit/page/n349/mode/1up",
+   "read": "image",
+   "date_of_record": "1870-06-30",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    34,
+    35,
+    68,
+    69
+   ],
+   "claim": "In 1880 Mike Kolb and wife Kate, 62, farmed next door to Thomas and Margaret Kolb in Monitor Township.",
+   "grade": "confirmed",
+   "matches": "Consecutive dwellings 325 and 326; both families from Bavaria; Kate, 62, gives 1818, the birth year the 1905 history gives for Thomas's mother",
+   "conflicts": "Mike's age looks like 52, not the 59 expected from 1870; Thomas is written as 30, not 33-34. The daughter Maria Katharina, born 1870, is not listed in Thomas's household (children shown: Caroline 5, George 4, Barbara 1).",
+   "source": "1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, Monitor Township, enumeration district 24, p. 598D (schedule page 36), lines 41-47, June 28, 1880",
+   "url": "https://archive.org/details/10thcensus0571unit/page/n779/mode/1up",
+   "read": "image",
+   "date_of_record": "1880-06-28",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    68,
+    69
+   ],
+   "claim": "The George Kolb born about 1827 was the West Bay City brewery owner, a different man: in 1880 he lived in town with wife Margaretha, 56, while Michael and Kate Kolb were on their farm in Monitor.",
+   "grade": "contradicts",
+   "matches": "George, 53, gives about 1827, the tree's birth year; census page 568A is the one the tree cites for its George M. Kolb",
+   "conflicts": "His wife is Margaretha, not Kathrine or Kate. Brewer and farmer appear in separate households in the same census month.",
+   "source": "1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, West Bay City, enumeration district 23, p. 568A (schedule page 5), lines 14-17, June 2, 1880",
+   "url": "https://archive.org/details/10thcensus0571unit/page/n718/mode/1up",
+   "read": "image",
+   "date_of_record": "1880-06-02",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    68
+   ],
+   "claim": "A brewery-history site gives January 17, 1827 as the birthday of George Kolb Sr., who bought the Salzburg Brewery in 1867, the same date the tree gives Thomas's father.",
+   "grade": "contradicts",
+   "matches": "Exact date in the tree belongs to the brewer",
+   "conflicts": "The site names no sources, and its September 19, 1892 death date differs from the tree's August 19 by a month",
+   "source": "Tavern Trove, George Kolb Sr. birthday page",
+   "url": "https://www.taverntrove.com/wednesday-january-17-1827-george-kolb-sr-birthday-2342.html",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    35
+   ],
+   "claim": "The 1870 and 1880 censuses both give Bavaria as the birthplace of Thomas Kolb's wife, which does not fit a birth in America after her parents' June 1853 landing.",
+   "grade": "contradicts",
+   "matches": "Mary, 17, in the Kolb home in June 1870, five months after the January 1870 marriage; Margaret, 25, in 1880",
+   "conflicts": "In 1870 the birthplace is only a ditto mark, and she could be a daughter of the house, since no relationship is given and the married-within-the-year box is blank. If she was born in Bavaria before the voyage, she should have been on the Celle list, and she is not beside her parents there.",
+   "source": "1870 U.S. census, Bay County, Michigan, National Archives microfilm M593, reel 662, p. 493B, line 25; and 1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, ED 24, p. 598D, line 42",
+   "url": "https://archive.org/details/10thcensus0571unit/page/n779/mode/1up",
+   "read": "image",
+   "date_of_record": "1880-06-28",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    66
+   ],
+   "claim": "Friedrich Zill was 63 in June 1870, so he was born about 1806-07, not in 1800.",
+   "grade": "confirmed",
+   "matches": "His 1853 passenger-list age (46) and a cemetery transcription (one entry says 1806) agree; household includes son John, 27",
+   "conflicts": "Another line of the same cemetery transcription says December 24, 1808. No record seen supports the tree's 1800.",
+   "source": "1870 U.S. census, Bay County, Michigan, National Archives microfilm M593, reel 662, Bangor Township, p. 355A, line 25",
+   "url": "https://archive.org/details/populationschedu0662unit/page/n72/mode/1up",
+   "read": "image",
+   "date_of_record": "1870-06",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    66,
+    67
+   ],
+   "claim": "A cemetery transcription has George Frederick Zill (died October 15, 1887) and Anna Barbara Zill (born August 10, 1805, died November 1885) in Freemont Cemetery, Monitor Township.",
+   "grade": "probable",
+   "matches": "His death date and her birth date match the tree; named as husband and wife",
+   "conflicts": "His birth is given as both 1806 and December 24, 1808. Her death is given as 1885, but the tree says November 27, 1888. A reading of the stone or the death register is needed.",
+   "source": "Rose Anderson burial index, Book III, pp. 7 and 10, Bay County MIGenWeb",
+   "url": "https://bay.migenweb.org/rosebkIII_25.html",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    32,
+    33
+   ],
+   "claim": "John G. Arnold (August 24, 1828 - July 30, 1900) and A. Barbara Arnold (March 2, 1828 - August 11, 1915) are in Freemont Cemetery, Monitor Township.",
+   "grade": "probable",
+   "matches": "All four dates match the tree; she is listed as his wife",
+   "conflicts": "This is a transcription, not a photo of the stones",
+   "source": "Rose Anderson burial index, Book III, pp. 14 and 26, Bay County MIGenWeb",
+   "url": "https://bay.migenweb.org/rosebkIII_50.html",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    32,
+    33,
+    16
+   ],
+   "claim": "The 1870 census shows George Arnold, a farmer from Bavaria, with Barbara and seven children in Bangor Township, the youngest Michael, 2.",
+   "grade": "confirmed",
+   "matches": "Couple, birthplace, and children Maggie, George, Mary, Anna and Michael, 2 (born 1868)",
+   "conflicts": "Ages are faint. The enumerator bracketed two 12-year-olds as twins.",
+   "source": "1870 U.S. census, Bay County, Michigan, National Archives microfilm M593, reel 662, Bangor Township, p. 357B, lines 16-24",
+   "url": "https://archive.org/details/populationschedu0662unit/page/n77/mode/1up",
+   "read": "image",
+   "date_of_record": "1870-06",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    32,
+    33,
+    16
+   ],
+   "claim": "In June 1880 George Arnold, 51, was farming in West Bay City with Anna B., 52, three daughters and son John, 12, who was at school.",
+   "grade": "confirmed",
+   "matches": "Ages fit births in August 1828, March 1828 and 1868; Bavarian birthplaces",
+   "conflicts": "",
+   "source": "1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, West Bay City, ED 23, p. 572B (schedule page 14), last lines, June 5, 1880",
+   "url": "https://archive.org/details/10thcensus0571unit/page/n727/mode/1up",
+   "read": "image",
+   "date_of_record": "1880-06-05",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    16
+   ],
+   "claim": "A second John Arnold farmed in this area: John George Arnold (January 4, 1861 - May 6, 1919), son of Michael Arnold and Marie Appold, buried in Monitor. The atlas portrait captioned 'John Arnold, Monitor' could be him.",
+   "grade": "lead",
+   "matches": "Same name; buried at Monitor Home Cemetery; described as a farmer",
+   "conflicts": "He died in Saginaw, and his township in 1896 was not checked. Any family link to John G. Arnold is unknown.",
+   "source": "Rose Anderson burial index, Book III, p. 36, Bay County MIGenWeb",
+   "url": "https://bay.migenweb.org/rosebkIII_50.html",
+   "read": "page",
+   "date_of_record": "1919-05-06",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    34
+   ],
+   "claim": "The 1916 county atlas shows Johann Kolb with 40 acres in the northwest quarter of the southwest quarter of section 36, Monitor Township (T14N R4E), a year after Thomas G. Kolb died.",
+   "grade": "lead",
+   "matches": "Surname and township",
+   "conflicts": "His relationship to Thomas was not checked, and this parcel was not compared with the 1896 Kolb farm",
+   "source": "The County of Bay (Monroe & Learman, 1916), Monitor Township map, copy at Bay County MIGenWeb",
+   "url": "https://bay.migenweb.org/1916monitor.html",
+   "read": "image",
+   "date_of_record": "1916",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    16,
+    32
+   ],
+   "claim": "The 1916 atlas shows Arnold land all over Monitor Township: George L. in sections 14 and 23, Adam J. in sections 26 and 36, Michael J. in section 10, and a 'John Arn...' cut off at the map's east edge in the strip beside section 25.",
+   "grade": "lead",
+   "matches": "The cut-off John is the only John Arnold noticed and could be John Michael; George L. could be John G.'s son George Lorenz, born 1861",
+   "conflicts": "There was more than one Arnold family here, so these are not shown to be relatives. The scan is small and no parcel reads 'John M. Arnold'.",
+   "source": "The County of Bay (Monroe & Learman, 1916), Monitor Township map, copy at Bay County MIGenWeb",
+   "url": "https://bay.migenweb.org/1916monitor.html",
+   "read": "image",
+   "date_of_record": "1916",
+   "story_value": 1
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    32
+   ],
+   "event": "birth",
+   "year": 1828,
+   "name": "Neuendettelsau, Bavaria",
+   "lat": 49.2851,
+   "lon": 10.7887,
+   "precision": "village",
+   "basis": "Tree fact, not independently confirmed; coordinates from the brief"
+  },
+  {
+   "person_ids": [
+    64
+   ],
+   "event": "death",
+   "year": 1840,
+   "name": "Neuendettelsau, Bavaria",
+   "lat": 49.2851,
+   "lon": 10.7887,
+   "precision": "village",
+   "basis": "Tree fact; coordinates from the brief"
+  },
+  {
+   "person_ids": [
+    32,
+    66,
+    67,
+    70,
+    71
+   ],
+   "event": "departure",
+   "year": 1853,
+   "name": "Harburg (now part of Hamburg), Germany",
+   "lat": 53.46,
+   "lon": 9.98,
+   "precision": "village",
+   "basis": "Passenger lists 549 and 596; approximate town centre"
+  },
+  {
+   "person_ids": [
+    32,
+    70,
+    71
+   ],
+   "event": "arrival",
+   "year": 1853,
+   "name": "New York, New York",
+   "lat": 40.7,
+   "lon": -74.01,
+   "precision": "region",
+   "basis": "Passenger list 549, June 13, 1853; approximate port location"
+  },
+  {
+   "person_ids": [
+    66,
+    67
+   ],
+   "event": "arrival",
+   "year": 1853,
+   "name": "New York, New York",
+   "lat": 40.7,
+   "lon": -74.01,
+   "precision": "region",
+   "basis": "Passenger list 596, June 23, 1853; approximate port location"
+  },
+  {
+   "person_ids": [
+    34
+   ],
+   "event": "birth",
+   "year": 1846,
+   "name": "Unterschwaningen, Bavaria",
+   "lat": 49.08,
+   "lon": 10.63,
+   "precision": "village",
+   "basis": "Tree's 'Urierschwaningen', a probable reading; approximate"
+  },
+  {
+   "person_ids": [
+    128,
+    256
+   ],
+   "event": "birth",
+   "year": null,
+   "name": "Hoefstetten, near Heilsbronn, Bavaria",
+   "lat": 49.34,
+   "lon": 10.79,
+   "precision": "region",
+   "basis": "Tree fact; well-known town centre, approximate; point is Heilsbronn, not the hamlet"
+  },
+  {
+   "person_ids": [
+    34,
+    68,
+    69
+   ],
+   "event": "residence",
+   "year": 1870,
+   "name": "Monitor Township, Michigan",
+   "lat": 43.61,
+   "lon": -83.98,
+   "precision": "region",
+   "basis": "1870 and 1880 censuses; approximate township centre"
+  },
+  {
+   "person_ids": [
+    32,
+    33,
+    16
+   ],
+   "event": "residence",
+   "year": 1880,
+   "name": "West Bay City, Michigan",
+   "lat": 43.6,
+   "lon": -83.9,
+   "precision": "region",
+   "basis": "1880 census; approximate"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    68
+   ],
+   "problem": "Thomas Kolb's father has been merged with the West Bay City brewer George Kolb",
+   "evidence": "1870 and 1880 censuses put Thomas with, then next to, Michael Kolb (born about 1821) and Kate (born about 1818); the brewer is in a separate 1880 household with wife Margaretha. The tree's January 17, 1827 birthday is the brewer's.",
+   "suggested_fix": "Rename him Michael Kolb, born about 1821. 'George Michael' may still be his full name. Remove the 1827 birth, the 1892 death and burial, and the brewery-household records unless a record ties them to the farmer."
+  },
+  {
+   "person_ids": [
+    69
+   ],
+   "problem": "Birth year and maiden name need checking",
+   "evidence": "1870 and 1880 ages and the 1905 history all give about 1818, not 1824. The first name Kate fits; nothing seen supports Reussing.",
+   "suggested_fix": "Change birth to about 1818 and mark Reussing as unproved"
+  },
+  {
+   "person_ids": [
+    68,
+    69
+   ],
+   "problem": "1900 residence in Evansville, Indiana, after both deaths (1892 and 1895)",
+   "evidence": "The tree's own dates",
+   "suggested_fix": "Remove the 1900 Indiana census"
+  },
+  {
+   "person_ids": [
+    66
+   ],
+   "problem": "Birth year 1800 looks wrong",
+   "evidence": "46 on the June 1853 list, 63 in June 1870; cemetery index says 1806 in one entry and 1808 in another",
+   "suggested_fix": "Use December 24, 1806 as probable, pending the baptism or gravestone. Remove the 1790 Hannover birth and 1922 Baltimore residence."
+  },
+  {
+   "person_ids": [
+    32,
+    66,
+    70,
+    71
+   ],
+   "problem": "Departure port given as Hamburg",
+   "evidence": "Both ship lists say Harburg, then a separate port across the Elbe",
+   "suggested_fix": "Change to Harburg"
+  },
+  {
+   "person_ids": [
+    67
+   ],
+   "problem": "Departure of May 15, 1852 cannot be hers",
+   "evidence": "She arrived with her husband on June 23, 1853",
+   "suggested_fix": "Remove it here; check whether it belongs to daughter Anna Barbara. Also remove 1860 Ohio and 1922 Baltimore residences."
+  },
+  {
+   "person_ids": [
+    33
+   ],
+   "problem": "Impossible or unlikely records attached",
+   "evidence": "An 1842 Baltimore arrival and 1860 New York City residence do not fit an 1853 marriage in Frankenlust and children born in Michigan",
+   "suggested_fix": "Remove both"
+  },
+  {
+   "person_ids": [
+    65
+   ],
+   "problem": "Two or more women look merged",
+   "evidence": "The tree has her marrying Loesel in March 1812 and Arnold in July 1812, lists Maurer children born 1819-1825, and puts her in Frankenmuth in 1880, forty years after her death",
+   "suggested_fix": "Keep only what the Grosshaslach and Neuendettelsau registers show"
+  },
+  {
+   "person_ids": [
+    257
+   ],
+   "problem": "Baptism in a Catholic church in Westphalia attached to a Bavarian bride",
+   "evidence": "The tree's own places are hundreds of kilometres apart",
+   "suggested_fix": "Remove the Bigge baptism"
+  },
+  {
+   "person_ids": [
+    258
+   ],
+   "problem": "A 1737 marriage at age 10",
+   "evidence": "The tree's own birth year, 1727",
+   "suggested_fix": "Remove it; keep April 18, 1752"
+  },
+  {
+   "person_ids": [
+    16
+   ],
+   "problem": "Marriage place 'Bay City, Charlevoix' names the wrong county",
+   "evidence": "Bay City is in Bay County",
+   "suggested_fix": "Change to Bay County"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Thirty names apart",
+   "year": "1853",
+   "facts": [
+    "Georg Arnold, 24, is line 145 and Andreas and Anna Gerhäuser are lines 115 and 116 on the same sheet. https://archive.org/details/passengerlistsoo0127unix/page/n360/mode/1up",
+    "The ship was the Hanoverian bark Celle, from Harburg; the captain swore to the list on June 13, 1853. https://archive.org/details/passengerlistsoo0127unix/page/n358/mode/1up",
+    "The list ends at 185 names, including two babies born at sea; a 62-year-old passenger, Elisabeth Leinberger, is marked as having died. https://archive.org/details/passengerlistsoo0127unix/page/n361/mode/1up and https://archive.org/details/passengerlistsoo0127unix/page/n358/mode/1up",
+    "The site's 1905 history says John's crossing took nine weeks. https://archive.org/details/historyofbaycoun00gans/page/680"
+   ],
+   "why": "The site says the families 'may have crossed the ocean together.' They did. Thirty-seven years later John's son married the Gerhäusers' granddaughter."
+  },
+  {
+   "title": "The bride's parents were ten days behind",
+   "year": "1853",
+   "facts": [
+    "Johann Georg Friedrich and Anna Barbara Zill landed on June 23, 1853 with Elisabeth, Margaretha Barbara, Leonhard Georg and John. https://archive.org/details/passengerlistsoo0128unix/page/n132/mode/1up",
+    "Their ship was also from Harburg, and was itself named Harburg. https://archive.org/details/passengerlistsoo0128unix/page/n131/mode/1up",
+    "Daughter Anna Barbara is not listed with them."
+   ],
+   "why": "By the tree's date, John married Anna Barbara that October, less than four months later."
+  },
+  {
+   "title": "Grandfather Kolb has a name",
+   "year": "1870",
+   "facts": [
+    "Michael Kolb, 49, Kate, and Thomas, 24, are on one Monitor farm. https://archive.org/details/populationschedu0662unit/page/n349/mode/1up",
+    "Ten years later Mike and Kate are next door to Thomas. https://archive.org/details/10thcensus0571unit/page/n779/mode/1up"
+   ],
+   "why": "Answers a question printed on the site, and shows the 1905 book was right."
+  }
+ ],
+ "not_found": [
+  "Origin of the name Arnold Court: web searches and one street listing gave nothing. The county's plat lists for Monitor, Bangor and Bay City would not load.",
+  "Independent proof of John G. Arnold's birthplace or parents: the ship list says only Germany. No church register, printed Frankenlust history or emigrant list naming him turned up. The Neuendettelsau local-history PDF tried would not load.",
+  "Newspaper items on John M. Arnold as officer, for 1940 or 1950 anniversaries, or about the farm: one web search, nothing relevant. No newspaper archive was searched directly.",
+  "1877 atlas: no copy found. The 1930 MIGenWeb page has no Monitor or Bangor map.",
+  "1860 census of Kochville (Gerhäusers): transcription would not load, and the reel tried on the Internet Archive is unavailable.",
+  "1860 Bay County census index: only the first part (A to part of H) was read. Has a Thomas Culp, 40, from Bavaria; no Kolb seen.",
+  "Rose Anderson burial index: only Book III pp. 1-50, Book II pp. 126-150 and one other Book II page were read. Michael Kolb's burial not found yet.",
+  "Blocked, left alone: Library of Congress viewer and GEDBAS (bot checks), MSU map repository (access limited).",
+  "The people before 1800 (Riegel, Rohrer, Zinsner, Hoefstetten Arnolds) were not researched beyond spotting conflicts in the tree."
+ ],
+ "leads": [
+  "1916 atlas in sharper scans: Library of Congress https://www.loc.gov/item/2008622018/ and HathiTrust full view https://catalog.hathitrust.org/Record/002743406. Look for John Arnold beside section 25 of Monitor, in T14N R5E.",
+  "Bay County Equalization plat lists (Monitor and Bangor) could name the plat containing Arnold Court: https://www.baycountymi.gov/Docs/Equalization/Plats-%20Monitor.pdf and https://www.baycountymi.gov/Docs/Equalization/Plats-%20Bangor.pdf",
+  "1860 census, Kochville, Saginaw County, p. 745 (cited in the tree): Maria Gerhäuser's age and birthplace would show if she was born in Bavaria or Michigan. Search at https://familysearch.org/search/collection/1473181 (sign-in).",
+  "St. Paul Lutheran, Frankenlust: ask for the marriages of October 16, 1853 (Arnold-Zill) and January 9, 1870 (Kolb-Gerhäuser), Michael Kolb's burial, and Maria Gerhäuser's baptism. The entries may name home villages and parents.",
+  "Hamburg passenger record of May 15, 1852 from Harburg, attached to Anna Barbara Zill in the tree: open the image and check name, age and village.",
+  "Rest of the Rose Anderson burial index for Michael and Kate Kolb: https://bay.migenweb.org/cemeteries.html",
+  "Hixson plat book of Bay County, about 1920-1940: https://d.lib.msu.edu/maps/275"
+ ]
+}

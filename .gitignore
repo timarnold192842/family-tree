@@ -1,0 +1,14 @@
+# never commit
+*.ged
+*.gedcom
+.env*
+private/
+# rebuilt by scripts/build.sh
+site/
+# downloaded by scripts/get_geo.sh
+geo/*.json
+# tools
+.venv/
+node_modules/
+__pycache__/
+.DS_Store

@@ -1,0 +1,558 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    89,
+    178,
+    179
+   ],
+   "claim": "Mary Anne, daughter of Thomas Magor, farmer, and his wife Mary, was baptised at St Columb Major on 11 September 1814.",
+   "grade": "confirmed",
+   "matches": "The 1839 marriage gives her father as Thomas Meager, farmer, and her parish as St Columb Major; the tree gives birth in 1814. Name, father, his trade, parish and year all fit. She is the only Mary Ann of any Meager/Magor spelling with a father Thomas found in or near the parish.",
+   "conflicts": "Surname spelt Magor. The transcriber reads the home as 'Tresnaine', probably the Tremain of the 1841 census.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Columb Major, 11 Sep 1814, film 1595393, transcriber Adele Cutlack",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Mag&parish=Columb&year_from=1770&year_to=1835&bf=Search",
+   "read": "page",
+   "date_of_record": "1814-09-11",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    178,
+    179
+   ],
+   "claim": "Thomas Meagre, yeoman, married Mary Hawken at St Columb Major by licence on 31 May 1814, with consent of parents. Witnesses were Thomas Hawken and James Dennis.",
+   "grade": "confirmed",
+   "matches": "Both of the parish; he was a yeoman, she shares the first name on the baptism. A Hawken also witnessed the daughter's 1839 wedding, and a son was baptised Thomas Hawken Meager in 1821.",
+   "conflicts": "Married 15 weeks before Mary Ann's baptism. He made his mark, she signed.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Columb Major, 31 May 1814, film 1545393, transcriber H. Johnston",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Thomas&surname1=Mea&year_from=1790&year_to=1814&bf=Search",
+   "read": "page",
+   "date_of_record": "1814-05-31",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    178,
+    179
+   ],
+   "claim": "Later children of Thomas and Mary Meager baptised at St Columb Major: William 1817, Eliza 1819, Thomas Hawken 1821 and George Morrish 1824.",
+   "grade": "confirmed",
+   "matches": "Eliza fits the Eliza Magor who witnessed the 1839 wedding. The middle names Hawken and Morrish are the maiden names of the mother and grandmother.",
+   "conflicts": "One of two transcriptions reads the 1824 child as James Morrish; the 1841 census has George, 16. List view only.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Columb Major, 1817-1824",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Mea&forename2=Thomas&year_from=1750&year_to=1840&bf=Search",
+   "read": "page",
+   "date_of_record": "1817",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    178,
+    179
+   ],
+   "claim": "In 1841 Thomas Meager, 50, farmer, lived at Tremain, St Columb Major, with Mary, 45, and William, Eliza, Thomas and George. A Richard Magor, 55, farm labourer, was in the house.",
+   "grade": "confirmed",
+   "matches": "All four children match the baptisms in name and age. Mary Ann had married in 1839 and is not there.",
+   "conflicts": "Adult ages in 1841 were usually rounded down to a multiple of five. Relationships are not stated.",
+   "source": "1841 census, HO 107/149, enumeration district 2, folio 12, page 16, FreeCEN transcription",
+   "url": "https://www.freecen.org.uk/search_records/5902942ee9379091b183e817/thomas-meager-1841-cornwall-pydar-1791-",
+   "read": "page",
+   "date_of_record": "1841-06-06",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    179,
+    358,
+    359
+   ],
+   "claim": "Mary Hawken, daughter of Thomas and Ann, was baptised at St Columb Major on 14 July 1793.",
+   "grade": "confirmed",
+   "matches": "She would be 20 in May 1814, which explains the parents' consent. The witness was a Thomas Hawken, and children were named Thomas Hawken and Morrish.",
+   "conflicts": "The only other Mary Hawken baptised there (1782, to Joseph and Mary) would have been about 31 and needed no consent.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Columb Major, 14 Jul 1793, film 1595393",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?forename1=Mary&surname1=Hawk&parish=Columb&year_from=1770&year_to=1799&bf=Search",
+   "read": "page",
+   "date_of_record": "1793-07-14",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    358,
+    359
+   ],
+   "claim": "Thomas Hawken, bachelor, married Ann Morrish, spinster, both of St Columb Major, on 4 August 1792 after banns. Witnesses were R. Hawken and S. Hawken.",
+   "grade": "confirmed",
+   "matches": "Eleven months before Mary's baptism, same parish and parents' first names; the grandson was baptised George Morrish Meager.",
+   "conflicts": "He signed, she made her mark. No parents named.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Columb Major, 4 Aug 1792, film 1545393",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Thomas&surname1=Hawk&forename2=Ann&year_from=1775&year_to=1795&bf=Search",
+   "read": "page",
+   "date_of_record": "1792-08-04",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    358,
+    716,
+    717
+   ],
+   "claim": "Thomas Hawken, son of Richard and Elizabeth, was baptised at St Columb Major in 1769.",
+   "grade": "probable",
+   "matches": "The only Thomas Hawken baptised in that parish 1725-1791 in the database; he would be 23 at the 1792 wedding, which an R. Hawken witnessed.",
+   "conflicts": "No record states the link outright. Day not opened. Richard's 1820 will could prove it.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Columb Major, 1769 (three transcriptions)",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Hawken&parish=Columb+Major&year_from=1725&year_to=1791&bf=Search",
+   "read": "page",
+   "date_of_record": "1769",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    716,
+    717
+   ],
+   "claim": "Richard Hawken married Elizabeth Hicks at Little Petherick in 1763.",
+   "grade": "probable",
+   "matches": "Children at St Columb Major from 1767 have parents Richard and Elizabeth, and one was baptised John Hicks Hawken in 1782. It is the only Richard Hawken marriage in Cornwall 1750-1772 in the database.",
+   "conflicts": "Day not opened.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, Little Petherick, 1763",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Richard&surname1=Hawken&year_from=1750&year_to=1772&bf=Search",
+   "read": "page",
+   "date_of_record": "1763",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    716
+   ],
+   "claim": "Richard Hawken of Ruthoes was buried at St Columb Major on 6 September 1820, aged 84, and a will for a Richard Hawken of the parish is indexed for 1820.",
+   "grade": "probable",
+   "matches": "Age makes him born about 1736, about 27 at the 1763 marriage. Same parish as the children.",
+   "conflicts": "Other Richard Hawkens were buried there in 1825 and 1829.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), burials, St Columb Major, 6 Sep 1820, film 1545394",
+   "url": "https://www.cornwall-opc-database.org/search-database/burials/index.php?surname1=Hawken&parish=Columb+Major&year_from=1780&year_to=1860&bf=Search",
+   "read": "page",
+   "date_of_record": "1820-09-06",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    359,
+    718,
+    719
+   ],
+   "claim": "Anne Morrish, daughter of George and Anne, was baptised at Colan, the next parish to St Columb Major, in 1770.",
+   "grade": "probable",
+   "matches": "She would be about 22 at the 1792 wedding. A will for a George Morrish of St Columb Major is indexed for 1827, and Ann's grandson was baptised George Morrish Meager in 1824.",
+   "conflicts": "Two other Annes fit by age, at St Veep (1768) and St Martin by Looe (1772, father also George), both far to the east. Nothing states the link outright.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, Colan, 1770",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?forename1=Ann&surname1=Morrish&year_from=1762&year_to=1775&bf=Search",
+   "read": "page",
+   "date_of_record": "1770",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    718
+   ],
+   "claim": "A will for George Morrish of St Columb Major is indexed for 1827.",
+   "grade": "probable",
+   "matches": "Name and parish fit Ann's father.",
+   "conflicts": "Will not read.",
+   "source": "Cornwall OPC Database, wills index, record 1592958",
+   "url": "https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Morrish&year_from=1770&year_to=1860&bf=Search",
+   "read": "page",
+   "date_of_record": "1827",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    719
+   ],
+   "claim": "George Morrish married Ann Cloke at St Ewe in 1758. She may be Ann's mother.",
+   "grade": "lead",
+   "matches": "First names fit; daughter Elizabeth baptised at Creed in 1759.",
+   "conflicts": "An 11-year gap before Colan and a different district. Do not use her surname yet. The George who married Ann Lobb in 1766 belongs to St Martin by Looe.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Ewe, 1758",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=George&surname1=Morrish&year_from=1755&year_to=1772&bf=Search",
+   "read": "page",
+   "date_of_record": "1758",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    178,
+    356,
+    357
+   ],
+   "claim": "Thomas Meager, son of George and Ann, was baptised at St Breock on 25 December 1786.",
+   "grade": "probable",
+   "matches": "Would be 54 in 1841, when Thomas gave 50 (rounded down). Richard, son of George Meager, was baptised at St Breock in 1781, and a Richard of about that age lived with Thomas in 1841. A George Meager of St Breock moved to St Columb Major between 1806 and 1808, and an 1806 will of George Meager is indexed at St Columb Major. The only other Thomas of the right age in the database, at Gwennap (1786), has a family there.",
+   "conflicts": "No record states the link outright. The mother is Ann, though George's children of 1775-1783 have mother Catherine.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Breock, 25 Dec 1786, film 5748337, from the Exeter bishop's transcripts",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Mea&forename2=George&year_from=1750&year_to=1810&bf=Search",
+   "read": "page",
+   "date_of_record": "1786-12-25",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    356
+   ],
+   "claim": "George Meager married Catherine Elory at St Breock in 1773 and had William, Ann, Richard and Mary there from 1775 to 1783.",
+   "grade": "probable",
+   "matches": "Same parish and surname; Richard appears to be the man living with Thomas in 1841.",
+   "conflicts": "No marriage to an Ann was found, so Thomas's mother was either a second wife or the clerk wrote the wrong name.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Breock, 1773; baptisms 1775-1786",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=George&surname1=Mea&year_from=1760&year_to=1812&bf=Search",
+   "read": "page",
+   "date_of_record": "1773",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    356
+   ],
+   "claim": "The will of George Meager of St Columb Major, 1806, survives as a death duty abstract, IR 26/340/814.",
+   "grade": "probable",
+   "matches": "Name, parish and date fit the St Breock family's move.",
+   "conflicts": "Not read. Two George Meagers were buried at St Breock, in 1804 and 1806.",
+   "source": "Cornwall OPC Database, wills index, record 6757, transcriber Judith Upton",
+   "url": "https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Meager&parish=Columb&year_from=1790&year_to=1860&bf=Search",
+   "read": "page",
+   "date_of_record": "1806",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    1410,
+    2820,
+    2821
+   ],
+   "claim": "Joseph Osborne, son of Richard and Beatrix, was baptised at St Dennis in 1695.",
+   "grade": "confirmed",
+   "matches": "Year, parish and father match the tree; the register calls the mother Beatrix.",
+   "conflicts": "The tree calls her Blanche as well as Beatrix. Her surname, Bettres, was not checked.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Dennis, 1695",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Osborn&parish=Dennis&year_from=1650&year_to=1715&bf=Search",
+   "read": "page",
+   "date_of_record": "1695",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    1409,
+    2818
+   ],
+   "claim": "Temperance Coad, daughter of Anthony, was baptised at St Stephen in Brannel in 1684.",
+   "grade": "confirmed",
+   "matches": "Name, year, parish and father match the tree.",
+   "conflicts": "Mother not named.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Stephen in Brannel, 1684",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Coad&parish=Stephen+in+Brannel&year_from=1600&year_to=1712&bf=Search",
+   "read": "page",
+   "date_of_record": "1684",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    1416,
+    2832
+   ],
+   "claim": "No baptism for Edward Coad, 1679, is in the St Stephen in Brannel baptisms in the database, so his link to Anthony Coad is unproved.",
+   "grade": "contradicts",
+   "matches": "The Coad list for 1600-1712 has nine entries: none between 1672 and 1684, and no Edward at all.",
+   "conflicts": "The gap may be in the transcription and not the register.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Stephen in Brannel, 1600-1712",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Coad&parish=Stephen+in+Brannel&year_from=1600&year_to=1712&bf=Search",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    26,
+    27
+   ],
+   "claim": "In 1858 Deutschkreutz had a Stefan Behm at house 403 and a Leopold Pulz at house 395.",
+   "grade": "lead",
+   "matches": "Both of our couple's surnames were in the village, and Pulz is a likely correct form of Bultz. Stefan is also the husband's first name.",
+   "conflicts": "A generation too early to be the couple. Eight other Behm or Boehm households are listed, so no parentage can be drawn from this.",
+   "source": "Burgenland Bunch house list, Deutschkreutz 1858",
+   "url": "https://www.the-burgenland-bunch.org/HouseList/OP/Deutschkreuz.htm",
+   "read": "page",
+   "date_of_record": "1858",
+   "story_value": 1
+  }
+ ],
+ "new_people": [
+  {
+   "id": 178,
+   "name": "Thomas Meager (Magor)",
+   "dates": "born about 1786-91; living 1841",
+   "places": "Tremain, St Columb Major",
+   "evidence": "Named as father, farmer, in the 1839 marriage; 1814 baptism, 1814 marriage and 1841 census agree.",
+   "grade": "confirmed",
+   "source": "St Columb Major registers; 1841 census HO 107/149",
+   "url": "https://www.freecen.org.uk/search_records/5902942ee9379091b183e817/thomas-meager-1841-cornwall-pydar-1791-"
+  },
+  {
+   "id": 179,
+   "name": "Mary Hawken",
+   "dates": "baptised 14 July 1793; living 1841",
+   "places": "St Columb Major",
+   "evidence": "Married Thomas on 31 May 1814 with parents' consent; children named Thomas Hawken and Morrish; Hawken witnesses in 1814 and 1839.",
+   "grade": "confirmed",
+   "source": "St Columb Major registers",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Thomas&surname1=Mea&year_from=1790&year_to=1814&bf=Search"
+  },
+  {
+   "id": 358,
+   "name": "Thomas Hawken",
+   "dates": "baptised 1769 (probable); living 1814",
+   "places": "St Columb Major",
+   "evidence": "Father on Mary's 1793 baptism; witness in 1814; grandson named after him.",
+   "grade": "confirmed",
+   "source": "St Columb Major registers",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?forename1=Mary&surname1=Hawk&parish=Columb&year_from=1770&year_to=1799&bf=Search"
+  },
+  {
+   "id": 359,
+   "name": "Ann Morrish",
+   "dates": "baptised 1770 (probable)",
+   "places": "St Columb Major; probably born at Colan",
+   "evidence": "Married Thomas Hawken 4 August 1792; Morrish given to a Meager grandson in 1824.",
+   "grade": "confirmed",
+   "source": "St Columb Major marriages",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Thomas&surname1=Hawk&forename2=Ann&year_from=1775&year_to=1795&bf=Search"
+  },
+  {
+   "id": 356,
+   "name": "George Meager",
+   "dates": "will 1806 (probable)",
+   "places": "St Breock; later St Columb Major",
+   "evidence": "Father on the 25 December 1786 St Breock baptism; his son Richard seems to be living with Thomas in 1841.",
+   "grade": "probable",
+   "source": "St Breock baptisms, Exeter bishop's transcripts",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Mea&forename2=George&year_from=1750&year_to=1810&bf=Search"
+  },
+  {
+   "id": 357,
+   "name": "Ann, surname unknown",
+   "dates": "",
+   "places": "St Breock",
+   "evidence": "Named once, on the 1786 baptism. George's other children have mother Catherine, so she is uncertain.",
+   "grade": "lead",
+   "source": "St Breock baptisms, Exeter bishop's transcripts",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Mea&forename2=George&year_from=1750&year_to=1810&bf=Search"
+  },
+  {
+   "id": 716,
+   "name": "Richard Hawken",
+   "dates": "about 1736 to 1820",
+   "places": "Ruthoes, St Columb Major",
+   "evidence": "Father of the only Thomas Hawken baptised in the parish; an R. Hawken witnessed Thomas's wedding.",
+   "grade": "probable",
+   "source": "St Columb Major registers",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Hawken&parish=Columb+Major&year_from=1725&year_to=1791&bf=Search"
+  },
+  {
+   "id": 717,
+   "name": "Elizabeth Hicks",
+   "dates": "married 1763",
+   "places": "Little Petherick; St Columb Major",
+   "evidence": "Only Richard Hawken marriage of the period; a son was baptised John Hicks Hawken in 1782.",
+   "grade": "probable",
+   "source": "Little Petherick marriages",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Richard&surname1=Hawken&year_from=1750&year_to=1772&bf=Search"
+  },
+  {
+   "id": 718,
+   "name": "George Morrish",
+   "dates": "will 1827 (probable)",
+   "places": "Colan; St Columb Major",
+   "evidence": "Father on the 1770 Colan baptism; will at St Columb Major; great-grandson named George Morrish Meager.",
+   "grade": "probable",
+   "source": "Colan baptisms",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?forename1=Ann&surname1=Morrish&year_from=1762&year_to=1775&bf=Search"
+  },
+  {
+   "id": 719,
+   "name": "Anne, surname unknown",
+   "dates": "",
+   "places": "Colan",
+   "evidence": "Mother on the 1770 Colan baptism. Cloke is only a lead.",
+   "grade": "probable",
+   "source": "Colan baptisms",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?forename1=Ann&surname1=Morrish&year_from=1762&year_to=1775&bf=Search"
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    89
+   ],
+   "event": "baptism",
+   "year": 1814,
+   "name": "St Columb Major, Cornwall",
+   "lat": 50.435,
+   "lon": -4.941,
+   "precision": "village",
+   "basis": "baptism register; approximate village position from general knowledge"
+  },
+  {
+   "person_ids": [
+    178,
+    179
+   ],
+   "event": "marriage",
+   "year": 1814,
+   "name": "St Columb Major, Cornwall",
+   "lat": 50.435,
+   "lon": -4.941,
+   "precision": "village",
+   "basis": "marriage register; approximate village position from general knowledge"
+  },
+  {
+   "person_ids": [
+    178,
+    179
+   ],
+   "event": "residence",
+   "year": 1841,
+   "name": "Tremain, St Columb Major, Cornwall",
+   "lat": 50.435,
+   "lon": -4.941,
+   "precision": "village",
+   "basis": "1841 census; farm itself not located; approximate village position from general knowledge"
+  },
+  {
+   "person_ids": [
+    179
+   ],
+   "event": "baptism",
+   "year": 1793,
+   "name": "St Columb Major, Cornwall",
+   "lat": 50.435,
+   "lon": -4.941,
+   "precision": "village",
+   "basis": "baptism register; approximate village position from general knowledge"
+  },
+  {
+   "person_ids": [
+    358,
+    359
+   ],
+   "event": "marriage",
+   "year": 1792,
+   "name": "St Columb Major, Cornwall",
+   "lat": 50.435,
+   "lon": -4.941,
+   "precision": "village",
+   "basis": "marriage register; approximate village position from general knowledge"
+  },
+  {
+   "person_ids": [
+    716,
+    717
+   ],
+   "event": "marriage",
+   "year": 1763,
+   "name": "Little Petherick, Cornwall",
+   "lat": 50.51,
+   "lon": -4.94,
+   "precision": "village",
+   "basis": "marriage register; approximate village position from general knowledge"
+  },
+  {
+   "person_ids": [
+    359,
+    718,
+    719
+   ],
+   "event": "baptism",
+   "year": 1770,
+   "name": "Colan, Cornwall",
+   "lat": 50.41,
+   "lon": -5.0,
+   "precision": "village",
+   "basis": "baptism register, probable; approximate village position from general knowledge"
+  },
+  {
+   "person_ids": [
+    178,
+    356
+   ],
+   "event": "baptism",
+   "year": 1786,
+   "name": "St Breock, Cornwall",
+   "lat": 50.51,
+   "lon": -4.86,
+   "precision": "village",
+   "basis": "baptism register, probable; approximate village position from general knowledge"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    89
+   ],
+   "problem": "Parents missing, and born 'Cornwall' only",
+   "evidence": "Baptism of 11 September 1814, St Columb Major. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Mag&parish=Columb&year_from=1770&year_to=1835&bf=Search",
+   "suggested_fix": "Add baptism, and parents Thomas Meager and Mary Hawken."
+  },
+  {
+   "person_ids": [
+    1416,
+    2832,
+    2833
+   ],
+   "problem": "Edward Coad's 1679 baptism, and so his parents, have no record in the database",
+   "evidence": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Coad&parish=Stephen+in+Brannel&year_from=1600&year_to=1712&bf=Search",
+   "suggested_fix": "Mark the link to Anthony Coad unproved on this line. Anthony stays as father of Temperance (1409)."
+  },
+  {
+   "person_ids": [
+    2821
+   ],
+   "problem": "Named Blanche",
+   "evidence": "The 1695 baptism calls Joseph's mother Beatrix. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Osborn&parish=Dennis&year_from=1650&year_to=1715&bf=Search",
+   "suggested_fix": "Use Beatrix, and mention Blanche only as the tree's form."
+  }
+ ],
+ "stories": [
+  {
+   "title": "Names that kept the family together",
+   "year": "1792-1839",
+   "facts": [
+    "Thomas Hawken married Ann Morrish in 1792. https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Thomas&surname1=Hawk&forename2=Ann&year_from=1775&year_to=1795&bf=Search",
+    "Their daughter Mary needed her parents' consent to marry in 1814; Thomas Hawken was a witness. https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Thomas&surname1=Mea&year_from=1790&year_to=1814&bf=Search",
+    "Mary named one son Thomas Hawken and another George Morrish. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Mea&forename2=Thomas&year_from=1750&year_to=1840&bf=Search",
+    "In 1841 the family was farming at Tremain. https://www.freecen.org.uk/search_records/5902942ee9379091b183e817/thomas-meager-1841-cornwall-pydar-1791-"
+   ],
+   "why": "The children's middle names are what prove two generations of ancestors."
+  }
+ ],
+ "not_found": [
+  "353 Mary, wife of Robert Grigg: no Robert Grigg marriage at all in Cornwall 1770-1787 in the database, so still no maiden name and no parents. Nothing supports Philips.",
+  "1408 Robert Grigg, born about 1683: Grigg baptisms at St Dennis in the database start in 1688, so his parents cannot be read there. Richard and Abraham Grigg were having children then, but neither is shown to be his father.",
+  "2818 Anthony Coad: no baptism in the St Stephen list, which starts in 1670 for Coads.",
+  "716 Richard Hawken's parents: two baptisms fit his age (St Breward 1735, son of Peter and Philippa; St Issey 1737, son of John and Mary). Not separable.",
+  "717 Elizabeth Hicks's parents: at least nine Elizabeth Hicks baptisms 1735-1746.",
+  "356 George Meager's parents: George, son of George and Anne, baptised at St Breock in 1731, is a lead only.",
+  "1851 census for the Meagers at St Columb Major: no result in FreeCEN.",
+  "St Dennis Grigg marriages 1600-1700, and St Issey Hawken baptisms 1700-1745: page errors, not retried. Key (1417), Bullon (1418, 1419), Law (1411), Perkin (2819), Bettres (2821) and the Thomas line (710) were not searched this time.",
+  "26 and 27 Boehm/Bultz: one extended search and the 1858 house list. No birth, marriage or family book page found online.",
+  "152, 306, 307, 77: one extended search gave only Geneanet and forum listings, not opened. The two Pommerscher Greif PDFs came back as unreadable text by this route. The earlier Michigan research had read them and names no parents for Luebke, Glasenapp or Beduhn.",
+  "NOT SEARCHED this time for lack of budget: 24/25 Laetsch, 49 Schenke, 194 Tennius."
+ ],
+ "leads": [
+  "Best single order: George Meager's will, 1806, National Archives IR 26/340/814 (death duty abstract; names heirs). It should list Thomas and Richard and the wife. https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Meager&parish=Columb&year_from=1790&year_to=1860&bf=Search",
+  "Richard Hawken's will, 1820, St Columb Major (Kresen Kernow; index record 1581112): should name son Thomas. https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Hawken&year_from=1770&year_to=1860&bf=Search",
+  "George Morrish's will, 1827, St Columb Major (index record 1592958): should name daughter Ann Hawken or grandchildren. https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Morrish&year_from=1770&year_to=1860&bf=Search",
+  "The 1814 marriage licence papers for Thomas Meager and Mary Hawken (Exeter diocese) may name the consenting parent and ages.",
+  "Deutschkreutz Roman Catholic registers: marriage of Stefan Boehm/Behm and Theresia Pulz/Bultz, about 1890-1903, and her baptism about 1874. Search Pulz as well as Bultz. House numbers 403 (Stefan Behm) and 395 (Leopold Pulz) in 1858 are a start. https://www.the-burgenland-bunch.org/HouseList/OP/Deutschkreuz.htm"
+ ]
+}

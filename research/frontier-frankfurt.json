@@ -1,0 +1,329 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    28,
+    29,
+    56,
+    57,
+    58,
+    59
+   ],
+   "claim": "Alexander Wilhelm Fischer married Barbara Elisabeth Daube in Frankfurt on 5 August 1892; the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Both full names, both birth dates (2 Sep 1868; 30 Jul 1867) and the wedding date agree with the tree; same couple named in their son's 1955 death entry",
+   "conflicts": "",
+   "source": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9512/00047.jpg",
+   "read": "image",
+   "date_of_record": "1892-08-05",
+   "story_value": 3,
+   "transcription_de": "1. der Hilfsbremser Alexander Wilhelm Fischer, katholischer Religion, geboren den zweiten September 1868 zu Fulda, wohnhaft zu Bockenheim, Sohn der verstorbenen Eheleute, des Maschinenwaerters Adolph Fischer und Maria Anna geborene Reiz, beide zuletzt wohnhaft zu Fulda. 2. die Barbara Elisabeth Daube, Koechin, evangelischer Religion, geboren den dreissigsten Juli 1867 zu Oberstoppel Kreis Huenfeld, wohnhaft zu Frankfurt a/M, Tochter des zu Oberstoppel verstorbenen Schreiners Lorenz Daube und dessen Ehefrau Barbara, geborene Quanz, wohnhaft zu Burghaun.",
+   "translation_en": "The assistant brakeman Alexander Wilhelm Fischer, Catholic, born 2 September 1868 in Fulda, living in Bockenheim, son of the deceased couple Adolph Fischer, machine attendant, and Maria Anna nee Reiz, both last living in Fulda; and Barbara Elisabeth Daube, cook, Protestant, born 30 July 1867 in Oberstoppel, Kreis Huenfeld, living in Frankfurt, daughter of the joiner Lorenz Daube, who died in Oberstoppel, and his wife Barbara nee Quanz, living in Burghaun.",
+   "doubtful": "Reiz (final letters)",
+   "image_file": "research/img/1892-08-05-marriage-1085-fischer-daube-page1.jpg"
+  },
+  {
+   "person_ids": [
+    28
+   ],
+   "claim": "Alexander was an assistant railway brakeman type worker (Hilfsbremser) when he married; both witnesses, Adam Schauermann and Kaspar Zimmermann, were brakemen. He signed as Wilhelm Fischer.",
+   "grade": "confirmed",
+   "matches": "Same entry",
+   "conflicts": "The entry does not name the railway; that is an inference",
+   "source": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48 (witnesses and signatures on image 48)",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9512/00048.jpg",
+   "read": "image",
+   "date_of_record": "1892-08-05",
+   "story_value": 2,
+   "image_file": "research/img/1892-08-05-marriage-1085-fischer-daube-page2-signatures.jpg"
+  },
+  {
+   "person_ids": [
+    124,
+    125,
+    62
+   ],
+   "claim": "Johann Friedrich Krebs, a citizen of Bornheim and butcher, died there at Gelnhaeuserstrasse 55 on 5 March 1875; he had married Luise Volz of Lich in Bornheim on 4 June 1850.",
+   "grade": "confirmed",
+   "matches": "Birth 31 Jan 1818 in Frankfurt, death date, wife Volz from Lich; reported by son Hermann Krebs",
+   "conflicts": "His parents are not named",
+   "source": "Sterberegister der Gemeinde Bornheim, 1875, Nr. 50, p. 209, HStAM Best. 903 Nr. 10282, image 108",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/10282/00108.jpg",
+   "read": "image",
+   "date_of_record": "1875-03-08",
+   "story_value": 2,
+   "transcription_de": "50. Krebs, Johann Friedrich, hiesiger Buerger und Metzger, I. getraut dahier 4. Juni 1850 mit Luise Volz aus Lich, geb. zu Frankfurt a/M 31. Januar 1818, alt 57 J. 1 M. 5 T., starb dahier Gelnhaeuserstr. No 55 Freitag den 5. Maerz 1875, Mittags 1/2 12 Uhr. Grundlage des Eintrags: Erklaerung des Sohnes Hermann Krebs und Zeugniss des Arztes Dr. med. de Bary. Eingetragen Bornheim den 8. Maerz 1875.",
+   "translation_en": "Johann Friedrich Krebs, local citizen and butcher, first married here 4 June 1850 to Luise Volz of Lich, born in Frankfurt 31 January 1818, aged 57 years 1 month 5 days, died here at Gelnhaeuserstr. 55 on Friday 5 March 1875 at half past eleven. Reported by his son Hermann Krebs.",
+   "image_file": "research/img/1875-03-05-death-50-johann-friedrich-krebs-bornheim-closeup.jpg"
+  },
+  {
+   "person_ids": [
+    60,
+    61,
+    120,
+    121,
+    122,
+    123
+   ],
+   "claim": "Heinrich Jacob Marx, a carter born in Bornheim, married Margaretha Becker of Schotten in Bornheim on 17 October 1875; the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Both birth dates (28 Sep 1845; 22 Dec 1849), wedding date, all four parents; margin notes give the tree's death dates for both spouses",
+   "conflicts": "He was born 'dahier' (Bornheim); the tree says Bergen-Enkheim. The mother-in-law's name is written Goebel with umlaut (Göbel)",
+   "source": "Heiratsregister der Gemeinde Bornheim, 1875, Nr. 51, p. 117, HStAM Best. 903 Nr. 9356, image 232",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9356/00232.jpg",
+   "read": "image",
+   "date_of_record": "1875-10-17",
+   "story_value": 3,
+   "transcription_de": "51. Marx, Heinrich Jacob, von hier, Fuhrmann, geboren dahier 28. September 1845, ehelicher Sohn des hiesigen Buergers Heinrich Jacob Marx und dessen Ehefrau Anna Magdalena, gebornen Wenzel, und Becker, Margaretha, von Schotten im Grossherzogthum Hessen, geboren dortselbst 22. Dezember 1849, eheliche Tochter des dasigen Buergers und Tuchmachermeisters Georg Becker und dessen Ehefrau Elisabetha, geb. Göbel, wurden nach vorausgegangenem Aufgebot dahier ... und zu Schotten durch dreimalige Proclamation in der evangelischen Kirche buergerlich getraut dahier: Sonntag den 17. October 1875. Zeugen: 1, Daniel Sturm, hiesiger Buerger und Pflasterer, 2. Johann Schreiber, hiesiger Buerger und Handelsmann. [Margin: + 18 April 1909 V 499; + 24.9.16 1437/V; Sohn: Heinrich geb. 18.9.77 Ffm I/2872, + 28.8.55 Ffm V/916]",
+   "translation_en": "Heinrich Jacob Marx of this place, carter, born here 28 September 1845, legitimate son of the local citizen Heinrich Jacob Marx and his wife Anna Magdalena nee Wenzel; and Margaretha Becker of Schotten in the Grand Duchy of Hesse, born there 22 December 1849, legitimate daughter of the citizen and master clothmaker Georg Becker of that place and his wife Elisabetha nee Göbel. Banns were posted here and called three times in the Protestant church at Schotten. Civil marriage here on Sunday 17 October 1875.",
+   "doubtful": "Office number V beside the 1909 death; last margin year 55",
+   "image_file": "research/img/1875-10-17-marriage-51-marx-becker-bornheim-closeup.jpg"
+  },
+  {
+   "person_ids": [
+    122
+   ],
+   "claim": "Georg Becker was a citizen and master clothmaker (Tuchmachermeister) of Schotten.",
+   "grade": "confirmed",
+   "matches": "Named as father of Margaretha with wife Elisabetha Göbel",
+   "conflicts": "",
+   "source": "Heiratsregister der Gemeinde Bornheim, 1875, Nr. 51, p. 117, HStAM Best. 903 Nr. 9356, image 232",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9356/00232.jpg",
+   "read": "image",
+   "date_of_record": "1875-10-17",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    60,
+    61
+   ],
+   "claim": "Margin notes give Heinrich Jacob's death as 18 April 1909, entry 499, and Margaretha's as 24 September 1916, entry 1437, both apparently at Standesamt V.",
+   "grade": "confirmed",
+   "matches": "Both dates agree with the tree; the 1916 index of Standesamt V already listed Margarete Marx nee Becker",
+   "conflicts": "The death entries themselves were not opened",
+   "source": "Heiratsregister der Gemeinde Bornheim, 1875, Nr. 51, p. 117, HStAM Best. 903 Nr. 9356, image 232, margin",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9356/00232.jpg",
+   "read": "image",
+   "date_of_record": "1875-10-17",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    62,
+    63,
+    124,
+    125,
+    126,
+    127
+   ],
+   "claim": "Hermann Krebs, then a butcher, married Elisabeth Köhler of Heppenheim in Frankfurt on 15 August 1877; the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Both birth dates (5 Aug 1852; 28 Nov 1856), wedding date, all four parents",
+   "conflicts": "Registered at Frankfurt I, not Bornheim. Mother's maiden name could be read Lohrmann or Lahrmann",
+   "source": "Standesamt Frankfurt I, Heiratsregister 1877, Nr. 869, HStAM Best. 903 Nr. 9377, images 172-173",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9377/00172.jpg",
+   "read": "image",
+   "date_of_record": "1877-08-15",
+   "story_value": 2,
+   "transcription_de": "der Metzger Hermann Philipp Ludwig Friedrich Krebs, evangelischer Religion, geboren den fuenften August 1852 zu Frankfurt a/M, wohnhaft zu Frankfurt a/M, Vilbelerstrasse No 18. Sohn des verst. Metzgers Johann Friedrich Krebs und dessen Ehefrau Louise, geb. Volz, wohnhaft zu Frankfurt a/M. 2. die Elisabeth Köhler, katholischer Religion, geboren den acht und zwanzigsten November 1856 zu Heppenheim im Grossh. Hessen, wohnhaft zu Darmstadt. Tochter der verst. Eheleute Philipp Köhler, Stadtbaumeister, u. Elisabeth geb. Lohrmann [?Lahrmann], zul. wohnhaft zu Heppenheim.",
+   "translation_en": "The butcher Hermann Philipp Ludwig Friedrich Krebs, Protestant, born 5 August 1852 in Frankfurt, living at Vilbeler Strasse 18, son of the late butcher Johann Friedrich Krebs and his wife Louise nee Volz, living in Frankfurt; and Elisabeth Köhler, Catholic, born 28 November 1856 in Heppenheim, living in Darmstadt, daughter of the late couple Philipp Köhler, town master builder, and Elisabeth nee Lohrmann, last living in Heppenheim.",
+   "doubtful": "Lohrmann/Lahrmann",
+   "image_file": "research/img/1877-08-15-marriage-869-krebs-koehler-page1.jpg"
+  },
+  {
+   "person_ids": [
+    126
+   ],
+   "claim": "Philipp Köhler was town master builder (Stadtbaumeister), last living in Heppenheim, and had died before August 1877.",
+   "grade": "confirmed",
+   "matches": "Named as father of Elisabeth, with wife Elisabeth nee Lohrmann and home Heppenheim",
+   "conflicts": "",
+   "source": "Standesamt Frankfurt I, Heiratsregister 1877, Nr. 869, HStAM Best. 903 Nr. 9377, images 172-173",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9377/00172.jpg",
+   "read": "image",
+   "date_of_record": "1877-08-15",
+   "story_value": 3
+  }
+ ],
+ "new_people": [
+  {
+   "id": 56,
+   "name": "Adolph Fischer",
+   "dates": "",
+   "places": "Last lived in Fulda; died before 5 Aug 1892",
+   "evidence": "Father of the groom: Maschinenwaerter (machine attendant), already dead",
+   "grade": "confirmed",
+   "source": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9512/00047.jpg"
+  },
+  {
+   "id": 57,
+   "name": "Maria Anna Reiz",
+   "dates": "",
+   "places": "Last lived in Fulda; died before 5 Aug 1892",
+   "evidence": "Mother of the groom, already dead. Surname read as Reiz; Reitz is possible elsewhere",
+   "grade": "confirmed",
+   "source": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9512/00047.jpg"
+  },
+  {
+   "id": 58,
+   "name": "Lorenz Daube",
+   "dates": "",
+   "places": "Died in Oberstoppel, Kreis Huenfeld, before 5 Aug 1892",
+   "evidence": "Father of the bride: Schreiner (joiner)",
+   "grade": "confirmed",
+   "source": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9512/00047.jpg"
+  },
+  {
+   "id": 59,
+   "name": "Barbara Quanz",
+   "dates": "",
+   "places": "Living in Burghaun on 5 Aug 1892",
+   "evidence": "Mother of the bride, no word 'verstorben', so living. Surname read as Quanz",
+   "grade": "confirmed",
+   "source": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9512/00047.jpg"
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    28,
+    56,
+    57
+   ],
+   "event": "birth",
+   "year": 1868,
+   "name": "Fulda",
+   "lat": 50.5558,
+   "lon": 9.6808,
+   "precision": "village",
+   "basis": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48; town centre"
+  },
+  {
+   "person_ids": [
+    29,
+    58
+   ],
+   "event": "birth",
+   "year": 1867,
+   "name": "Oberstoppel, Kreis Huenfeld (now Haunetal)",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48; coordinates not looked up"
+  },
+  {
+   "person_ids": [
+    59
+   ],
+   "event": "residence",
+   "year": 1892,
+   "name": "Burghaun",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1892, Nr. 1085, HStAM Best. 903 Nr. 9512, images 47-48; coordinates not looked up"
+  },
+  {
+   "person_ids": [
+    60,
+    120,
+    121
+   ],
+   "event": "birth",
+   "year": 1845,
+   "name": "Bornheim, Frankfurt am Main",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "Heiratsregister der Gemeinde Bornheim, 1875, Nr. 51, p. 117, HStAM Best. 903 Nr. 9356, image 232"
+  },
+  {
+   "person_ids": [
+    61,
+    122,
+    123
+   ],
+   "event": "birth",
+   "year": 1849,
+   "name": "Schotten, Hesse",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "Heiratsregister der Gemeinde Bornheim, 1875, Nr. 51, p. 117, HStAM Best. 903 Nr. 9356, image 232"
+  },
+  {
+   "person_ids": [
+    126,
+    127
+   ],
+   "event": "residence",
+   "year": 1877,
+   "name": "Heppenheim an der Bergstrasse (last residence)",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "Standesamt Frankfurt I, Heiratsregister 1877, Nr. 869, HStAM Best. 903 Nr. 9377, images 172-173"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    60
+   ],
+   "problem": "The tree gives Bergen-Enkheim as Jacob Marx's birthplace.",
+   "evidence": "His 1875 marriage entry in Bornheim says born 'dahier', here. https://digitalisate-he.arcinsys.de/hstam/903/9356/00232.jpg",
+   "suggested_fix": "Use Bornheim, now part of Frankfurt."
+  },
+  {
+   "person_ids": [
+    62,
+    63
+   ],
+   "problem": "The tree places the 1877 marriage in Bornheim.",
+   "evidence": "It is entry 869 of Standesamt Frankfurt I; Bornheim had joined the city that year. https://digitalisate-he.arcinsys.de/hstam/903/9377/00172.jpg",
+   "suggested_fix": "Use Frankfurt am Main."
+  }
+ ],
+ "stories": [
+  {
+   "title": "The brakeman and the cook",
+   "year": "1892",
+   "facts": [
+    "He was an assistant brakeman from Fulda, she a cook from Oberstoppel; two brakemen were witnesses. https://digitalisate-he.arcinsys.de/hstam/903/9512/00047.jpg",
+    "He was Catholic and she Protestant. https://digitalisate-he.arcinsys.de/hstam/903/9512/00047.jpg"
+   ],
+   "why": "First record of their work, faith and home towns."
+  },
+  {
+   "title": "Butchers, a clothmaker and a town builder",
+   "year": "1875-1877",
+   "facts": [
+    "Hermann Krebs and his father were butchers; his bride's father was town master builder. https://digitalisate-he.arcinsys.de/hstam/903/9377/00172.jpg",
+    "The Marx groom drove a cart in 1875 and kept an inn by 1901. https://digitalisate-he.arcinsys.de/hstam/903/9356/00232.jpg and https://digitalisate-he.arcinsys.de/hstam/903/9615/00262.jpg",
+    "The Becker bride's father was a master clothmaker in Schotten. https://digitalisate-he.arcinsys.de/hstam/903/9356/00232.jpg"
+   ],
+   "why": "Gives trades to a generation that was only names."
+  }
+ ],
+ "not_found": [
+  "Louise Krebs nee Volz, 'Apr 1895': no such entry in the Standesamt Frankfurt I 1895 name index (HStAM 903 Nr. 8565, images 70-71), volumes II and III, 1 March to mid June. Two other Krebs entries were opened and rejected: Anna Elise Caroline (a 10-month-old child, Nr. 1231) and Sophie Therese nee Schmalholz (aged 31, Nr. 667).",
+  "Johann Friedrich Krebs is not in the Frankfurt city death book for 5 March 1875 (HStAM 903 Nr. 10278, images 119-122); he is in the Bornheim one.",
+  "Barbara Daube nee Quanz: no Daube under D in the yearly name indexes of the Burghaun death registers, 1892 to 1909 (HStAM 904 Nr. 776-793). 1910 on not checked; she may have died elsewhere.",
+  "Fulda deaths of Adolph Fischer and Maria Anna Reiz: the Fulda registers for 1874-1883 have no images online (HStAM 904 Nr. 11274, 11275, 2393-2400); 1884-1892 not checked.",
+  "Parents of 120-125 and 252-255: not named in any entry opened. The entries for 120-127 confirm those people but do not go back further.",
+  "Frankfurt pre-1851 church books, Schotten, Heppenheim and Bergen registers: not searched."
+ ],
+ "leads": [
+  "Marriage of Krebs and Volz, 4 June 1850, Bornheim: a church record, one year before civil registers began (May 1851). It should name both fathers.",
+  "Oberstoppel church book 1830-1993 (Archion, paid): should hold Barbara Elisabeth Daube's 1867 baptism, Lorenz Daube's burial and perhaps his marriage. https://www.archion.de/en/alle-archive/hessen/landeskirchliches-archiv-der-evangelischen-kirche-von-kurhessen-waldeck/kirchenkreis-hersfeld/oberstoppel",
+  "Fulda Catholic parish registers: baptism of Alexander Wilhelm Fischer, 2 Sep 1868, and the marriage of his parents. Fulda civil death registers from 1874 (HStAM 904 Nr. 2393 ff.) can be requested from the Hessisches Staatsarchiv Marburg. https://arcinsys.hessen.de/arcinsys/showItemsList.action?nodeId=g206036",
+  "Heinrich Jacob Marx the elder and Louise Krebs nee Volz were not marked as dead in 1875 and 1877. Their later Frankfurt death entries should name their parents. Free name indexes: HStAM 903, STA 9 (Nr. 8544 and 8547 are examples from before 1895). https://arcinsys.hessen.de/arcinsys/showItemsList.action?nodeId=g215261",
+  "Schotten Protestant church books (Becker and Göbel) and Heppenheim Catholic books (Köhler, Lohrmann) for the next generation back."
+ ]
+}

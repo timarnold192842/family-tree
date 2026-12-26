@@ -1,0 +1,800 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    34,
+    68,
+    69
+   ],
+   "claim": "Thomas Kolb's death certificate names his parents as Mike Kolb and Katherine Reussing.",
+   "grade": "confirmed",
+   "matches": "Name with middle initial, exact death date, Monitor Township, widower, farmer, born Germany; father Michael and mother Kate agree with the 1870 census",
+   "conflicts": "Birth is written August 15, 1845 (year written over); the age given, 69 years 4 months 9 days, does not fit that date; the tree says November 1846. Died in Monitor, not Bay City.",
+   "informant": "Fred Haberland, relationship not stated",
+   "as_written": "Mike Kolb; Katherine Reusing (the last name is cramped, the middle letters are doubtful; it reads as Reussing)",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 83003",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_bca14ef9-e01b-429f-ae08-d7291ec240f2/",
+   "read": "image",
+   "date_of_record": "1915-02-24",
+   "story_value": 2,
+   "independence_group": "MI-death-thomas",
+   "image": "research/img/1915-02-24-death-thomas-kolb.jpg"
+  },
+  {
+   "person_ids": [
+    35,
+    70,
+    71,
+    34
+   ],
+   "claim": "Margaretta Kolb's certificate names her parents as Andrew Gerhauser and Margaretta Roedel.",
+   "grade": "confirmed",
+   "matches": "Exact death date; husband Thomas G. Kolb signed as informant; 11 children, as the 1905 book says of her daughter's family; burial at West Bay City",
+   "conflicts": "Mother's first name is Margaretta; the tree and the 1853 ship record have Anna Barbara. Birth is October 4, 1852, in Germany, before the 1853 voyage; the tree says August 1853. Died in Kochville Township, with a Freeland doctor. Indexed under Kelb.",
+   "informant": "Husband, Thomas G. Kolb",
+   "as_written": "Margeretta Kelb; Andrew Gerheiser; Margeretta Reidel",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 9319",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_071e5878-6365-45b6-b95a-5079438b7e44/",
+   "read": "image",
+   "date_of_record": "1912-02-23",
+   "story_value": 2,
+   "independence_group": "MI-death-marg",
+   "image": "research/img/1912-02-23-death-margaretta-gerhauser-kolb.jpg"
+  },
+  {
+   "person_ids": [
+    70,
+    71
+   ],
+   "claim": "George Gerhauser, born in Frankenlust in 1857, was the son of Andrew Gerhauser and a mother born Roedel.",
+   "grade": "confirmed",
+   "matches": "Frankenlust birth; both surnames; agrees independently with Margaretta Kolb's certificate",
+   "conflicts": "Mother's first name left blank. He is not in the tree's list of children; the sibling tie rests on the matching pair of parents.",
+   "informant": "Mrs. George Gerhauser",
+   "as_written": "Andrew Gerhauser; - Roedel",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363547_02412",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_935dba05-1769-4d70-aaeb-2bdb1878bf90/",
+   "read": "image",
+   "date_of_record": "1938-12-10",
+   "story_value": 1,
+   "independence_group": "MI-death-george",
+   "image": "research/img/1938-12-10-death-george-gerhauser-brother.jpg"
+  },
+  {
+   "person_ids": [
+    70
+   ],
+   "claim": "John Gerhauser, born in Germany March 21, 1836, was a son of an Andrew Gerhauser.",
+   "grade": "lead",
+   "matches": "Age fits the 16-year-old John who sailed on the bark Celle with Georg Andreas and Anna in 1853",
+   "conflicts": "He was too old to be the son of Georg Andreas (born about 1826), so he may be a brother. If so, their father was also an Andrew. The certificate does not say how they were related.",
+   "informant": "An undertaker",
+   "as_written": "Andrew Gerhauser; mother unknown",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005240329_01467",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_7db1729f-bd95-4e14-92b3-6f01e66476f9/",
+   "read": "image",
+   "date_of_record": "1921-04-08",
+   "story_value": 1,
+   "independence_group": "MI-death-johng",
+   "image": "research/img/1921-04-08-death-john-gerhauser-possible-brother-of-70.jpg"
+  },
+  {
+   "person_ids": [
+    47,
+    46
+   ],
+   "claim": "Rosa Kleinert's certificate names her parents as George Schauer and Louise, whose maiden name looks like Schlip.",
+   "grade": "confirmed",
+   "matches": "Exact birth and death dates (October 17, 1839; May 13, 1903); Merritt Township; informant William Klinert of Munger, her son",
+   "conflicts": "The mother's surname is doubtful: Schlip, Schlipp or Schlap. One source only for both parents. Indexed as Rosie Klinert, father Shaner.",
+   "informant": "William Klinert, a son by name and place",
+   "as_written": "Rosie Klinert; Geo. Shauer; Louise Schlip",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 496228",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_cd6737a5-9232-4986-8a47-c567d987fb24/",
+   "read": "image",
+   "date_of_record": "1903-05-13",
+   "story_value": 2,
+   "independence_group": "MI-death-rosie",
+   "image": "research/img/1903-05-13-death-rosie-schauer-kleinert.jpg"
+  },
+  {
+   "person_ids": [
+    23,
+    46,
+    47,
+    22
+   ],
+   "claim": "Emma Grigg's certificate names her parents as Fred Kleinert and Rosa Schauer.",
+   "grade": "confirmed",
+   "matches": "Exact birth and death dates; husband Ernest Grigg was the informant; three children",
+   "conflicts": "Maiden name is written Showers. Died in Bay City.",
+   "informant": "Husband, Ernest Grigg",
+   "as_written": "Fred Kleinert; Rosa Showers",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 969986",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_e822b506-8574-42e1-992c-8f33743a1227/",
+   "read": "image",
+   "date_of_record": "1908-04-15",
+   "story_value": 2,
+   "independence_group": "MI-death-emma",
+   "image": "research/img/1908-04-15-death-emma-kleinert-grigg.jpg"
+  },
+  {
+   "person_ids": [
+    46,
+    47
+   ],
+   "claim": "William Kleinert, born in Germany in 1872, was the son of Fred Kleinert and Rosa Schauer.",
+   "grade": "confirmed",
+   "matches": "Merritt area farmer; both parents' first names; third record of the same maiden name",
+   "conflicts": "Maiden name ends in a doubtful letter. The saved picture is only the parents' lines, on purpose.",
+   "informant": "His wife",
+   "as_written": "Fred Kleinert; Rosa Shawer(t)",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363545_00543",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_f0807141-700e-4c63-b8cd-bdb44f2708bb/",
+   "read": "image",
+   "date_of_record": "1925-03-02",
+   "story_value": 0,
+   "independence_group": "MI-death-william",
+   "image": "research/img/1925-03-02-death-william-kleinert-son-parents-only.jpg"
+  },
+  {
+   "person_ids": [
+    46
+   ],
+   "claim": "Fredrick Kleinert died in Merritt Township on May 10, 1914; his son did not know his parents' names.",
+   "grade": "confirmed",
+   "matches": "Exact death date; Merritt; farmer; widower; informant William Kleinert",
+   "conflicts": "Birth is November 15, 1837, and the stated age agrees; the tree says November 5.",
+   "informant": "William Kleinert",
+   "as_written": "father: not known; mother: not known",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 51368",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_1440509f-c8ad-4c41-9979-cb192f76c7ec/",
+   "read": "image",
+   "date_of_record": "1914-05-10",
+   "story_value": 0,
+   "independence_group": "MI-death-fred",
+   "image": "research/img/1914-05-10-death-fredrick-kleinert.jpg"
+  },
+  {
+   "person_ids": [
+    46
+   ],
+   "claim": "August Kleinert of Portsmouth Township, born in 1842, was the son of John Kleinert and Charlotte, surname possibly Morauf.",
+   "grade": "lead",
+   "matches": "Same surname, generation and part of Bay County; both he and Fredrick were buried in what looks like the same Eykemeyer cemetery",
+   "conflicts": "Nothing states that he and Fredrick were brothers.",
+   "informant": "Carl Kleinert(?)",
+   "as_written": "John Kleinert; Charlotte Morauf(?)",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 774608",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_c754bfbc-90d7-4087-9c92-c33ea76e699e/",
+   "read": "image",
+   "date_of_record": "1900-05-26",
+   "story_value": 1,
+   "independence_group": "MI-death-august",
+   "image": "research/img/1900-05-26-death-august-kleinert-possible-brother.jpg"
+  },
+  {
+   "person_ids": [
+    46
+   ],
+   "claim": "Carl M. S. Kleinert of Portsmouth Township, born September 16, 1841, was also a son of a John Kleinert.",
+   "grade": "lead",
+   "matches": "Same surname, generation and neighborhood as Fredrick and August",
+   "conflicts": "Mother not known. No stated tie to Fredrick.",
+   "informant": "Mrs. George Meier, his daughter",
+   "as_written": "John Kleinert; mother not known",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 416835",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_b077772f-2fee-4449-9498-d366506e7fff/",
+   "read": "image",
+   "date_of_record": "1917-11-27",
+   "story_value": 0,
+   "independence_group": "MI-death-carlk"
+  },
+  {
+   "person_ids": [
+    37,
+    74,
+    18
+   ],
+   "claim": "Caroline Draves's certificate names her father as Carl Rezek.",
+   "grade": "confirmed",
+   "matches": "Exact birth and death dates (August 24, 1842; March 27, 1914); Beaver Township; informant Herman Dreves of Beaver",
+   "conflicts": "Her surname was written as Kraft, probably for Drafs, and is indexed that way. Mother not known. Says married, though August is said to have died in 1895.",
+   "informant": "Herman Dreves, the name of her son",
+   "as_written": "Caroline Kraft; Carl Rezek; mother: not known",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 51262",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_6d4d6460-e6eb-4b00-8ba6-5a144bb0d42e/",
+   "read": "image",
+   "date_of_record": "1914-03-27",
+   "story_value": 2,
+   "independence_group": "MI-death-caroline",
+   "image": "research/img/1914-03-27-death-caroline-rezek-draves.jpg"
+  },
+  {
+   "person_ids": [
+    37,
+    36
+   ],
+   "claim": "Bertha Kussro, born October 3, 1867, was the daughter of a Draves and Caroline Rezek.",
+   "grade": "confirmed",
+   "matches": "Bertha Draves Kussro, born 1867, is in the tree's list of children; mother's full name",
+   "conflicts": "Father's first name left blank. Supports Rezek over Resech, without settling the spelling.",
+   "informant": "Mrs. Meta Wyneken",
+   "as_written": "- Draves; Caroline Rezush or Rezech",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363548_00339",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_14292b43-f1ad-477d-8a92-fc5bdf93fb69/",
+   "read": "image",
+   "date_of_record": "1941-03-09",
+   "story_value": 1,
+   "independence_group": "MI-death-bertha",
+   "image": "research/img/1941-03-09-death-bertha-draves-kussro-sister.jpg"
+  },
+  {
+   "person_ids": [
+    42,
+    43,
+    21
+   ],
+   "claim": "Amalie Schmidt, born in Germany July 7, 1854, was the daughter of Michael Zoellman and Susanna Maschke.",
+   "grade": "confirmed",
+   "matches": "Both parents' full names agree with the tree; born three years after the 1851 marriage",
+   "conflicts": "She is not in the tree's list of children. This proves the couple; Florentine's own certificate was not found.",
+   "informant": "Not stated how related",
+   "as_written": "Micheal Zoellman; Sussana Machake",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363543_01287",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_6d2898d9-ecd5-4248-b31d-83884d1db68e/",
+   "read": "image",
+   "date_of_record": "1934-02-12",
+   "story_value": 2,
+   "independence_group": "MI-death-amalie",
+   "image": "research/img/1934-02-12-death-amalie-zoellman-schmidt-sister.jpg"
+  },
+  {
+   "person_ids": [
+    42,
+    84
+   ],
+   "claim": "Michael Zoellman died in Merritt Township, Bay County, on January 27, 1910; the certificate gives his father as M. Zoellman.",
+   "grade": "confirmed",
+   "matches": "Exact birth and death dates (April 14, 1826; January 27, 1910); widower; Reese doctor and undertaker",
+   "conflicts": "Father is M., not Peter as in the tree. Weak evidence: the informant was the undertaker. Tree has Saginaw County for the death. Burial written as Blumfield, tree says Reese.",
+   "informant": "Frank Pesick, the undertaker",
+   "as_written": "Michael Zoallman, indexed Zrallman; father M. Zoallman; mother not known",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 344952",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_ee546843-02cd-421f-a7fd-bac89476ea3c/",
+   "read": "image",
+   "date_of_record": "1910-01-27",
+   "story_value": 1,
+   "independence_group": "MI-death-michael",
+   "image": "research/img/1910-01-27-death-michael-zoellman.jpg"
+  },
+  {
+   "person_ids": [
+    33,
+    66,
+    67,
+    32
+   ],
+   "claim": "Anna Barbara Arnold's certificate names her parents as G. F. Zill and A. B., with a surname that looks like Sturm.",
+   "grade": "confirmed",
+   "matches": "Birth March 2, 1828; Monitor; widow; informant her daughter Mrs. George Leinberger; initials fit Georg Friedrich and Anna Barbara",
+   "conflicts": "Surname letters are doubtful (Sterine or Sterm). Birthplace written as Berlin, against the tree's Ruppersdorf; the daughter was born in Michigan, so this is weak. Death written August 10, but the doctor says he saw her alive on the 11th; the tree says the 11th.",
+   "informant": "Daughter, Mrs. George Leinberger",
+   "as_written": "G. F. Zill; A. B. Sterine(?); born Berlin Germany",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 83013",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_7d830d53-440f-4e2b-83da-81c7fca4a781/",
+   "read": "image",
+   "date_of_record": "1915-08-10",
+   "story_value": 1,
+   "independence_group": "MI-death-annab",
+   "image": "research/img/1915-08-10-death-anna-barbara-zill-arnold.jpg"
+  },
+  {
+   "person_ids": [
+    66,
+    67
+   ],
+   "claim": "Margaretta B. Newinger, born about August 1835, was a daughter of Frederick Zill, but her mother's maiden name looks like Pfeifer, not Sturm.",
+   "grade": "contradicts",
+   "matches": "Frankenlust; age fits Barbara Margaretha Zill, born 1835 in the tree; father Frederick",
+   "conflicts": "Disagrees with Sturm. The informant looks like her husband, and in-laws often get such names wrong. The index gives the impossible date April 31, 1899; the certificate says March 31.",
+   "informant": "Christ Newinger, probably her husband",
+   "as_written": "Frederick Zill; Pfeifer(?), no first name",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 683128",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_93853c73-a1b7-499c-a32e-f3756c9d1650/",
+   "read": "image",
+   "date_of_record": "1899-03-31",
+   "story_value": 1,
+   "independence_group": "MI-death-newinger",
+   "image": "research/img/1899-03-31-death-margaretta-zill-newinger-sister.jpg"
+  },
+  {
+   "person_ids": [
+    32
+   ],
+   "claim": "Anna Barbara Leinberger, born April 5, 1866, was the daughter of John Arnold, born in Germany.",
+   "grade": "confirmed",
+   "matches": "In the tree's list of children; informant on her mother's certificate",
+   "conflicts": "Mother not known to the informant.",
+   "informant": "Mrs. George Ruhlig",
+   "as_written": "John Arnold; not known",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363548_00947",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_4aded6c0-76b1-4e7b-b1ed-22c4549635d2/",
+   "read": "image",
+   "date_of_record": "1942-02-10",
+   "story_value": 0,
+   "independence_group": "MI-death-lein",
+   "image": "research/img/1942-02-10-death-anna-arnold-leinberger-sister.jpg"
+  },
+  {
+   "person_ids": [
+    8,
+    16,
+    17
+   ],
+   "claim": "John G. Arnold's certificate names his parents as John M. Arnold and Maria Kolb.",
+   "grade": "confirmed",
+   "matches": "Exact birth and death dates; wife Alma",
+   "conflicts": "Kolb is written Kalb.",
+   "informant": "Wife, Alma Arnold",
+   "as_written": "John M. Arnold; Maria Kalb",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363543_01896",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_db971fa3-bee4-400f-8951-b48695655fc8/",
+   "read": "image",
+   "date_of_record": "1937-08-09",
+   "story_value": 0,
+   "independence_group": "MI-death-john8",
+   "image": "research/img/1937-08-09-death-john-g-arnold.jpg"
+  },
+  {
+   "person_ids": [
+    20,
+    21,
+    40,
+    41
+   ],
+   "claim": "Carl Arndt's certificate does not name his parents.",
+   "grade": "confirmed",
+   "matches": "Exact death date; Merritt; husband of Augusta; informant Adolph Arndt, his son",
+   "conflicts": "Birth given as April 17, 1852; his baptism record says March 23, 1850. No support for Ernest and Sophia.",
+   "informant": "Adolph Arndt",
+   "as_written": "father: unknown; mother: unknown",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363542_03058",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_02b1130e-f0fd-4f05-8c26-ea09a4bb67b5/",
+   "read": "image",
+   "date_of_record": "1925-12-02",
+   "story_value": 0,
+   "independence_group": "MI-death-carl",
+   "image": "research/img/1925-12-02-death-carl-arndt.jpg"
+  },
+  {
+   "person_ids": [
+    88,
+    89,
+    44
+   ],
+   "claim": "Robert Grigg of Merritt Township, born at Port Stanley, Ontario, on June 11, 1850, was the son of Robert Grigg and Mary Ann Mager, both born in England.",
+   "grade": "confirmed",
+   "matches": "Robert, born 1850, is in the tree's list of children; mother's name fits Meager; same township as William",
+   "conflicts": "Indexed as Wager. It does not mention William.",
+   "informant": "His wife",
+   "as_written": "Robt. Grigg; Mary Ann Mager",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363542_02227",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_be0f17e5-1de4-465d-a71e-177b01ae5e67/",
+   "read": "image",
+   "date_of_record": "1921-08-26",
+   "story_value": 2,
+   "independence_group": "MI-death-robert",
+   "image": "research/img/1921-08-26-death-robert-grigg-brother.jpg"
+  },
+  {
+   "person_ids": [
+    88,
+    89,
+    44
+   ],
+   "claim": "Anna De Graw of Merritt Township, born in England in 1843, was the daughter of Robert Grigg and Mary Ann Meagher, both born in England.",
+   "grade": "confirmed",
+   "matches": "Ann, born 1844, is in the tree's list; full name of both parents; same township as William and Robert",
+   "conflicts": "Birth is typed March 24, 1843, but the stated age points to May 1843. Surname typed Griggs. It does not mention William.",
+   "informant": "Mrs. Mary E. Lee of Munger",
+   "as_written": "Robt Griggs; Mary Ann Meagher",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363542_02584",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_128ccbcd-3cb5-4c2e-bf8d-901ee19a6920/",
+   "read": "image",
+   "date_of_record": "1923-03-28",
+   "story_value": 2,
+   "independence_group": "MI-death-degraw",
+   "image": "research/img/1923-03-28-death-anna-grigg-degraw-sister.jpg"
+  },
+  {
+   "person_ids": [
+    90,
+    91,
+    45
+   ],
+   "claim": "Matilda Grigg, born in Caradoc, Ontario, on March 11, 1850, was the daughter of George Erwin and Jane McIntyre.",
+   "grade": "confirmed",
+   "matches": "Matilda Erwin, born 1850, is in the tree's list; Caradoc; same parents as on Martha's certificate",
+   "conflicts": "Birthplaces Ireland and Scotland come from the next generation; Scotland for Jane conflicts with the Ontario censuses.",
+   "informant": "Ray Grigg",
+   "as_written": "George Erwin; Jane McIntyre",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363543_02895",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_b5c49b02-9ca9-4bef-a700-1a753837935c/",
+   "read": "image",
+   "date_of_record": "1942-08-16",
+   "story_value": 2,
+   "independence_group": "MI-death-matilda",
+   "image": "research/img/1942-08-16-death-matilda-erwin-grigg-sister.jpg"
+  },
+  {
+   "person_ids": [
+    88,
+    90,
+    44,
+    45
+   ],
+   "claim": "Mary E. Thompson, born in 1877, was the daughter of Robert Grigg and Matilda Erwin.",
+   "grade": "confirmed",
+   "matches": "Links Robert Grigg to Martha Erwin's sister Matilda",
+   "conflicts": "Surnames written Griggs and Irvin; father's birthplace Canada fits Robert the younger.",
+   "informant": "Her husband",
+   "as_written": "Robert Griggs; Matilda Irvin",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952), item 005363546_00882",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_a1b1dc3c-6f94-4803-acf7-cbd1cf09a566/",
+   "read": "image",
+   "date_of_record": "1931-05-27",
+   "story_value": 2,
+   "independence_group": "MI-death-thompson",
+   "image": "research/img/1931-05-27-death-mary-grigg-thompson-niece.jpg"
+  },
+  {
+   "person_ids": [
+    44,
+    88,
+    89
+   ],
+   "claim": "William M. Grigg's certificate gives his birthplace as Canada, not Cornwall.",
+   "grade": "contradicts",
+   "matches": "Birth September 30, 1841 agrees with the tree",
+   "conflicts": "If he was the brother of Anna, born in England in 1843, he should have been born in England too. The informant was a son who did not know William's mother or his father's first name, so this is weak evidence.",
+   "informant": "Son, William J. Grigg",
+   "as_written": "Canada; - Grigg; England; Unknown",
+   "source": "Michigan death certificate, Archives of Michigan (Death Records 1897-1952)",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_23ffd6ef-96b3-4f18-89dd-5f1aa76553e1/",
+   "read": "image",
+   "date_of_record": "1929-01-21",
+   "story_value": 0,
+   "independence_group": "MI-death-williamgrigg",
+   "image": "research/img/1929-01-21-death-william-m-grigg.jpg"
+  }
+ ],
+ "confirmed_links": [
+  {
+   "child": 8,
+   "parent": 16,
+   "evidence": "Own certificate; informant wife",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_db971fa3-bee4-400f-8951-b48695655fc8/",
+   "independence_group": "MI-death-john8"
+  },
+  {
+   "child": 8,
+   "parent": 17,
+   "evidence": "Own certificate; informant wife",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_db971fa3-bee4-400f-8951-b48695655fc8/",
+   "independence_group": "MI-death-john8"
+  },
+  {
+   "child": 23,
+   "parent": 46,
+   "evidence": "Own certificate (husband), and brother William's",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_e822b506-8574-42e1-992c-8f33743a1227/",
+   "independence_group": "MI-death-emma"
+  },
+  {
+   "child": 23,
+   "parent": 47,
+   "evidence": "Own certificate (husband): Rosa Showers; brother William's: Rosa Shawer",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_e822b506-8574-42e1-992c-8f33743a1227/",
+   "independence_group": "MI-death-emma"
+  },
+  {
+   "child": 47,
+   "parent": 94,
+   "evidence": "Own certificate, one source: Geo. Shauer",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_cd6737a5-9232-4986-8a47-c567d987fb24/",
+   "independence_group": "MI-death-rosie"
+  },
+  {
+   "child": 47,
+   "parent": 95,
+   "evidence": "Own certificate, one source: Louise, surname doubtful",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_cd6737a5-9232-4986-8a47-c567d987fb24/",
+   "independence_group": "MI-death-rosie"
+  },
+  {
+   "child": 34,
+   "parent": 68,
+   "evidence": "Own certificate: Mike Kolb; 1870 census",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_bca14ef9-e01b-429f-ae08-d7291ec240f2/",
+   "independence_group": "MI-death-thomas"
+  },
+  {
+   "child": 34,
+   "parent": 69,
+   "evidence": "Own certificate: Katherine Reussing",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_bca14ef9-e01b-429f-ae08-d7291ec240f2/",
+   "independence_group": "MI-death-thomas"
+  },
+  {
+   "child": 35,
+   "parent": 70,
+   "evidence": "Own certificate (husband), and George Gerhauser's",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_071e5878-6365-45b6-b95a-5079438b7e44/",
+   "independence_group": "MI-death-marg"
+  },
+  {
+   "child": 35,
+   "parent": 71,
+   "evidence": "Own certificate and George Gerhauser's agree on Roedel; first name conflicts",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_071e5878-6365-45b6-b95a-5079438b7e44/",
+   "independence_group": "MI-death-marg"
+  },
+  {
+   "child": 37,
+   "parent": 74,
+   "evidence": "Own certificate; informant Herman Dreves",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_6d4d6460-e6eb-4b00-8ba6-5a144bb0d42e/",
+   "independence_group": "MI-death-caroline"
+  },
+  {
+   "child": 33,
+   "parent": 66,
+   "evidence": "Own certificate (daughter); Margaretta Newinger's also has a Frederick Zill as father",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_7d830d53-440f-4e2b-83da-81c7fca4a781/",
+   "independence_group": "MI-death-annab"
+  },
+  {
+   "child": 45,
+   "parent": 90,
+   "evidence": "Own certificate (son) and sister Matilda's",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_b5c49b02-9ca9-4bef-a700-1a753837935c/",
+   "independence_group": "MI-death-matilda"
+  },
+  {
+   "child": 45,
+   "parent": 91,
+   "evidence": "Own certificate (son) and sister Matilda's",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_b5c49b02-9ca9-4bef-a700-1a753837935c/",
+   "independence_group": "MI-death-matilda"
+  }
+ ],
+ "probable_links": [
+  {
+   "child": 44,
+   "parent": 88,
+   "evidence": "No record states William's parents. Robert and Anna, who lived and died in the same township, each name Robert Grigg as father. Robert married Matilda Erwin, sister of William's wife Martha. An Ontario compiler and the tree list all three as siblings. William's own certificate gives a Grigg born in England and no mother.",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_be0f17e5-1de4-465d-a71e-177b01ae5e67/",
+   "independence_group": "MI-death-robert",
+   "weakest_point": "William as brother of Robert and Anna is inferred",
+   "conflict": "William's own certificate says born in Canada (informant: his son). https://michigan.access.preservica.com/uncategorized/IO_23ffd6ef-96b3-4f18-89dd-5f1aa76553e1/"
+  },
+  {
+   "child": 44,
+   "parent": 89,
+   "evidence": "As above; mother is Mary Ann Mager on one certificate and Mary Ann Meagher on the other",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_128ccbcd-3cb5-4c2e-bf8d-901ee19a6920/",
+   "independence_group": "MI-death-degraw",
+   "weakest_point": "same, and William was born between the 1839 marriage and Anna in 1843",
+   "conflict": "William's own certificate says born in Canada (informant: his son). https://michigan.access.preservica.com/uncategorized/IO_23ffd6ef-96b3-4f18-89dd-5f1aa76553e1/"
+  },
+  {
+   "child": 21,
+   "parent": 42,
+   "evidence": "Amalie Schmidt's certificate proves the couple Michael Zoellman and Susanna Maschke. Florentine as their daughter still rests on the tree.",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_6d2898d9-ecd5-4248-b31d-83884d1db68e/",
+   "independence_group": "MI-death-amalie"
+  },
+  {
+   "child": 21,
+   "parent": 43,
+   "evidence": "As above",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_6d2898d9-ecd5-4248-b31d-83884d1db68e/",
+   "independence_group": "MI-death-amalie"
+  },
+  {
+   "child": 33,
+   "parent": 67,
+   "evidence": "Own certificate: A. B. Sterine(?), read as Sturm. Sister's certificate says Pfeifer(?)",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_7d830d53-440f-4e2b-83da-81c7fca4a781/",
+   "independence_group": "MI-death-annab"
+  },
+  {
+   "child": 18,
+   "parent": 37,
+   "evidence": "Herman Dreves was the informant for Caroline; relationship not stated on the form",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_6d4d6460-e6eb-4b00-8ba6-5a144bb0d42e/",
+   "independence_group": "MI-death-caroline"
+  }
+ ],
+ "new_people": [
+  {
+   "proposed_id": 94,
+   "name": "George Schauer",
+   "relation": "father of 47",
+   "evidence": "Written Geo. Shauer, born Germany",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_cd6737a5-9232-4986-8a47-c567d987fb24/",
+   "grade": "confirmed",
+   "note": "One informant, a grandson"
+  },
+  {
+   "proposed_id": 95,
+   "name": "Louise (Schlip?)",
+   "relation": "mother of 47",
+   "evidence": "Written Louise Schlip, letters doubtful, born Germany",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_cd6737a5-9232-4986-8a47-c567d987fb24/",
+   "grade": "confirmed",
+   "note": "First name clear; surname doubtful"
+  },
+  {
+   "proposed_id": 140,
+   "name": "Andrew Gerhauser",
+   "relation": "possible father of 70",
+   "evidence": "Father of John Gerhauser, born 1836, who fits the John on the bark Celle",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_7db1729f-bd95-4e14-92b3-6f01e66476f9/",
+   "grade": "lead"
+  },
+  {
+   "proposed_id": 92,
+   "name": "John Kleinert",
+   "relation": "possible father of 46",
+   "evidence": "Father of August (1842) and Carl (1841) Kleinert of Portsmouth Township",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_c754bfbc-90d7-4087-9c92-c33ea76e699e/",
+   "grade": "lead"
+  },
+  {
+   "proposed_id": 93,
+   "name": "Charlotte (Morauf?)",
+   "relation": "possible mother of 46",
+   "evidence": "Mother of August Kleinert",
+   "url": "https://michigan.access.preservica.com/uncategorized/IO_c754bfbc-90d7-4087-9c92-c33ea76e699e/",
+   "grade": "lead"
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    88,
+    89
+   ],
+   "event": "residence",
+   "year": 1850,
+   "name": "Port Stanley, Ontario",
+   "lat": 42.664,
+   "lon": -81.214,
+   "precision": "village",
+   "basis": "Birthplace of son Robert, https://michigan.access.preservica.com/uncategorized/IO_be0f17e5-1de4-465d-a71e-177b01ae5e67/; coordinates from general knowledge of the village centre"
+  },
+  {
+   "person_ids": [
+    42
+   ],
+   "event": "death",
+   "year": 1910,
+   "name": "Merritt Township, Bay County, Michigan",
+   "lat": 43.53,
+   "lon": -83.76,
+   "precision": "region",
+   "basis": "https://michigan.access.preservica.com/uncategorized/IO_ee546843-02cd-421f-a7fd-bac89476ea3c/; approximate township point"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    88,
+    89
+   ],
+   "problem": "Censuses of 1851 at St Neot, Cornwall, and Sheppey, Kent",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_be0f17e5-1de4-465d-a71e-177b01ae5e67/",
+   "suggested_fix": "Remove. Son Robert was born at Port Stanley, Ontario, in June 1850; the move falls between Anna's birth in England about 1843 and that date."
+  },
+  {
+   "person_ids": [
+    68,
+    69
+   ],
+   "problem": "Merged with George M. Kolb, the brewer",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_bca14ef9-e01b-429f-ae08-d7291ec240f2/",
+   "suggested_fix": "Parents are Michael Kolb and Katherine Reussing. Reussing can now be shown as documented."
+  },
+  {
+   "person_ids": [
+    35
+   ],
+   "problem": "Birth in August 1853",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_071e5878-6365-45b6-b95a-5079438b7e44/",
+   "suggested_fix": "October 4, 1852, in Germany, by her husband's account"
+  },
+  {
+   "person_ids": [
+    34
+   ],
+   "problem": "Death in Bay City; birth November 1846",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_bca14ef9-e01b-429f-ae08-d7291ec240f2/",
+   "suggested_fix": "Died in Monitor Township. Birth August 15, 1845 on the certificate, which is not consistent with itself."
+  },
+  {
+   "person_ids": [
+    42
+   ],
+   "problem": "Death in Saginaw County",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_ee546843-02cd-421f-a7fd-bac89476ea3c/",
+   "suggested_fix": "Merritt Township, Bay County"
+  },
+  {
+   "person_ids": [
+    84
+   ],
+   "problem": "Peter Zoellmann as Michael's father",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_ee546843-02cd-421f-a7fd-bac89476ea3c/",
+   "suggested_fix": "Keep, but note the certificate's M. Zoellman. A baptism entry is needed."
+  },
+  {
+   "person_ids": [
+    46
+   ],
+   "problem": "Birth November 5, 1837",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_1440509f-c8ad-4c41-9979-cb192f76c7ec/",
+   "suggested_fix": "Certificate says November 15 and its age agrees. Check the baptism."
+  },
+  {
+   "person_ids": [
+    37
+   ],
+   "problem": "Resech",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_6d4d6460-e6eb-4b00-8ba6-5a144bb0d42e/",
+   "suggested_fix": "Rezek is the spelling on her own certificate"
+  },
+  {
+   "person_ids": [
+    67
+   ],
+   "problem": "Sturm is not settled",
+   "evidence": "https://michigan.access.preservica.com/uncategorized/IO_93853c73-a1b7-499c-a32e-f3756c9d1650/",
+   "suggested_fix": "Mark as probable; one daughter's record supports it and one conflicts"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Two brothers, two sisters",
+   "year": "1866-1942",
+   "facts": [
+    "William Grigg married Martha Erwin. https://michigan.access.preservica.com/uncategorized/IO_0370f65a-81bf-44f2-acf8-60647a50f4a3/",
+    "Robert Grigg married Matilda Erwin, Martha's sister. https://michigan.access.preservica.com/uncategorized/IO_a1b1dc3c-6f94-4803-acf7-cbd1cf09a566/ https://michigan.access.preservica.com/uncategorized/IO_b5c49b02-9ca9-4bef-a700-1a753837935c/",
+    "Robert and Anna Grigg De Graw also lived in Merritt Township. https://michigan.access.preservica.com/uncategorized/IO_be0f17e5-1de4-465d-a71e-177b01ae5e67/ https://michigan.access.preservica.com/uncategorized/IO_128ccbcd-3cb5-4c2e-bf8d-901ee19a6920/"
+   ],
+   "why": "It explains how the Griggs came to Merritt as a family. That William was Robert's brother is probable, not proved."
+  }
+ ],
+ "not_found": [
+  "COVERAGE: contrary to the brief, this collection has images for 1899-1920 too. Bay County certificates from 1899, 1900, 1903, 1907, 1908, 1910, 1912, 1914, 1915 and 1917 were opened. For about 1920 and earlier only the father is indexed; the mother is on the image.",
+  "CONTROL: the asterisk wildcard works in the search address. K*lb with father Mi* returned the known Thomas Kolb record. Indexes misread names badly (Kelb, Kraft, Zrallman, Klinert), so a missing name is not proof of a missing record.",
+  "John G. Arnold (32), died 1900: no match for Arnold in West Bay City; Bay County Arnolds with father John* do not include him.",
+  "Florentine Arndt (21), 1917: searched Arndt in Bay County, A*dt with *u*st*, A* in Merritt, Flor* in Merritt.",
+  "August Pommerening (38) and Wilhelmine (39): searched Pom*, P*ing and W*mina in Midland County, P*m* in Homer. The Pomranky family there was not opened. Wilhemina Miller, died 1923, is not ours.",
+  "Susanna Zoellman (43), 1910: Sus* and Z* in Merritt. Saginaw County Z*man* showed 63 results, first 25 checked.",
+  "Pommerening children: Christine Ziesimer (parents unknown) and Otillie Kleedtke (father Frederick) show no tie to ours.",
+  "Arnold/Bluemlein (64/65): no sibling of John G. Arnold was found or searched for by mother's name. Mother names Reu* in Bay County: 8 results, none a Kolb.",
+  "Rejected: Mary M. Kolb, died 1907 (born Klaus or Klans); Margaretta M. Kolb, died 1900, daughter of a Michigan-born Michael; George G. Grigg of Port Huron."
+ ],
+ "leads": [
+  "Marriage records in Ontario for William Grigg and Martha Erwin (1866) should name his parents and would settle 44 to 88/89.",
+  "The remaining children: Zill sons, Draves daughters Anna and Hannah, and Kleinert daughters under married names.",
+  "For 38, 39, 43 and 21, read the certificates already attached in Tim's Ancestry tree.",
+  "Church books at Vandsburg for George Schauer and Louise, about 1839; an earlier web list has a Rosine Schauer with father Martin, so check that she is a different person."
+ ],
+ "notes": [
+  "Cropped pictures still show the medical half of each form, and some show addresses. Crop to the left half before putting any on the website.",
+  "Ignore any address in the pictures; none was recorded here."
+ ]
+}

@@ -1,0 +1,411 @@
+#!/usr/bin/env python3
+"""Export a static standalone HTML genealogy report to PDF via headless Chrome/Chromium/Edge.
+
+Stdlib only (optional `pypdfium2` for --png-dir visual page inspection).
+Security & quality checks run before printing:
+  - Rejects active HTML tags (<script>, <iframe>, <form>, <link>, etc.) and event handlers (on*)
+  - Rejects unfilled <placeholder> tags in visible text or attributes
+  - Checks internal links, duplicate IDs and family card statuses against linked evidence rows
+  - Rejects remote image URLs (only local files or data:image/ URIs allowed)
+  - Verifies every local image file exists on disk
+  - Enforces strict Content-Security-Policy and disables browser networking
+  - Uses atomic staging so a failed render never clobbers an existing PDF
+
+Usage:
+  python3 scripts/build_pdf.py --html case/report.html --check-only
+  python3 scripts/build_pdf.py --html case/report.html --out case/report.pdf
+"""
+from __future__ import annotations
+
+import argparse
+import html
+import html.parser
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unicodedata
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+from urllib.request import url2pathname
+
+PLACEHOLDER_RE = re.compile(r"<[^<>\n]+>")
+
+CHROME_NAMES = [
+    "google-chrome", "google-chrome-stable", "chromium", "chromium-browser",
+    "chrome", "msedge", "microsoft-edge",
+]
+CHROME_PATHS = [
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Chromium.app/Contents/MacOS/Chromium",
+    "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+]
+
+STATIC_TAGS = set(
+    "html head body title meta style a abbr address area article aside b bdi bdo "
+    "blockquote br caption cite code col colgroup data dd del details dfn div dl dt "
+    "em figcaption figure footer h1 h2 h3 h4 h5 h6 header hgroup hr i img ins kbd "
+    "li main map mark menu nav ol p pre q rp rt ruby s samp section small span "
+    "strong sub summary sup table tbody td th thead time tr u ul var wbr".split()
+)
+ACTIVE_TAGS = {
+    "script", "iframe", "frame", "frameset", "object", "embed", "applet",
+    "portal", "fencedframe", "form", "input", "button", "select", "textarea",
+    "base", "link",
+}
+PRINT_CSP = (
+    "default-src 'none'; script-src 'none'; connect-src 'none'; "
+    "frame-src 'none'; object-src 'none'; media-src 'none'; "
+    "img-src file: data:; font-src file: data:; style-src 'unsafe-inline'; "
+    "base-uri file:; form-action 'none'"
+)
+
+
+CSS_REMOTE_RE = re.compile(
+    r"@import\b|url\(\s*['\"]?\s*(?:https?:|//|ftp:)", re.IGNORECASE
+)
+
+
+class ReportInspector(html.parser.HTMLParser):
+    """Collect visible text and images while rejecting active HTML and unknown tags."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.skip = 0
+        self.in_style = False
+        self.chunks: list[str] = []
+        self.images: list[str] = []
+        self.problems: list[str] = []
+        self.ids: dict[str, int] = {}
+        self.named_anchors: set[str] = set()
+        self.fragments: dict[str, int] = {}
+        self.aria_refs: dict[tuple[str, str], int] = {}
+        self.grade_links: list[tuple[str, str, str]] = []
+        self.rows: dict[str, list[str]] = {}
+        self.citation: tuple[str, int, int] | None = None
+        self.citation_numbers: list[tuple[str, str, int]] = []
+        self.card = self.summary = self.row = self.label_tag = ""
+        self.label_depth = self.label_start = 0
+
+    def collect_links(self, tag: str, attrs: dict[str, str | None]) -> None:
+        line = self.getpos()[0]
+        anchor = attrs.get("id") or ""
+        if anchor:
+            if anchor in self.ids:
+                self.problems.append(f"duplicate id #{anchor} on lines {self.ids[anchor]} and {line}")
+            else:
+                self.ids[anchor] = line
+        classes = (attrs.get("class") or "").split()
+        for attr in ("aria-labelledby", "aria-describedby"):
+            for target in (attrs.get(attr) or "").split():
+                self.aria_refs.setdefault((attr, target), line)
+        if tag in {"a", "area"}:
+            href = (attrs.get("href") or "").strip()
+            fragment = href[1:].partition(":~:")[0] if href.startswith("#") else ""
+            if fragment:
+                self.fragments.setdefault(fragment, line)
+            if tag == "a":
+                if name := attrs.get("name"):
+                    self.named_anchors.add(name)
+                self.card = fragment if "person-card" in classes else ""
+                self.summary = fragment if "tag" in classes and not self.row else ""
+                if fragment and unquote(fragment).startswith("source-"):
+                    self.citation = (fragment, len(self.chunks), line)
+        if tag == "tr":
+            self.row = anchor if anchor.startswith("relationship-") else ""
+            if self.row:
+                self.rows.setdefault(self.row, [])
+        if self.label_tag == tag:
+            self.label_depth += 1
+        elif not self.label_tag and (
+            self.summary or (self.card and "person-status" in classes) or (self.row and "tag" in classes)
+        ):
+            self.label_tag = tag
+            self.label_depth = 1
+            self.label_start = len(self.chunks)
+
+    def check_links(self) -> None:
+        # Resolve forward references after parsing, with literal targets before decoded ones.
+        targets = self.ids.keys() | self.named_anchors
+        for (attr, target), line in self.aria_refs.items():
+            if target not in self.ids:
+                self.problems.append(f"missing {attr} target #{target} on line {line}")
+        resolved = {f: f if f in targets else unquote(f) for f in self.fragments}
+        for fragment, target in resolved.items():
+            if target not in targets and target.lower() != "top":
+                self.problems.append(f"broken internal link #{fragment} on line {self.fragments[fragment]}")
+        for fragment, number, line in self.citation_numbers:
+            target = resolved[fragment]
+            if re.fullmatch(r"source-[0-9]+", target) and target != f"source-{number}":
+                self.problems.append(f"citation [{number}] links to #{target} on line {line}")
+        checked = set()
+        for fragment, grade, origin in self.grade_links:
+            target = resolved[fragment]
+            if target not in targets or not target.startswith("relationship-"):
+                continue
+            labels = self.rows.get(target)
+            if labels is None:
+                if origin == "summary":
+                    self.problems.append(f"summary target #{target} is not an evidence row")
+                continue
+            if not labels and origin == "summary":
+                self.problems.append(f"missing evidence grade for summary target #{target}")
+            elif len(labels) > 1 and target not in checked:
+                self.problems.append(f"multiple evidence grades for #{target}")
+            elif len(labels) == 1 and labels[0] and grade and grade.casefold() != labels[0].casefold():
+                self.problems.append(
+                    f"status mismatch for #{fragment}: {origin} says {grade!r}, "
+                    f"evidence row says {labels[0]!r}"
+                )
+            checked.add(target)
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag in ACTIVE_TAGS:
+            self.problems.append(f"active or external HTML tag is forbidden: <{tag}>")
+        elif tag not in STATIC_TAGS:
+            raw = self.get_starttag_text() or f"<{tag}>"
+            self.problems.append(f"unfilled placeholder or unsupported tag: {raw}")
+            # Avoid spurious attribute errors on English words inside <placeholder text>
+            return
+        attr_map = dict(attrs)
+        self.collect_links(tag, attr_map)
+        if tag == "meta" and (attr_map.get("http-equiv") or "").strip().lower() == "refresh":
+            self.problems.append("meta refresh redirect is forbidden")
+        for key, value in attrs:
+            if key.startswith("on") or key in {"srcdoc", "ping", "action", "formaction", "srcset"}:
+                self.problems.append(f"active or unsupported attribute is forbidden: {key}")
+            if value and PLACEHOLDER_RE.search(value):
+                self.problems.append(f"unfilled placeholder in attribute {key}: {value}")
+            if key == "href" and tag in {"a", "area"} and value:
+                try:
+                    target = urlsplit(re.sub(r"[\x00-\x20\x7f]", "", value))
+                except ValueError:
+                    self.problems.append(f"malformed href: {value}")
+                    continue
+                if target.scheme.lower() not in {"", "http", "https", "mailto", "file"}:
+                    self.problems.append(f"unsafe link scheme: {value}")
+                elif (not target.scheme or target.scheme == "file") and target.netloc not in {"", "localhost"}:
+                    self.problems.append(f"network file link is forbidden: {value}")
+        if tag == "style":
+            self.in_style = True
+        if tag in ("style", "script"):
+            self.skip += 1
+        if tag == "img":
+            self.images.append(attr_map.get("src") or "")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == self.label_tag:
+            self.label_depth -= 1
+            if not self.label_depth:
+                text = "".join(self.chunks[self.label_start:])
+                label = unicodedata.normalize("NFC", " ".join(text.split()))
+                if not label:
+                    fragment = self.summary or self.card or self.row
+                    self.problems.append(f"empty grade for #{fragment} on line {self.getpos()[0]}")
+                if self.summary:
+                    self.grade_links.append((self.summary, label, "summary"))
+                elif self.card:
+                    self.grade_links.append((self.card, label, "family card"))
+                elif self.row:
+                    self.rows[self.row].append(label)
+                self.label_tag = ""
+        if tag == "a":
+            if self.citation:
+                fragment, start, line = self.citation
+                label = "".join(self.chunks[start:]).strip()
+                if number := re.fullmatch(r"\[([0-9]+)\]", label):
+                    self.citation_numbers.append((fragment, number[1], line))
+                self.citation = None
+            self.card = self.summary = ""
+        if tag == "tr":
+            self.row = ""
+        if tag == "style":
+            self.in_style = False
+        if tag in ("style", "script") and self.skip:
+            self.skip -= 1
+
+    def handle_data(self, data: str) -> None:
+        if self.in_style and CSS_REMOTE_RE.search(data):
+            self.problems.append("remote CSS @import or remote url(...) inside <style> is forbidden")
+        if not self.skip:
+            self.chunks.append(data)
+
+
+def inspect_html(source: str, html_path: Path) -> tuple[list[str], list[str]]:
+    parser = ReportInspector()
+    parser.feed(source)
+    parser.close()
+    parser.check_links()
+    text = re.sub(r"\s+", " ", "".join(parser.chunks))
+    problems = parser.problems[:]
+    placeholders = sorted(set(PLACEHOLDER_RE.findall(text)))
+    if placeholders:
+        problems.append("unfilled <...> placeholder in text: " + ", ".join(placeholders[:10]))
+
+    missing: list[str] = []
+    for src in parser.images:
+        if not src or "<" in src:
+            missing.append(src or "<empty src>")
+            continue
+        try:
+            target = urlsplit(src)
+        except ValueError:
+            problems.append(f"malformed image path: {src}")
+            continue
+        if target.scheme.lower() == "data" and src.lower().startswith("data:image/"):
+            continue
+        if target.scheme.lower() not in {"", "file"} or target.netloc not in {"", "localhost"}:
+            problems.append(f"image must be a local file or data:image URI: {src}")
+            continue
+        img_path = Path(url2pathname(target.path)) if target.scheme else Path(unquote(target.path))
+        if not (html_path.parent / img_path).is_file():
+            missing.append(src)
+    return problems, missing
+
+
+def check_html(html_path: Path) -> tuple[list[str], list[str]]:
+    return inspect_html(html_path.read_text(encoding="utf-8"), html_path)
+
+
+def find_chrome(explicit: str | None) -> str | None:
+    for candidate in (explicit, os.environ.get("CHROME_PATH")):
+        if candidate and Path(candidate).exists():
+            return candidate
+    for name in CHROME_NAMES:
+        found = shutil.which(name)
+        if found:
+            return found
+    for path in CHROME_PATHS:
+        if Path(path).exists():
+            return path
+    return None
+
+
+def count_pages(pdf_path: Path) -> int:
+    return len(re.findall(rb"/Type\s*/Page\b", pdf_path.read_bytes()))
+
+
+def print_pdf(chrome: str, html_path: Path, out_path: Path) -> int:
+    html_path, out_path = html_path.resolve(), out_path.resolve()
+    if html_path == out_path or (out_path.exists() and html_path.samefile(out_path)):
+        print("Error: input HTML and output PDF must be different files.", file=sys.stderr)
+        return 2
+    source = html_path.read_text(encoding="utf-8")
+    problems, missing = inspect_html(source, html_path)
+    if problems or missing:
+        print("Error: HTML failed validation: " + "; ".join(problems + missing), file=sys.stderr)
+        return 1
+    printable = (
+        '<!doctype html>\n<meta charset="utf-8">\n'
+        f'<meta http-equiv="Content-Security-Policy" content="{html.escape(PRINT_CSP, quote=True)}">\n'
+        f'<base href="{html.escape(html_path.parent.as_uri() + "/", quote=True)}">\n'
+        + source
+    )
+    diagnostics = ""
+    with tempfile.TemporaryDirectory(prefix=".genealogy-pdf-", dir=out_path.parent) as staging:
+        stage = Path(staging)
+        staged_html, staged_pdf = stage / "report.html", stage / "report.pdf"
+        staged_html.write_text(printable, encoding="utf-8")
+        base = [
+            chrome,
+            "--disable-gpu",
+            "--disable-background-networking",
+            "--disable-extensions",
+            "--disable-sync",
+            "--host-resolver-rules=MAP * ~NOTFOUND",
+            "--no-first-run",
+            "--no-default-browser-check",
+            f"--user-data-dir={stage / 'profile'}",
+            "--no-pdf-header-footer",
+            f"--print-to-pdf={staged_pdf}",
+            staged_html.as_uri(),
+        ]
+        for headless in ("--headless=new", "--headless"):
+            staged_pdf.unlink(missing_ok=True)
+            try:
+                res = subprocess.run(
+                    [base[0], headless, *base[1:]],
+                    stdout=subprocess.PIPE,
+                    stderr=subprocess.PIPE,
+                    timeout=180,
+                )
+            except (OSError, subprocess.TimeoutExpired) as exc:
+                diagnostics = str(exc)
+                continue
+            diagnostics = res.stderr.decode("utf-8", "replace")[-2000:]
+            if res.returncode == 0 and staged_pdf.is_file():
+                data = staged_pdf.read_bytes()
+                if data.startswith(b"%PDF-") and b"%%EOF" in data[-1024:]:
+                    staged_pdf.replace(out_path)
+                    return 0
+        sys.stderr.write(diagnostics)
+    return 3
+
+
+def render_png(pdf_path: Path, png_dir: Path) -> None:
+    try:
+        import pypdfium2 as pdfium  # type: ignore
+    except ImportError:
+        print("pypdfium2 not installed: skipped PNG page rendering. Inspect the PDF directly.")
+        return
+    png_dir.mkdir(parents=True, exist_ok=True)
+    pdf = pdfium.PdfDocument(str(pdf_path))
+    for i in range(len(pdf)):
+        pdf[i].render(scale=1.3).to_pil().save(png_dir / f"page{i + 1}.png")
+    print(f"Rendered {len(pdf)} page(s) to {png_dir}")
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--html", required=True, type=Path, help="Input static HTML report")
+    ap.add_argument("--out", type=Path, help="Output PDF path (default: alongside HTML)")
+    ap.add_argument("--check-only", action="store_true", help="Validate HTML and images without printing PDF")
+    ap.add_argument("--chrome", help="Path to Chrome/Chromium/Edge (or set CHROME_PATH)")
+    ap.add_argument("--png-dir", type=Path, help="Optional directory to render PDF pages to PNG via pypdfium2")
+    args = ap.parse_args(argv)
+
+    html_path = args.html.expanduser().resolve()
+    if not html_path.is_file():
+        print(f"Error: file not found: {html_path}", file=sys.stderr)
+        return 2
+
+    problems, missing = check_html(html_path)
+    if missing:
+        print("Error: missing local image(s): " + ", ".join(missing), file=sys.stderr)
+    if problems:
+        print("Error: HTML validation failed:", file=sys.stderr)
+        for p in problems:
+            print(f"  - {p}", file=sys.stderr)
+    if problems or missing:
+        return 1
+    if args.check_only:
+        print("HTML validation passed.")
+        return 0
+
+    chrome = find_chrome(args.chrome)
+    if not chrome:
+        print("Error: Chrome, Chromium, or Edge not found. Pass --chrome or set CHROME_PATH.", file=sys.stderr)
+        return 2
+
+    out_path = args.out.expanduser().resolve() if args.out else html_path.with_suffix(".pdf")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    rc = print_pdf(chrome, html_path, out_path)
+    if rc:
+        print("Error: headless browser failed to render PDF.", file=sys.stderr)
+        return rc
+
+    pages = count_pages(out_path)
+    page_label = f"{pages} pages" if pages else "pages compressed"
+    print(f"Built PDF: {out_path} ({page_label}, {out_path.stat().st_size // 1024} KB)")
+    if args.png_dir:
+        render_png(out_path, args.png_dir.expanduser().resolve())
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

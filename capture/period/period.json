@@ -1,0 +1,1127 @@
+[
+ {
+  "file": "1800-berlin-charite-aquatint.jpg",
+  "date": "c. 1800",
+  "title": "The Charité hospital, early view",
+  "kind": "Print",
+  "text": "This is the old main building of the Charité, then on open ground at the edge of Berlin. Friedrich Undeutsch, the master butcher from Teltow, died at this hospital on July 17, 1883.",
+  "people": [
+   48
+  ],
+  "place": "Berlin",
+  "source": "Wellcome Collection, V0012220, published by Gaspare Weiss & Co., Berlin (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Charit%C3%A9_and_grounds,_Berlin._Aquatint._Wellcome_V0012220.jpg",
+  "licence": "CC BY 4.0, Wellcome Collection (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "The hospital",
+    "note": "The long main building with its two wings.",
+    "x": 0.0327,
+    "y": 0.3338,
+    "w": 0.606,
+    "h": 0.1676
+   },
+   {
+    "label": "Caption",
+    "note": "The title is given in German and French.",
+    "x": 0.1993,
+    "y": 0.8622,
+    "w": 0.5801,
+    "h": 0.0474
+   }
+  ],
+  "original": "Die Charité | La Charité. Bei Gaspare Weiss et Co. in Berlin",
+  "english": "The Charité. Published by Gaspare Weiss and Co. in Berlin",
+  "unsure": "The source gives no date. About 1800 is our estimate from the clothing."
+ },
+ {
+  "file": "1844-pausa-town-view.jpg",
+  "date": "1844",
+  "title": "Pausa, near the family mills",
+  "kind": "Print",
+  "text": "Pausa is a small town near the source of the Weida river. Caspar Undeutsch rented the town mill here in the late 1600s, before he bought the family mill at Unterreichenau. The picture was printed about 150 years later, and the windmill in it isn't his.",
+  "people": [
+   1536,
+   768,
+   6144
+  ],
+  "place": "Pausa, Vogtland, Germany",
+  "source": "Sachsens Kirchengalerie, vol. 11, 1844; Deutsche Fotothek, df_rp-b_0120008 (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Fotothek_df_rp-b_0120008_Pausa-Vogtl.._Stadtansicht_mit_Windm%C3%BChle.jpg",
+  "licence": "CC BY-SA 3.0 de, Deutsche Fotothek (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Church and town",
+    "note": "Pausa's church above the rooftops.",
+    "x": 0.1187,
+    "y": 0.0586,
+    "w": 0.2812,
+    "h": 0.4297
+   },
+   {
+    "label": "Windmill",
+    "note": "A small windmill stands on the skyline.",
+    "x": 0.2687,
+    "y": 0.2344,
+    "w": 0.0875,
+    "h": 0.1074
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1848-03-18-berlin-barricade-friedrichstrasse.jpg",
+  "date": "1848",
+  "title": "Street fighting in Berlin, March 1848",
+  "kind": "Print",
+  "text": "Berliners defend a barricade at the corner of Kronenstrasse and Friedrichstrasse on March 18, 1848. That's a few blocks from Behrenstrasse, where Louis Undeutsch was living when he married that September. We don't know where Louis was during the fighting.",
+  "people": [
+   96,
+   97
+  ],
+  "place": "Friedrichstrasse, Berlin",
+  "source": "1848 print, photographed by Gbi.bytos (Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Die_Barrikade_an_der_Kronen-_und_Friedrichstra%C3%9Fe_in_Berlin_am_18._M%C3%A4rz_1848.jpg",
+  "licence": "CC BY-SA 4.0, Gbi.bytos (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Flag on the barricade",
+    "note": "A man holds up a flag at the top.",
+    "x": 0.4927,
+    "y": 0.0781,
+    "w": 0.1375,
+    "h": 0.4278
+   },
+   {
+    "label": "Around the fire",
+    "note": "A long-handled pan is held over the flames.",
+    "x": 0.4198,
+    "y": 0.6064,
+    "w": 0.2469,
+    "h": 0.3757
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The source names the scene but not the artist or the year the print was made."
+ },
+ {
+  "file": "1850-emigrant-ship-roll-call.jpg",
+  "date": "1850",
+  "title": "Roll call on an emigrant ship",
+  "kind": "Newspaper engraving",
+  "text": "Passengers crowd the deck of a sailing ship while an officer reads out their names. The picture goes with an article about emigrants leaving Liverpool, so this isn't the Celle or the Harburg. It shows the kind of ship our families crossed on three years later.",
+  "people": [
+   32,
+   66,
+   67,
+   70,
+   71
+  ],
+  "place": "Liverpool, England",
+  "source": "Library of Congress, LCCN 2003670834 (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Quarter-deck_of_an_emigrant_ship_-_the_roll_call_LCCN2003670834.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Officer reading the list",
+    "note": "A man in a top hat reads from a paper to the crowd.",
+    "x": 0.5074,
+    "y": 0.3951,
+    "w": 0.0997,
+    "h": 0.168
+   },
+   {
+    "label": "Caption",
+    "note": "\"Quarter-deck of an emigrant ship. The roll-call.\"",
+    "x": 0.3479,
+    "y": 0.9627,
+    "w": 0.2933,
+    "h": 0.0336
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1850-harburg-harbour-map.jpg",
+  "date": "c. 1850",
+  "title": "Harburg harbor about 1850",
+  "kind": "Map",
+  "text": "This map shows the port of Harburg, on the Elbe river across from Hamburg. John G. Arnold and the Gerhäusers sailed from here on the bark Celle in 1853, and the Zills followed on the bark Harburg. The railway station is drawn right beside the docks.",
+  "people": [
+   32,
+   66,
+   67,
+   70,
+   71
+  ],
+  "place": "Harburg, now part of Hamburg",
+  "source": "Staatsarchiv Hamburg (via Geschichtswerkstatt Harburg and Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Karte_-_Hafen_zu_Harburg_und_Umgebung_-_um_1850.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Map title",
+    "note": "\"The harbor at Harburg with its immediate surroundings.\"",
+    "x": 0.0296,
+    "y": 0.2481,
+    "w": 0.3619,
+    "h": 0.1676
+   },
+   {
+    "label": "Way out to the Elbe",
+    "note": "The channel and gates that lead from the harbor to the river.",
+    "x": 0.5237,
+    "y": 0.1995,
+    "w": 0.2218,
+    "h": 0.1784
+   },
+   {
+    "label": "Docks and railway station",
+    "note": "The trading harbor, with the station (Bahnhof) next to it.",
+    "x": 0.6482,
+    "y": 0.4989,
+    "w": 0.1984,
+    "h": 0.2762
+   }
+  ],
+  "original": "Der Hafen zu Harburg mit seiner nächsten Umgebung",
+  "english": "The harbor at Harburg with its immediate surroundings",
+  "unsure": "Commons dates the map about 1850, but the web address it cites has 1870 in the file name."
+ },
+ {
+  "file": "1850-wilhelm-loehe-portrait.jpg",
+  "date": "c. 1850",
+  "title": "Pastor Wilhelm Löhe",
+  "kind": "Portrait",
+  "text": "Wilhelm Löhe was the pastor at Neuendettelsau. He organized the Lutheran farm colonies in Michigan, including Frankenlust. John G. Arnold was born in Löhe's parish, by the tree's account, and settled near Frankenlust in 1853.",
+  "people": [
+   32,
+   64
+  ],
+  "place": "Neuendettelsau, Bavaria",
+  "source": "Archiv Traunfelder (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_Loehe_(1850).jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Wilhelm Löhe",
+    "note": "Löhe in his pastor's robe, cap and white collar bands.",
+    "x": 0.3153,
+    "y": 0.0111,
+    "w": 0.2815,
+    "h": 0.2155
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1851-castle-garden-new-york.jpg",
+  "date": "1851",
+  "title": "Castle Garden, New York, in 1851",
+  "kind": "Magazine engraving",
+  "text": "Castle Garden stood just off the tip of Manhattan. When the Arnolds, Gerhäusers and Zills landed in June 1853 it was still a concert hall. It became the city's immigrant landing station in 1855.",
+  "people": [
+   32,
+   66,
+   67,
+   70,
+   71
+  ],
+  "place": "Battery, New York City",
+  "source": "Gleason's Pictorial Drawing-Room Companion, vol. 1 no. 2, July 12, 1851, p. 24 (Internet Archive, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Castle_Garden,_New_York_City.tiff",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Castle Garden",
+    "note": "The old round fort, reached by a wooden bridge.",
+    "x": 0.2031,
+    "y": 0.1733,
+    "w": 0.4141,
+    "h": 0.3851
+   },
+   {
+    "label": "Jenny Lind's name over the gate",
+    "note": "The gate still carried the name of the singer who had performed here.",
+    "x": 0.7188,
+    "y": 0.3979,
+    "w": 0.2578,
+    "h": 0.2503
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1860-neuendettelsau-church-interior.jpg",
+  "date": "c. 1860s",
+  "title": "Inside the church at Neuendettelsau",
+  "kind": "Photograph",
+  "text": "This is the old St. Nikolai church in Neuendettelsau. By the tree's account, the Arnold family lived in this village before John G. left in 1853. Commons names the man on the left as Pastor Löhe and the one on the right as the cantor, Künzinger.",
+  "people": [
+   32,
+   64
+  ],
+  "place": "Neuendettelsau, Bavaria",
+  "source": "Unknown photographer (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:St._Nikolai_Neuendettelsau_(1860er_Jahre).jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Pastor Löhe",
+    "note": "Named by the source as Wilhelm Löhe.",
+    "x": 0.1366,
+    "y": 0.6073,
+    "w": 0.1434,
+    "h": 0.1927
+   },
+   {
+    "label": "The cantor, Künzinger",
+    "note": "Named by the source as the church's cantor.",
+    "x": 0.7291,
+    "y": 0.6156,
+    "w": 0.1358,
+    "h": 0.1844
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "Commons gives only the decade."
+ },
+ {
+  "file": "1860-new-york-harbor-castle-garden-painting.jpg",
+  "date": "c. 1860s",
+  "title": "New York harbor at sunset",
+  "kind": "Painting",
+  "text": "Elisha Taylor Baker painted these ships off the Battery about ten years after our families arrived. Sailing ships like these still filled the harbor. The round red building on the right is Castle Garden.",
+  "people": [
+   32,
+   66,
+   67,
+   70,
+   71
+  ],
+  "place": "New York harbor",
+  "source": "Elisha Taylor Baker (1827–1890), Vallejo Gallery (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:New_York_Harbor_near_Castle_Garden,_by_Elisha_Taylor_Baker.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Castle Garden",
+    "note": "By the time of the painting it was the immigrant station.",
+    "x": 0.797,
+    "y": 0.5695,
+    "w": 0.1492,
+    "h": 0.1585
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "Commons dates it only to the 1860s."
+ },
+ {
+  "file": "1888-saginaw-lumber-docks.jpg",
+  "date": "1888",
+  "title": "Lumber docks on the Saginaw River",
+  "kind": "Photograph",
+  "text": "Boards and barges line the river at Saginaw City in 1888, the peak year for lumber on the river. The same river runs down to Bay City, where the Arnolds and Kolbs were farming.",
+  "people": [
+   32,
+   34,
+   16
+  ],
+  "place": "Saginaw, Michigan",
+  "source": "Uploaded by Kevmark58 (Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Lumber_Docks_in_Old_Saginaw_City_at_Mackinaw_Street_1888.jpg",
+  "licence": "CC BY-SA 4.0, Kevmark58 (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Stacked boards",
+    "note": "Sawn lumber piled high at the water's edge.",
+    "x": 0,
+    "y": 0.5031,
+    "w": 0.2356,
+    "h": 0.4352
+   },
+   {
+    "label": "Loaded barge",
+    "note": "A barge at the dock, stacked with bundled cargo.",
+    "x": 0.282,
+    "y": 0.4509,
+    "w": 0.391,
+    "h": 0.2611
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The source gives March 15, 1888, but doesn't say where the original photo is held."
+ },
+ {
+  "file": "1895-erfurt-venedig-photochrom.jpg",
+  "date": "c. 1895",
+  "title": "The \"Venice\" quarter in Erfurt",
+  "kind": "Color print",
+  "text": "This riverside corner of Erfurt was nicknamed Venedig, or Venice. It's how the city looked around the time Wilhelm Undeutsch was born there in 1900. The man in the boat is not a relative.",
+  "people": [
+   12,
+   24,
+   25
+  ],
+  "place": "Erfurt, Germany",
+  "source": "Library of Congress, Photochrom print, LCCN 2002720715 (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:General_view,_Erfurt,_Thuringia,_Germany-LCCN2002720715.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Man in a rowboat",
+    "note": "Someone sits in a small boat by the garden fence.",
+    "x": 0.3501,
+    "y": 0.6329,
+    "w": 0.0992,
+    "h": 0.1294
+   }
+  ],
+  "original": "6460. P. Z. - Erfurt. Venedig.",
+  "english": "Erfurt. Venice.",
+  "unsure": "The Library dates it between 1890 and 1900."
+ },
+ {
+  "file": "1895-erfurt-view-photochrom.jpg",
+  "date": "c. 1895",
+  "title": "Erfurt when Wilhelm was born",
+  "kind": "Color print",
+  "text": "This view shows Erfurt in the 1890s, with the cathedral and St. Severus church on the hill. Karl and Dorothea Undeutsch were living in the city when their son Wilhelm was born at home on January 12, 1900.",
+  "people": [
+   12,
+   24,
+   25
+  ],
+  "place": "Erfurt, Germany",
+  "source": "Library of Congress, Photochrom print, LCCN 2002720714 (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Erfurt,_Thuringia,_Germany-LCCN2002720714.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Cathedral and St. Severus",
+    "note": "The two churches that still stand side by side above the city.",
+    "x": 0.267,
+    "y": 0.1699,
+    "w": 0.2047,
+    "h": 0.1879
+   }
+  ],
+  "original": "1925. P. Z. - Erfurt",
+  "english": "",
+  "unsure": "The Library dates it between 1890 and 1900. The 1925 on the print is the publisher's number, not a year."
+ },
+ {
+  "file": "1900-bremerhaven-kaiserhafen-entrance.jpg",
+  "date": "c. 1900",
+  "title": "Harbor entrance at Bremerhaven",
+  "kind": "Postcard",
+  "text": "This old postcard shows the way into the Kaiserhafen docks at Bremerhaven, the seaport for Bremen. Wilhelm Undeutsch and Susanna Boehm both left from Bremen in 1923. The card is about 20 years older than their trips, and we don't know which quay they used.",
+  "people": [
+   12,
+   13,
+   27
+  ],
+  "place": "Bremerhaven, Germany",
+  "source": "Zeno.org postcard collection, published by M. Schwarz, Bremerhaven (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Bremerhaven,_Bremen_-_Kaiserhafen,_Einfahrt_(Zeno_Ansichtskarten).jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Harbor lighthouse",
+    "note": "The brick light tower at the harbor mouth.",
+    "x": 0.4943,
+    "y": 0.3561,
+    "w": 0.0911,
+    "h": 0.3215
+   },
+   {
+    "label": "Steamers behind the sheds",
+    "note": "The funnel and masts of a large steamer in dock.",
+    "x": 0.6452,
+    "y": 0.3762,
+    "w": 0.2081,
+    "h": 0.1969
+   }
+  ],
+  "original": "BREMERHAVEN. Kaiserhafen, Einfahrt",
+  "english": "Bremerhaven. Kaiserhafen, entrance",
+  "unsure": "The date is Commons' estimate."
+ },
+ {
+  "file": "1900-frankfurt-zeil-postcard.jpg",
+  "date": "c. 1900",
+  "title": "The Zeil, Frankfurt's main street",
+  "kind": "Postcard",
+  "text": "This is the Zeil, the big shopping street in Frankfurt, with electric trams and horse carts. Georg Marx and Ernestine Krebs married in the city in 1901, and both of their fathers did business there. We didn't find an open picture of Bornheim, the district where Georg was born.",
+  "people": [
+   30,
+   31,
+   60,
+   61,
+   62,
+   63
+  ],
+  "place": "Zeil, Frankfurt am Main",
+  "source": "Zeno.org postcard collection, published by Metz & Lautz, Darmstadt (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_a._Main,_Hessen_-_Zeil_(Zeno_Ansichtskarten).jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Electric tram",
+    "note": "A tram numbered 165 or 166, with an open trailer car.",
+    "x": 0.376,
+    "y": 0.6315,
+    "w": 0.1141,
+    "h": 0.2016
+   },
+   {
+    "label": "Horse and flat wagon",
+    "note": "Deliveries still moved by horse.",
+    "x": 0.0104,
+    "y": 0.7161,
+    "w": 0.2412,
+    "h": 0.2056
+   }
+  ],
+  "original": "Frankfurt a. M. Zeil.",
+  "english": "",
+  "unsure": "The date is Commons' estimate."
+ },
+ {
+  "file": "1905-hamilton-street-scene.jpg",
+  "date": "1905",
+  "title": "Downtown Hamilton, Ohio, in 1905",
+  "kind": "Photograph",
+  "text": "Shops line a downtown street in Hamilton. The tall building looks burned out, and a crowd has gathered. Wilhelm and Susanna Undeutsch settled in this city about 18 years later.",
+  "people": [
+   12,
+   13,
+   27
+  ],
+  "place": "Hamilton, Ohio",
+  "source": "Digital Public Library of America, item fd12010c662a19f7c5ca0f9691790453 (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Hamilton,_Ohio_Street_Scene_-_DPLA_-_fd12010c662a19f7c5ca0f9691790453_(page_1).jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Shop signs",
+    "note": "Signs for Geo. H. Voss and Mark's Outfitting Co.",
+    "x": 0.1995,
+    "y": 0.4559,
+    "w": 0.2618,
+    "h": 0.2205
+   },
+   {
+    "label": "Burned-out building",
+    "note": "The windows are empty and there are scorch marks above some of them.",
+    "x": 0.4534,
+    "y": 0.0441,
+    "w": 0.4869,
+    "h": 0.678
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The source doesn't mention a fire or name the street. That's only how the picture looks."
+ },
+ {
+  "file": "1909-berlin-charite-postcard.jpg",
+  "date": "1909",
+  "title": "The Royal Charité hospital, 1909",
+  "kind": "Postcard",
+  "text": "This postcard shows part of the Charité grounds in Berlin, 26 years after Friedrich Undeutsch died at the hospital. Some of the buildings may be newer than 1883.",
+  "people": [
+   48
+  ],
+  "place": "Berlin",
+  "source": "Zeno.org postcard collection, published by J. Goldiner, Berlin (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Berlin_-_Charit%C3%A9_(Zeno_Ansichtskarten).jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Caption",
+    "note": "\"Berlin. Royal Charité.\"",
+    "x": 0.2385,
+    "y": 0.0677,
+    "w": 0.3205,
+    "h": 0.0489
+   }
+  ],
+  "original": "Berlin. Königl. Charité",
+  "english": "Berlin. Royal Charité",
+  "unsure": ""
+ },
+ {
+  "file": "1910-bay-city-michigan-central-station.jpg",
+  "date": "c. 1910",
+  "title": "The train station in Bay City",
+  "kind": "Postcard",
+  "text": "This is the Michigan Central station in Bay City. John Michael Arnold and his family farmed in Monitor Township, just west of the city.",
+  "people": [
+   16,
+   17
+  ],
+  "place": "Bay City, Michigan",
+  "source": "Postcard, publisher not named (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Michigan_Central_Station,_Bay_City,_Michigan.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Clock tower",
+    "note": "The tower over the main stone building.",
+    "x": 0.5576,
+    "y": 0.1246,
+    "w": 0.1033,
+    "h": 0.342
+   }
+  ],
+  "original": "Michigan Central Station, Bay City, Mich.",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1910-michigan-white-pine-logs.jpg",
+  "date": "c. 1910",
+  "title": "White pine logs in northern Michigan",
+  "kind": "Photograph",
+  "text": "Loggers and a team of oxen stand among cut white pine. Timber like this fed the sawmills around Bay City. Thomas Kolb's father worked in the lumber mills until he could buy 11 acres. The men here aren't our relatives.",
+  "people": [
+   34,
+   68
+  ],
+  "place": "Northern Michigan",
+  "source": "U.S. National Archives, NAID 2129576 (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Banks_of_White_Pine_Logs_in_Northern_Michigan_-_NARA_-_2129576.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Loggers and oxen",
+    "note": "Four men stand on and beside the piled logs.",
+    "x": 0.5299,
+    "y": 0.1958,
+    "w": 0.3881,
+    "h": 0.3908
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1910-st-austell-china-clay-works.jpg",
+  "date": "c. 1910",
+  "title": "Clay works near St Austell, Cornwall",
+  "kind": "Postcard",
+  "text": "White china clay was dug and washed across this part of Cornwall. St Dennis, where the Griggs lived, is in the same clay country, northwest of St Austell. Robert Grigg was a carpenter and his father farmed. The card is from long after they lived there.",
+  "people": [
+   88,
+   176,
+   44
+  ],
+  "place": "St Austell, Cornwall",
+  "source": "Postcard, collection of Mark Crombie (Flickr, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Old_printed_postcard._China_Clay_Works,_St_Austell,_Cornwall._(50627640257).jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Clay pools",
+    "note": "Pools for washing and settling the clay.",
+    "x": 0.0762,
+    "y": 0.4838,
+    "w": 0.7692,
+    "h": 0.5104
+   },
+   {
+    "label": "Chimneys",
+    "note": "Two tall stacks beside the long low building.",
+    "x": 0.3084,
+    "y": 0.0951,
+    "w": 0.5951,
+    "h": 0.2958
+   }
+  ],
+  "original": "China Clay Works, St. Austell.",
+  "english": "",
+  "unsure": "The card is undated, and about 1910 is our estimate. The public domain mark was set by the card's owner."
+ },
+ {
+  "file": "1910-teltow-station-postcard.jpg",
+  "date": "c. 1910",
+  "title": "The railway station at Teltow",
+  "kind": "Postcard",
+  "text": "Teltow is the small town outside Berlin where Friedrich Undeutsch was a master butcher. His son Karl was born there in 1875, by the tree's account. The card is from about 27 years after Friedrich died. The airplane looks drawn in.",
+  "people": [
+   48,
+   24
+  ],
+  "place": "Teltow, Germany",
+  "source": "Heimatverein Teltow (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Teltow_-_Bahnhof_-_Bild-Heimatverein_-_um_1910.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Station sign",
+    "note": "The end of the sign is cut off at the edge of the card.",
+    "x": 0.9269,
+    "y": 0.3193,
+    "w": 0.0731,
+    "h": 0.0975
+   },
+   {
+    "label": "Airplane",
+    "note": "An early airplane, probably added by the printer.",
+    "x": 0.1081,
+    "y": 0.1487,
+    "w": 0.2085,
+    "h": 0.1584
+   }
+  ],
+  "original": "Teltow. Bahnhof",
+  "english": "Teltow. Station",
+  "unsure": "The date is Commons' estimate."
+ },
+ {
+  "file": "1914-prussian-shako-examples.jpg",
+  "date": "c. 1914",
+  "title": "Prussian army caps like Georg's",
+  "kind": "Museum photograph",
+  "text": "Georg Marx wears this kind of cap, called a shako, in his 1915 photo. These are museum examples and neither one was his. The left one has an eagle plate and belonged to a rifle battalion. The right one has the Landwehr cross, which isn't on Georg's cap.",
+  "people": [
+   30
+  ],
+  "place": "Museum display, Berlin",
+  "source": "Thomas Quine, photographed in Berlin in 2013 (Flickr, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:1914_Tschako_(14870705011).jpg",
+  "licence": "CC BY 2.0, Thomas Quine (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Shako with an eagle plate",
+    "note": "The label says Model 1895/1915, Jäger Battalion No. 10, Goslar.",
+    "x": 0.1344,
+    "y": 0.1616,
+    "w": 0.3636,
+    "h": 0.5755
+   },
+   {
+    "label": "Shako with a Landwehr cross",
+    "note": "The label says Prussian Landwehr, 1914 to 1918, oilcloth.",
+    "x": 0.4783,
+    "y": 0.188,
+    "w": 0.4466,
+    "h": 0.66
+   }
+  ],
+  "original": "Tschako Modell 1895/1915, Jäger Btl. Nr. 10 Goslar\nTschako 1914 - 1918, Landwehr Preußen, Wachstuch",
+  "english": "Shako model 1895/1915, Rifle Battalion No. 10, Goslar\nShako 1914 to 1918, Prussian Landwehr, oilcloth",
+  "unsure": "The left label is small, so its wording is our best reading. The museum isn't named."
+ },
+ {
+  "file": "1915-hamilton-champion-paper-mill.jpg",
+  "date": "c. 1915",
+  "title": "The big paper mill in Hamilton, Ohio",
+  "kind": "Postcard",
+  "text": "The Champion mill stood beside the Great Miami River in Hamilton. The card calls it the largest coated paper mill in the world. Wilhelm Undeutsch and Susanna Boehm both came to this factory town in 1923. We don't know that either of them worked here.",
+  "people": [
+   12,
+   13,
+   27,
+   6
+  ],
+  "place": "Hamilton, Ohio",
+  "source": "Miami University Libraries, Bowden Postcard Collection (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Champion_Coated_Paper_Mill_(16279896881).jpg",
+  "licence": "No known copyright restrictions (Miami University Libraries, as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Caption",
+    "note": "\"The largest Coated Paper Mill in the World.\"",
+    "x": 0.0369,
+    "y": 0.0131,
+    "w": 0.479,
+    "h": 0.0835
+   },
+   {
+    "label": "Buildings along the river",
+    "note": "Railroad cars wait beside the riverside block.",
+    "x": 0.2213,
+    "y": 0.4894,
+    "w": 0.7787,
+    "h": 0.2782
+   }
+  ],
+  "original": "Champion Coated Paper Mill, Hamilton, Ohio.\nThe largest Coated Paper Mill in the World.",
+  "english": "",
+  "unsure": "The card is undated, and about 1915 is our estimate from its style."
+ },
+ {
+  "file": "1918-bay-city-third-street-bridge.jpg",
+  "date": "1918",
+  "title": "The Third Street bridge, Bay City",
+  "kind": "Book photograph",
+  "text": "This bridge crossed the Saginaw River between Bay City and West Bay City. The source says the Sage sawmill is in the background. The Arnold and Kolb farms were on the west side of the river.",
+  "people": [
+   16,
+   17,
+   32,
+   34
+  ],
+  "place": "Bay City, Michigan",
+  "source": "George E. Butterfield, ed., Bay County Past and Present (1918), Internet Archive (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Bay_County_past_and_present_(1918)_(14593126068).jpg",
+  "licence": "No known copyright restrictions (Internet Archive Book Images, as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "\"Third Street\" sign",
+    "note": "The street name is worked into the bridge frame.",
+    "x": 0.2272,
+    "y": 0.492,
+    "w": 0.2085,
+    "h": 0.0981
+   },
+   {
+    "label": "Far bank of the river",
+    "note": "A long line of buildings or lumber stacks along the shore.",
+    "x": 0,
+    "y": 0.2319,
+    "w": 0.6909,
+    "h": 0.1663
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "1918 is the date of the book. The photo may be older."
+ },
+ {
+  "file": "1920-leuna-works-one-pfennig-voucher.jpg",
+  "date": "c. 1920",
+  "title": "One-pfennig voucher from the Leuna works",
+  "kind": "Factory money",
+  "text": "The Leuna chemical works printed its own small change for use inside the plant. In 1923 Wilhelm Undeutsch, a fitter, lived in Göhlitzsch, the village right beside it. We think he may have worked there, but no record we've seen says so.",
+  "people": [
+   12
+  ],
+  "place": "Leuna, Germany",
+  "source": "Scanned from an original by 5snake5 (Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Leuna_Ammoniakwerk_-_1Pf._BASF_ND.png",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Name of the works",
+    "note": "\"Ammonia works Merseburg, Leuna plant.\"",
+    "x": 0.1406,
+    "y": 0.0559,
+    "w": 0.7278,
+    "h": 0.1229
+   },
+   {
+    "label": "Rules on the back",
+    "note": "The voucher was only good inside the works.",
+    "x": 0.1555,
+    "y": 0.6364,
+    "w": 0.678,
+    "h": 0.2331
+   }
+  ],
+  "original": "Badische Anilin- & Soda-Fabrik\nAmmoniakwerk Merseburg\nLeuna-Werk Kreis Merseburg\nGutschein über 1 Pfennig\nNo. 131314\nScheine, bei denen die Nummer ganz oder teilweise fehlt, werden nicht eingelöst.\n\nBack: Dieser Gutschein hat nur im Ammoniakwerke Gültigkeit und verliert solche, wenn er nicht innerhalb eines Monats nach erfolgter Aufforderung des Ammoniakwerkes Merseburg — durch Anschlag im Werk — eingelöst wird. Die Einlösung geschieht an den Kassestellen des Werkes.",
+  "english": "Baden Aniline and Soda Factory\nAmmonia Works Merseburg\nLeuna Works, Merseburg district\nVoucher for 1 pfennig\nNo. 131314\nNotes with the number wholly or partly missing will not be redeemed.\n\nBack: This voucher is valid only in the ammonia works. It loses its value if it isn't redeemed within one month after the Merseburg ammonia works calls it in by a notice posted in the plant. It can be redeemed at the works' cash desks.",
+  "unsure": "The voucher is undated, and about 1920 is our estimate. The two signatures aren't fully readable."
+ },
+ {
+  "file": "1925-10-28-ss-president-harding-new-york.jpg",
+  "date": "1925-10-28",
+  "title": "The ship Wilhelm Undeutsch sailed on",
+  "kind": "Photograph",
+  "text": "This is the SS President Harding in New York harbor in October 1925. Wilhelm Undeutsch crossed from Bremen on this ship in May 1923, two years earlier. The people in the foreground are watching from another boat, and none of them are our relatives.",
+  "people": [
+   12
+  ],
+  "place": "New York harbor",
+  "source": "Library of Congress, George Grantham Bain Collection, LC-B2-6461-5 (via Flickr Commons)",
+  "url": "https://www.flickr.com/photos/library_of_congress/53222117789/",
+  "licence": "No known copyright restrictions (Library of Congress, Bain News Service)",
+  "regions": [
+   {
+    "label": "SS President Harding",
+    "note": "The liner at anchor or under way, with her single striped funnel.",
+    "x": 0.3317,
+    "y": 0.182,
+    "w": 0.4781,
+    "h": 0.2206
+   },
+   {
+    "label": "Name written on the negative",
+    "note": "The photographer wrote \"Pres't Harding\" along the edge, and the date 10/28/25 appears backwards beside it.",
+    "x": 0.93,
+    "y": 0.0717,
+    "w": 0.0534,
+    "h": 0.3113
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The Library's record has no date. The date comes from the numbers on the negative, which a commenter on the Library's page also read as 10/28/25."
+ },
+ {
+  "file": "1936-leuna-works-shift-change.jpg",
+  "date": "1936",
+  "title": "Shift change at the Leuna works",
+  "kind": "Photograph",
+  "text": "Workers leave the Leuna works at the end of a shift. This was 13 years after Wilhelm Undeutsch left the village next door for America. We didn't find an open photo from the early 1920s.",
+  "people": [
+   12
+  ],
+  "place": "Leuna, Germany",
+  "source": "Bundesarchiv, Bild 111-098-065 (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_111-098-065,_Schichtwechsel_im_Leunawerk.jpg",
+  "licence": "CC BY-SA 3.0 de, Bundesarchiv, Bild 111-098-065 (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Workers heading home",
+    "note": "The crowd stretches back to the arch in the distance.",
+    "x": 0.1573,
+    "y": 0.3125,
+    "w": 0.8042,
+    "h": 0.6875
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1945-06-frankfurt-ruins-aerial.jpg",
+  "date": "1945-06",
+  "title": "Frankfurt in ruins, June 1945",
+  "kind": "Photograph",
+  "text": "This is the center of Frankfurt a month after the war in Europe ended. Jossy Fischer was 16 and her family was from the city. She later worked for the U.S. Army in Germany before leaving for America in 1951.",
+  "people": [
+   7,
+   14,
+   15
+  ],
+  "place": "Frankfurt am Main",
+  "source": "Unknown photographer, from the University of Wisconsin (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_1945_June_destructions_after_bombing_raids_old_town_aerial.JPG",
+  "licence": "Copyrighted free use (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "The cathedral",
+    "note": "Its tower still stands among the ruins.",
+    "x": 0.607,
+    "y": 0.5469,
+    "w": 0.1646,
+    "h": 0.2279
+   },
+   {
+    "label": "I.G. Farben building",
+    "note": "This large office block became a U.S. Army headquarters.",
+    "x": 0.5813,
+    "y": 0,
+    "w": 0.1543,
+    "h": 0.0651
+   },
+   {
+    "label": "Broken bridge",
+    "note": "Part of a wrecked bridge lies in the river Main.",
+    "x": 0.0617,
+    "y": 0.7357,
+    "w": 0.1903,
+    "h": 0.1823
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "We don't know where Jossy was living in June 1945. We identified the I.G. Farben building by its shape, not from the source."
+ },
+ {
+  "file": "1951-08-lower-manhattan.jpg",
+  "date": "1951-08",
+  "title": "Lower Manhattan, August 1951",
+  "kind": "Photograph",
+  "text": "This is the Wall Street end of Manhattan, seen from a Navy battleship. Jossy Fischer came to America from Frankfurt that same year and worked for a time on Wall Street.",
+  "people": [
+   7
+  ],
+  "place": "New York City",
+  "source": "U.S. Navy, from USS Wisconsin (BB-64) (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_viewes_from_USS_Wisconsin_(BB-64)_1951.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Financial district",
+    "note": "The towers around Wall Street.",
+    "x": 0.3556,
+    "y": 0.0597,
+    "w": 0.5732,
+    "h": 0.4245
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1959-05-15-tempelhof-airport.jpg",
+  "date": "1959-05-15",
+  "title": "Tempelhof airport, Berlin, in 1959",
+  "kind": "Photograph",
+  "text": "A plane is parked under Tempelhof's huge curved roof in May 1959. Bob Lee joined the U.S. Air Force around 1958 and was stationed at Tempelhof. The people in the picture aren't identified.",
+  "people": [
+   "k6"
+  ],
+  "place": "Tempelhof, Berlin",
+  "source": "Rudolf Knobloch (1914–2001), scan by Kryp (Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Berlin-06-Rudolf-Knobloch-1959.jpg",
+  "licence": "CC0, Rudolf Knobloch estate (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "The curved roof",
+    "note": "Planes could park and unload under cover.",
+    "x": 0.4655,
+    "y": 0,
+    "w": 0.5345,
+    "h": 0.5714
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "We kept only the right half of the photo. The left half is a close view of a stranger."
+ },
+ {
+  "file": "1960-valparaiso-university-postcard.jpg",
+  "date": "c. 1960",
+  "title": "Valparaiso University campus",
+  "kind": "Postcard",
+  "text": "This is the Indiana university where Norman Arnold went on a football scholarship. He played on the unbeaten 1950 team and graduated in 1953, a few years before the date given for this card.",
+  "people": [
+   4
+  ],
+  "place": "Valparaiso, Indiana",
+  "source": "L. L. Cook Company postcard N444, collection of Steven R. Shook (Flickr, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Valparaiso_University,_circa_1960_-_Valparaiso,_Indiana_(4199491429).jpg",
+  "licence": "CC BY 2.0, Steve Shook (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Notice boards",
+    "note": "Three people walk past boards covered in notices.",
+    "x": 0.207,
+    "y": 0.4301,
+    "w": 0.1812,
+    "h": 0.2264
+   },
+   {
+    "label": "Caption",
+    "note": "\"Valparaiso University, Valparaiso, Ind.\"",
+    "x": 0.1941,
+    "y": 0.8747,
+    "w": 0.3701,
+    "h": 0.1253
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The licence was given by the card's owner, not its publisher, L. L. Cook. The date is the owner's estimate."
+ },
+ {
+  "file": "1967-08-portland-old-houses.jpg",
+  "date": "1967-08",
+  "title": "Portland, Oregon, in August 1967",
+  "kind": "Photograph",
+  "text": "This is a street of old houses in Portland. The Bonneville Power Administration had recruited Stig Annestrand to the city from Sweden two months earlier. As far as we know, this isn't where he lived.",
+  "people": [
+   "k4"
+  ],
+  "place": "Portland, Oregon",
+  "source": "John Atherton (Flickr, via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Old_houses,_Portland,_Oregon_(USA),_1967_(763331239).jpg",
+  "licence": "CC BY-SA 2.0, John Atherton (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Power pole",
+    "note": "An everyday power line in the city where Stig came to work on much bigger ones.",
+    "x": 0.4463,
+    "y": 0.1164,
+    "w": 0.1001,
+    "h": 0.7458
+   },
+   {
+    "label": "Cars on the street",
+    "note": "Cars and a motorcycle parked outside.",
+    "x": 0.3536,
+    "y": 0.6531,
+    "w": 0.4299,
+    "h": 0.1808
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The street isn't named."
+ },
+ {
+  "file": "1967-portland-stadium-freeway.jpg",
+  "date": "1967",
+  "title": "Portland digging a new freeway, 1967",
+  "kind": "Photograph",
+  "text": "Crews cut the Stadium Freeway, Interstate 405, through the west side of Portland. This was the year the Bonneville Power Administration recruited Stig Annestrand to the city.",
+  "people": [
+   "k4"
+  ],
+  "place": "Portland, Oregon",
+  "source": "Federal Highway Administration (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:OR_38_I405_FHWA_1967_1032.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Freeway trench",
+    "note": "New bridges already carry cross streets over the cut.",
+    "x": 0.2913,
+    "y": 0.1242,
+    "w": 0.2893,
+    "h": 0.505
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1972-hong-kong-harbour-skyline.jpg",
+  "date": "1972",
+  "title": "The Hong Kong waterfront in 1972",
+  "kind": "Photograph",
+  "text": "Ferries wait below the office towers on Hong Kong Island, with Victoria Peak behind. Norman and Janet Arnold lived in Hong Kong for six years while he worked for Dow. We don't have their exact dates there.",
+  "people": [
+   4,
+   5
+  ],
+  "place": "Hong Kong",
+  "source": "U.S. Navy (via Wikimedia Commons)",
+  "url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Hong_Kong,_in_1972.jpg",
+  "licence": "Public domain (as stated on Wikimedia Commons)",
+  "regions": [
+   {
+    "label": "Harbor ferries",
+    "note": "Double-deck ferries at the piers.",
+    "x": 0.3958,
+    "y": 0.69,
+    "w": 0.3202,
+    "h": 0.1225
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ }
+]

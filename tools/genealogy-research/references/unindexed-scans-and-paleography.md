@@ -1,0 +1,133 @@
+# Unindexed Scans, Paleography, HTR/OCR, and Visual Verification
+
+Reviewed: 2026-11-26. Use this guide when reading unindexed archival films, parish/metric registers, revision lists, confessional lists, civil-registry volumes, or handwritten tables.
+
+## 1. Selective Saving & File Verification
+
+For a volume search, [check for record gaps](search-validation-and-continuity.md#check-for-record-gaps) before you start. [Save each image result](search-validation-and-continuity.md#save-each-image-result) before you move on. Keep image files only when needed and permitted.
+
+- **Save before leaving the page:** Preserve images/files for every material hit, contested candidate, and key exclusion. Clearly irrelevant pages usually only need a coverage-log entry—do not bulk-download entire collections for one record.
+- **Prefer official downloads** offered by the archive/viewer over screenshots. Only capture a readable screen/crop within the provider's terms; a screenshot must never substitute for prohibited copying when a viewer states contractual download restrictions.
+- **Verify every saved copy:**
+  1. Confirm the file actually opens as an image/PDF (not an HTML login, 403/503 error, or bot-check page saved with a `.jpg` extension).
+  2. Confirm it matches the exact frame, folio, and act you intended—never rely solely on network-log request order to map URLs to frames; verify headers, pagination, or act numbers on the image itself.
+  3. Compute SHA-256 checksums (`python3 scripts/hash_artifact.py FILE`) for saved artifacts and keep original files untouched.
+  4. Check several files together with `python3 scripts/hash_artifact.py FILE1 FILE2 --json`. A `duplicate_of` field identifies the first nonempty file with identical bytes. Check the actual frames before you count coverage. Keep the originals.
+- **Keep numbering schemes separate:** Record archive folio/leaf + recto/verso (`f. 12v` / `л. 12 об.`), printed page, PDF page, viewer frame, and filename separately. A file named `2515.jpg` does not prove folio 2515.
+
+### Mixed PDFs
+
+Check each relevant page for searchable text, scanned areas and handwritten additions. Compare the extracted text with the page image for column order and row boundaries. Keep the PDF page and row with each extracted entry. For example, on a two-column passenger list, check which name sits beside each age. A text search can miss an entire column or an image-only insert. Report which pages you inspected and which you searched as text alone.
+
+## 2. Navigating Unindexed Volumes and Films
+
+1. **Multi-unit microfilms / DGS groups:** One FamilySearch DGS or archival film often contains multiple distinct files (*дела*) separated by target/title frames. Always check the nearest preceding target frame and title page—do not assume the first target frame's call number applies to the middle of the film. If target-frame numbers reflect old numbering, cross-check against the archive's current inventory and retain both identifiers.
+2. **Composite & out-of-order volumes:**
+   - Bound volumes may contain multiple parishes, multiple confessions/social sections, or interleaved sections (e.g., death leaves bound among births/marriages). Position in the film alone never proves which parish or section a page belongs to—check headers, column headings, and signatures.
+   - If no index appears at the front, check the **end of the volume** and major section boundaries for yearly alphabetical indexes or age-grouped death summaries.
+   - Notice binding order clues (alphabetical by official church dedication, by deanery/*благочиние*, or by filing date).
+3. **Book numbering, dates, and yearly totals:**
+   - **Define the counting unit:** Rows, act numbers, people, and events do not always match 1:1 (twins may share a parent row with two separate sex-specific act numbers; duplicate photographs of one page do not add people).
+   - **Separate event dates from section headers:** A birth on 31 May baptized on 1 June may appear in the June section; burial may fall in the month after death. Do not assume the volume's outer year span dates an undated loose fragment.
+   - **Check handwritten year/month headers visually:** OCR frequently misreads handwritten years on printed forms. When only a day number appears next to an act, trace backward to the nearest month header and verify across act numbers and totals.
+   - **Keep three totals separate** when auditing a section: (a) the clerk's written total, (b) the arithmetic sum of column subtotals, and (c) your actual counted entries. Never invent or alter entries to force a mismatch to reconcile.
+4. **Form & regime drift:** Column layouts and languages shift across decades and border changes (e.g., Church Slavonic → Polish → Russian → Romanian → Ukrainian). Recalibrate column headers on the first page of each new form. Watch for split spreads where the left and right halves of an entry appear on separate frames, or loose correction slips inserted out of order.
+5. **Marginal notes and later endorsements:** Transcribe the full text, position, and link to the main entry. Administrative margin notes like *"issued"* / *"re-issued"* (*выслано*, *повторно*, *wydano*) should be recorded as separate administrative claims—by themselves they do **not** prove the subject was alive on that date, who requested the certificate, or how the requester was related.
+6. **Gutter / binding loss:** When a surname disappears into the tight binding gutter, you may be able to resolve it from a closely matching sister record (e.g., infant death record of the same child), provided parents, dates, and residence correlate. In the transcription, never present text reconstructed from another document as visible text on the damaged line.
+
+## 3. Visual Verification Protocol (Anti-Hallucination for Handwriting)
+
+For one field, trace the entry past any page break to the next entry number. Read only the requested field and necessary context. Cite the heading separately if it defines the event on a different page. Keep a correction with its own margin locator.
+
+Before you exclude someone, reread the name and date separately on the original. Compare each doubtful digit or letter with the same hand. Name the visible stroke that distinguishes the readings. If the stroke is missing, leave the reading open even if two readers favor it over a third.
+
+Describe the limit at the field. For a clipped edge, use “outside the crop”. For an empty cell, use “blank” only if you can see the full cell. Reserve `[illegible]` for writing you can see but cannot read. Leave missing text open.
+
+A household brace can group people with different surnames. Keep an empty surname cell blank. Expand a repetition mark only after you check its column and the preceding entry.
+
+Use the full local scan first if available. Otherwise request the smallest useful addition. For a clipped date, ask for that column with its heading and one adjacent row for alignment. For a marginal note, ask for that margin and the corresponding entry number. Answer any visible fields first.
+
+Apply this whenever a handwritten reading affects a genealogical conclusion:
+
+1. **Map structure before reading words:** Identify row boundaries, column headers, family-group brackets, and marginalia first. If headers are cropped, label columns by position rather than guessing the form type.
+2. **Preserve spatial alignment:** Never merge names across rows, shift ages from adjacent columns, or blend margin notes into the main entry. Distinguish a **blank cell**, **illegible ink**, and a **ditto mark** (`"`, `то же`, `idem`, `detto`)—always read ditto marks strictly within their own column and check across page breaks.
+3. **Inspect full-resolution crops:** Large archival scans are often downscaled in viewers or model vision inputs. Crop the target line + column header + surrounding handwriting from the original file (recording source ID and pixel coordinates). Never use AI generative upscaling/inpainting—synthesized strokes are not documentary evidence.
+4. **Paleographic comparison:**
+   - Check end-of-line word wraps even when no hyphen is written.
+   - Compare disputed letters or Roman numerals (e.g., `IX` vs. `X`, cursive `т`/`п`/`н`, `ш`/`щ`, old Latin `s`/`f`) against clear occurrences written by the **same hand** on the same page (noting that later margin notes may be in a different hand).
+   - Guard against **expectation bias**: knowing a family's surname can trick you into "seeing" it in ambiguous ink. Read the strokes independently and explicitly flag where prior knowledge influenced an uncertain reading.
+5. **High-risk short kinship words:** Misreading one abbreviated word flips an entire tree edge—double-check cursive kinship markers in full household context (e.g., `снъ` [son], `з синами` [with sons] vs. `зять` [son-in-law], `братъ`, `вдова`, `fiul/fiica lui`, `wdowa po`, `filius/filia`, `uxor`).
+6. **Faded pages:** Keep the original untouched. Test gentle contrast adjustment or individual color channels on a working copy and compare back against the raw scan; aggressive sharpening or binarization can erase thin strokes or create phantom letters.
+7. **Disputed words.** For a word that could change the conclusion, consider a blind check by a fresh reader. Provide the scan, exact locator and field to read. Withhold the index, earlier transcription and expected answer. Ask the reader to confirm the volume, image and entry against the source before comparison.
+   - If the reader saw an index or prior guess, record that exposure and describe the review as nonblind. State any limits, such as a missing header or lack of a second reader.
+   - Keep both readings if they differ. Count all readings of one scan under one `independence_group`. Neither repeated guesses nor a matching file hash can validate the text.
+
+### Exact transcription and optional reading copy
+
+Carry doubtful letters, digits and names through the translation. Preserve the contributor's original brackets. Put your own explanation outside the quote. If you cannot tell who added a mark, say so.
+
+> Family copy, line 4: “nació [abril] 18?4”. The family supplied the brackets.
+>
+> Translation: “born [April] 18?4”. The third digit remains uncertain.
+
+If two readers disagree, lead with the single shared original. Pair each reading with the reader and locator before you choose between them. Compare the same line and hand. Keep both readings in one source group.
+
+> Vale act 7, line 3. Jo read “1852” on frame 18. Kit read “1857” on the rescan, frame 24. The year remains Unresolved.
+
+For a diplomatic transcription, keep the line breaks, spelling, punctuation and abbreviations. Use line numbers or table cells to locate changes. Mark deletions, insertions and changes of hand where visible. Keep stamps and later notes distinct from the original text. Explain editorial brackets if the source also uses brackets.
+
+In this fictional letter, brackets mark line numbers and editorial notes.
+
+```text
+[1] I left St. Mary’s on
+[2] [crossed out: 12] [above: 13] Apr. with [tentative: Ada]
+[3] for [illegible]
+```
+
+If the user requests a reading copy, give it separately. Link each change to its line. For line 2, explain the choice of 13 over 12 and the expansion of “Apr.” to “April”. Keep the uncertainty about Ada and the destination in both versions.
+
+## 4. Fast Scanning of Uniform Series
+
+### Column-strip contact sheets (`scripts/scan_montage.py`)
+When scanning hundreds of uniform pages (e.g., the parents' column in a metric book, head-of-household line in census cards, or title headers in an unindexed revision volume), crop the same fractional box from each frame into labeled contact strips:
+
+```bash
+python3 scripts/scan_montage.py scans_dir/ --out strips/ --box 0.05,0.10,0.95,0.28 --half auto --contrast 1.3 [--step 2]
+```
+
+- Use Pillow and a separate output directory. Resolve duplicate frame numbers before sampling. The label preserves leading zeroes and identifies the actual half before rotation. In `auto` mode, expect `right` on a landscape spread and `full` on a portrait page. A strip label identifies a frame, not a folio.
+- Test `--box` on 2–3 sample frames first to ensure wrapped surnames are not clipped.
+- **Contact strips are for triage only, never final reading:** Open every candidate frame at full resolution to verify the complete entry and surrounding context.
+- Record frames obscured by inserts/damage, duplicate shots, and any skipped frames in your coverage notes.
+- Use small batches for display (e.g., 12–24 frames per strip). Save the result for each frame as you inspect it.
+
+### Fuzzy search in local HTR/OCR outputs (`scripts/htr_search.py`)
+When a volume has local machine-recognized text (PAGE XML, ALTO XML, JSON, or UTF-8 TXT—one file per page, e.g., from Transkribus or an HTR model like `achimrabus/crnn-ctc-russian` for historical Russian scripts), rank candidate pages with:
+
+```bash
+python3 scripts/htr_search.py recognized_pages/ --term "Kulesza|Кулеша|Кулеш" --term "Иван|Іван" --min-terms 1 --json
+```
+
+- Add `--locations` to locate the best match for each term. Count nonempty transcription lines from one. A wrapped name can span two lines, such as `[lines=2-3]` or `"transcription_lines": [2, 3]` in JSON. Use these numbers to find the text. Cite the verified image and entry separately.
+- Keep at least three letters per variant after normalization and stemming. Remove empty alternatives. Check shorter names against the image. Keep `--max-edits` below the shortest search stem. Inspect the original spelling even at zero edits. The helper also joins words across soft and nonbreaking hyphens.
+- Use `--top 0` for counts alone. In JSON, check `input_coverage_complete` before you interpret a miss. This flag covers supplied inputs only. Review failures and pages without text. For embedded NULs, check the text encoding before you set `--encoding`.
+- Group equivalent spellings in one option, such as `--term 'Łukasz|Lukasz'`. Separate groups cannot share a normalized stem.
+- Supply each script explicitly, for example `--term 'Ivanov|Иванов'`. Fuzzy matching tolerates small spelling errors. It cannot supply a transliteration. Check pages in unsupported scripts by eye. Treat empty folders as gaps.
+- Supply one `Page` per XML file. For PAGE XML, expect line text from `Unicode`, then `PlainText` if needed. If both are empty, check the first available reading per `Word`. Treat missing words as gaps.
+- Pure Python stdlib; handles hyphenated line breaks, Cyrillic/Latin homoglyphs, pre-reform Cyrillic (`ѣ`→`е`, `і`/`ї`→`и`, `ѳ`→`ф`, `ъ`/`ь` removal), Latin diacritics, and adjectival surname endings.
+- **Multiple co-occurring terms** (surname + given name + village) rescue pages where a rare surname was garbled by HTR.
+- **Triage only:** Matched words on one page may belong to different acts; verify every hit on the scan image. Zero HTR hits never proves absence—record the HTR tool/version, pages without text, and visually check narrow high-probability windows.
+
+## 5. Record-Type-Specific Reading Tactics
+
+| Historical record type | Key structural traps & reading tactics |
+|---|---|
+| **Two-sided cards and forms** | Compare identifiers on both sides before pairing adjacent images. Keep front A17 and back B17 separate if those are card numbers. If you cannot verify a match, cite each side separately. On a draft card, distinguish registration from military service. Record a named contact as a contact unless the source states a relationship. |
+| **Revision lists** (*revizskie skazki*, 1719–1858) | Early revisions (I–III) often omit peasant surnames—chain backward from a later revision where the family is identified using "age at previous revision", household composition, movement notes, and estate/owner/department (*ведомство*). Yard numbers are NOT permanent across revisions. Villages split across multiple landlords appear in separate books. Check alias village names marked *"тож"* (*"Village A, also B"*). In alphabetical indexes, verify whether numbers refer to folio, entry (*сказка*), or soul count. |
+| **Confessional lists** (*ispovednye vedomosti*) | Check whether crossed-out household members moved to the separate **military & military-families section** (crossing out alone does not prove death!). Read household wording strictly: *"widow of X"* names her husband, *"her children"* links them to her—verify paternity separately. Compare consecutive years for copied text vs. fresh counts and check how young children are included before making negative inferences. |
+| **Pre-marital examinations** (*brachnye obyski*, *examen sponsorum*) | Filed as separate series alongside metric books and often survive when marriage registers are lost. Rich in parents' names, ages, residences, social status, and whether parents were living—but they record **intent/inquiry**, not the wedding itself; verify marriage completion via marriage register or later records, and check whether ages/dates were copied from attached birth certificates. |
+| **Early civil / ZAGS registers & indexes (1919–1940s)** | Village-council books may cover neighboring hamlets of a former volost; check the former volost center or district ZAGS bureau. Distinguish **event date** from **registration date** (delayed and restored acts appear in later-year volumes). Check separate volumes by month, office, or restored acts. In early Soviet birth acts, check fields for length of parents' cohabitation, marriage order, and number of children born/living; in death acts, verify whether the informant was a relative or an institution. |
+| **Transitional 1917–1925 registers** | Church and civil books ran in parallel; check archive inventories for both series and verify calendar style per book. Terms like *"citizen"* (*гражданин*) or *"civil wife"* (*гражданская жена*) must be read against neighboring entries—do not infer marriage registration status from one word alone. |
+| **Church conversions / re-admissions** | Converts (e.g., Old Believers joining Orthodoxy) may appear in the **births section** with adult ages under chrismation/admission entries—read the event text carefully so an adult conversion date is never logged as a birth date. |
+| **Census and household enumerations read through an index** | Separate the relationship the enumerator wrote (*relation to head*) from kinship a site derives between household members; a derived link is not a recorded one. Lines next to the person on the sheet are not household members unless the household numbering says so; follow a household across the sheet boundary. Keep a blank field apart from a written *"None"*. A birth year computed from an age is approximate. When index fields contradict each other (*"never married"* beside an age at first marriage), read the line against the column headings on the image before using either, and say *"index only"* when the image was not read. |
+| **Printed directories & serialized indexes** | Distinguish the index's publication year from the record's event year, and an entry/announcement number (e.g., *Senatskie Obyavleniya*, conviction bulletins) from a page number. When OCR text layers of older PDFs have shifted font encodings (garbled characters), verify on the page image rather than trusting text search. |

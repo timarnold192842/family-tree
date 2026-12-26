@@ -1,0 +1,7 @@
+beautifulsoup4
+pillow
+playwright
+# only to redraw map sheets:
+# numpy
+# opencv-python-headless
+# cairocffi

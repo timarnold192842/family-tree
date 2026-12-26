@@ -1,0 +1,642 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    12288,
+    6144
+   ],
+   "claim": "Gall Undeutsch the elder died at the start of 1619, and his elder son, also Gall, was then running a mill at Unterreichenau; his younger son was Thomas.",
+   "grade": "probable",
+   "matches": "Name; death early 1619 (tree 1 Feb 1619); Wallengrün; son Gallus at Unterreichenau",
+   "conflicts": "Modern local-history article based on the original court and tax books; the originals themselves were not seen.",
+   "source": "Kai Hering, same series, Teil 8, Erdachsenkurier 8/2025, citing Hauptstaatsarchiv Dresden, Obersteuerkollegium and Gerichtsbuch AG Pausa Nr. 061",
+   "url": "https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0",
+   "read": "page",
+   "date_of_record": "1619",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    12288,
+    6144
+   ],
+   "claim": "After the elder Gall's death the two brothers agreed to run half of the Wallengrün mill each, and Gall gave Thomas 200 gulden.",
+   "grade": "probable",
+   "matches": "Same family as above",
+   "conflicts": "The page does not say which Unterreichenau mill Gall ran. Modern local-history article based on the original court and tax books; the originals themselves were not seen.",
+   "source": "Kai Hering, same series, Teil 8, Erdachsenkurier 8/2025, citing Hauptstaatsarchiv Dresden, Obersteuerkollegium and Gerichtsbuch AG Pausa Nr. 061",
+   "url": "https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0",
+   "read": "page",
+   "date_of_record": "1619",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    6144
+   ],
+   "claim": "Gallus Undeutsch died about 1641, leaving a mill at Unterreichenau run by his son Caspar (born 1617), half the Wallengrün mill and half a farm there.",
+   "grade": "probable",
+   "matches": "Name; death 1641; place; son Caspar born 1617: all as in the tree",
+   "conflicts": "The article dates the death as six years after his brother's in 1635. Modern local-history article based on the original court and tax books; the originals themselves were not seen.",
+   "source": "Kai Hering, same series, Teil 9, Erdachsenkurier 9/2025, citing Hauptstaatsarchiv Dresden files",
+   "url": "https://ol.wittich.de/titel/2902/ausgabe/9/2025/artikel/00000000000049440861-OL-2902-2025-37-9-0",
+   "read": "page",
+   "date_of_record": "1641",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    12288
+   ],
+   "claim": "In 1583 the brothers Gallus and Jacob Undeutsch were taxed as owners of the Wallengrün mill.",
+   "grade": "probable",
+   "matches": "Name, place, period",
+   "conflicts": "Modern local-history article based on the original court and tax books; the originals themselves were not seen.",
+   "source": "Kai Hering, same series, Teil 8, Erdachsenkurier 8/2025, citing Hauptstaatsarchiv Dresden, Obersteuerkollegium and Gerichtsbuch AG Pausa Nr. 061",
+   "url": "https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0",
+   "read": "page",
+   "date_of_record": "1583",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    24576
+   ],
+   "claim": "The first miller named at Wallengrün is Jobst Undeutsch, in a 1542 tax list; he died about 1583, the year Gallus and Jacob appear as owners.",
+   "grade": "contradicts",
+   "matches": "Place and period",
+   "conflicts": "The tree makes a Jacob (1524-1580) the father of Gallus. In the article Jacob is Gallus's brother and Jobst looks like the earlier generation, but it does not state that Jobst was their father.",
+   "source": "Kai Hering, same series, Teil 8, Erdachsenkurier 8/2025, citing Hauptstaatsarchiv Dresden, Obersteuerkollegium and Gerichtsbuch AG Pausa Nr. 061",
+   "url": "https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0",
+   "read": "page",
+   "date_of_record": "1542",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    1536,
+    768,
+    3072
+   ],
+   "claim": "The miller who sold the Zebaothsmühle to his son Simon on 13 April 1731, and died in December 1737, was Caspar Undeutsch (1662-1737), not Simon.",
+   "grade": "contradicts",
+   "matches": "Tree has a Caspar born 1662 as Simon's brother; its death date for Simon, 7 Dec 1737, is the month Caspar died; Simon b. 1707 would have been 24 at the 1731 sale",
+   "conflicts": "Assumes the buyer is the Simon born 1707. The article gives no birth year for him. Modern local-history article based on the original court and tax books; the originals themselves were not seen.",
+   "source": "Kai Hering, 'Einige Ergänzungen zur Geschichte der Pausaer Weidamühlen (Teil 5)', Erdachsenkurier (Pausa-Mühltroff), 14 March 2025, pp. 22-23, citing Hauptstaatsarchiv Dresden 10036 Loc. 33806; 10040 Rep. Ia Nr. 3276 and Rep. IVb Nr. 574; 12613 GB AG Pausa Nr. 043, 044 and GB AG Plauen Nr. 235",
+   "url": "https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf",
+   "read": "page",
+   "date_of_record": "1731-04-13",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    1536
+   ],
+   "claim": "Simon Undeutsch became owner of the Unterreichenau mill by 1688, sold it to his brother Caspar for 600 gulden, and by 1697 lived at the mill of the Rössnitz manor.",
+   "grade": "probable",
+   "matches": "Name, mill, 1688 date fits Weiss index no. 5687",
+   "conflicts": "This makes him the brother of our ancestor rather than the ancestor. Modern local-history article based on the original court and tax books; the originals themselves were not seen.",
+   "source": "Kai Hering, 'Einige Ergänzungen zur Geschichte der Pausaer Weidamühlen (Teil 5)', Erdachsenkurier (Pausa-Mühltroff), 14 March 2025, pp. 22-23, citing Hauptstaatsarchiv Dresden 10036 Loc. 33806; 10040 Rep. Ia Nr. 3276 and Rep. IVb Nr. 574; 12613 GB AG Pausa Nr. 043, 044 and GB AG Plauen Nr. 235",
+   "url": "https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf",
+   "read": "page",
+   "date_of_record": "1697",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    3072
+   ],
+   "claim": "Simon Undeutsch, named as a mill owner at Unterreichenau in 1681 and 1683, died on 29 March 1683.",
+   "grade": "probable",
+   "matches": "Day and month match the tree exactly; place; sons Simon and Caspar",
+   "conflicts": "The tree says 1682. The article cites Steiniger for the date. The 1683 mill survey lists him as owner, which suits 1683 better.",
+   "source": "Kai Hering, 'Einige Ergänzungen zur Geschichte der Pausaer Weidamühlen (Teil 5)', Erdachsenkurier (Pausa-Mühltroff), 14 March 2025, pp. 22-23, citing Hauptstaatsarchiv Dresden 10036 Loc. 33806; 10040 Rep. Ia Nr. 3276 and Rep. IVb Nr. 574; 12613 GB AG Pausa Nr. 043, 044 and GB AG Plauen Nr. 235",
+   "url": "https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf",
+   "read": "page",
+   "date_of_record": "1683-03-29",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    1536,
+    3072
+   ],
+   "claim": "The Zotzmühle, Zobsmühle, Zebaothsmühle and today's Schlottenmühle at Unterreichenau are one mill.",
+   "grade": "confirmed",
+   "matches": "The local mill site states the name changes; Hering uses 'Zobs Mühle' for the Zebaothsmühle; Steiniger's contents list equates Zebaothsmühle and Schlottenmühle",
+   "conflicts": "",
+   "source": "Mühlenviertel Vogtland, Schlottenmühle page",
+   "url": "https://burgstein.de/schlottenmuehle-unterreichenau.html",
+   "read": "page",
+   "date_of_record": "1683",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    6144
+   ],
+   "claim": "Gallus Undeutsch bought the upper mill (Oertelsmühle) at Unterreichenau, which first appears in a purchase contract of 1614.",
+   "grade": "probable",
+   "matches": "Name; place; date fits Gallus, b. 1584, m. 1612",
+   "conflicts": "The page does not say outright that the 1614 contract was his purchase, nor which Gallus.",
+   "source": "Vogtland tourism entry 'Obere Mühle (Oertelsmühle)', Outdooractive",
+   "url": "https://www.outdooractive.com/de/poi/vogtland/obere-muehle-oertelsmuehle-/48127760/",
+   "read": "page",
+   "date_of_record": "1614",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    1536
+   ],
+   "claim": "The 1683 mill survey lists Hanns Undeutzsch at Oberreichenau and Caspar and Simon Unteutsch at Unterreichenau.",
+   "grade": "probable",
+   "matches": "Name, mill, date",
+   "conflicts": "Bernsgrün marriage of 21 Nov 1688 belongs to the Simon who moved to Rössnitz (see the 1697 finding).",
+   "source": "Index of Vogtland millers nos. 5685-5687, from Volkmar Weiss",
+   "url": "https://www.muelsengrund.de/genealogie/Mueller%20und%20Muellerssoehne/u.htm",
+   "read": "page",
+   "date_of_record": "1683",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    3072,
+    6144,
+    12288
+   ],
+   "claim": "A modern book devotes a page (p. 38) to the Undeutsch family, millers on five mills of the upper Weida from the late 1500s into the 1800s.",
+   "grade": "probable",
+   "matches": "Surname, area, period",
+   "conflicts": "The five are not named in the description.",
+   "source": "Günter Steiniger, Mühlen im Weidatal, 6th ed. 2024, publisher's description",
+   "url": "https://www.verlag-rockstuhl.de/Muehlen-im-Weidatal",
+   "read": "page",
+   "date_of_record": "2024",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    27
+   ],
+   "claim": "Theresa Boehm of Deutschkreutz, 1874-1962, is buried in St. Stephen's Cemetery, Hamilton, Ohio.",
+   "grade": "probable",
+   "matches": "Name; birth year (tree about 1874); home town; burial at Hamilton",
+   "conflicts": "Compiled list; does not name her children or maiden name.",
+   "source": "Burgenland Bunch, Burgenländers Honored and Remembered, Ohio list",
+   "url": "https://the-burgenland-bunch.org/BH&R/homelinks/data/oh-names.htm",
+   "read": "page",
+   "date_of_record": "1962",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    13,
+    27
+   ],
+   "claim": "Hamilton had a whole colony from Deutschkreutz: about 28 people from that one small town are listed as buried in St. Stephen's Cemetery, one as early as 1913.",
+   "grade": "probable",
+   "matches": "Town; Hamilton",
+   "conflicts": "It shows a community, not who sponsored Susanna.",
+   "source": "Burgenland Bunch, Ohio list",
+   "url": "https://the-burgenland-bunch.org/BH&R/homelinks/data/oh-names.htm",
+   "read": "page",
+   "date_of_record": "1913",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    13,
+    27,
+    26
+   ],
+   "claim": "Two other Boehm women from Deutschkreutz are buried there: Theresa Fuchs (1896-1961) and Marie Artner (1898-1980). Marie is very probably her sister Mária, who married Stefan Artner in 1917. Theresa may be another.",
+   "grade": "lead",
+   "matches": "Maiden name; home town; Hamilton; ages fit a mother born in 1874",
+   "conflicts": "No parents given. Boehm was a common name.",
+   "source": "Burgenland Bunch, Ohio list",
+   "url": "https://the-burgenland-bunch.org/BH&R/homelinks/data/oh-names.htm",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    13,
+    27
+   ],
+   "claim": "St. Stephen's in Hamilton was a parish founded by German settlers in 1830, the oldest Catholic parish in Butler County.",
+   "grade": "confirmed",
+   "matches": "Same parish name as Theresa's cemetery",
+   "conflicts": "Membership of the family is not proved.",
+   "source": "Wikipedia, St. Stephen Church and Rectory",
+   "url": "https://en.wikipedia.org/wiki/St._Stephen_Church_and_Rectory",
+   "read": "page",
+   "date_of_record": "1830",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    192
+   ],
+   "claim": "The Schkölen manor archive has a file on a licence for the lower mill (Untermühle) at Schkölen, granted to Gottfried Krebs in 1753.",
+   "grade": "lead",
+   "matches": "Place; type of mill",
+   "conflicts": "Before Gottlob Undeutsch's time; no Undeutsch named.",
+   "source": "Landesarchiv Sachsen-Anhalt, H 203 (Gutsarchiv Schkölen), Nr. 83",
+   "url": "https://recherche.landesarchiv.sachsen-anhalt.de/Query/detail.aspx?ID=2453190",
+   "read": "page",
+   "date_of_record": "1753",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    3072
+   ],
+   "claim": "The surname is recorded in the Vogtland from 1539. Name specialists cited in a forum favour 'undeutlich', someone who spoke unclearly, over 'not German'.",
+   "grade": "lead",
+   "matches": "Surname, region",
+   "conflicts": "Forum post citing V. Hellfritzsch, Familiennamenbuch des sächsischen Vogtlandes (1992), p. 208, and a message from Prof. Udolph; book not seen.",
+   "source": "Ahnenforschung.net, 'FN Undeutsch', Nov 2019",
+   "url": "https://forum.ahnenforschung.net/forum/thread/154526-fn-undeutsch/",
+   "read": "page",
+   "date_of_record": "1539",
+   "story_value": 2
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    6144
+   ],
+   "event": "work",
+   "year": 1614,
+   "name": "Oertelsmühle (Obere Mühle), Unterreichenau",
+   "lat": 50.584742,
+   "lon": 11.983466,
+   "precision": "building",
+   "basis": "https://www.outdooractive.com/de/poi/vogtland/obere-muehle-oertelsmuehle-/48127760/"
+  },
+  {
+   "person_ids": [
+    12288,
+    24576
+   ],
+   "event": "work",
+   "year": 1583,
+   "name": "Wallengrüner Mühle, Wallengrün",
+   "lat": 50.598398,
+   "lon": 11.984324,
+   "precision": "building",
+   "basis": "https://www.outdooractive.com/de/poi/vogtland/wallengruener-muehle/48058585/"
+  },
+  {
+   "person_ids": [
+    3072,
+    1536,
+    768
+   ],
+   "event": "work",
+   "year": 1683,
+   "name": "Zebaothsmühle (Schlottenmühle), Hauptstraße 10, Unterreichenau",
+   "lat": 50.584742,
+   "lon": 11.983466,
+   "precision": "village",
+   "basis": "Village-level only, borrowed from the Oertelsmühle; real position not found. Address: https://burgstein.de/schlottenmuehle-unterreichenau.html"
+  },
+  {
+   "person_ids": [
+    192
+   ],
+   "event": "birth",
+   "year": 1781,
+   "name": "Oberreichenau, near Pausa",
+   "lat": 50.575,
+   "lon": 11.985,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close"
+  },
+  {
+   "person_ids": [
+    769,
+    1538,
+    1539
+   ],
+   "event": "residence",
+   "year": 1712,
+   "name": "Pausa, Vogtland",
+   "lat": 50.5817,
+   "lon": 11.9975,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close"
+  },
+  {
+   "person_ids": [
+    1536
+   ],
+   "event": "marriage",
+   "year": 1688,
+   "name": "Bernsgrün",
+   "lat": 50.572,
+   "lon": 12.068,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close; event: https://www.muelsengrund.de/genealogie/Mueller%20und%20Muellerssoehne/u.htm"
+  },
+  {
+   "person_ids": [
+    1536
+   ],
+   "event": "residence",
+   "year": 1697,
+   "name": "Rössnitz (manor mill)",
+   "lat": 50.51,
+   "lon": 12.05,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close; event: https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf"
+  },
+  {
+   "person_ids": [
+    384,
+    385
+   ],
+   "event": "marriage",
+   "year": 1770,
+   "name": "Strassberg, near Plauen",
+   "lat": 50.476,
+   "lon": 12.083,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close; event from tree only"
+  },
+  {
+   "person_ids": [
+    192
+   ],
+   "event": "death",
+   "year": null,
+   "name": "Schkölen, Thuringia",
+   "lat": 51.0333,
+   "lon": 11.8167,
+   "precision": "village",
+   "basis": "https://en.wikipedia.org/wiki/Schk%C3%B6len ; before Sept 1848"
+  },
+  {
+   "person_ids": [
+    194
+   ],
+   "event": "death",
+   "year": null,
+   "name": "Luckenwalde",
+   "lat": 52.0903,
+   "lon": 13.1675,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close; before Sept 1848"
+  },
+  {
+   "person_ids": [
+    96,
+    97
+   ],
+   "event": "residence",
+   "year": 1848,
+   "name": "Behrenstrasse, Berlin",
+   "lat": 52.5153,
+   "lon": 13.385,
+   "precision": "street",
+   "basis": "Approximate centre from general knowledge; check before zooming in close; from the 1848 marriage entry"
+  },
+  {
+   "person_ids": [
+    48
+   ],
+   "event": "baptism",
+   "year": 1849,
+   "name": "Dreifaltigkeitskirche, Berlin (destroyed)",
+   "lat": 52.5117,
+   "lon": 13.3858,
+   "precision": "street",
+   "basis": "Approximate centre from general knowledge; check before zooming in close; event from tree"
+  },
+  {
+   "person_ids": [
+    48
+   ],
+   "event": "marriage",
+   "year": 1874,
+   "name": "Neukünkendorf, Brandenburg",
+   "lat": 53.0,
+   "lon": 13.93,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close; event from tree"
+  },
+  {
+   "person_ids": [
+    48,
+    24
+   ],
+   "event": "residence",
+   "year": 1883,
+   "name": "Teltow",
+   "lat": 52.4022,
+   "lon": 13.2706,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close"
+  },
+  {
+   "person_ids": [
+    48
+   ],
+   "event": "death",
+   "year": 1883,
+   "name": "Charité, Berlin",
+   "lat": 52.5253,
+   "lon": 13.3779,
+   "precision": "building",
+   "basis": "Approximate centre from general knowledge; check before zooming in close"
+  },
+  {
+   "person_ids": [
+    12,
+    24,
+    25
+   ],
+   "event": "birth",
+   "year": 1900,
+   "name": "Erfurt",
+   "lat": 50.9787,
+   "lon": 11.0328,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close"
+  },
+  {
+   "person_ids": [
+    24
+   ],
+   "event": "residence",
+   "year": 1923,
+   "name": "Gotha",
+   "lat": 50.9489,
+   "lon": 10.7018,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close"
+  },
+  {
+   "person_ids": [
+    12
+   ],
+   "event": "residence",
+   "year": 1923,
+   "name": "Göhlitzsch, Leuna",
+   "lat": 51.322,
+   "lon": 12.01,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close"
+  },
+  {
+   "person_ids": [
+    13,
+    27
+   ],
+   "event": "birth",
+   "year": 1904,
+   "name": "Deutschkreutz (Németkeresztúr)",
+   "lat": 47.6017,
+   "lon": 16.6281,
+   "precision": "village",
+   "basis": "https://en.wikipedia.org/wiki/Deutschkreutz"
+  },
+  {
+   "person_ids": [
+    12,
+    13,
+    6
+   ],
+   "event": "residence",
+   "year": 1930,
+   "name": "Hamilton, Ohio",
+   "lat": 39.3995,
+   "lon": -84.5613,
+   "precision": "village",
+   "basis": "Approximate centre from general knowledge; check before zooming in close"
+  },
+  {
+   "person_ids": [
+    27
+   ],
+   "event": "residence",
+   "year": null,
+   "name": "St. Stephen Church, Hamilton (parish link not proved)",
+   "lat": 39.4016,
+   "lon": -84.5604,
+   "precision": "building",
+   "basis": "https://en.wikipedia.org/wiki/St._Stephen_Church_and_Rectory"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    1536,
+    1537,
+    3074,
+    768
+   ],
+   "problem": "The tree probably has the wrong father for Simon (b. 1707). It names Simon (b. 1664), husband of Catharina Müller. The records point to his brother Caspar (1662-1737).",
+   "evidence": "Court books cited by Hering: Simon sold the mill to Caspar by 1697 and moved to Rössnitz. Caspar sold it to his own son Simon on 13 April 1731 and died in December 1737. The tree gives that death date, 7 Dec 1737, to Simon and to Catharina as well. Hering suggests the Rössnitz uncle may have left no male heir. https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf",
+   "suggested_fix": "Show Caspar Undeutsch (1662-1737) as the probable father, wife unknown. Move Simon and Catharina Müller to uncle and aunt. Recast the 1688 wedding story to match. Confirm with the 1707 Pausa baptism."
+  },
+  {
+   "person_ids": [
+    24,
+    48,
+    49
+   ],
+   "problem": "The site calls Rosa Pilssarz Karl's probable mother. The tree has Friedrich marrying Pauline Auguste Schenke on 5 July 1874 at Neukünkendorf, 13 months before Karl's birth on 10 Aug 1875.",
+   "evidence": "tree_facts.json, person 48, compared with the 1883 death record naming Rosa as wife. Rosa could be a later wife. The marriage record was not seen here.",
+   "suggested_fix": "Call Pauline Auguste Schenke the more likely mother and Rosa the wife in 1883, until Karl's 1875 Teltow birth record is seen."
+  },
+  {
+   "person_ids": [
+    24576,
+    24577,
+    12288
+   ],
+   "problem": "The tree's father for the elder Gallus, Jacob (1524-1580), is doubtful.",
+   "evidence": "The 1583 tax register names Gallus and Jacob as brothers. Jobst, miller at Wallengrün from 1542, died about 1583. https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0",
+   "suggested_fix": "Mark the parent as uncertain, perhaps Jobst Undeutsch."
+  },
+  {
+   "person_ids": [
+    3072
+   ],
+   "problem": "Death year 1682 is probably 1683.",
+   "evidence": "Same day and month, 29 March 1683, in Steiniger as cited by Hering. https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf",
+   "suggested_fix": "Use 29 March 1683."
+  },
+  {
+   "person_ids": [
+    6158,
+    6159
+   ],
+   "problem": "Impossible dates: married 13 Feb 1624, but born 1620 and 1625.",
+   "evidence": "tree_facts.json",
+   "suggested_fix": "Drop the marriage date. It may belong to an earlier couple."
+  }
+ ],
+ "stories": [
+  {
+   "title": "Two brothers and half a mill each",
+   "year": "1619",
+   "facts": [
+    "Gall Undeutsch of Wallengrün died early in 1619 without a will. https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0",
+    "His sons Gall and Thomas agreed to run half the mill each. Gall already had a mill at Unterreichenau. https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0",
+    "Thomas received 200 gulden, two cows and a young ox. https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0",
+    "By the time Gall died, about 1641, war had reached the Vogtland. His half owed 781 gulden, no heir would pay 400 for it, and it went to the court. https://ol.wittich.de/titel/2902/ausgabe/9/2025/artikel/00000000000049440861-OL-2902-2025-37-9-0"
+   ],
+   "why": "Real detail from court books on two generations already in the tree."
+  },
+  {
+   "title": "Two new shirts a year",
+   "year": "1731",
+   "facts": [
+    "On 13 April 1731 Caspar Undeutsch sold the Unterreichenau mill to his son Simon. https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf",
+    "He kept a home there for life, fishing in the millrace and two new shirts a year. https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf",
+    "The price was 80 gulden in cash, 300 counted as the son's inheritance and 400 left in the mill for the other heirs. https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf",
+    "When Caspar died in December 1737 the children fell out over the money and the court settled it. https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf"
+   ],
+   "why": "The best story in this branch. It depends on accepting Caspar as Simon's father."
+  },
+  {
+   "title": "Why Hamilton? A town from home",
+   "year": "1923",
+   "facts": [
+    "About 28 people from Deutschkreutz are listed in St. Stephen's Cemetery, Hamilton, one of them buried by 1913. https://the-burgenland-bunch.org/BH&R/homelinks/data/oh-names.htm",
+    "Theresa Boehm of Deutschkreutz, 1874-1962, is among them. https://the-burgenland-bunch.org/BH&R/homelinks/data/oh-names.htm",
+    "So are two women born Boehm there in 1896 and 1898. https://the-burgenland-bunch.org/BH&R/homelinks/data/oh-names.htm"
+   ],
+   "why": "Answers why Susanna and her mother came to Hamilton. It does not explain why Wilhelm was already bound there."
+  }
+ ],
+ "not_found": [
+  "No record found linking Johann Gottlob (b. 1781 Oberreichenau) to the mill tenant Gottlob who died at Schkölen. That link is still unproved. Searched the Weiss index letters U and E, and M only to entry 4013; plus web searches.",
+  "No Undeutsch in the Weiss index for Rosina Eisenschmidt. It has two Eisenschmidt millers: Michael, of Unterweischlitz, m. Kürbitz 1707, and Georg, m. Elsterberg 1712. No link to Rosina is shown.",
+  "Which Schkölen mill he rented was not found. Only the Untermühle (1753 file) is documented here.",
+  "Hering's parts 1-4, 6 and 7 were not found online. The June 2025 PDF was searched and has no visible mill article. Part 10 (Nov 2025) follows other families. Part 6 probably continues the Zebaothsmühle after 1737 and matters most.",
+  "The five Undeutsch mills are not named in Steiniger's description. Mills with documented Undeutsch millers are Wallengrün, Oertelsmühle, Zebaothsmühle, Pausa town mill (tenant from 1688) and a mill at Oberreichenau (1683). That makes five, but matching them to his five is our inference.",
+  "William's thesis title, publications, professional society record and Navy ship were not found in web searches. The University of Delaware 1950 abstracts page does not list names.",
+  "No obituary, employer, club or directory entry found free online for Wilhelm or Susanna.",
+  "NOT CHECKED: Berlin, Teltow and Erfurt address books; Greenwood and St. Stephen's grave pages; Lätsch, Pilssarz, Förster.",
+  "Not opened because of a bot or human check: gedbas search, Deutsche Digitale Bibliothek search, Library of Congress page image. v-weiss.de could not be fetched.",
+  "Web pages were mostly read through a text-extraction tool that paraphrases. Someone should read Hering's articles in full before the site quotes them."
+ ],
+ "leads": [
+  "Butler County Press, Hamilton, 17 Dec 1943, p. 3: Library of Congress full-text search returns this page for 'Undeutsch'. Not read, so the hit could be a scanning error. https://www.loc.gov/resource/sn83045012/1943-12-17/ed-1/?sp=3&q=undeutsch",
+  "Kai Hering, Weidamühlen series, especially part 6 (probably April or May 2025) and the piece in Erdachsenkurier 33/3, 10 March 2023. Ask the Pausa-Mühltroff town office or SLUB Dresden: https://katalog.slub-dresden.de/id/0-73921554X",
+  "Steiniger, Mühlen im Weidatal, p. 38 (Undeutsch family overview) and pp. 9-39 (the upper mills). https://www.verlag-rockstuhl.de/Muehlen-im-Weidatal",
+  "Pausa church books: baptism 2 May 1707 (names Simon's father), baptism 10 May 1781 (Johann Gottlob), and any later note on where he went.",
+  "Schkölen church books: burial of the mill tenant Gottlob Undeutsch before Sept 1848, with age and birthplace; baptism 6 June 1819 of Gottlob Louis. These would settle the weakest link.",
+  "Landesarchiv Sachsen-Anhalt, H 203 Gutsarchiv Schkölen: look for mill leases 1800-1848 near Nr. 83. https://recherche.landesarchiv.sachsen-anhalt.de/Query/detail.aspx?ID=2453190",
+  "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 043, 044, 061 and GB AG Plauen Nr. 235: the 1697 and 1731 sales and the 1619 settlement.",
+  "Teltow civil birth record, Aug 1875, for Karl Undeutsch: names his mother.",
+  "Ohio death certificate for Theresa Boehm, Hamilton, 1962, and Hamilton Journal-News obituary: parents, children and church. Also the 1961 and 1980 obituaries of Theresa Fuchs and Marie Artner, to test whether they were Susanna's sisters.",
+  "University of Delaware library and ProQuest for William's dissertation; National Archives for his Navy service. The tree already cites Navy muster rolls on Ancestry, which should name his ship."
+ ]
+}

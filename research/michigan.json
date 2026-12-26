@@ -1,0 +1,468 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    44
+   ],
+   "claim": "A photograph captioned 'W. Griggs, Merritt', showing a man with a full beard, was printed among the 'Representative Citizens of Bay County' in 1896; he is probably William M. Grigg.",
+   "grade": "probable",
+   "matches": "Township (Merritt), initial and surname; the look of a mature man fits William, 54 or 55 in 1896; the only W. Grigg on the same book's Merritt land map is 'Wm Grigg'.",
+   "conflicts": "Caption spells it Griggs and gives no age. His son Will J. (born 1874) was about 22. A comparison with a family photo would settle it.",
+   "source": "The County of Bay, Michigan: maps, history, illustrations and statistics (Bay City: D.A. Bullock & Co., 1896), portrait page, third row, far right",
+   "url": "https://archive.org/details/2911273.0001.001.umich.edu/page/n102/mode/1up",
+   "read": "image",
+   "date_of_record": "1896",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    44
+   ],
+   "claim": "In 1896 Wm Grigg owned 40 acres in Merritt Township: the northeast quarter of the southeast quarter of section 3.",
+   "grade": "confirmed",
+   "matches": "Name and township; William is in Merritt in the 1880 census already cited on the site.",
+   "conflicts": "No house is drawn on this 40. A tie mark may join it to the unnamed 40 to the southwest, which has a house; that reading is uncertain.",
+   "source": "The County of Bay, Michigan: maps, history, illustrations and statistics (Bay City: D.A. Bullock & Co., 1896), p. 28, Map of Merritt, T13N R6E",
+   "url": "https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up",
+   "read": "image",
+   "date_of_record": "1896",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    44,
+    88
+   ],
+   "claim": "In 1896 a Robert Grigg owned 200 acres near William: 40 acres with a house in section 3 (southwest corner) and 160 acres in section 2 (southwest quarter).",
+   "grade": "probable",
+   "matches": "Surname and adjoining sections; the tree gives William a brother Robert, born 1850.",
+   "conflicts": "The map does not state the relationship. This cannot be William's father (88), who the tree says died in 1866.",
+   "source": "The County of Bay, Michigan: maps, history, illustrations and statistics (Bay City: D.A. Bullock & Co., 1896), p. 28, Map of Merritt",
+   "url": "https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up",
+   "read": "image",
+   "date_of_record": "1896",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    46
+   ],
+   "claim": "In 1896 Frederick Kleinert owned 40 acres in section 17 of Merritt Township, with a house, close to Munger; a 'Frederich Kleinhart' held another 40 in the same section.",
+   "grade": "confirmed",
+   "matches": "Name and township; the tree has him living in Merritt in 1880 and dying there in 1914.",
+   "conflicts": "The two spellings may be one man or two. Other Kleinerts (Chas, Carl, August) owned land nearby and in Portsmouth.",
+   "source": "The County of Bay, Michigan: maps, history, illustrations and statistics (Bay City: D.A. Bullock & Co., 1896), p. 28, Map of Merritt",
+   "url": "https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up",
+   "read": "image",
+   "date_of_record": "1896",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    42,
+    21
+   ],
+   "claim": "A Henry Zallmann owned land in the north half of section 35, Merritt Township, in 1896; he may be a relative of Michael Zoellman.",
+   "grade": "lead",
+   "matches": "Similar surname and same township only.",
+   "conflicts": "Relationship unknown.",
+   "source": "The County of Bay, Michigan: maps, history, illustrations and statistics (Bay City: D.A. Bullock & Co., 1896), p. 28, Map of Merritt",
+   "url": "https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up",
+   "read": "image",
+   "date_of_record": "1896",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    44,
+    45
+   ],
+   "claim": "The gravestones of William M. Grigg (1841-1929, 'Father') and Martha J. Grigg (1846-1929, 'Mother') are transcribed at Pine Ridge Cemetery, with son Will J. (1874-1961).",
+   "grade": "confirmed",
+   "matches": "Both names, birth years and death years match the tree.",
+   "conflicts": "Already cited on the site; listed only because it was re-read.",
+   "source": "Pine Ridge Cemetery transcription, Bay County MIGenWeb",
+   "url": "https://bay.migenweb.org/pineridgeghi.html",
+   "read": "page",
+   "date_of_record": "1929",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    152,
+    76
+   ],
+   "claim": "In 1777 Erdmann Pommerening held half-farm no. 24 at Gruenewald, with three children at home: Christian, 14, Hans Juergen, 7, and Maria Elisabeth, 15.",
+   "grade": "confirmed",
+   "matches": "Father Erdmann, son Christian and village match the tree; the numbering, names and margin note match the separate study of Gruenewald's farm owners.",
+   "conflicts": "Christian's age gives a birth about 1763, not the tree's 1759. The list does not name the mother. The village heading page of the transcript was not viewed; the village is identified by the matching farm numbers.",
+   "source": "Transcript of the 1777 lists of subjects on the Glasenapp estates, Kreis Neustettin (Pommerscher Greif e.V.), PDF page 9, entry 24",
+   "url": "https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf",
+   "read": "image",
+   "date_of_record": "1777",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    152
+   ],
+   "claim": "The 1777 list says what stood on Erdmann's farm: winter grain already sown, plus stores of barley, oats and a little buckwheat; he and his neighbour Michel Pommerening also shared a former farm.",
+   "grade": "confirmed",
+   "matches": "Same entry as above.",
+   "conflicts": "Some units are illegible in the transcript.",
+   "source": "Transcript of the 1777 lists of subjects on the Glasenapp estates, Kreis Neustettin (Pommerscher Greif e.V.), PDF page 9, entries 23-24",
+   "url": "https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf",
+   "read": "image",
+   "date_of_record": "1777",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    76,
+    77
+   ],
+   "claim": "Christian Pommerening, half-farmer at Gruenewald and son of Erdmann, married a Luebke as his second wife in 1805 and died in 1837.",
+   "grade": "confirmed",
+   "matches": "Father Erdmann, wife's surname, marriage year 1805, death year 1837 and village all match the tree.",
+   "conflicts": "The author warns there were two half-farmers named Christian Pommerening of about the same age (the other died 1831), so some entries could be swapped. Wife's first name is not given.",
+   "source": "Notes on the 1777 inhabitants list of Gruenewald, compared with the Gramenz church book 1794-1858 (Pommerscher Greif e.V.), no. 24",
+   "url": "https://www.pommerscher-greif.de/wp-content/uploads/2023/08/Hofbesitzer_Gruenewald_1813.pdf",
+   "read": "image",
+   "date_of_record": "1794-1858",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    76
+   ],
+   "claim": "Christian Pommerening had an earlier wife, also a Luebke, whom he married before 1794.",
+   "grade": "probable",
+   "matches": "Same entry as the 1805 marriage.",
+   "conflicts": "Subject to the two-Christians warning.",
+   "source": "Notes on the 1777 inhabitants list of Gruenewald, compared with the Gramenz church book 1794-1858 (Pommerscher Greif e.V.), no. 24",
+   "url": "https://www.pommerscher-greif.de/wp-content/uploads/2023/08/Hofbesitzer_Gruenewald_1813.pdf",
+   "read": "image",
+   "date_of_record": "before 1794",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    4
+   ],
+   "claim": "Norm Arnold played on Valparaiso University's 1950 football team, which was unbeaten in the regular season, went to the Cigar Bowl in Tampa, and is in the university's athletics Hall of Fame as a team.",
+   "grade": "confirmed",
+   "matches": "Name and university match; his obituary says he had a Valparaiso football scholarship and graduated in 1953, and the tree cites 1950 and 1951 Valparaiso yearbooks.",
+   "conflicts": "The roster gives 'Norm' and no hometown.",
+   "source": "Valparaiso University Athletics Hall of Fame, 1998-99, 1950 Football Team",
+   "url": "https://www.valpoathletics.com/athletics/hofmembers/1998-99/2930/1950-football-team-/",
+   "read": "page",
+   "date_of_record": "1950",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    4
+   ],
+   "claim": "Valparaiso lost the Cigar Bowl to La Crosse State 47-14 on January 1, 1951, at Phillips Field, Tampa, before about 12,000 people.",
+   "grade": "confirmed",
+   "matches": "Event matches the Hall of Fame page.",
+   "conflicts": "Neither page says whether Norm played in the game.",
+   "source": "Wikipedia, 1950 La Crosse State Indians football team",
+   "url": "https://en.wikipedia.org/wiki/1950_La_Crosse_State_Indians_football_team",
+   "read": "page",
+   "date_of_record": "1951-01-01",
+   "story_value": 2
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    44,
+    45,
+    22
+   ],
+   "event": "residence",
+   "year": 1896,
+   "name": "William Grigg's 40 acres, NE 1/4 of SE 1/4, section 3, Merritt Township, Michigan",
+   "lat": 43.5564,
+   "lon": -83.7386,
+   "precision": "street",
+   "basis": "1896 plat (https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up). Position calculated from section lines, taking Munger (43.5220, -83.7733, USGS via Wikipedia) as the anchor; expect an error of up to about 300 m"
+  },
+  {
+   "person_ids": [
+    44
+   ],
+   "event": "residence",
+   "year": 1896,
+   "name": "Robert Grigg's 40 acres with house, SW corner of section 3, Merritt Township, Michigan",
+   "lat": 43.5528,
+   "lon": -83.7536,
+   "precision": "street",
+   "basis": "1896 plat (https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up). Position calculated from section lines, taking Munger (43.5220, -83.7733, USGS via Wikipedia) as the anchor; expect an error of up to about 300 m. Probable brother of William"
+  },
+  {
+   "person_ids": [
+    46,
+    47,
+    23
+   ],
+   "event": "residence",
+   "year": 1896,
+   "name": "Frederick Kleinert's 40 acres with house, NW 1/4 of section 17, Merritt Township, Michigan",
+   "lat": 43.5338,
+   "lon": -83.791,
+   "precision": "street",
+   "basis": "1896 plat (https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up). Position calculated from section lines, taking Munger (43.5220, -83.7733, USGS via Wikipedia) as the anchor; expect an error of up to about 300 m"
+  },
+  {
+   "person_ids": [
+    46
+   ],
+   "event": "residence",
+   "year": 1896,
+   "name": "Frederich Kleinhart's 40 acres, SW 1/4 of NE 1/4, section 17, Merritt Township, Michigan",
+   "lat": 43.531,
+   "lon": -83.7835,
+   "precision": "street",
+   "basis": "1896 plat (https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up). Position calculated from section lines, taking Munger (43.5220, -83.7733, USGS via Wikipedia) as the anchor; expect an error of up to about 300 m"
+  },
+  {
+   "person_ids": [
+    20,
+    21,
+    10,
+    11
+   ],
+   "event": "residence",
+   "year": 1910,
+   "name": "Munger, Merritt Township, Bay County, Michigan",
+   "lat": 43.522,
+   "lon": -83.7733,
+   "precision": "village",
+   "basis": "Tree census entries for Merritt Township; coordinates of Munger from https://en.wikipedia.org/wiki/Munger,_Michigan. Farm location not found"
+  },
+  {
+   "person_ids": [
+    4
+   ],
+   "event": "residence",
+   "year": 1950,
+   "name": "Valparaiso University, Valparaiso, Indiana",
+   "lat": 41.46,
+   "lon": -87.04,
+   "precision": "village",
+   "basis": "https://www.valpoathletics.com/athletics/hofmembers/1998-99/2930/1950-football-team-/; coordinates approximate, general knowledge"
+  },
+  {
+   "person_ids": [
+    4
+   ],
+   "event": "work",
+   "year": 1951,
+   "name": "Phillips Field, Tampa, Florida (Cigar Bowl)",
+   "lat": 27.945,
+   "lon": -82.465,
+   "precision": "village",
+   "basis": "https://en.wikipedia.org/wiki/1950_La_Crosse_State_Indians_football_team; event is a football game; coordinates approximate, general knowledge"
+  },
+  {
+   "person_ids": [
+    152,
+    76,
+    38,
+    77
+   ],
+   "event": "residence",
+   "year": 1777,
+   "name": "Gruenewald, Kreis Neustettin, Pomerania",
+   "lat": 53.85,
+   "lon": 16.45,
+   "precision": "region",
+   "basis": "https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf; coordinates are the Gramenz area (the village was very near Gramenz per https://mypomerania.com/grunewald-neustettin-land-records-mutterrolle/); exact village not geocoded"
+  },
+  {
+   "person_ids": [
+    153,
+    38
+   ],
+   "event": "baptism",
+   "year": 1824,
+   "name": "Gramenz (now Grzmiaca), Pomerania",
+   "lat": 53.84,
+   "lon": 16.43,
+   "precision": "village",
+   "basis": "Tree fact; approximate town centre from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    42,
+    43
+   ],
+   "event": "marriage",
+   "year": 1851,
+   "name": "Gollub (now Golub-Dobrzyn), West Prussia",
+   "lat": 53.11,
+   "lon": 19.05,
+   "precision": "village",
+   "basis": "Tree fact; approximate town centre from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    88,
+    89,
+    90,
+    91,
+    180,
+    181
+   ],
+   "event": "burial",
+   "year": 1866,
+   "name": "Delaware, Middlesex County, Ontario",
+   "lat": 42.91,
+   "lon": -81.42,
+   "precision": "village",
+   "basis": "Tree fact; approximate town centre from general knowledge, not from a page read"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    76
+   ],
+   "problem": "Christian Pommerening's birth and death are placed in Gruenewald, Maerkischer Kreis, North Rhine-Westphalia, and his birth is given as 1759.",
+   "evidence": "The 1777 list has him aged 14 on his father's farm on the Glasenapp estates in Pomerania (https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf); the Gramenz church book study has him there until his death in 1837 (https://www.pommerscher-greif.de/wp-content/uploads/2023/08/Hofbesitzer_Gruenewald_1813.pdf).",
+   "suggested_fix": "Place: Gruenewald, Kreis Neustettin, Pomerania. Birth: about 1763."
+  },
+  {
+   "person_ids": [
+    153,
+    152,
+    76
+   ],
+   "problem": "Barbara Maria Glasenapp may not be Christian's mother.",
+   "evidence": "The tree dates her marriage to Erdmann to November 3, 1783, but Christian was already 14 in 1777 (https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf). The marriage place in the tree ('Gdansk u Poland, Military') is a different place altogether.",
+   "suggested_fix": "Show her as Erdmann's wife, with Christian's mother unproven, until the marriage record is read. If the 1783 date is wrong, she could still be his mother."
+  },
+  {
+   "person_ids": [
+    304,
+    152
+   ],
+   "problem": "Claus Hinrich Pommerening, born October 7, 1713, is given as father of Erdmann, born about 1730.",
+   "evidence": "The son would have been born when the father was about 16 or 17; no source ties him to Gruenewald. Tree dates only.",
+   "suggested_fix": "Do not show him. Treat Erdmann as the earliest known Pommerening."
+  },
+  {
+   "person_ids": [
+    307
+   ],
+   "problem": "Marie Elisabeth Beduhn of Gramenz has a baptism in Schleswig-Holstein attached.",
+   "evidence": "Different region from every other event in her entry. Beduhn is a documented Gruenewald surname (https://www.pommerscher-greif.de/wp-content/uploads/2023/08/Hofbesitzer_Gruenewald_1813.pdf).",
+   "suggested_fix": "Drop the baptism."
+  },
+  {
+   "person_ids": [
+    20
+   ],
+   "problem": "Carl Arndt's records point to two different places: Wolfshagen in the Uckermark, and the Neuruppin / Alt Ruppin area.",
+   "evidence": "The tree itself has a baptism at Neuruppin on May 25, 1850, a birth at Alt Ruppin in 1852, and record collections from Ostprignitz-Ruppin. There is also a Wolfshagen in the Prignitz, nearer Neuruppin (general knowledge, not checked in a record). The baptism image was not available to me.",
+   "suggested_fix": "Do not state 'Uckermark' as settled. Re-read the baptism image for parish and parents."
+  },
+  {
+   "person_ids": [
+    20,
+    21
+   ],
+   "problem": "Several passenger lists cannot all be the same people: Carl arriving 1866, 1872, 1882, 1886 and 1890; Florentine 1873, 1879 and 1882.",
+   "evidence": "The tree has them marrying in Bay City on October 3, 1875 and living there in 1880. Carl also has a 1930 Indiana census entry although he died in 1925.",
+   "suggested_fix": "Keep only arrivals before October 1875; remove the 1930 census."
+  },
+  {
+   "person_ids": [
+    23,
+    22
+   ],
+   "problem": "Ernest Grigg's two wives named Emma are merged.",
+   "evidence": "The tree has Emma Kleinert dying April 15, 1908, yet gives her censuses from 1910 to 1950 and a son born in 1914; Ernest married Emma Plesdonath on January 3, 1912.",
+   "suggested_fix": "Move 1912 and later records, and Walter (born 1914), to Emma Plesdonath."
+  },
+  {
+   "person_ids": [
+    44
+   ],
+   "problem": "William Grigg has English records that belong to other men: Royal Navy 1871, Kent 1851, Devon 1861, St Agnes 1891, St Austell 1901.",
+   "evidence": "He is in Ontario in 1852 and 1871 and in Merritt Township in 1880, 1894, 1900 and 1910 by the tree's own entries; the 1896 map also has him in Merritt (https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up).",
+   "suggested_fix": "Remove the English records after 1841."
+  },
+  {
+   "person_ids": [
+    88
+   ],
+   "problem": "Robert Grigg has two marriages eight months apart (May 16, 1835 to Mary Ann Varcoe; January 16, 1836 to Mary Ann Meager) and English censuses for 1851 and 1861 while also in Ontario.",
+   "evidence": "Tree dates only. He would have had to be widowed and remarried within eight months, which is possible but unproven. The two marriages could belong to two Robert Griggs.",
+   "suggested_fix": "Say 'the tree gives three marriages' rather than state it as fact; check both Cornish entries."
+  },
+  {
+   "person_ids": [
+    36
+   ],
+   "problem": "August Draves's birthplace of Middle Franconia, Bavaria, does not fit the rest of his entry.",
+   "evidence": "The tree has him marrying in Neustettin county, Pomerania, in 1866 with children born from 1867; an 1854 New York arrival also does not fit.",
+   "suggested_fix": "Give his birthplace as unknown, probably Pomerania; drop the 1854 arrival. The same applies to Caroline's Bavarian birthplace (37)."
+  }
+ ],
+ "stories": [
+  {
+   "title": "The unbeaten season",
+   "year": "1950",
+   "facts": [
+    "Norm Arnold is on the roster of Valparaiso's 1950 football team, unbeaten in the regular season. https://www.valpoathletics.com/athletics/hofmembers/1998-99/2930/1950-football-team-/",
+    "It is the only Valparaiso team to reach a postseason bowl, by the Hall of Fame page's account (check whether that is still true). https://www.valpoathletics.com/athletics/hofmembers/1998-99/2930/1950-football-team-/",
+    "They lost the Cigar Bowl in Tampa to La Crosse State, 47-14, on New Year's Day 1951, before about 12,000 people. https://en.wikipedia.org/wiki/1950_La_Crosse_State_Indians_football_team"
+   ],
+   "why": "Norm was 19. It turns 'football scholar' into a real season, and the whole team is in the Hall of Fame."
+  },
+  {
+   "title": "A face for William Grigg",
+   "year": "1896",
+   "facts": [
+    "The 1896 county atlas prints a portrait captioned 'W. Griggs, Merritt'. https://archive.org/details/2911273.0001.001.umich.edu/page/n102/mode/1up",
+    "The same book's map shows Wm Grigg's 40 acres in section 3, near Robert Grigg's 200 acres. https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up"
+   ],
+   "why": "Probably a photograph of Janet's great-grandfather, the boy from St Dennis. Say 'probably' until someone compares it with a family photo."
+  },
+  {
+   "title": "Farm number 24",
+   "year": "1777",
+   "facts": [
+    "A list of a Pomeranian lord's subjects names Erdmann Pommerening, half-farmer, with Christian, 14, Hans Juergen, 7, and Maria Elisabeth, 15. https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf",
+    "It counts his sown winter grain, barley, oats and buckwheat. https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf",
+    "Christian's name was later added in the margin as holder of the farm, probably in 1813. https://www.pommerscher-greif.de/wp-content/uploads/2023/08/Hofbesitzer_Gruenewald_1813.pdf"
+   ],
+   "why": "A household snapshot a year after American independence, and the oldest document found for this branch."
+  }
+ ],
+ "not_found": [
+  "Alma Draves's father (Herman or Henry): no obituary, church page or family history found by web search. The site's evidence still rests on the 1900 and 1910 censuses. The Zion Lutheran, Beaver Township photo page (migenweb.org tsphoto) covers only five stones, none Draves.",
+  "Ernest Grigg: no birthday article, obituary, exact birth date, occupation or account of the 1932 trip in two web searches. The open web does not carry the Bay City Times for the 1970s that I could find.",
+  "Griggs and Erwins in Middlesex County: the volunteer 1851 Caradoc census transcription (freepages.rootsweb.com/~granniesgarden/genealogy/Granny2/caradoc1.html) refuses automated visitors, so I stopped. No Find a Grave page for the Erwins or Robert Grigg surfaced. WikiTree Grigg-1150 is a different Robert (buried St Dennis 1867), not ours. WikiTree Grigg-107 could not be read today.",
+  "Arthur Arndt and Mable Grigg's work: nothing found in one search.",
+  "Carl Arndt: not named on the 1896 Merritt map in any part I could read (the bottom right corner of section 36 was covered). No emigration or baptism page found. The 1916 atlas pages would not load.",
+  "Arndt and Zoellman graves at Reese: not in the interment.net Denmark Township listing.",
+  "Zoellmann of Klein Radowisk: no published transcript found, only catalogue entries for the Gollub church books.",
+  "Draves: not on the 1896 atlas, because the Beaver Township map is missing from the scanned copy.",
+  "Norman's Dow career and Janet's published history: nothing beyond the obituaries already cited, in one search."
+ ],
+ "leads": [
+  "1916 Bay County atlas (Monroe & Learman), item 2743406.0001.001.umich.edu: open in an ordinary browser and look at Merritt for Arndt, Grigg and Kleinert, and Beaver for Herman and Henry Draves. https://archive.org/details/2743406.0001.001.umich.edu",
+  "1916 Beaver Township map as two images, for Draves farms: https://bay.migenweb.org/1916beaver.html",
+  "Hixson plat book of Bay County (about 1920-1940), public domain: https://d.lib.msu.edu/maps/277 (seen in search results only)",
+  "Bay City Times, August 1979 obituary and birthday pieces around May 1, 1976-1979 for Ernest Grigg: ask the Bay County Library obituary service; Kevin's Newspapers.com login may also cover it.",
+  "Michigan birth record for Alma Draves, July 1897, and her 1917 and 1947 marriage records: Kevin's Ancestry already cites 'Michigan Birth Records 1867-1914'. The father's name on that image answers the Herman or Henry question. The 1895 marriage in the tree names Henry, so read that image too.",
+  "1851 Caradoc Township census transcription, for a person to open and search for Grigg and Erwin: https://freepages.rootsweb.com/~granniesgarden/genealogy/Granny2/caradoc1.html",
+  "Gramenz church book 1794-1945 (holds the 1805 marriage, August's 1824 baptism and Christian's 1837 death): https://www.werelate.org/wiki/Source:Gramenz,_Pommern,_Preu%C3%9Fen,_Germany._Kirchenbuch,_1794-1945 (seen in search results only)",
+  "Gruenewald land registers (Mutterrolle), two untranscribed volumes linked from: https://mypomerania.com/grunewald-neustettin-land-records-mutterrolle/",
+  "Gollub church books, Archion: https://www.archion.de/en/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-briesen-provinz-westpreussen/gollub (seen in search results only)"
+ ]
+}

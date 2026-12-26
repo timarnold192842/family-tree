@@ -1,0 +1,963 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    28,
+    56,
+    57
+   ],
+   "claim": "Alexander Wilhelm Fischer was born in Fulda at eight in the morning on 2 September 1868 and baptized the next day in the cathedral parish.",
+   "grade": "confirmed",
+   "matches": "Full name, birth date, town and both parents agree with his 1892 marriage",
+   "conflicts": "The father is a dyer's assistant here and a machine attendant later; same man, shown by the death entries",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1865-1898 (2-06), p. 30, no. 371",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=33",
+   "read": "image",
+   "date_of_record": "1868-09-03",
+   "story_value": 2,
+   "image_files": [
+    "research/img/1868-09-02-baptism-371-alexander-wilhelm-fischer-fulda-dom-left.jpg",
+    "research/img/1868-09-02-baptism-371-alexander-wilhelm-fischer-fulda-dom-right.jpg",
+    "research/img/1868-09-02-baptism-371-alexander-wilhelm-fischer-fulda-dom-page30.jpg"
+   ],
+   "transcription_original": "371. D. XVII. No 905. Lengsfelder Gemeinde in Mieth / den zweiten September früh acht Uhr / den folgenden Tag / Alexander Wilhelm Fischer, Sohn des Adolph Fischer, Färbergehilfen und der Maria Anna Reiz kopulirt am 22. dieses Monats / Alexander Wilhelm Reiz Bruder der Mutter / 2 K. der Mutter 1. des Vaters",
+   "translation_en": "No. 371. District XVII, no. 905, Lengsfeld ward, rented. Born 2 September, 8 a.m.; baptized the following day. Alexander Wilhelm Fischer, son of Adolph Fischer, dyer's assistant, and Maria Anna Reiz, married on the 22nd of this month. Godfather: Alexander Wilhelm Reiz, the mother's brother. Second child of the mother, first of the father.",
+   "doubtful": "none material",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=33"
+  },
+  {
+   "person_ids": [
+    56,
+    57,
+    112,
+    113,
+    114,
+    115
+   ],
+   "claim": "Adolph Fischer, a dyer's assistant, married Maria Anna Reiz in the Marienkapelle, Fulda, on 22 September 1868, twenty days after their son was born; the entry names all four parents.",
+   "grade": "confirmed",
+   "matches": "The baptism of 2 September cites this wedding date; both birth dates agree with their own baptisms",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1843-1873 (3-03), p. 132, no. 696",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=134",
+   "read": "image",
+   "date_of_record": "1868-09-22",
+   "story_value": 3,
+   "image_files": [
+    "research/img/1868-09-22-marriage-696-adolph-fischer-maria-anna-reiz-fulda-dom-left.jpg",
+    "research/img/1868-09-22-marriage-696-adolph-fischer-maria-anna-reiz-fulda-dom-right.jpg",
+    "research/img/1868-09-22-marriage-696-adolph-fischer-maria-anna-reiz-fulda-dom-page132.jpg"
+   ],
+   "transcription_original": "696. Adolph Fischer, Färbergehilfe, lediger ehelicher Sohn des verstorbnen Franz Wilhelm Fischer Maurers von hier und seiner noch lebenden zweiten Frau und Witwe Anna Barbara Therese zu Dam̄ersbach gebornen Kircher, hier am 24. October 1845 geboren / Maria Anna Reiz, ledige, eheliche hier am 15. Mai 1847 geborene Tochter des Taglöhners Simon Reiz und der Maria Anna gebornen Ulmicher / Amtsgericht Abth. I am 31. August 1868 / ... den zwei und zwanzigsten September in der Mariakapelle vor den Zeugen Anton Kircher von Petersberg und Simon Reiz von hier.",
+   "translation_en": "Adolph Fischer, dyer's assistant, single, legitimate son of the late Franz Wilhelm Fischer, mason of this place, and his still living second wife and widow Anna Barbara Therese nee Kircher, born in Dammersbach; he was born here 24 October 1845. Maria Anna Reiz, single, born here 15 May 1847, legitimate daughter of the day laborer Simon Reiz and Maria Anna nee Ulmicher. Married 22 September in the Marienkapelle before Anton Kircher of Petersberg and Simon Reiz of this place.",
+   "doubtful": "Reiz clear here; name of chapel read Mariakapelle",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=134"
+  },
+  {
+   "person_ids": [
+    56,
+    112,
+    113
+   ],
+   "claim": "Adolph Fischer was born in Fulda on 24 October 1845 and baptized on the 26th; a margin note gives his death on 5 March 1884.",
+   "grade": "confirmed",
+   "matches": "Birth date and both parents agree with his marriage; death date with the death register",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1842-1864 (2-05), p. 59, no. 435",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-05/?pg=64",
+   "read": "image",
+   "date_of_record": "1845-10-26",
+   "story_value": 1,
+   "image_files": [
+    "research/img/1845-10-24-baptism-435-adolph-fischer-fulda-dom-left.jpg",
+    "research/img/1845-10-24-baptism-435-adolph-fischer-fulda-dom-right.jpg",
+    "research/img/1845-10-24-baptism-435-adolph-fischer-fulda-dom-page59.jpg"
+   ],
+   "transcription_original": "435. daselbst Dist. XIII. Nr. 661. / vier und zwanzigster October, Nachts 11 Uhr / Domkirche den 26. October / ehelicher Sohn: Adolph Fischer / Franz Wilhelm Fischer, Maurer, und dessen 2te Ehefrau Anna Barbara Theresia geb. Kircher aus Dammersbach / Adolph König, ledig, aus Dammersbach / [margin] Starb am 5. März 1884.",
+   "translation_en": "Born 24 October at 11 p.m., District XIII no. 661; baptized in the cathedral 26 October. Legitimate son Adolph Fischer; parents Franz Wilhelm Fischer, mason, and his second wife Anna Barbara Theresia nee Kircher of Dammersbach. Godfather Adolph König, single, of Dammersbach. Margin: died 5 March 1884.",
+   "doubtful": "König",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-05/?pg=64"
+  },
+  {
+   "person_ids": [
+    57,
+    114,
+    115
+   ],
+   "claim": "Maria Anna Reiz was born in Fulda on 15 May 1847 and baptized the next day; a margin note gives her death in December 1883.",
+   "grade": "confirmed",
+   "matches": "Birth date and both parents agree with her marriage; death with the death register",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1842-1864 (2-05), p. 87, no. 579",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-05/?pg=92",
+   "read": "image",
+   "date_of_record": "1847-05-16",
+   "story_value": 1,
+   "image_files": [
+    "research/img/1847-05-15-baptism-579-maria-anna-reiz-fulda-dom.jpg",
+    "research/img/1847-05-15-baptism-579-maria-anna-reiz-fulda-dom-page87.jpg"
+   ],
+   "transcription_original": "579. Fulda District XVI No 865. / fünfzehnter Mai, Morgens 4 Uhr. / Domkirche 16. Mai. / Maria Anna Reiz eheliche Tochter / Simon Reiz Taglöhner und Maria Anna, geborne Ullmicher. / Maria Anna Halbleib von Zirkenbach. / II. Kind. Starb am 18. Dezemb. 1883.",
+   "translation_en": "Born 15 May, 4 a.m., District XVI no. 865; cathedral, 16 May. Maria Anna Reiz, legitimate daughter of Simon Reiz, day laborer, and Maria Anna nee Ullmicher. Godmother Maria Anna Halbleib of Zirkenbach. Second child. Died 18 December 1883.",
+   "doubtful": "In the margin, day 18 is overwritten; the death register confirms it",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-05/?pg=92"
+  },
+  {
+   "person_ids": [
+    57,
+    56
+   ],
+   "claim": "Maria Anna Fischer nee Reiz, wife of the machine attendant Adolph Fischer, died in Fulda on 18 December 1883, aged 36.",
+   "grade": "confirmed",
+   "matches": "Birth date 15 May 1847, maiden name, husband and his trade",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, deaths 1867-1908 (4-04), p. 113, no. 1794",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=116",
+   "read": "image",
+   "date_of_record": "1883-12-18",
+   "story_value": 2,
+   "image_files": [
+    "research/img/1883-12-18-death-1794-maria-anna-fischer-geb-reiz-fulda-dom.jpg"
+   ],
+   "transcription_original": "1794. D. XVIII. No 928 in Mieth Altenhöfer Mittelgemeinde / Maria Anna Fischer Ehefrau des Maschinenwärters Adolph Fischer geborene Reiz / hier am 15. Mai 1847. / den achtzehnten Dezember abends um halb vier Uhr / den ein und zwanzigsten [cause of death column not copied]",
+   "translation_en": "Maria Anna Fischer nee Reiz, wife of the machine attendant Adolph Fischer; born here 15 May 1847; died 18 December at half past three in the afternoon; buried on the 21st.",
+   "doubtful": "Altenhöfer",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=116"
+  },
+  {
+   "person_ids": [
+    56,
+    57
+   ],
+   "claim": "Adolph Fischer, stoker and widower of Maria Anna Reiz, died in Fulda on 5 March 1884, aged 38, eleven weeks after his wife.",
+   "grade": "confirmed",
+   "matches": "Birth date 24 October 1845, wife, same house no. 928",
+   "conflicts": "Called Heizer (stoker) here and Maschinenwärter in 1883 and 1892",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, deaths 1867-1908 (4-04), p. 114, no. 1806",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=117",
+   "read": "image",
+   "date_of_record": "1884-03-05",
+   "story_value": 3,
+   "image_files": [
+    "research/img/1884-03-05-death-1806-adolph-fischer-fulda-dom.jpg"
+   ],
+   "transcription_original": "1806. D. XVIII. No 928. in Mieth Altenhöf. Mittelgemeinde / Adolph Fischer, Heizer, Wittwer der verstorbenen Maria Anna gebornen Reiz. / hier 24. October 1845. / am fünften März nachmittags um zwei Uhr / den achten [cause of death column not copied]",
+   "translation_en": "Adolph Fischer, stoker, widower of the late Maria Anna nee Reiz; born here 24 October 1845; died 5 March at two in the afternoon; buried on the 8th.",
+   "doubtful": "Heizer",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=117"
+  },
+  {
+   "person_ids": [
+    56,
+    57
+   ],
+   "claim": "Their youngest child, Anna Maria Theresia Fischer, born 30 November 1883, died on 7 April 1884, a month after her father.",
+   "grade": "confirmed",
+   "matches": "Both parents, described as dead, and the same house no. 928",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, deaths 1867-1908 (4-04), p. 115, no. 1813",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=118",
+   "read": "image",
+   "date_of_record": "1884-04-07",
+   "story_value": 2,
+   "image_files": [
+    "research/img/1884-04-07-death-1813-anna-maria-theresia-fischer-fulda-dom.jpg"
+   ],
+   "transcription_original": "1813. D. XVII[I]. No 928 in Mieth Altenhöf. Mittelgemeinde / Anna Maria Theresia Fischer, eheliche Tochter der verstorbenen Eltern des Heizers Adolph Fischer und der Maria Anna gebornen Reiz / hier am 30. November 1883. / den siebenten April morgens vier Uhr / den neunten",
+   "translation_en": "Anna Maria Theresia Fischer, legitimate daughter of the late stoker Adolph Fischer and Maria Anna nee Reiz; born here 30 November 1883; died 7 April at 4 a.m.; buried on the 9th.",
+   "doubtful": "hour (vier)",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=118"
+  },
+  {
+   "person_ids": [
+    56,
+    57
+   ],
+   "claim": "Alexander had a brother Johann Paul, born 28 June 1872, who died on 29 July 1872.",
+   "grade": "confirmed",
+   "matches": "Both parents named; godfather Johann Paul Reiz",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1865-1898 (2-06), p. 60, no. 788",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=63",
+   "read": "image",
+   "date_of_record": "1872-06-29",
+   "story_value": 0,
+   "image_files": [
+    "research/img/1872-06-28-baptism-788-johann-paul-fischer-fulda-dom.jpg"
+   ],
+   "transcription_original": "788. ... den acht und zwanzigsten Juni früh vier Uhr / den neun und zwanzigsten / Johann Paul Fischer, ehelicher Sohn des Taglöhners Adolph Fischer und der Maria Anna gebornen Reiz / Johann Paul Reiz ledig dahier / 4. K. Starb am 29. Juli 1872.",
+   "translation_en": "Born 28 June, 4 a.m., baptized the 29th: Johann Paul Fischer, legitimate son of the day laborer Adolph Fischer and Maria Anna nee Reiz. Godfather Johann Paul Reiz, single. Fourth child. Died 29 July 1872.",
+   "doubtful": "",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=63"
+  },
+  {
+   "person_ids": [
+    56,
+    57
+   ],
+   "claim": "Alexander had a sister Lioba Bonifazia, born 1 June 1873; the margin gives her death on 25 May 1906.",
+   "grade": "confirmed",
+   "matches": "Both parents named; house no. 905, as at Alexander's birth; godmother Maria Lioba Reiz",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1865-1898 (2-06), p. 69, no. 907 (left half on pg=72, parents on pg=73 because of an inserted slip)",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=73",
+   "read": "image",
+   "date_of_record": "1873-06-08",
+   "story_value": 0,
+   "image_files": [
+    "research/img/1873-06-01-baptism-907-lioba-bonifazia-fischer-fulda-dom-page69-left.jpg",
+    "research/img/1873-06-01-baptism-907-lioba-bonifazia-fischer-fulda-dom-parents.jpg"
+   ],
+   "transcription_original": "907. D. XVII. No 905 in Mieth ... den ersten Juni ... Lioba Bonifazia Fischer, eheliche Tochter des Taglöhners Adolph Fischer und der Maria Anna gebornen Reiz / Maria Lioba Reiz ledig von hier. / 5 K. Starb 25/5 1906",
+   "translation_en": "Lioba Bonifazia Fischer, legitimate daughter of the day laborer Adolph Fischer and Maria Anna nee Reiz. Godmother Maria Lioba Reiz, single, of this place. Fifth child. Died 25 May 1906.",
+   "doubtful": "First name (read with help of the index and the godmother); baptism day eighth",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=73"
+  },
+  {
+   "person_ids": [
+    56,
+    57,
+    113
+   ],
+   "claim": "Alexander had a sister Barbara Therese, born 19 April 1875; her godmother was Barbara Theresia Fischer, a widow of Fulda, very probably her grandmother.",
+   "grade": "confirmed",
+   "matches": "Both parents, house no. 905; the godmother has the grandmother's name and status",
+   "conflicts": "The entry does not state that the godmother was the grandmother",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1865-1898 (2-06), p. 86, no. 2046",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=90",
+   "read": "image",
+   "date_of_record": "1875-04-25",
+   "story_value": 1,
+   "image_files": [
+    "research/img/1875-04-19-baptism-2046-barbara-therese-fischer-fulda-dom-page86.jpg"
+   ],
+   "transcription_original": "2046. D. XVII. No 905 in Mieth Lengsfelder Gemeinde / den neunzehnten April mittags halb zwölf Uhr / den fünf und zwanzigsten / Barbara Therese Fischer, eheliche Tochter des Maschinenputzers Adolph Fischer und der Maria Anna gebornen Reiz / Barbara Theresia Fischer Wittwe dahier / 6. K.",
+   "translation_en": "Barbara Therese Fischer, legitimate daughter of the machine cleaner Adolph Fischer and Maria Anna nee Reiz, born 19 April at half past eleven, baptized the 25th. Godmother Barbara Theresia Fischer, widow, of this place. Sixth child.",
+   "doubtful": "Maschinenputzers",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=90"
+  },
+  {
+   "person_ids": [
+    112,
+    113,
+    224,
+    225,
+    226,
+    227
+   ],
+   "claim": "Franz Wilhelm Fischer, a 60-year-old widowed journeyman mason, married Anna Barbara Therese Kircher of Dammersbach, 28, in Fulda cathedral on 20 June 1844; the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Same couple in Adolph's baptism and marriage; first wife Krah agrees with the 1810 marriage and 1851 death",
+   "conflicts": "His mother is Katharina Kremer here and in 1810 but Jahn at his baptism; see tree_errors",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1843-1873 (3-03), p. 8, no. 32",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=10",
+   "read": "image",
+   "date_of_record": "1844-06-20",
+   "story_value": 3,
+   "image_files": [
+    "research/img/1844-06-20-marriage-32-franz-wilhelm-fischer-kircher-fulda-dom-left.jpg",
+    "research/img/1844-06-20-marriage-32-franz-wilhelm-fischer-kircher-fulda-dom-right.jpg",
+    "research/img/1844-06-20-marriage-32-franz-wilhelm-fischer-kircher-fulda-dom-page8.jpg"
+   ],
+   "transcription_original": "32. Franz Wilhelm Fischer, Maurergesell, Wittwer der verstorbenen Barbara Krah, Sohn der verstorbenen Eheleute Anton Fischer und Katharina Kremer, 60 Jahre alt, katholisch und dahier wohnhaft. / Anna Barbara Therese Kircher von Dammersbach, eheliche Tochter des verstorbenen Valentin Kircher und der Josepha geb. Dimmerling, geboren am 25. Juli 1815, katholisch und bisher dahier in Diensten. / Hünfeld am 12ten Juni 1844 / ... Am zwanzigsten Juni im Dom vor den Zeugen: Andreas Vomberg, Metzger, und Johann Seiling, Gärtner, beide von hier.",
+   "translation_en": "Franz Wilhelm Fischer, journeyman mason, widower of the late Barbara Krah, son of the late couple Anton Fischer and Katharina Kremer, aged 60, Catholic, living here. Anna Barbara Therese Kircher of Dammersbach, legitimate daughter of the late Valentin Kircher and Josepha nee Dimmerling, born 25 July 1815, Catholic, until now in service here. Married 20 June in the cathedral before Andreas Vomberg, butcher, and Johann Seiling, gardener.",
+   "doubtful": "Kremer; Dimmerling",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=10"
+  },
+  {
+   "person_ids": [
+    112
+   ],
+   "claim": "Franz Wilhelm Fischer, journeyman mason, died in Fulda on 10 April 1851, a week before his 67th birthday.",
+   "grade": "confirmed",
+   "matches": "Birth date 18 April 1784, both wives, and house no. 661 where Adolph was born",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, deaths 1842-1866 (4-03), p. 154, no. 957",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-03/?pg=156",
+   "read": "image",
+   "date_of_record": "1851-04-10",
+   "story_value": 1,
+   "image_files": [
+    "research/img/1851-04-10-death-957-franz-wilhelm-fischer-fulda-dom-entry.png",
+    "research/img/1851-04-10-death-957-franz-wilhelm-fischer-fulda-dom-page154.jpg"
+   ],
+   "transcription_original": "957. Fulda Distr. XIII No 661. / Franz Wilhelm Fischer Maurergesell, Ehemann zuerst der + Barbara g. Krah, zuletzt der A. Barbara Therese g. Kircher. / Fulda 18. April 1784. / zehnten April, Nachmittags 3 Uhr. / 13. April.",
+   "translation_en": "Franz Wilhelm Fischer, journeyman mason, husband first of the late Barbara nee Krah, last of A. Barbara Therese nee Kircher; born Fulda 18 April 1784; died 10 April, 3 p.m.; buried 13 April.",
+   "doubtful": "",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-03/?pg=156"
+  },
+  {
+   "person_ids": [
+    112,
+    224,
+    225
+   ],
+   "claim": "Franz Wilhelm Fischer was born and baptized in Fulda on 18 April 1784, son of the mason Anton Fischer of Eichsfeld street and his wife, a Jahn.",
+   "grade": "confirmed",
+   "matches": "Birth date, father, trade; the margin death note of 10 April 1851 agrees with his death entry",
+   "conflicts": "Mother written Elisabetha Jahn, not Katharina Krämer as at his marriages",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1751-1801 (2-03), p. 154",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-03/?pg=178",
+   "read": "image",
+   "date_of_record": "1784-04-18",
+   "story_value": 2,
+   "image_files": [
+    "research/img/1784-04-18-baptism-franz-wilhelm-fischer-fulda-dom-entry.png",
+    "research/img/1784-04-18-baptism-franz-wilhelm-fischer-fulda-dom-page154.jpg"
+   ],
+   "transcription_original": "18. hujus natus eodemque à me baptizatus est Franciscus Wilhelmus Antonii Fischer Murarii in platea Eichsfeld et Elisabethae Jahnin conjugum Filius. Patrinus fuit Franciscus Wilhelmus Arnd Scriniarius. [margin] Obiit 10. Aprilis 1851.",
+   "translation_en": "On the 18th of this month was born, and the same day baptized by me, Franz Wilhelm, son of the married couple Anton Fischer, mason in Eichsfeld street, and Elisabetha Jahn. Godfather Franz Wilhelm Arnd, joiner. Margin: died 10 April 1851.",
+   "doubtful": "Elisabethae; -hnin of Jahnin; Scriniarius",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-03/?pg=178"
+  },
+  {
+   "person_ids": [
+    112,
+    224,
+    225
+   ],
+   "claim": "Franz Wilhelm Fischer first married Barbara Krah in Fulda on 18 December 1810.",
+   "grade": "confirmed",
+   "matches": "Name, trade, father, Eichsfeld street, first wife as in 1844 and 1851",
+   "conflicts": "Names his mother Catharina Krämer",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 176",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=25",
+   "read": "image",
+   "date_of_record": "1810-12-18",
+   "story_value": 0,
+   "image_files": [
+    "research/img/1810-12-18-marriage-franz-wilhelm-fischer-barbara-krah-fulda-dom-page176a.jpg"
+   ],
+   "transcription_original": "18 hujus ... matrimonio conjuncti sunt honestus adolescens Franciscus Wilhelmus Fischer murarius, Antonii Fischer murarii et Catharinae n. Krämer in platea Eichsfeld p. m. conjugum filius legitimus et Barbara Krah ibidem, Christophori Krah mercenarii et p. m. Margaritae n. Müller honestorum in Oberfeld conjugum filia legitima. Testes fuere Franciscus Wilhelmus Arnd in urbe hujate et Josephus Quell in platea Eichsfeld.",
+   "translation_en": "Married: the bachelor Franz Wilhelm Fischer, mason, legitimate son of the late Anton Fischer, mason, and Catharina nee Krämer of Eichsfeld street, and Barbara Krah of the same place, daughter of the laborer Christoph Krah and the late Margarita nee Müller of Oberfeld. Witnesses: Franz Wilhelm Arnd of this city and Joseph Quell of Eichsfeld street.",
+   "doubtful": "Oberfeld; Quell",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=25"
+  },
+  {
+   "person_ids": [
+    224,
+    225,
+    450,
+    451
+   ],
+   "claim": "The widower Anton Fischer of Eichsfeld street, Fulda, married Maria Catharina Jahn of Dietershan on 24 September 1776.",
+   "grade": "probable",
+   "matches": "Name, street, surname Jahn; a daughter baptized in 1780 has a mother Anna Catharina Jahn of Dietershan and the father Anton Fischer, mason, Eichsfeld street",
+   "conflicts": "His 1784 baptism calls the mother Elisabetha. Trade not stated here. A third marriage between 1780 and 1784 was not excluded",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01)",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=136",
+   "read": "image",
+   "date_of_record": "1776-09-24",
+   "story_value": 1,
+   "image_files": [
+    "research/img/1776-09-24-marriage-antonius-fischer-jahn-fulda-dom-CANDIDATE.jpg",
+    "research/img/1780-09-11-baptism-anna-catharina-fischer-fulda-dom-sibling.jpg"
+   ],
+   "transcription_original": "[Eo]dem die post trinam proclamationem et acceptas literas testimoniales à Curato praesidii Milit. à P. Raphaële Matrimonio Conjuncti fuêre Antonius Fischer viduus in platea Eichsfeldiana et Maria Catharina Jahn, Hartmanni Jahn p. m. et Evae Catharinae in Dittershahn Conjugum Filia. Testes erant Martinus Fischer Mercenarius Eichsfeldianus et Joannes Adamus Kraemer ex Dittershahn.",
+   "translation_en": "The same day, after three calls and a certificate from the garrison chaplain, Father Raphael married Anton Fischer, widower of Eichsfeld street, and Maria Catharina Jahn, daughter of the late Hartmann Jahn and Eva Catharina of Dietershan. Witnesses: Martin Fischer, laborer of Eichsfeld street, and Johann Adam Kraemer of Dietershan.",
+   "doubtful": "Kraemer",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=136"
+  },
+  {
+   "person_ids": [
+    224,
+    448,
+    449
+   ],
+   "claim": "Anton Fischer, son of the late Martin Fischer and Maria Anna of Eichsfeld street, married first Anna Catharina Dehler on 11 July 1775.",
+   "grade": "probable",
+   "matches": "Same name and street; fourteen months later an Anton Fischer of that street remarries as a widower with a Martin Fischer as witness",
+   "conflicts": "No trade given. The death of the first wife was not looked up, so this link needs one more record",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01), p. 40",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=133",
+   "read": "image",
+   "date_of_record": "1775-07-11",
+   "story_value": 0,
+   "image_files": [
+    "research/img/1775-07-11-marriage-antonius-fischer-dehler-fulda-dom-page40-CANDIDATE.jpg"
+   ],
+   "transcription_original": "11 hujus tribus proclamationibus factis, nulloque detecto impedimento, a P. Chiliano, matrimonio conjuncti fuere Antonius Fischer, Martini Fischer p. m. et Mariae Annae p. m. Conjugum in platea Eisfeldiana filius: et Anna Catharina, Caspari Dehler p. m. et Annae Catharinae p. m. Conjugum in dicta platea filia. Testes fuere Valentinus Schaefer ... et Martinus Fischer, Lapicida ...",
+   "translation_en": "Married by Father Chilian: Anton Fischer, son of the late Martin and Maria Anna Fischer of Eichsfeld street, and Anna Catharina, daughter of the late Caspar and Anna Catharina Dehler of the same street. Witnesses Valentin Schaefer and Martin Fischer, stonecutter.",
+   "doubtful": "Dehler; Schaefer; Lapicida",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=133"
+  },
+  {
+   "person_ids": [
+    226,
+    227,
+    452,
+    453,
+    454,
+    455
+   ],
+   "claim": "Valentin Kircher of Dammersbach married Maria Josepha Dimmerling on 19 August 1806; the wedding took place in Horas and the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Both names, her maiden name and the village agree with their daughter's 1844 marriage",
+   "conflicts": "The daughter's own baptism of 25 July 1815 was not found in this parish",
+   "source": "Catholic parish St. Aegidius, Marbach, baptisms, marriages and deaths 1781-1844 (1-02), marriages p. 26",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=201",
+   "read": "image",
+   "date_of_record": "1806-08-19",
+   "story_value": 2,
+   "image_files": [
+    "research/img/1806-08-19-marriage-valentin-kircher-josepha-dimerling-marbach-entry.jpg",
+    "research/img/1806-08-19-marriage-valentin-kircher-josepha-dimerling-marbach-page26.jpg"
+   ],
+   "transcription_original": "19. dam̄ersbach. die 19nâ Augusti Matrimonium contraxerunt honestus Adolescens valentinus Kircher, Christophori Kircher et Annae Mariae Barth p. m. in dam̄ersbach filius legitimus et honesta virgo Maria Josepha dimerling, Conradi dimerling â Kothen et evâ natâ Koch in Horas filia legitima. copulati sunt in Horas â R. D. Ignatio Hillenbrand ... Testibus Conrado dümerling et philippo Jahn ex Horas.",
+   "translation_en": "On 19 August the bachelor Valentin Kircher, legitimate son of Christoph Kircher and the late Anna Maria Barth in Dammersbach, and Maria Josepha Dimmerling, legitimate daughter of Conrad Dimmerling from Kothen and Eva nee Koch in Horas, were married. The wedding was in Horas, by the Rev. Ignaz Hillenbrand. Witnesses Conrad Dimmerling and Philipp Jahn of Horas.",
+   "doubtful": "Kothen; whether p. m. (the late) covers one parent or both; Hillenbrand",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=201"
+  },
+  {
+   "person_ids": [
+    114,
+    115,
+    228,
+    229,
+    230,
+    231
+   ],
+   "claim": "Simon Reiz, day laborer, married Maria Anna Ulmicher in Fulda cathedral on 8 September 1846; the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Same couple in their daughter's baptism and marriage",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1843-1873 (3-03), p. 21, no. 76",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=23",
+   "read": "image",
+   "date_of_record": "1846-09-08",
+   "story_value": 2,
+   "image_files": [
+    "research/img/1846-09-08-marriage-76-simon-reiz-maria-anna-ulmicher-fulda-dom-entry.jpg",
+    "research/img/1846-09-08-marriage-76-simon-reiz-maria-anna-ulmicher-fulda-dom-page21.jpg"
+   ],
+   "transcription_original": "76. Simon Reiz ledig, Taglöhner, ehelicher Sohn des verlebten Franz Reiz Tuchmachers und der verlebten Franziska, gebornen Merz; geboren 28. September 1821, katholisch und dahier wohnhaft. / Maria Anna Ulmicher, ledig, eheliche Tochter des Zimmermanns Franz Ulmicher und der verlebten Margretha, geb. Händler; geboren 12. Juli 1821, katholisch, dahier wohnhaft. / ... am achten September in der Domkirche, vor den Zeugen: Peter Lomb Schuhmacher und Franz Ulmicher Zimmermann, von dahier. [remark, cut off at the edge: by this marriage a child born 28 October 18?? was legitimized]",
+   "translation_en": "Simon Reiz, single, day laborer, legitimate son of the late clothmaker Franz Reiz and the late Franziska nee Merz; born 28 September 1821. Maria Anna Ulmicher, single, legitimate daughter of the carpenter Franz Ulmicher and the late Margretha nee Händler; born 12 July 1821. Married 8 September in the cathedral before Peter Lomb, shoemaker, and Franz Ulmicher, carpenter.",
+   "doubtful": "Day 28 is written over; the remark is cut off in the saved image",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=23"
+  },
+  {
+   "person_ids": [
+    228,
+    229,
+    456,
+    457,
+    458,
+    459
+   ],
+   "claim": "Franz Adam Reiz, master cloth weaver, married Franziska Merz in Fulda on 12 July 1814; the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Both names and the cloth trade agree with their son's 1846 marriage",
+   "conflicts": "1846 calls him Franz only",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 186",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35",
+   "read": "image",
+   "date_of_record": "1814-07-12",
+   "story_value": 2,
+   "image_files": [
+    "research/img/1814-07-12-marriage-franz-adam-reiz-franziska-merz-fulda-dom-entry.png",
+    "research/img/1814-07-12-marriage-franz-adam-reiz-franziska-merz-fulda-dom-page186.jpg"
+   ],
+   "transcription_original": "12 Julij ... matrimonio conjuncti sunt Franciscus Adamus Reiz, pannitextorum magister in coetu Lengsfeld, p. m. Michaëlis Reiz operarum in manufactura lanaria magistri et Barbarae n. Lorus in urbe hujate conjugum filius legitimus, et Francisca Merz in hospitali, p. m. Andreae Merz militis fuldensis et Elisabeth n. Händler conjugum ibidem filia legitima. — Testes fuerunt Franciscus Alfermann coriarius in urbe et Franciscus Wigand, pannitextor in hospitali.",
+   "translation_en": "Married 12 July: Franz Adam Reiz, master cloth weaver of Lengsfeld ward, legitimate son of the late Michael Reiz, foreman in the woolen mill, and Barbara nee Lorus of this city; and Franziska Merz of the Hospital ward, legitimate daughter of the late Andreas Merz, a Fulda soldier, and Elisabeth nee Händler. Witnesses Franz Alfermann, tanner, and Franz Wigand, cloth weaver.",
+   "doubtful": "Lorus (perhaps Lorns)",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35"
+  },
+  {
+   "person_ids": [
+    230,
+    231,
+    460,
+    461,
+    462,
+    463
+   ],
+   "claim": "Franz Ulmicher, carpenter, married Margaretha Händler in Fulda on 22 January 1820; the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Both names and his trade agree with their daughter's 1846 marriage",
+   "conflicts": "",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 204",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=53",
+   "read": "image",
+   "date_of_record": "1820-01-22",
+   "story_value": 1,
+   "image_files": [
+    "research/img/1820-01-22-marriage-franz-ulmicher-margaretha-haendler-fulda-dom-entry.png",
+    "research/img/1820-01-22-marriage-franz-ulmicher-margaretha-haendler-fulda-dom-page204.jpg"
+   ],
+   "transcription_original": "22 Januarii ... matrimonio a me conjuncti sunt Franciscus Ulmicher lignarius, J. Adami Ulmicher mercenarii et Margaritae n. Dach in coetu superiori conjugum filius legitimus et Margarita, Philippi Haendler p. m. accolae et A. Margaritae n. Friederich in Bachrain conjugum filia legitima. — Testes fuerunt Valentinus Ulmicher sponsi frater et Petrus Helferich ex Bässig.",
+   "translation_en": "Married 22 January: Franz Ulmicher, carpenter, legitimate son of the laborer J. Adam Ulmicher and Margarita nee Dach of the upper ward, and Margarita, legitimate daughter of the late cottager Philipp Händler and A. Margarita nee Friederich of Bachrain. Witnesses Valentin Ulmicher, the groom's brother, and Peter Helferich.",
+   "doubtful": "Dach; name of the last village",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=53"
+  },
+  {
+   "person_ids": [
+    460,
+    461,
+    922,
+    923
+   ],
+   "claim": "Johann Adam Ullmiger, widower and laborer in the upper ward, married Margaretha Dach of Petersberg on 9 January 1787.",
+   "grade": "confirmed",
+   "matches": "Husband, wife, trade and ward agree with their son's 1820 marriage",
+   "conflicts": "Surname spelled Ullmiger",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01), pp. 92-93",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=159",
+   "read": "image",
+   "date_of_record": "1787-01-09",
+   "story_value": 1,
+   "image_files": [
+    "research/img/1787-01-09-marriage-johann-adam-ullmiger-margretha-dach-fulda-dom-entry.jpg",
+    "research/img/1787-01-09-marriage-johann-adam-ullmiger-margretha-dach-fulda-dom-pages92-93.jpg"
+   ],
+   "transcription_original": "... hujus factis tribus proclamationibus nulloque detecto impedimento per P. Raphaelem matrimonio conjuncti fuere viduus et [Murarius struck out] Mercenarius in Coetu Sup. Joannes Adamus Ullmiger et Margretha Dachin ex Monte S. Petri, Joannis Michaelis Dach p. m. et M. Elisabethae Rohnin ex eodem monte ibidemque copulatorum conjugum Filia. Testes erant Valentinus Kohler et Michael Ullmiger, Joes Adam Rohn.",
+   "translation_en": "Father Raphael married the widower Johann Adam Ullmiger, laborer in the upper ward, and Margretha Dach of Petersberg, daughter of the late Johann Michael Dach and M. Elisabeth Rohn of the same place. Witnesses Valentin Kohler, Michael Ullmiger and Johann Adam Rohn.",
+   "doubtful": "Rohnin; Kohler",
+   "independence_group": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=159"
+  }
+ ],
+ "new_people": [
+  {
+   "id": 112,
+   "name": "Franz Wilhelm Fischer",
+   "dates": "18 Apr 1784 - 10 Apr 1851",
+   "places": "Fulda",
+   "evidence": "Mason. Own baptism, both marriages and death read",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1751-1801 (2-03), p. 154",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-03/?pg=178"
+  },
+  {
+   "id": 113,
+   "name": "Anna Barbara Therese Kircher",
+   "dates": "born 25 Jul 1815 by her marriage entry; living Sep 1868, probably Apr 1875",
+   "places": "Dammersbach; Fulda",
+   "evidence": "Second wife; in service in Fulda before marriage. Baptism not found",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1843-1873 (3-03), p. 8, no. 32",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=10"
+  },
+  {
+   "id": 114,
+   "name": "Simon Reiz",
+   "dates": "born 28 Sep 1821 by his marriage entry; probably the witness of Sep 1868",
+   "places": "Fulda",
+   "evidence": "Day laborer. Own baptism and death not looked up",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1843-1873 (3-03), p. 21, no. 76",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=23"
+  },
+  {
+   "id": 115,
+   "name": "Maria Anna Ulmicher",
+   "dates": "born 12 Jul 1821 by her marriage entry",
+   "places": "Fulda",
+   "evidence": "Also Ullmicher. Own baptism and death not looked up",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1843-1873 (3-03), p. 21, no. 76",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=23"
+  },
+  {
+   "id": 224,
+   "name": "Anton Fischer",
+   "dates": "died before 18 Dec 1810",
+   "places": "Eichsfeld street, Fulda",
+   "evidence": "Mason. Father in the 1784 baptism and the 1810 and 1844 marriages",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, baptisms 1751-1801 (2-03), p. 154",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-03/?pg=178"
+  },
+  {
+   "id": 225,
+   "name": "Maria Catharina Jahn",
+   "dates": "married 24 Sep 1776",
+   "places": "Dietershan; Fulda",
+   "evidence": "Baptism of 112 says Elisabetha Jahn; his marriages say Catharina Krämer/Kremer. Show as uncertain",
+   "grade": "probable",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01)",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=136"
+  },
+  {
+   "id": 226,
+   "name": "Valentin Kircher",
+   "dates": "married 19 Aug 1806; died before 20 Jun 1844",
+   "places": "Dammersbach",
+   "evidence": "Father of 113",
+   "grade": "confirmed",
+   "source": "Catholic parish St. Aegidius, Marbach, baptisms, marriages and deaths 1781-1844 (1-02), marriages p. 26",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=201"
+  },
+  {
+   "id": 227,
+   "name": "Maria Josepha Dimmerling",
+   "dates": "married 19 Aug 1806",
+   "places": "Horas; Dammersbach",
+   "evidence": "Mother of 113",
+   "grade": "confirmed",
+   "source": "Catholic parish St. Aegidius, Marbach, baptisms, marriages and deaths 1781-1844 (1-02), marriages p. 26",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=201"
+  },
+  {
+   "id": 228,
+   "name": "Franz Adam Reiz",
+   "dates": "married 12 Jul 1814; died before 8 Sep 1846",
+   "places": "Fulda",
+   "evidence": "Master cloth weaver",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 186",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35"
+  },
+  {
+   "id": 229,
+   "name": "Franziska Merz",
+   "dates": "married 12 Jul 1814; died before 8 Sep 1846",
+   "places": "Fulda",
+   "evidence": "Mother of 114",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 186",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35"
+  },
+  {
+   "id": 230,
+   "name": "Franz Ulmicher",
+   "dates": "married 22 Jan 1820; living 1846",
+   "places": "Fulda",
+   "evidence": "Carpenter",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 204",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=53"
+  },
+  {
+   "id": 231,
+   "name": "Margaretha Händler",
+   "dates": "married 22 Jan 1820; died before 8 Sep 1846",
+   "places": "Bachrain; Fulda",
+   "evidence": "Mother of 115",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 204",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=53"
+  },
+  {
+   "id": 448,
+   "name": "Martin Fischer",
+   "dates": "died before 11 Jul 1775",
+   "places": "Eichsfeld street, Fulda",
+   "evidence": "Father of an Anton Fischer of the same street in 1775; needs one more link",
+   "grade": "probable",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01), p. 40",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=133"
+  },
+  {
+   "id": 449,
+   "name": "Maria Anna (surname unknown)",
+   "dates": "died before 11 Jul 1775",
+   "places": "Fulda",
+   "evidence": "Wife of 448; same caution",
+   "grade": "probable",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01), p. 40",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=133"
+  },
+  {
+   "id": 450,
+   "name": "Hartmann Jahn",
+   "dates": "died before 24 Sep 1776",
+   "places": "Dietershan",
+   "evidence": "Father of 225, only as good as that link",
+   "grade": "probable",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01)",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=136"
+  },
+  {
+   "id": 451,
+   "name": "Eva Catharina (surname unknown)",
+   "dates": "",
+   "places": "Dietershan",
+   "evidence": "Mother of 225",
+   "grade": "probable",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01)",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=136"
+  },
+  {
+   "id": 452,
+   "name": "Christoph Kircher",
+   "dates": "",
+   "places": "Dammersbach",
+   "evidence": "Father of 226",
+   "grade": "confirmed",
+   "source": "Catholic parish St. Aegidius, Marbach, baptisms, marriages and deaths 1781-1844 (1-02), marriages p. 26",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=201"
+  },
+  {
+   "id": 453,
+   "name": "Anna Maria Barth",
+   "dates": "",
+   "places": "Dammersbach",
+   "evidence": "Mother of 226",
+   "grade": "confirmed",
+   "source": "Catholic parish St. Aegidius, Marbach, baptisms, marriages and deaths 1781-1844 (1-02), marriages p. 26",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=201"
+  },
+  {
+   "id": 454,
+   "name": "Conrad Dimmerling",
+   "dates": "",
+   "places": "Kothen (reading uncertain); Horas",
+   "evidence": "Father of 227",
+   "grade": "confirmed",
+   "source": "Catholic parish St. Aegidius, Marbach, baptisms, marriages and deaths 1781-1844 (1-02), marriages p. 26",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=201"
+  },
+  {
+   "id": 455,
+   "name": "Eva Koch",
+   "dates": "",
+   "places": "Horas",
+   "evidence": "Mother of 227",
+   "grade": "confirmed",
+   "source": "Catholic parish St. Aegidius, Marbach, baptisms, marriages and deaths 1781-1844 (1-02), marriages p. 26",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=201"
+  },
+  {
+   "id": 456,
+   "name": "Michael Reiz",
+   "dates": "died before 12 Jul 1814",
+   "places": "Fulda",
+   "evidence": "Foreman in the woolen mill",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 186",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35"
+  },
+  {
+   "id": 457,
+   "name": "Barbara Lorus",
+   "dates": "",
+   "places": "Fulda",
+   "evidence": "Surname reading uncertain",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 186",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35"
+  },
+  {
+   "id": 458,
+   "name": "Andreas Merz",
+   "dates": "died before 12 Jul 1814",
+   "places": "Hospital ward, Fulda",
+   "evidence": "Fulda soldier",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 186",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35"
+  },
+  {
+   "id": 459,
+   "name": "Elisabeth Händler",
+   "dates": "",
+   "places": "Fulda",
+   "evidence": "Mother of 229. No link shown to the Händlers of Bachrain",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 186",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35"
+  },
+  {
+   "id": 460,
+   "name": "Johann Adam Ulmicher",
+   "dates": "married 9 Jan 1787, as a widower",
+   "places": "Upper ward, Fulda",
+   "evidence": "Laborer; also Ullmiger",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01), pp. 92-93",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=159"
+  },
+  {
+   "id": 461,
+   "name": "Margaretha Dach",
+   "dates": "married 9 Jan 1787",
+   "places": "Petersberg; Fulda",
+   "evidence": "Mother of 230",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01), pp. 92-93",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=159"
+  },
+  {
+   "id": 462,
+   "name": "Philipp Händler",
+   "dates": "died before 22 Jan 1820",
+   "places": "Bachrain",
+   "evidence": "Cottager",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 204",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=53"
+  },
+  {
+   "id": 463,
+   "name": "A. Margarita Friederich",
+   "dates": "",
+   "places": "Bachrain",
+   "evidence": "Mother of 231",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1801-1842 (3-02), p. 204",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=53"
+  },
+  {
+   "id": 922,
+   "name": "Johann Michael Dach",
+   "dates": "died before 9 Jan 1787",
+   "places": "Petersberg",
+   "evidence": "Father of 461",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01), pp. 92-93",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=159"
+  },
+  {
+   "id": 923,
+   "name": "M. Elisabeth Rohn",
+   "dates": "",
+   "places": "Petersberg",
+   "evidence": "Mother of 461",
+   "grade": "confirmed",
+   "source": "Catholic cathedral parish (Dompfarrei) Fulda, marriages 1703-1801 (3-01), pp. 92-93",
+   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=159"
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    28
+   ],
+   "event": "baptism",
+   "year": 1868,
+   "name": "Fulda, cathedral parish",
+   "lat": 50.5558,
+   "lon": 9.6808,
+   "precision": "village",
+   "basis": "coordinates from frontier-frankfurt.json, town centre"
+  },
+  {
+   "person_ids": [
+    56,
+    57
+   ],
+   "event": "marriage",
+   "year": 1868,
+   "name": "Marienkapelle, Fulda",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "marriage 696"
+  },
+  {
+   "person_ids": [
+    113,
+    226
+   ],
+   "event": "birth",
+   "year": 1815,
+   "name": "Dammersbach, near Hünfeld",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "marriages of 1844 and 1806; coordinates not looked up"
+  },
+  {
+   "person_ids": [
+    227
+   ],
+   "event": "marriage",
+   "year": 1806,
+   "name": "Horas, Fulda",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "Marbach marriage entry"
+  },
+  {
+   "person_ids": [
+    225
+   ],
+   "event": "birth",
+   "year": null,
+   "name": "Dietershan, near Fulda",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "1776 marriage"
+  },
+  {
+   "person_ids": [
+    231
+   ],
+   "event": "birth",
+   "year": null,
+   "name": "Bachrain, near Fulda",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "1820 marriage"
+  },
+  {
+   "person_ids": [
+    461
+   ],
+   "event": "birth",
+   "year": null,
+   "name": "Petersberg, near Fulda",
+   "lat": null,
+   "lon": null,
+   "precision": "village",
+   "basis": "1787 marriage"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    112,
+    225
+   ],
+   "problem": "Records disagree on Franz Wilhelm Fischer's mother: Elisabetha Jahn (his baptism, 1784), Catharina Krämer or Kremer (his marriages, 1810 and 1844).",
+   "evidence": "The baptism is certainly his: birth date and margin death date match his 1851 death entry. An Anton Fischer of the same street married Maria Catharina Jahn in 1776, and a 1780 child has mother Anna Catharina Jahn. Krämer comes from the son or priest decades later; a stepmother or a mistake is possible, not shown.",
+   "suggested_fix": "Show the mother as probably Maria Catharina Jahn, with a note. This is the weakest link in the Fischer line."
+  }
+ ],
+ "stories": [
+  {
+   "title": "The orphaned brakeman",
+   "year": "1883-1884",
+   "facts": [
+    "His mother died 18 Dec 1883. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=116",
+    "His father died 5 Mar 1884. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=117",
+    "His baby sister died 7 Apr 1884. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=118",
+    "Alexander, born 2 Sep 1868, was 15. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=33"
+   ],
+   "why": "Explains why both parents were dead when he married in 1892."
+  },
+  {
+   "title": "The mason of sixty",
+   "year": "1844",
+   "facts": [
+    "Franz Wilhelm Fischer, 60 and widowed, married a servant of 28 from Dammersbach. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=10",
+    "Their son Adolph was born the next year. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-05/?pg=64",
+    "Franz Wilhelm was born in 1784. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-03/?pg=178"
+   ],
+   "why": "One long life links 1784 to a man who married in 1892."
+  }
+ ],
+ "not_found": [
+  "Matricula has no Deutschkreutz. Its Catholic Burgenland section lists only Kaisersteinbruch and Mönchhof, and the place search for Deutschkreutz gives no hit. Control: Dammersbach and Bingen were found by the same search. Nothing learned about 26, 27 or Susanna. Our notes do support Deutschkreutz as the probable home (Theresa Boehm, 1874-1962).",
+  "Matricula has no Heppenheim. The place search gives no hit and it is not on the Mainz diocese page as loaded (Abenheim to Freimersheim; that list may be partial). Control: Bingen St. Martin, Mainz, was found. Nothing tested on 126, 127 or 252-255.",
+  "Baptism of Anna Barbara Therese Kircher, 25 Jul 1815: not on Marbach 1-02 baptism pp. 119-122 (June 1815 to June 1816; right-hand edges partly cut off in the view), and no such name seen among Kircher girls in the Marbach index 7-01 pp. 30-32. Control: the same index lists other children of a Valentin Kircher. She may have been baptized elsewhere or the date may be wrong.",
+  "Stadtpfarrei St. Blasius: only baptism book 2-06, pg=29 and 30, opened; stopped when the entry turned up in the cathedral parish.",
+  "Siblings: only the Fischer index pages of baptism book 2-06 (pg=301) and pages 43, 60, 69, 83, 85, 86, 95, 103, 113, 115, 116, 117 were viewed, not each entry in full. Books after 1878, and most indexed Fischer pages, were not checked, so the list of children is incomplete.",
+  "Family books 6-xx and index 7-01 of the cathedral parish were not opened."
+ ],
+ "access_notes": [
+  "No human check on Matricula. compgen.de/?p=20837 (article on Burgenland registers online) answered WebFetch with an Anubis access-denied page; not pursued.",
+  "FamilySearch catalog 78490 needs a sign-in; its place was not identified.",
+  "Causes of death are legible in the saved 1883 and 1884 images and were left out of the text under the health rule."
+ ],
+ "leads": [
+  "Cathedral parish family books 6-05 to 6-09 with index 7-01: may give each Fischer, Reiz and Ulmicher household at once. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/7-01/",
+  "Death of Anna Catharina Fischer nee Dehler, Jul 1775 to Sep 1776, and any death of a Fischer nee Jahn 1780-1784: would settle 224/225/448. https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-01/",
+  "Baptisms of Simon Reiz (28 Sep 1821) and Maria Anna Ulmicher (12 Jul 1821). https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-04/",
+  "Dietershan, Petersberg and Bachrain families: Petersberg parish. https://data.matricula-online.eu/en/deutschland/fulda/petersberg-st-peter/",
+  "Deutschkreutz: a FamilySearch slide deck says Hungarian duplicate Catholic registers, about 1825-1895, are on FamilySearch, and that matriken.at has some Catholic books for a fee. https://familysearch.brightspotcdn.com/49/1d/9ce21c49dc314d8074eca10bd841/vital-records-and-other-sources-for-burgenland-500242-slide-deck.pdf",
+  "Heppenheim: ask the Mainz diocesan archive or Hessisches Staatsarchiv Darmstadt about the Catholic books or their duplicates, 1808-1875. Whether duplicates for the town survive was not verified."
+ ]
+}

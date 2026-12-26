@@ -1,0 +1,450 @@
+[
+ {
+  "id": "weida",
+  "t": "Down the Weida",
+  "y": [
+   1781,
+   1812
+  ],
+  "p": [
+   "192"
+  ],
+  "via": [
+   "oberreichenau",
+   "schkolen"
+  ],
+  "x": "Johann Gottlob Undeutsch, by the tree's account, left the mill valley where his family had lived for two centuries. By 1819 he was renting a mill at Schkölen."
+ },
+ {
+  "id": "berlin",
+  "t": "The miller's son goes to Berlin",
+  "y": [
+   1840,
+   1848
+  ],
+  "p": [
+   "96"
+  ],
+  "via": [
+   "schkolen",
+   "berlin"
+  ],
+  "x": "Louis Undeutsch became a tailor, and married in Berlin in September 1848."
+ },
+ {
+  "id": "erfurt",
+  "t": "From Berlin to Erfurt",
+  "y": [
+   1883,
+   1899
+  ],
+  "p": [
+   "24"
+  ],
+  "via": [
+   "teltow",
+   "erfurt"
+  ],
+  "x": "Karl Undeutsch, a locksmith, was living in Erfurt by January 1900."
+ },
+ {
+  "id": "wilhelm",
+  "t": "Bound for Hamilton, Ohio",
+  "y": [
+   1923,
+   1924
+  ],
+  "p": [
+   "12"
+  ],
+  "via": [
+   "erfurt",
+   "leuna",
+   "bremen",
+   "newyork",
+   "hamilton"
+  ],
+  "x": "Wilhelm Undeutsch sailed from Bremen on the SS President Harding on May 26, 1923."
+ },
+ {
+  "id": "susanna",
+  "t": "Mother and daughter",
+  "y": [
+   1922,
+   1923
+  ],
+  "p": [
+   "13",
+   "27"
+  ],
+  "via": [
+   "deutschkreutz",
+   "bremen",
+   "newyork",
+   "hamilton"
+  ],
+  "x": "Susanna Boehm sailed from Bremen to New York with her mother, Terezia."
+ },
+ {
+  "id": "arnold",
+  "t": "Two families, one ship",
+  "y": [
+   1853,
+   1854
+  ],
+  "p": [
+   "32",
+   "70",
+   "71"
+  ],
+  "via": [
+   "neuendettelsau",
+   "harburg",
+   "newyork",
+   "frankenlust",
+   "monitor"
+  ],
+  "x": "John G. Arnold and the Gerhäusers crossed together on the Celle, a sailing ship from Harburg, in 1853. In 1890 his son married their granddaughter."
+ },
+ {
+  "id": "kolb",
+  "t": "The Kolbs",
+  "y": [
+   1852,
+   1853
+  ],
+  "p": [
+   "34",
+   "68",
+   "69"
+  ],
+  "via": [
+   "unterschwaningen",
+   "newyork",
+   "frankenlust"
+  ],
+  "x": "Michael and Kate Kolb brought their son Thomas, aged six, to Michigan. We don't know which ports they used."
+ },
+ {
+  "id": "zill",
+  "t": "The Zills",
+  "y": [
+   1853.2,
+   1854.2
+  ],
+  "p": [
+   "66",
+   "67"
+  ],
+  "via": [
+   "neuendettelsau",
+   "harburg",
+   "newyork",
+   "frankenlust"
+  ],
+  "x": "The Zills landed ten days after John G. Arnold. By October their daughter Anna was his wife."
+ },
+ {
+  "id": "grigg",
+  "t": "From Cornwall to Canada",
+  "y": [
+   1850,
+   1852
+  ],
+  "p": [
+   "88",
+   "89",
+   "44"
+  ],
+  "via": [
+   "stdennis",
+   "caradoc"
+  ],
+  "x": "Robert and Mary Ann Grigg took their young family from St Dennis to Ontario around 1850. We haven't found the ship."
+ },
+ {
+  "id": "grigg2",
+  "t": "Across the river to Michigan",
+  "y": [
+   1873,
+   1875
+  ],
+  "p": [
+   "44",
+   "45"
+  ],
+  "via": [
+   "caradoc",
+   "merritt"
+  ],
+  "x": "William Grigg and Martha Erwin moved their children to Merritt Township."
+ },
+ {
+  "id": "zoellman",
+  "t": "The Zoellmans",
+  "y": [
+   1873,
+   1874
+  ],
+  "p": [
+   "42",
+   "43",
+   "21"
+  ],
+  "via": [
+   "briesen",
+   "bremen",
+   "newyork",
+   "merritt"
+  ],
+  "x": "Michael Zoellman's passenger list has him landing in New York from Bremen in March 1873."
+ },
+ {
+  "id": "arndt",
+  "t": "Carl Arndt",
+  "y": [
+   1872,
+   1873
+  ],
+  "p": [
+   "20"
+  ],
+  "via": [
+   "wolfshagen",
+   "hamburg",
+   "newyork",
+   "merritt"
+  ],
+  "x": "Carl Arndt came to America in 1872, and married Florentine Zoellman in Bay City in 1875."
+ },
+ {
+  "id": "draves",
+  "t": "The Draves family",
+  "y": [
+   1887,
+   1890
+  ],
+  "p": [
+   "36",
+   "37",
+   "18"
+  ],
+  "via": [
+   "grunwald",
+   "bremen",
+   "newyork",
+   "beaver"
+  ],
+  "x": "August and Caroline Draves married near Neustettin in Pomerania, by the tree's account. The family reached Beaver Township around 1890."
+ },
+ {
+  "id": "jossy",
+  "t": "Frankfurt to Wall Street",
+  "y": [
+   1951,
+   1952
+  ],
+  "p": [
+   "7"
+  ],
+  "via": [
+   "frankfurt",
+   "newyork"
+  ],
+  "x": "Jossy Fischer came to America in 1951 and worked on Wall Street."
+ },
+ {
+  "id": "jossy2",
+  "t": "On to Columbus",
+  "y": [
+   1956,
+   1959
+  ],
+  "p": [
+   "7",
+   "6"
+  ],
+  "via": [
+   "newyork",
+   "columbus"
+  ],
+  "x": "William and Jossy moved to Columbus, Ohio, where he worked for Chemical Abstracts Service."
+ },
+ {
+  "id": "stig",
+  "t": "Sweden to Oregon",
+  "y": [
+   1967,
+   1968
+  ],
+  "p": [
+   "k4",
+   "k5"
+  ],
+  "via": [
+   "ludvika",
+   "portland"
+  ],
+  "x": "Stig and Britta Annestrand moved from Ludvika, Sweden, to Oregon in June 1967 with their two sons."
+ },
+ {
+  "id": "lees",
+  "t": "Up Lookout Mountain",
+  "y": [
+   1920,
+   1950
+  ],
+  "p": [
+   "k24",
+   "k12"
+  ],
+  "via": [
+   "aragon",
+   "pinelog",
+   "risingfawn",
+   "newsalem"
+  ],
+  "x": "The Lees moved up northwest Georgia one farm at a time, from cotton country near Aragon to a sawmill road on top of Lookout Mountain."
+ },
+ {
+  "id": "yarbrough",
+  "l": "By 1850",
+  "t": "The Yarbroughs come from South Carolina",
+  "y": [
+   1849,
+   1850
+  ],
+  "p": [
+   "k102",
+   "k204",
+   "k205"
+  ],
+  "via": [
+   "abbeville",
+   "cassville"
+  ],
+  "x": "Henry and Agnes Yarbrough and their children were all born in South Carolina. In 1830 they were probably in Abbeville District. By 1850 they had a farm in Cass County, Georgia. The youngest was born about 1832, so they moved after that."
+ },
+ {
+  "id": "posey",
+  "l": "By 1860",
+  "t": "The Poseys come from North Carolina",
+  "y": [
+   1859,
+   1860
+  ],
+  "p": [
+   "k98",
+   "k99"
+  ],
+  "via": [
+   "ncarolina",
+   "cassville"
+  ],
+  "x": "John and Susan Posey were both born in North Carolina. By 1860 they had a farm at Cassville, Georgia. We don't know the year they moved."
+ },
+ {
+  "id": "johnlee",
+  "l": "By 1877",
+  "t": "John Lee comes from South Carolina",
+  "y": [
+   1876,
+   1877
+  ],
+  "p": [
+   "k48"
+  ],
+  "via": [
+   "pickens",
+   "canton"
+  ],
+  "x": "John Lee was born in Pickens County, South Carolina, in 1861. By June 1877 he was in Cherokee County, Georgia, where he married Celia Posey at 16."
+ },
+ {
+  "id": "bobout",
+  "l": "About 1958",
+  "t": "Bob Lee goes to Berlin",
+  "y": [
+   1957,
+   1958
+  ],
+  "p": [
+   "k6"
+  ],
+  "via": [
+   "risingfawn",
+   "tempelhof"
+  ],
+  "x": "Bob Lee joined the Air Force and was sent from the Georgia mountains to Tempelhof, in West Berlin."
+ },
+ {
+  "id": "bobhome",
+  "l": "By 1964",
+  "t": "The Lees come to America",
+  "y": [
+   1963,
+   1964
+  ],
+  "p": [
+   "k6",
+   "k7"
+  ],
+  "via": [
+   "wiesbaden",
+   "fairfax"
+  ],
+  "x": "Sharon was born near Wiesbaden in 1962. Her brother Tommy was born in Fairfax, Virginia, in 1964, when Bob was serving in Washington."
+ },
+ {
+  "id": "chatt",
+  "l": "By 1967",
+  "t": "Down to Chattanooga",
+  "y": [
+   1966,
+   1967
+  ],
+  "p": [
+   "k12",
+   "k13"
+  ],
+  "via": [
+   "newsalem",
+   "chattanooga"
+  ],
+  "x": "Robert and Mallie left Lookout Mountain for Chattanooga, Tennessee, some time after 1950. He managed Phil's Tire Shop."
+ },
+ {
+  "id": "texas",
+  "l": "By 1985",
+  "t": "On to Texas",
+  "y": [
+   1984,
+   1985
+  ],
+  "p": [
+   "k6",
+   "k7"
+  ],
+  "via": [
+   "washington",
+   "converse"
+  ],
+  "x": "Bob and Barbara moved to Converse, Texas, outside San Antonio. Barbara worked at USAA."
+ },
+ {
+  "id": "hillman",
+  "t": "Mississippi to Arizona",
+  "y": [
+   1950,
+   1950.6
+  ],
+  "p": [
+   "h4"
+  ],
+  "via": [
+   "greenems",
+   "tucson"
+  ],
+  "x": "Jimmye Hillman finished his doctorate at Berkeley in 1950 and took a job at the University of Arizona. He stayed forty years."
+ }
+]

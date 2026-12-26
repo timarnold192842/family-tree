@@ -1,0 +1,290 @@
+{
+ "skip": [
+  "signature-registrar-przygode-1900.jpg",
+  "signature-registrar-oppell-1883.jpg",
+  "1905-hamilton-street-scene.jpg",
+  "1967-portland-stadium-freeway.jpg",
+  "1896-w-griggs-merritt-portrait.jpg"
+ ],
+ "doc": {
+  "1854-lower-saginaw-view.jpg": {
+   "group": "The places"
+  },
+  "1896-county-atlas-title-page.jpg": {
+   "group": "The places"
+  },
+  "1896-bay-city-public-buildings.jpg": {
+   "group": "The places"
+  },
+  "1904-bay-city-streets.jpg": {
+   "group": "The places"
+  },
+  "1905-history-of-bay-county-title-page.jpg": {
+   "group": "The places"
+  },
+  "1905-bay-city-lumber-industry.jpg": {
+   "group": "The places"
+  },
+  "1905-bay-city-bridge-depot-cemetery.jpg": {
+   "group": "The places"
+  },
+  "1905-sugar-beet-farming-bay-county.jpg": {
+   "group": "The places"
+  },
+  "1905-bangor-cornfield-and-coal-mines.jpg": {
+   "group": "The places"
+  },
+  "1896-atlas-portrait-john-arnold-monitor.png": {
+   "kind": "Portrait"
+  },
+  "1896-atlas-portrait-w-griggs-merritt.jpg": {
+   "kind": "Portrait"
+  }
+ },
+ "story": {
+  "1539": {
+   "docs": [],
+   "tour": 1
+  },
+  "1619": {
+   "docs": [
+    "1844-pausa-town-view"
+   ],
+   "tour": 1
+  },
+  "1688": {
+   "docs": [],
+   "tour": 1
+  },
+  "1731": {
+   "docs": [],
+   "tour": 1
+  },
+  "1754": {
+   "docs": [
+    "1860-neuendettelsau-church-interior",
+    "1850-wilhelm-loehe-portrait"
+   ],
+   "tour": 2
+  },
+  "1777": {
+   "docs": [
+    "1916-map-beaver-drevs-farms"
+   ],
+   "tour": 4
+  },
+  "1819": {
+   "docs": [
+    "1819-02-27-will-robert-grigg",
+    "1823-watts-hymn-102-a-happy-resurrection"
+   ],
+   "tour": 3
+  },
+  "1839": {
+   "docs": [
+    "1910-st-austell-china-clay-works"
+   ],
+   "tour": 3
+  },
+  "1848": {
+   "docs": [
+    "1848-09-24-marriage-entry-140-closeup",
+    "1848-03-18-berlin-barricade-friedrichstrasse"
+   ],
+   "tour": 5
+  },
+  "1852": {
+   "docs": [
+    "1870-census-monitor-michael-kolb-closeup",
+    "1880-06-28-census-kolb-families",
+    "1905-bay-city-lumber-industry"
+   ],
+   "tour": 8
+  },
+  "1853": {
+   "docs": [
+    "1853-06-13-bark-celle-arnold-gerhaeuser-closeup",
+    "1853-06-23-harburg-zill-family",
+    "1850-emigrant-ship-roll-call"
+   ],
+   "tour": 7
+  },
+  "1883": {
+   "docs": [
+    "1883-07-17-death-friedrich-undeutsch-berlin-2243",
+    "1800-berlin-charite-aquatint"
+   ],
+   "tour": 5
+  },
+  "1890": {
+   "docs": [
+    "1896-atlas-arnold-kolb-farms",
+    "1916-map-monitor-arnold-kolb"
+   ],
+   "tour": 99
+  },
+  "1896": {
+   "docs": [
+    "1896-atlas-portrait-w-griggs-merritt",
+    "1896-map-merritt-grigg-section-3"
+   ],
+   "tour": 8
+  },
+  "1916": {
+   "docs": [
+    "1915-photo-georg-jacob-marx",
+    "1917-03-20-verlustliste-jakob-marx-closeup"
+   ],
+   "tour": 6
+  },
+  "1923": {
+   "docs": [
+    "1923-05-26-president-harding-manifest-closeup",
+    "1925-10-28-ss-president-harding-new-york",
+    "1920-leuna-works-one-pfennig-voucher"
+   ],
+   "tour": 9
+  },
+  "1940s": {
+   "docs": [
+    "1915-hamilton-champion-paper-mill"
+   ],
+   "tour": 9
+  },
+  "1951": {
+   "docs": [
+    "1945-06-frankfurt-ruins-aerial",
+    "1951-08-lower-manhattan"
+   ],
+   "tour": 6
+  },
+  "1953": {
+   "docs": [
+    "1960-valparaiso-university-postcard",
+    "1972-hong-kong-harbour-skyline"
+   ]
+  },
+  "1958": {
+   "docs": [
+    "1959-05-15-tempelhof-airport"
+   ]
+  },
+  "1967": {
+   "docs": [
+    "1967-08-portland-old-houses"
+   ],
+   "tour": 10
+  },
+  "1979": {
+   "docs": [
+    "1880-06-17-census-grigg-family",
+    "1905-bay-city-bridge-depot-cemetery"
+   ],
+   "tour": 3
+  },
+  "1945": {
+   "docs": [
+    "1950-03-31-census-dade-lee",
+    "1940-10-16-draft-card-robert-owen-lee"
+   ],
+   "tour": 11
+  },
+  "1910k": {
+   "docs": [
+    "1910-12-31-census-hedemora-jansson"
+   ],
+   "tour": 12
+  },
+  "1910r": {
+   "docs": [
+    "1910-census-index-mariestad-svensson"
+   ],
+   "tour": 12
+  },
+  "1920": {
+   "docs": [
+    "1920-01-17-census-aragon-lee-countryman",
+    "1879-12-31-marriage-countryman-yarbrough",
+    "1900-06-14-census-cedartown-countryman",
+    "1930-04-02-census-pine-log-lee",
+    "1918-09-12-draft-card-homer-lee",
+    "1936-12-27-death-mary-lou-lee"
+   ],
+   "tour": 11
+  },
+  "1924": {
+   "docs": [
+    "1924-01-31-marriage-johansson-karlsson",
+    "husby-church"
+   ],
+   "tour": 12
+  },
+  "1934": {
+   "docs": [
+    "1934-04-05-birth-britta-amneharad",
+    "1934-06-16-marriage-olsson-byfelt"
+   ],
+   "tour": 12
+  },
+  "1943": {
+   "docs": [
+    "tempelhof-1948"
+   ]
+  },
+  "1972": {
+   "docs": [
+    "1972-09-11-petition-stig-annestrand",
+    "1972-11-16-oath-stig-annestrand",
+    "1978-06-06-petition-peter-annestrand"
+   ]
+  },
+  "1900": {
+   "docs": [
+    "1877-06-29-marriage-lee-posey",
+    "1900-06-04-census-wolf-pen-lee",
+    "1910-04-25-census-wolf-pen-lee-brothers",
+    "1922-07-29-death-john-lee"
+   ],
+   "tour": 11
+  },
+  "1810": {
+   "docs": [
+    "1810-05-20-marriage-johann-gottlob-undeutsch",
+    "1819-06-06-baptism-louis-undeutsch",
+    "1859-07-marriage-adolph-undeutsch-schkoelen"
+   ],
+   "tour": 1
+  },
+  "1864k": {
+   "docs": [
+    "1860-06-08-census-cassville-posey",
+    "1870-07-15-census-bartow-posey"
+   ],
+   "tour": 11
+  },
+  "1857k": {
+   "docs": [
+    "1857-11-06-inventory-henry-yarborough",
+    "1852-05-10-will-henry-yarborough",
+    "1870-08-05-census-bartow-yarbrough"
+   ]
+  },
+  "1922h": {
+   "docs": [
+    "1923-08-09-passport-harley-and-alice",
+    "1920-11-05-passport-alice-bagby"
+   ]
+  },
+  "1903": {
+   "docs": [
+    "1903-09-17-death-stefan-boehm",
+    "1904-02-26-birth-register-susanna-boehm",
+    "1904-02-25-birth-extract-susanna-boehm",
+    "1873-08-25-baptism-theresia-pultz",
+    "1895-05-06-baptism-theresia-boehm",
+    "1917-09-16-marriage-maria-boehm-stefan-artner"
+   ]
+  }
+ },
+ "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"
+}

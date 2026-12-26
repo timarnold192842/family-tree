@@ -1,0 +1,1033 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    88,
+    89,
+    176
+   ],
+   "claim": "Robert Grigg, widower, carpenter of St Dennis, married Mary Ann Meager, spinster, at St Columb Major on 6 October 1839.",
+   "grade": "confirmed",
+   "matches": "Groom lived in St Dennis; widower (first wife buried 1838); father Robert Grigg, farmer. Bride of St Columb Major, father Thomas Meager, farmer. He signed his name, she made her mark. Witnesses Eliza Magor and Louia Hawken.",
+   "conflicts": "The tree says 16 January 1836 at Lanlivery. The database transcribes the bride as \"May Ann\".",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Columb Major, 6 Oct 1839, LDS film 1545393, transcriber H. Johnston",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Robert&surname1=Grigg&year_from=1784&year_to=1840&bf=Search",
+   "read": "page",
+   "date_of_record": "1839-10-06",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    88
+   ],
+   "claim": "Robert Grigg married his first wife, Mary Varcoe, by banns at St Dennis on 16 May 1835.",
+   "grade": "confirmed",
+   "matches": "Date, parish and bride match the tree. Both signed. Witnesses Saml Kent and John Varcoe.",
+   "conflicts": "The register says Mary, not Mary Ann. No parents are named, so that he is the same Robert rests on the 1838 burial and 1839 marriage.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Dennis, 16 May 1835, LDS film 1595485",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Robert&surname1=Grigg&year_from=1784&year_to=1840&bf=Search",
+   "read": "page",
+   "date_of_record": "1835-05-16",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    88
+   ],
+   "claim": "A Mary Grigg aged 28 of \"Trelaver\" was buried at St Dennis on 24 July 1838. She is very probably Robert's first wife, Mary Varcoe.",
+   "grade": "probable",
+   "matches": "Died between the 1835 marriage and Robert remarrying as a widower in 1839; Robert the carpenter was living at Trelaver in October 1840.",
+   "conflicts": "The entry does not name a husband. Another Mary Grigg buried in 1838 was 15 and lived in St Columb; one buried in 1835 was not opened.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), burials, St Dennis, 24 Jul 1838, LDS film 1595485",
+   "url": "https://www.cornwall-opc-database.org/search-database/burials/index.php?forename1=Mary&surname1=Grigg&parish=Dennis&year_from=1835&year_to=1840&bf=Search",
+   "read": "page",
+   "date_of_record": "1838-07-24",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    88,
+    89
+   ],
+   "claim": "Robert, a carpenter of Trelaver, and Maryann Grigg had a daughter baptised at St Dennis on 11 October 1840, a year after their wedding.",
+   "grade": "confirmed",
+   "matches": "Father Robert, mother Maryann, trade carpenter, parish and year all fit the 1839 marriage and the tree's \"Mary Meagar Grigg, b. 1840\".",
+   "conflicts": "The transcriber read her middle name as \"Mayen\"; Meager is likely but needs the image.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Dennis, 11 Oct 1840, LDS film 1595485",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Robert&year_from=1812&year_to=1855&bf=Search",
+   "read": "page",
+   "date_of_record": "1840-10-11",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    44,
+    88,
+    89
+   ],
+   "claim": "No baptism for William Grigg, born 1841, was found in the St Dennis register or, with father Robert, anywhere in the Cornwall OPC database.",
+   "grade": "contradicts",
+   "matches": "Searched all Griggs at St Dennis 1841-1850 (seven entries, no William as the child) and all Cornwall 1812-1855 with father Robert.",
+   "conflicts": "Coverage may be incomplete, and a chapel baptism may be missing. The tree's birth date and parentage for William therefore have no Cornish record behind them yet.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Dennis 1841-1850",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&parish=Dennis&year_from=1841&year_to=1850&bf=Search",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    88,
+    176,
+    177
+   ],
+   "claim": "Robert Grigg, son of Robert and Ann, was baptised at St Dennis on 18 June 1812.",
+   "grade": "confirmed",
+   "matches": "Date and parish match the tree; parents married July 1811.",
+   "conflicts": "The tree gives 18 June as birth as well as baptism. The record gives only the baptism.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Dennis, 18 Jun 1812, LDS film 1595485",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Robert&year_from=1812&year_to=1855&bf=Search",
+   "read": "page",
+   "date_of_record": "1812-06-18",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    176,
+    177
+   ],
+   "claim": "Robert Grigg of St Dennis married Ann Coad at St Stephen-in-Brannel, by banns, on 27 July 1811. Witnesses were Edward Coad and Edward Coad junior.",
+   "grade": "confirmed",
+   "matches": "Date, place and names match the tree. Coad witnesses tie her to the St Stephen Coads. He signed, she made her mark.",
+   "conflicts": "No parents or ages given.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Stephen in Brannel, 27 Jul 1811, LDS film 1596228, image 1410",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Robert&surname1=Grigg&year_from=1784&year_to=1840&bf=Search",
+   "read": "page",
+   "date_of_record": "1811-07-27",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    176
+   ],
+   "claim": "Robert Grigg, yeoman of Menna Prazy, St Dennis, died on 7 August 1867.",
+   "grade": "confirmed",
+   "matches": "Death date matches the tree; burial at St Dennis on 10 August 1867 gives age 81, which fits the 1786 baptism.",
+   "conflicts": "WikiTree gives 83 with a question mark. The 81 is from the register transcription.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), wills index, taken from the National Probate Calendar, 1867; and burials, St Dennis, 10 Aug 1867, film 1595485",
+   "url": "https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Grigg&parish=Dennis&year_from=1700&year_to=1870&bf=Search",
+   "read": "page",
+   "date_of_record": "1867-08-07",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    176,
+    352,
+    353
+   ],
+   "claim": "Robert Grigg, son of Robert and Mary, was baptised at St Dennis in 1786.",
+   "grade": "confirmed",
+   "matches": "Year, parish and both parents' first names match the tree, as do brothers Jacob (1792) and Joseph (1793).",
+   "conflicts": "List view shows the year only; the day, 26 February, comes from the tree and WikiTree. The mother's maiden name is not given.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Dennis, 1786",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Robert&parish=Dennis&year_from=1783&year_to=1800&bf=Search",
+   "read": "page",
+   "date_of_record": "1786",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    352,
+    353
+   ],
+   "claim": "No marriage of Robert Grigg to a Mary Philips was found, so her maiden name is unproved.",
+   "grade": "contradicts",
+   "matches": "Every Robert Grigg marriage in Cornwall in the database for 1784-1840 was read (19 entries); none is to a Mary Philips. The St Dennis list 1700-1800 has none either.",
+   "conflicts": "The database may have gaps, or they may have married under another spelling, before 1784, or outside Cornwall.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages 1784-1840 and St Dennis 1700-1800",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?surname1=Grigg&parish=Dennis&year_from=1700&year_to=1800&bf=Search",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    352
+   ],
+   "claim": "The burial of 10 November 1820 that the tree gives for Robert Grigg is that of a six-week-old baby.",
+   "grade": "contradicts",
+   "matches": "Same name, parish and exact date as the tree's record, but the register gives the age as 6 weeks.",
+   "conflicts": "The headstone says this Robert died 31 March 1819 aged 58, and his will is dated 1819 in the index. No 1819 burial for him appears in the database.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), burials, St Dennis, 10 Nov 1820, LDS film 1595485",
+   "url": "https://www.cornwall-opc-database.org/search-database/burials/index.php?forename1=Robert&surname1=Grigg&parish=Dennis&year_from=1815&year_to=1870&bf=Search",
+   "read": "page",
+   "date_of_record": "1820-11-10",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    352,
+    704,
+    705
+   ],
+   "claim": "Robert Grigg, son of Isaac and Mary, was baptised at St Dennis in 1761.",
+   "grade": "confirmed",
+   "matches": "Age 58 on the 1819 headstone fits; parents married at St Dennis in 1756.",
+   "conflicts": "Year only seen. The tree also attaches a 1762 Wiltshire baptism, which is a different person.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Dennis, 1761 (Robart / Robt.)",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Isaac&parish=Dennis&year_from=1756&year_to=1782&bf=Search",
+   "read": "page",
+   "date_of_record": "1761",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    352
+   ],
+   "claim": "The 1819 will of Robert Grigg, yeoman of St Dennis, is Kresen Kernow reference AP/G/7582.",
+   "grade": "confirmed",
+   "matches": "Name, parish and year match the headstone (died 31 March 1819) and the copy in the family tree.",
+   "conflicts": "",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), wills index: AP/G/7582 W, film 4476810, images 1769-1771",
+   "url": "https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Grigg&parish=Dennis&year_from=1700&year_to=1870&bf=Search",
+   "read": "page",
+   "date_of_record": "1819",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    704
+   ],
+   "claim": "The 1790 will of Isaac Grigg, yeoman of St Dennis, is Kresen Kernow reference AP/G/7343.",
+   "grade": "confirmed",
+   "matches": "Name, parish and year match the tree's June 1790 burial.",
+   "conflicts": "The burial itself was not opened.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), wills index: AP/G/7343 W, film 4476810, images 922-925",
+   "url": "https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Grigg&parish=Dennis&year_from=1700&year_to=1870&bf=Search",
+   "read": "page",
+   "date_of_record": "1790",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    704,
+    705
+   ],
+   "claim": "Isaac Grigg married Mary Osborne (Osburn, Orsborne) at St Dennis in 1756.",
+   "grade": "confirmed",
+   "matches": "Names, parish and year match the tree in three separate transcriptions.",
+   "conflicts": "Year only seen; the tree gives 2 May.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Dennis, 1756",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?surname1=Grigg&parish=Dennis&year_from=1700&year_to=1800&bf=Search",
+   "read": "page",
+   "date_of_record": "1756",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    705
+   ],
+   "claim": "Mary Grigg of St Dennis was buried there on 6 August 1818, aged 88.",
+   "grade": "probable",
+   "matches": "Date matches the tree's burial for Mary Osborne, Isaac's widow.",
+   "conflicts": "Age 88 means born about 1730; Mary was baptised in 1733. The gap is small and ages were often wrong, but the entry does not say whose widow she was.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), burials, St Dennis, 6 Aug 1818, film 1595485",
+   "url": "https://www.cornwall-opc-database.org/search-database/burials/index.php?forename1=Mary&surname1=Grigg&parish=Dennis&year_from=1795&year_to=1819&bf=Search",
+   "read": "page",
+   "date_of_record": "1818-08-06",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    705,
+    1410,
+    1411
+   ],
+   "claim": "Mary Orsborne, daughter of Joseph and Honor, was baptised at St Dennis in 1733.",
+   "grade": "confirmed",
+   "matches": "Year, parish and both parents match; Elizabeth, Joseph, Richard and John were baptised to the same parents 1722-1729.",
+   "conflicts": "Year only seen. The surname Law for Honor was not checked.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Dennis, 1733",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=O&forename2=Joseph&parish=Dennis&year_from=1720&year_to=1745&bf=Search",
+   "read": "page",
+   "date_of_record": "1733",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    704,
+    1408,
+    1409
+   ],
+   "claim": "Isaac Grigg, son of Robert and Temperance, was baptised at St Dennis in 1722.",
+   "grade": "confirmed",
+   "matches": "Year, parish and parents match; nine siblings were baptised to the same couple between 1708 and 1728.",
+   "conflicts": "Year only seen.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Dennis, 1708-1728",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Robert&parish=Dennis&year_from=1680&year_to=1732&bf=Search",
+   "read": "page",
+   "date_of_record": "1722",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    1408,
+    1409
+   ],
+   "claim": "Robert Grigg married Temperance Coad at St Dennis in 1707 as the register counts years.",
+   "grade": "confirmed",
+   "matches": "Names and parish match in four transcriptions. The tree's 3 January 1708 is probably the same day, since the English year then began on 25 March.",
+   "conflicts": "Day not seen.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Dennis, 1707",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?surname1=Grigg&parish=Dennis&year_from=1700&year_to=1800&bf=Search",
+   "read": "page",
+   "date_of_record": "1707",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    1408
+   ],
+   "claim": "A Robert Grigg was buried at St Dennis in 1755, and a will for a Robert Grigg of St Dennis is indexed the same year.",
+   "grade": "probable",
+   "matches": "Year and parish match the tree's burial of 24 August 1755.",
+   "conflicts": "Neither entry was opened, so age and will reference are not known.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), burials and wills index, St Dennis, 1755",
+   "url": "https://www.cornwall-opc-database.org/search-database/burials/index.php?surname1=Grigg&parish=Dennis&year_from=1750&year_to=1870&bf=Search",
+   "read": "page",
+   "date_of_record": "1755",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    1409
+   ],
+   "claim": "Two women named Temperance Grigg were buried at St Dennis, in 1765 and in 1775. The tree has joined them into one.",
+   "grade": "contradicts",
+   "matches": "The tree gives death 6 December 1765 and burial 25 April 1775 for the same person.",
+   "conflicts": "The entries do not show which one was Robert's wife.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), burials, St Dennis, 1765 and 1775",
+   "url": "https://www.cornwall-opc-database.org/search-database/burials/index.php?surname1=Grigg&parish=Dennis&year_from=1750&year_to=1870&bf=Search",
+   "read": "page",
+   "date_of_record": "1765",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    177,
+    354,
+    355
+   ],
+   "claim": "Ann Coad, daughter of Jonathan and Dorothy, was baptised at St Stephen-in-Brannel in 1788.",
+   "grade": "confirmed",
+   "matches": "Year and both parents match the tree; age 67 on the 1856 headstone fits. A brother Edward (1780) could be one of the Edwards who witnessed her wedding.",
+   "conflicts": "Year only seen. The tree also attaches a 1789 Talland baptism, a different child.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Stephen in Brannel, 1788",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Coad&forename2=Jonathan&year_from=1735&year_to=1795&bf=Search",
+   "read": "page",
+   "date_of_record": "1788",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    354,
+    355
+   ],
+   "claim": "Jonathan Coad married Dorothy Thomas in 1770. The marriage is entered at both St Columb Minor and St Stephen-in-Brannel.",
+   "grade": "confirmed",
+   "matches": "Names, year and place match the tree.",
+   "conflicts": "The St Stephen entry may be the banns; neither was opened.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, 1770",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?surname1=Coad&forename1=Jon&year_from=1760&year_to=1800&bf=Search",
+   "read": "page",
+   "date_of_record": "1770",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    354,
+    708,
+    709
+   ],
+   "claim": "Jonathan Coad, son of Edward and Grace, was baptised at St Stephen-in-Brannel in 1739.",
+   "grade": "probable",
+   "matches": "Year and parents match the tree. Jonathan and Dorothy named their first child Grace and a son Edward, the names of these parents.",
+   "conflicts": "A second Jonathan Coad, son of Jonathan and Elizabeth, was baptised in the same parish in 1750. At 20 he could also have married in 1770. Nothing found names Dorothy's husband's father.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Stephen in Brannel, 1739 and 1750",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Coad&forename2=Edward&parish=Stephen+in+Brannel&year_from=1700&year_to=1756&bf=Search",
+   "read": "page",
+   "date_of_record": "1739",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    708,
+    709
+   ],
+   "claim": "Edward Coad married Grace Bullon (also read Bulland) at St Stephen-in-Brannel in 1737.",
+   "grade": "confirmed",
+   "matches": "Names, year and parish match; children baptised 1739-1755.",
+   "conflicts": "Year only seen.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Stephen in Brannel, 1737",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?surname1=Coad&parish=Stephen+in+Brannel&year_from=1670&year_to=1740&bf=Search",
+   "read": "page",
+   "date_of_record": "1737",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    1416,
+    1417
+   ],
+   "claim": "Edward Coad married Mary Key at St Stephen-in-Brannel in 1707.",
+   "grade": "confirmed",
+   "matches": "Names, year and parish match the tree.",
+   "conflicts": "No baptism for their son Edward (1709) came up in a search of St Stephen baptisms with father Edward, 1700-1756, so the link down is unproved here.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Stephen in Brannel, 1707",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?surname1=Coad&parish=Stephen+in+Brannel&year_from=1670&year_to=1740&bf=Search",
+   "read": "page",
+   "date_of_record": "1707",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    2818,
+    2819,
+    2832,
+    2833
+   ],
+   "claim": "Anthony Coad married Catherine Perkin at St Stephen-in-Brannel in 1673.",
+   "grade": "confirmed",
+   "matches": "Groom, bride's first name, year and parish match the tree.",
+   "conflicts": "The transcriber reads the bride as Perkin; the tree has Peakin.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), marriages, St Stephen in Brannel, 1673",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?surname1=Coad&parish=Stephen+in+Brannel&year_from=1670&year_to=1740&bf=Search",
+   "read": "page",
+   "date_of_record": "1673",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    355,
+    710,
+    711
+   ],
+   "claim": "Two girls named Dorothy Thomas were baptised at St Columb Minor to John and Mary, in 1745 and 1748.",
+   "grade": "probable",
+   "matches": "Parish and parents' first names match the tree. The first Dorothy probably died young, which would make the 1748 child the bride of 1770.",
+   "conflicts": "The tree uses the 1745 child. No burial was checked.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms, St Columb Minor, 1745 and 1748",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?forename1=Dorothy&surname1=Thomas&year_from=1735&year_to=1755&bf=Search",
+   "read": "page",
+   "date_of_record": "1748",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    710,
+    711
+   ],
+   "claim": "The London wedding of John Thomas and Mary Elliot on 29 October 1745 cannot be Dorothy's parents as the tree shows it.",
+   "grade": "contradicts",
+   "matches": "The tree has Dorothy born and baptised at St Columb Minor in September 1745, a month before that London wedding.",
+   "conflicts": "No John Thomas marriage was found at St Columb Minor 1725-1748, so the mother's maiden name is unknown. Nothing found ties this John to Ludgvan.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms (1745) and marriages search, St Columb Minor",
+   "url": "https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=John&surname1=Thomas&parish=Columb+Minor&year_from=1725&year_to=1748&bf=Search",
+   "read": "page",
+   "date_of_record": "1745",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    352
+   ],
+   "claim": "The verse on the 1819 headstone is the first two verses of \"A Happy Resurrection\" by Isaac Watts, Hymns and Spiritual Songs, Book II, Hymn 102.",
+   "grade": "confirmed",
+   "matches": "The stone's lines 2 to 8 match Watts, including \"cheerful gasp\". Watts's first line has \"repine\", and starts with \"No,\".",
+   "conflicts": "The transcription's \"I opine\" is a misreading or a carver's slip; a photograph would settle which. A later hymnal softens \"cheerful gasp\" to \"calm and cheerful\".",
+   "source": "Isaac Watts, Psalms and Hymns, II.102 (Christian Classics Ethereal Library); publication history at Hymnary.org",
+   "url": "https://ccel.org/ccel/watts/psalmshymns.II.102.html",
+   "read": "page",
+   "date_of_record": "1707",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    176,
+    177
+   ],
+   "claim": "Census entries reported on WikiTree show Robert as a farmer in 1841, a clay labourer in 1851 and a yeoman in 1861, living at Menna.",
+   "grade": "lead",
+   "matches": "Baptism, marriage and burial on the same profile agree with the registers.",
+   "conflicts": "WikiTree page cites no images; check the census pages already attached to the Ancestry tree.",
+   "source": "WikiTree profile Grigg-1150",
+   "url": "https://www.wikitree.com/wiki/Grigg-1150",
+   "read": "page",
+   "date_of_record": "1851",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    176,
+    177
+   ],
+   "claim": "Children of Robert and Ann Grigg were baptised as Bible Christians in 1822 and 1825 and as Wesleyans in 1827, 1829 and 1831.",
+   "grade": "probable",
+   "matches": "Jacob, Mary, William, Fanny and Grace match the tree's children in name and order. Earlier children were baptised in church at St Dennis or St Enoder.",
+   "conflicts": "Residence was not opened, so another Robert and Ann is possible.",
+   "source": "Cornwall OPC Database (volunteer transcription of the parish register), baptisms: St Ervan circuit (Arminian Bible Christian) 1822, 1825; Bodmin Wesleyan 1827, 1829, 1831",
+   "url": "https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Robert&year_from=1812&year_to=1855&bf=Search",
+   "read": "page",
+   "date_of_record": "1822",
+   "story_value": 3
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    88
+   ],
+   "event": "baptism",
+   "year": 1812,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    88
+   ],
+   "event": "marriage",
+   "year": 1835,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    176
+   ],
+   "event": "baptism",
+   "year": 1786,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    176
+   ],
+   "event": "burial",
+   "year": 1867,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    177
+   ],
+   "event": "burial",
+   "year": 1856,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    352
+   ],
+   "event": "baptism",
+   "year": 1761,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    352
+   ],
+   "event": "burial",
+   "year": 1819,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis. Year from the headstone; no burial entry found"
+  },
+  {
+   "person_ids": [
+    704
+   ],
+   "event": "baptism",
+   "year": 1722,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    704,
+    705
+   ],
+   "event": "marriage",
+   "year": 1756,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    705
+   ],
+   "event": "baptism",
+   "year": 1733,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    705
+   ],
+   "event": "burial",
+   "year": 1818,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    1408,
+    1409
+   ],
+   "event": "marriage",
+   "year": 1707,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    1408
+   ],
+   "event": "burial",
+   "year": 1755,
+   "name": "St Denys church, St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "building",
+   "basis": "St Dennis church point given by GENUKI, https://www.genuki.org.uk/big/eng/CON/StDennis"
+  },
+  {
+   "person_ids": [
+    88,
+    89
+   ],
+   "event": "residence",
+   "year": 1840,
+   "name": "Trelaver (Trelavour), St Dennis, Cornwall",
+   "lat": 50.3873,
+   "lon": -4.88324,
+   "precision": "village",
+   "basis": "Record names Trelaver, a settlement within St Dennis; the point shown is the church, not the house"
+  },
+  {
+   "person_ids": [
+    176,
+    177
+   ],
+   "event": "residence",
+   "year": 1867,
+   "name": "Menna Prazy, St Dennis, Cornwall",
+   "lat": 50.351,
+   "lon": -4.932,
+   "precision": "region",
+   "basis": "Approximate conversion of SW915542, the grid reference for Menna hamlet (https://en.wikipedia.org/wiki/Menna,_Cornwall), now in Ladock parish. The exact site of Menna Prazy was not found; do not show as a house"
+  },
+  {
+   "person_ids": [
+    88,
+    89
+   ],
+   "event": "marriage",
+   "year": 1839,
+   "name": "St Columb Major, Cornwall",
+   "lat": 50.432,
+   "lon": -4.942,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    176,
+    177
+   ],
+   "event": "marriage",
+   "year": 1811,
+   "name": "St Stephen-in-Brannel, Cornwall",
+   "lat": 50.3405,
+   "lon": -4.8886,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    177
+   ],
+   "event": "baptism",
+   "year": 1788,
+   "name": "St Stephen-in-Brannel, Cornwall",
+   "lat": 50.3405,
+   "lon": -4.8886,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    354
+   ],
+   "event": "baptism",
+   "year": 1739,
+   "name": "St Stephen-in-Brannel, Cornwall",
+   "lat": 50.3405,
+   "lon": -4.8886,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    354
+   ],
+   "event": "burial",
+   "year": 1802,
+   "name": "St Stephen-in-Brannel, Cornwall",
+   "lat": 50.3405,
+   "lon": -4.8886,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read; date from the tree, not checked"
+  },
+  {
+   "person_ids": [
+    355
+   ],
+   "event": "burial",
+   "year": 1790,
+   "name": "St Stephen-in-Brannel, Cornwall",
+   "lat": 50.3405,
+   "lon": -4.8886,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read; date from the tree, not checked"
+  },
+  {
+   "person_ids": [
+    708,
+    709
+   ],
+   "event": "marriage",
+   "year": 1737,
+   "name": "St Stephen-in-Brannel, Cornwall",
+   "lat": 50.3405,
+   "lon": -4.8886,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    1416,
+    1417
+   ],
+   "event": "marriage",
+   "year": 1707,
+   "name": "St Stephen-in-Brannel, Cornwall",
+   "lat": 50.3405,
+   "lon": -4.8886,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    2818,
+    2819
+   ],
+   "event": "marriage",
+   "year": 1673,
+   "name": "St Stephen-in-Brannel, Cornwall",
+   "lat": 50.3405,
+   "lon": -4.8886,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    354,
+    355
+   ],
+   "event": "marriage",
+   "year": 1770,
+   "name": "St Columb Minor, Cornwall",
+   "lat": 50.423,
+   "lon": -5.043,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read"
+  },
+  {
+   "person_ids": [
+    355
+   ],
+   "event": "baptism",
+   "year": 1748,
+   "name": "St Columb Minor, Cornwall",
+   "lat": 50.423,
+   "lon": -5.043,
+   "precision": "village",
+   "basis": "Village-centre point from general knowledge, not from a page read. 1745 or 1748, see findings"
+  },
+  {
+   "person_ids": [
+    88
+   ],
+   "event": "death",
+   "year": 1866,
+   "name": "Caradoc Township, Middlesex County, Ontario",
+   "lat": 42.85,
+   "lon": -81.55,
+   "precision": "region",
+   "basis": "Tree only; rough township centre from general knowledge"
+  },
+  {
+   "person_ids": [
+    89
+   ],
+   "event": "death",
+   "year": 1855,
+   "name": "Caradoc Township, Middlesex County, Ontario",
+   "lat": 42.85,
+   "lon": -81.55,
+   "precision": "region",
+   "basis": "Tree only; rough township centre from general knowledge"
+  },
+  {
+   "person_ids": [
+    88,
+    89
+   ],
+   "event": "burial",
+   "year": 1866,
+   "name": "Delaware, Middlesex County, Ontario",
+   "lat": 42.909,
+   "lon": -81.42,
+   "precision": "village",
+   "basis": "Tree only; village centre from general knowledge"
+  },
+  {
+   "person_ids": [
+    44
+   ],
+   "event": "burial",
+   "year": 1929,
+   "name": "Bay City, Michigan",
+   "lat": 43.594,
+   "lon": -83.889,
+   "precision": "region",
+   "basis": "City centre from general knowledge; Pine Ridge Cemetery is already on the site"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    88,
+    89
+   ],
+   "problem": "Marriage given as 16 January 1836, Lanlivery",
+   "evidence": "St Columb Major register, 6 Oct 1839: widower and spinster. In January 1836 Robert was eight months into his first marriage. https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Robert&surname1=Grigg&year_from=1784&year_to=1840&bf=Search",
+   "suggested_fix": "Use 6 October 1839, St Columb Major. Remove 1836."
+  },
+  {
+   "person_ids": [
+    352
+   ],
+   "problem": "Burial given as 10 November 1820, death about 1820",
+   "evidence": "That entry is a baby of 6 weeks. Headstone: 31 March 1819, aged 58; will 1819, AP/G/7582. https://www.cornwall-opc-database.org/search-database/burials/index.php?forename1=Robert&surname1=Grigg&parish=Dennis&year_from=1815&year_to=1870&bf=Search",
+   "suggested_fix": "Use death 31 March 1819 and remove the 1820 burial."
+  },
+  {
+   "person_ids": [
+    44
+   ],
+   "problem": "An 1841 census entry is attached to a man said to be born 30 September 1841",
+   "evidence": "The census was taken on 6 June 1841, before that birth. England census and Royal Navy entries for 1851-1901 also clash with his being in Ontario in 1852 and 1871 and in Michigan from the 1870s.",
+   "suggested_fix": "Remove the English census records for 1841 to 1901; they are other William Griggs. If the 1841 entry is right, the birth date is wrong."
+  },
+  {
+   "person_ids": [
+    88
+   ],
+   "problem": "English census entries for 1851 (St Neot) and 1861 (Budock, Stoke Damerel) are attached",
+   "evidence": "The tree itself has him in Middlesex, Ontario, in 1852 and 1861.",
+   "suggested_fix": "Remove them."
+  },
+  {
+   "person_ids": [
+    89
+   ],
+   "problem": "1851 census in Minster in Sheppey, Kent",
+   "evidence": "The tree has the family in Ontario in 1852.",
+   "suggested_fix": "Remove it."
+  },
+  {
+   "person_ids": [
+    1409
+   ],
+   "problem": "Death in 1765 but burial in 1775",
+   "evidence": "Two Temperance Griggs were buried at St Dennis, one in each year. https://www.cornwall-opc-database.org/search-database/burials/index.php?surname1=Grigg&parish=Dennis&year_from=1750&year_to=1870&bf=Search",
+   "suggested_fix": "Keep one, or show both as uncertain."
+  },
+  {
+   "person_ids": [
+    710,
+    711
+   ],
+   "problem": "Parents of Dorothy Thomas married in London on 29 October 1745",
+   "evidence": "Dorothy was baptised in Cornwall the month before. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?forename1=Dorothy&surname1=Thomas&year_from=1735&year_to=1755&bf=Search",
+   "suggested_fix": "Remove the London marriage and the name Elliot. Treat John's Ludgvan birth, and his parents 1420 and 1421, as unproved."
+  },
+  {
+   "person_ids": [
+    355
+   ],
+   "problem": "Dorothy Thomas taken as the child baptised in 1745",
+   "evidence": "A second Dorothy was baptised to the same parents in 1748. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?forename1=Dorothy&surname1=Thomas&year_from=1735&year_to=1755&bf=Search",
+   "suggested_fix": "Say born 1745 or 1748."
+  },
+  {
+   "person_ids": [
+    353
+   ],
+   "problem": "Surname Philips, and burial at Perranarworthal on 20 September 1798",
+   "evidence": "No marriage to a Philips found; no Mary Grigg burial at St Dennis 1795-1817. Perranarworthal is well away from St Dennis.",
+   "suggested_fix": "Show her as Mary, maiden name not proved. Also mark 707 Ann Philips as unproved."
+  },
+  {
+   "person_ids": [
+    176,
+    352,
+    177
+   ],
+   "problem": "Baptisms in Salisbury (1665), Wiltshire (1762) and Talland (1789) attached",
+   "evidence": "St Dennis and St Stephen baptisms fit in each case; 1665 is 121 years too early.",
+   "suggested_fix": "Remove the three stray baptisms."
+  },
+  {
+   "person_ids": [
+    2819
+   ],
+   "problem": "Burial in Middlesex, England, and surname Peakin",
+   "evidence": "Married at St Stephen as Perkin. https://www.cornwall-opc-database.org/search-database/marriages/index.php?surname1=Coad&parish=Stephen+in+Brannel&year_from=1670&year_to=1740&bf=Search",
+   "suggested_fix": "Use Perkin (also Peakin) and drop the Middlesex burial unless a record supports it."
+  },
+  {
+   "person_ids": [
+    354
+   ],
+   "problem": "A daughter Dorothy born 1882",
+   "evidence": "She was baptised in 1782. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Coad&forename2=Jonathan&year_from=1735&year_to=1795&bf=Search",
+   "suggested_fix": "Correct to 1782."
+  }
+ ],
+ "stories": [
+  {
+   "title": "A hymn, not an epitaph",
+   "year": "1819",
+   "facts": [
+    "The verse on Robert Grigg's stone is by Isaac Watts: Book II, Hymn 102, 'A Happy Resurrection'. https://ccel.org/ccel/watts/psalmshymns.II.102.html",
+    "The first word group should be 'No, I'll repine', not 'I opine'. https://ccel.org/ccel/watts/psalmshymns.II.102.html",
+    "Hymnary.org counts it in 49 hymnals; one from 1845 swaps 'cheerful gasp' for 'calm and cheerful'. https://hymnary.org/text/no_ill_repine_at_death_no_more?sort=key"
+   ],
+   "why": "Solves the puzzle on the site and corrects the reading."
+  },
+  {
+   "title": "The carpenter of Trelaver",
+   "year": "1835-1840",
+   "facts": [
+    "Robert Grigg married Mary Varcoe at St Dennis on 16 May 1835. https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Robert&surname1=Grigg&year_from=1784&year_to=1840&bf=Search",
+    "A Mary Grigg of Trelaver, aged 28, was buried on 24 July 1838; she is very probably his wife. https://www.cornwall-opc-database.org/search-database/burials/index.php?forename1=Mary&surname1=Grigg&parish=Dennis&year_from=1835&year_to=1840&bf=Search",
+    "He married Mary Ann Meager on 6 October 1839. He signed; she made her mark. https://www.cornwall-opc-database.org/search-database/marriages/index.php?forename1=Robert&surname1=Grigg&year_from=1784&year_to=1840&bf=Search",
+    "Their daughter was baptised on 11 October 1840, when he was a carpenter at Trelaver. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Robert&year_from=1812&year_to=1855&bf=Search"
+   ],
+   "why": "Five years of one life from four register entries, and the first evidence of Robert's trade."
+  },
+  {
+   "title": "From church to chapel",
+   "year": "1812-1831",
+   "facts": [
+    "Robert and Ann's first children were baptised in the parish churches of St Dennis and St Enoder. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Robert&year_from=1812&year_to=1855&bf=Search",
+    "In 1822 and 1825 children of a Robert and Ann Grigg were baptised as Bible Christians, and in 1827-1831 as Wesleyans. https://www.cornwall-opc-database.org/search-database/baptisms/index.php?surname1=Grigg&forename2=Robert&year_from=1812&year_to=1855&bf=Search"
+   ],
+   "why": "Suggests the family became Methodists. Say 'probably' until the residences are read."
+  },
+  {
+   "title": "Farmer, clay labourer, yeoman",
+   "year": "1841-1861",
+   "facts": [
+    "WikiTree reports three census occupations for Robert of Menna: farmer, then clay labourer, then yeoman. https://www.wikitree.com/wiki/Grigg-1150",
+    "The probate index calls him a yeoman of Menna Prazy. https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Grigg&parish=Dennis&year_from=1700&year_to=1870&bf=Search",
+    "St Dennis had 318 people in 1801; clay lies to the south of the parish and pasture to the north. https://www.genuki.org.uk/big/eng/CON/StDennis"
+   ],
+   "why": "Shows a farm family drawn into the clay works. Confirm on the census images before publishing."
+  },
+  {
+   "title": "How a Cornish family reached Ontario",
+   "year": "1841",
+   "facts": [
+    "The Pedlars of St Blazey sailed from Padstow on the barque Clio in April 1841 and reached Quebec on 21 May. https://wwjohnston.net/famhist/pedlar1841.htm",
+    "They went on by steamer and towed boat to Kingston, then Port Hope, then by wagon. https://wwjohnston.net/famhist/pedlar1841.htm",
+    "North America drew large numbers of Cornish people from the 1830s and 1840s. https://bernarddeacon.com/demography/the-great-emigration/"
+   ],
+   "why": "Context only: a neighbour's journey in the year William was born. The Griggs' own ship and date are not known."
+  }
+ ],
+ "not_found": [
+  "William Grigg's 1841 baptism: none at St Dennis 1841-1850 or in Cornwall with father Robert to 1855 (Cornwall OPC). FreeREG's search form, the GRO birth index and FamilySearch were not searched.",
+  "A Grigg-Meager marriage at Lanlivery in 1836: not among the Robert Grigg marriages 1784-1840 (Cornwall OPC).",
+  "Mary Ann Meager's baptism, about 1814, father Thomas: nothing under surnames starting Meag, 1805-1822 (Cornwall OPC). Magor, Major and Mager were not tried.",
+  "Robert Grigg's 1819 burial at St Dennis: not in the Cornwall OPC burials, 1815-1870.",
+  "The 1819 stone and other old Grigg stones: the first 50 of 58 Grigg inscriptions in the Cornwall OPC database are all from the newer council cemetery, 1913 on. The churchyard does not seem to be indexed. The remaining 8 were not read.",
+  "Menna Prazy: no map reference, tithe apportionment entry or tenant list found online.",
+  "Any record of the Griggs' ship, or of a group emigration from St Dennis: none found.",
+  "1851 Caradoc census transcription on freepages.rootsweb.com: the site refused automated visits, so it was not read.",
+  "Links not tested: Osborne-Bettres, Bullon parents, William Thomas-Jane Davey of Ludgvan, Honour Law's surname, Temperance Coad's 1684 baptism, Edward Coad's 1679 baptism."
+ ],
+ "leads": [
+  "Wills: order AP/G/7343 (Isaac Grigg, 1790), AP/G/7582 (Robert Grigg, 1819) from Kresen Kernow, Redruth. The same images are on FamilySearch film 4476810, images 922-925 and 1769-1771 (free login; catalogue https://www.familysearch.org/search/catalog/329778). They should name children and the farm. Also ask for Robert Grigg, 1755. Index: https://www.cornwall-opc-database.org/extra-searches/wills-index/index.php?surname1=Grigg&parish=Dennis&year_from=1700&year_to=1870&bf=Search",
+  "St Dennis tithe map and apportionment, about 1840: Kresen Kernow holds and has digitised it (https://www.genuki.org.uk/big/eng/CON/StDennis). Ask for the Menna and Trelavour entries: occupier, owner, field names, acreage.",
+  "William's birth: GRO birth index, St Austell district, December quarter 1841, mother's maiden name Meager. The certificate would name both parents and settle the link from William to Robert. This is the most useful single purchase.",
+  "William's Michigan death record, 1929 (already cited in the Ancestry tree): read the parents' names on the image.",
+  "Robert Grigg's 1861 Ontario marriage to Mary Ann Taylor (already cited in the tree): Ontario county registers of this date normally name both parents of the groom. If they read Robert and Ann, that ties the Ontario man to St Dennis.",
+  "1867 probate of Robert Grigg, yeoman of Menna Prazy: order the will from the UK probate search service. It may name a son in Canada.",
+  "A photograph of the first line of the 1819 stone, to see whether it reads 'opine' or 'repine'."
+ ]
+}

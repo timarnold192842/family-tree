@@ -1,0 +1,737 @@
+{
+ "findings": [
+  {
+   "person_ids": [
+    30,
+    31,
+    60,
+    61,
+    62,
+    63
+   ],
+   "claim": "Georg Jacob Marx, a merchant, married Ernestine Krebs at Frankfurt on 29 June 1901; the entry names both sets of parents.",
+   "grade": "confirmed",
+   "matches": "Both birth dates (9 Aug 1876; 23 Dec 1882), marriage date, all four parents: innkeeper Jacob Heinrich Marx and Margarethe Becker; merchant Hermann Philipp Ludwig Friedrich Krebs and Elisabeth Koehler",
+   "conflicts": "Register office is Frankfurt I, which then included Bornheim; the entry itself says only Frankfurt",
+   "source": "Standesamt Frankfurt I (mit Bornheim), Heiratsregister 1901, Nr. 1283, HStAM Best. 903 Nr. 9615, image 262 (original: Institut fuer Stadtgeschichte Frankfurt, STA 11)",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9615/00262.jpg",
+   "read": "image",
+   "date_of_record": "1901-06-29",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    30
+   ],
+   "claim": "At his wedding in 1901 Georg lived at Rossdorfer Strasse 5, was Protestant, and signed as Jacob Marx, the name the army later used.",
+   "grade": "confirmed",
+   "matches": "Signature and address on the same entry; matches Jakob in the 1917 casualty list",
+   "conflicts": "",
+   "source": "Same entry, Nr. 1283/1901",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9615/00262.jpg",
+   "read": "image",
+   "date_of_record": "1901-06-29",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    60
+   ],
+   "claim": "Jacob Heinrich Marx was an innkeeper (Wirt) living in Frankfurt in 1901.",
+   "grade": "confirmed",
+   "matches": "Named as father of Georg Jacob, with wife Margarethe Becker",
+   "conflicts": "",
+   "source": "Same entry, Nr. 1283/1901",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9615/00262.jpg",
+   "read": "image",
+   "date_of_record": "1901-06-29",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    62
+   ],
+   "claim": "Hermann Philipp Ludwig Friedrich Krebs was a merchant (Kaufmann) living in Frankfurt in 1901.",
+   "grade": "confirmed",
+   "matches": "Full four-part forename; wife Elisabeth Koehler; daughter Ernestine",
+   "conflicts": "",
+   "source": "Same entry, Nr. 1283/1901",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/9615/00262.jpg",
+   "read": "image",
+   "date_of_record": "1901-06-29",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    14,
+    15,
+    28,
+    29
+   ],
+   "claim": "Friedrich Adolf Karl Fischer, a bank employee and Protestant, died at home at Feldbergstrasse 29, Frankfurt, on 24 January 1955; the entry names his parents and his wife.",
+   "grade": "confirmed",
+   "matches": "Full name, birth 9 Mar 1902, death date, parents Alexander Wilhelm Fischer and Barbara Elisabeth Daube, wife Hermine Elisabeth Marx",
+   "conflicts": "The tree puts the death in Bornheim; the register gives Feldbergstrasse",
+   "source": "Standesamt Frankfurt I, Sterbenebenregister 1955, Nr. 76/I, HStAM Best. 903 Nr. 313, image 77",
+   "url": "https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=4334441&selectId=147981605",
+   "read": "image",
+   "date_of_record": "1955-01-25",
+   "story_value": 3
+  },
+  {
+   "person_ids": [
+    14,
+    15
+   ],
+   "claim": "Friedrich Fischer and Hermine Marx married on 9 November 1925 at Standesamt Frankfurt II, entry 311.",
+   "grade": "confirmed",
+   "matches": "Exact marriage date and wife's name",
+   "conflicts": "This is the reference noted on the death entry; the marriage page itself is withheld online",
+   "source": "Note on Standesamt Frankfurt I, Sterbenebenregister 1955, Nr. 76/I",
+   "url": "https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=4334441&selectId=147981605",
+   "read": "image",
+   "date_of_record": "1955-01-25",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    14
+   ],
+   "claim": "Friedrich Fischer's birth is entry 176 of 1902 at Standesamt Frankfurt II.",
+   "grade": "confirmed",
+   "matches": "Birth date 9 Mar 1902 and Frankfurt",
+   "conflicts": "Reference only; birth entry not seen",
+   "source": "Standesamt Frankfurt I, Sterbenebenregister 1955, Nr. 76/I",
+   "url": "https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=4334441&selectId=147981605",
+   "read": "image",
+   "date_of_record": "1955-01-25",
+   "story_value": 0
+  },
+  {
+   "person_ids": [
+    30
+   ],
+   "claim": "The Prussian casualty list of 20 March 1917 reports Jakob Marx, born 9 August 1876 in Frankfurt, as having died of illness.",
+   "grade": "confirmed",
+   "matches": "Exact birth date and birthplace",
+   "conflicts": "No unit, rank, date or place of death is printed. The typed index leaves birth date and cause blank, but both are on the page image",
+   "source": "Deutsche Verlustlisten, Preussen Nr. 788, 20 March 1917, p. 17951",
+   "url": "https://files.genealogy.net/verlustlisten/17951.jpeg",
+   "read": "image",
+   "date_of_record": "1917-03-20",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    61
+   ],
+   "claim": "The 1916 death index of Standesamt Frankfurt V lists Margarete Marx nee Becker, page 242 of the volume beginning 5 August.",
+   "grade": "probable",
+   "matches": "Married and maiden names; volume covers the tree's date of 24 Sep 1916",
+   "conflicts": "Index gives no exact date, age or husband; the entry itself was not reached",
+   "source": "Standesamt V, Namensverzeichnis zu den Sterberegistern 1916, HStAM Best. 903 Nr. 8644, image 35",
+   "url": "https://digitalisate-he.arcinsys.de/hstam/903/8644/00035.jpg",
+   "read": "image",
+   "date_of_record": "1916",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    30
+   ],
+   "claim": "Georg's cap is a shako with a Prussian eagle plate. Riflemen (Jaeger) wore it, and in 1914 older shakos were also issued to Landsturm home-defence units.",
+   "grade": "lead",
+   "matches": "He was 38 or 39 in 1915, an age that fits the Landsturm",
+   "conflicts": "The photo cannot fix the unit. The plate shows a plain eagle, with no Landwehr cross or Guard star visible to me",
+   "source": "Kaiser's Bunker, Tschako page, compared with the family photo 30.jpg",
+   "url": "https://kaisersbunker.com/pt/tschako.htm",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    "k5"
+   ],
+   "claim": "Britta's full forenames were Britta Vivi-Ann, and she died on 17 July 2015.",
+   "grade": "confirmed",
+   "matches": "Wife of Stig, married 62 years",
+   "conflicts": "Maiden name not given",
+   "source": "Vernon L. Chartier, Stig A. Annestrand, NAE Memorial Tributes vol. 24 (2022)",
+   "url": "https://nap.nationalacademies.org/read/26492/chapter/4",
+   "read": "page",
+   "date_of_record": "2022",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "claim": "Stig was research manager at ASEA, the General Swedish Electric Company, from 1962 to 1967.",
+   "grade": "confirmed",
+   "matches": "Two accounts agree on role and years",
+   "conflicts": "",
+   "source": "NAE Memorial Tributes vol. 24; BPA history report p. 60",
+   "url": "https://nap.nationalacademies.org/read/26492/chapter/4",
+   "read": "page",
+   "date_of_record": "2022",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "claim": "At Bonneville he became assistant laboratory director in March 1977, laboratory director that November, and research and development manager in 1981. He retired in October 1987.",
+   "grade": "confirmed",
+   "matches": "BPA report gives the same 1967-1987 span",
+   "conflicts": "",
+   "source": "NAE Memorial Tributes vol. 24",
+   "url": "https://nap.nationalacademies.org/read/26492/chapter/4",
+   "read": "page",
+   "date_of_record": "2022",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "claim": "He became an IEEE Fellow in 1978, an IEEE Congressional Fellow in 1986 and a member of the National Academy of Engineering in 1989.",
+   "grade": "confirmed",
+   "matches": "Published by the Academy itself; obituary names the same honours",
+   "conflicts": "",
+   "source": "NAE Memorial Tributes vol. 24",
+   "url": "https://nap.nationalacademies.org/read/26492/chapter/4",
+   "read": "page",
+   "date_of_record": "2022",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "claim": "After retiring he consulted for Battelle Pacific Northwest Laboratories and joined a technology mission to Saudi Arabia, 1989 to 1993.",
+   "grade": "confirmed",
+   "matches": "Published memorial by a colleague",
+   "conflicts": "The source's years may cover only the Saudi work",
+   "source": "NAE Memorial Tributes vol. 24",
+   "url": "https://nap.nationalacademies.org/read/26492/chapter/4",
+   "read": "page",
+   "date_of_record": "2022",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "claim": "With G. A. Parks he published the paper describing Bonneville's prototype 1100/1200 kV line in March 1977.",
+   "grade": "confirmed",
+   "matches": "Author S. A. Annestrand, employer and project",
+   "conflicts": "",
+   "source": "IEEE Transactions on Power Apparatus and Systems 96(2), 357-366, doi 10.1109/T-PAS.1977.32345",
+   "url": "https://scilit.com/publications/7725d2d0589e3a08d7795706142b2bad",
+   "read": "page",
+   "date_of_record": "1977-03-01",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "claim": "His article Swedish Roots in Oregon appeared in Swedish American Genealogist, vol. 23 no. 3, September 2003, from page 5.",
+   "grade": "confirmed",
+   "matches": "Author name and state",
+   "conflicts": "The page offers no text of the article",
+   "source": "Augustana Digital Commons",
+   "url": "https://digitalcommons.augustana.edu/swensonsag/vol23/iss3/5",
+   "read": "page",
+   "date_of_record": "2003-09-01",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    "k6"
+   ],
+   "claim": "Bob Lee's obituary records 27 Air Force years at Tempelhof, Wiesbaden, the Pentagon and Bolling, retirement as chief master sergeant at Randolph in 1985, and planned burial at Fort Sam Houston.",
+   "grade": "confirmed",
+   "matches": "Same obituary already cited; Randolph and the planned burial place are additions",
+   "conflicts": "No units, birth date, birthplace or parents. Burial itself not verified",
+   "source": "San Antonio Express-News via Legacy, 2020",
+   "url": "https://www.legacy.com/us/obituaries/sanantonio/name/robert-lee-jr-obituary?id=8293441",
+   "read": "page",
+   "date_of_record": "2020",
+   "story_value": 2
+  },
+  {
+   "person_ids": [
+    "k6"
+   ],
+   "claim": "The main US Air Force unit at Tempelhof in Bob's era was the 7350th, an air support squadron from 1958 to 1964, then a support group until 1973.",
+   "grade": "lead",
+   "matches": "Place and period only",
+   "conflicts": "Nothing found places Bob in this unit; other units shared the base",
+   "source": "6941st Guard Battalion website, USAF Berlin",
+   "url": "https://6941st-gdbn.com/?p=88",
+   "read": "page",
+   "date_of_record": "",
+   "story_value": 1
+  },
+  {
+   "person_ids": [
+    14,
+    15,
+    7
+   ],
+   "claim": "More than 1,000 people died in the night raid of 22 March 1944, which destroyed Frankfurt's old town.",
+   "grade": "lead",
+   "matches": "Context only: the family's city and years",
+   "conflicts": "Says nothing about this family or Bornheim",
+   "source": "Wikipedia, Bombing of Frankfurt in World War II",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Frankfurt_in_World_War_II",
+   "read": "page",
+   "date_of_record": "1944-03-22",
+   "story_value": 1
+  }
+ ],
+ "places": [
+  {
+   "person_ids": [
+    30
+   ],
+   "event": "residence",
+   "year": 1901,
+   "name": "Rossdorfer Strasse, Frankfurt-Bornheim/Nordend",
+   "lat": 50.1275,
+   "lon": 8.711,
+   "precision": "region",
+   "basis": "1901 marriage entry; point is the Bornheim district centre, not the house"
+  },
+  {
+   "person_ids": [
+    30,
+    31
+   ],
+   "event": "marriage",
+   "year": 1901,
+   "name": "Frankfurt am Main",
+   "lat": 50.1109,
+   "lon": 8.6821,
+   "precision": "village",
+   "basis": "1901 marriage entry; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    14
+   ],
+   "event": "residence",
+   "year": 1955,
+   "name": "Feldbergstrasse, Frankfurt-Westend",
+   "lat": 50.1175,
+   "lon": 8.662,
+   "precision": "region",
+   "basis": "1955 death entry; point is the Westend district centre, not the house"
+  },
+  {
+   "person_ids": [
+    14
+   ],
+   "event": "death",
+   "year": 1955,
+   "name": "Feldbergstrasse, Frankfurt-Westend",
+   "lat": 50.1175,
+   "lon": 8.662,
+   "precision": "region",
+   "basis": "1955 death entry; point is the Westend district centre, not the house"
+  },
+  {
+   "person_ids": [
+    14,
+    15
+   ],
+   "event": "marriage",
+   "year": 1925,
+   "name": "Frankfurt am Main (Standesamt II)",
+   "lat": 50.1109,
+   "lon": 8.6821,
+   "precision": "village",
+   "basis": "1955 death entry note; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    14
+   ],
+   "event": "birth",
+   "year": 1902,
+   "name": "Frankfurt am Main",
+   "lat": 50.1109,
+   "lon": 8.6821,
+   "precision": "village",
+   "basis": "1955 death entry; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    30
+   ],
+   "event": "birth",
+   "year": 1876,
+   "name": "Frankfurt am Main (tree: Bornheim)",
+   "lat": 50.1275,
+   "lon": 8.711,
+   "precision": "village",
+   "basis": "1901 marriage entry for Frankfurt; tree for Bornheim; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    31
+   ],
+   "event": "birth",
+   "year": 1882,
+   "name": "Frankfurt am Main",
+   "lat": 50.1109,
+   "lon": 8.6821,
+   "precision": "village",
+   "basis": "1901 marriage entry; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    31
+   ],
+   "event": "death",
+   "year": 1965,
+   "name": "Frankfurt-Roedelheim",
+   "lat": 50.125,
+   "lon": 8.613,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    63
+   ],
+   "event": "death",
+   "year": 1920,
+   "name": "Frankfurt-Roedelheim",
+   "lat": 50.125,
+   "lon": 8.613,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    60
+   ],
+   "event": "birth",
+   "year": 1845,
+   "name": "Bergen-Enkheim",
+   "lat": 50.157,
+   "lon": 8.755,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    61
+   ],
+   "event": "baptism",
+   "year": 1849,
+   "name": "Schotten, Hesse",
+   "lat": 50.504,
+   "lon": 9.124,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    62
+   ],
+   "event": "death",
+   "year": 1935,
+   "name": "Koeppern, Hesse",
+   "lat": 50.275,
+   "lon": 8.633,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    125
+   ],
+   "event": "birth",
+   "year": 1823,
+   "name": "Lich, Hesse",
+   "lat": 50.521,
+   "lon": 8.821,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    63
+   ],
+   "event": "birth",
+   "year": 1856,
+   "name": "Heppenheim an der Bergstrasse",
+   "lat": 49.6415,
+   "lon": 8.645,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    126
+   ],
+   "event": "birth",
+   "year": 1811,
+   "name": "Heppenheim an der Bergstrasse",
+   "lat": 49.6415,
+   "lon": 8.645,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    126,
+    127
+   ],
+   "event": "marriage",
+   "year": 1835,
+   "name": "Auerbach, Bensheim",
+   "lat": 49.702,
+   "lon": 8.619,
+   "precision": "village",
+   "basis": "tree only; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "event": "birth",
+   "year": 1933,
+   "name": "Husby, Dalarna, Sweden",
+   "lat": 60.38,
+   "lon": 16.0,
+   "precision": "region",
+   "basis": "BPA report p. 60 says Husby, Sweden; Dalarna is from the family; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "event": "residence",
+   "year": 1958,
+   "name": "Royal Institute of Technology, Stockholm",
+   "lat": 59.347,
+   "lon": 18.073,
+   "precision": "village",
+   "basis": "NAE tribute; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "event": "work",
+   "year": 1967,
+   "name": "Portland, Oregon",
+   "lat": 45.5152,
+   "lon": -122.6784,
+   "precision": "village",
+   "basis": "BPA report p. 60; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "event": "work",
+   "year": 1974,
+   "name": "BPA Ross Complex, Vancouver, Washington",
+   "lat": 45.66,
+   "lon": -122.654,
+   "precision": "region",
+   "basis": "BPA report; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "event": "work",
+   "year": 1976,
+   "name": "Lyons, Oregon, UHV test line",
+   "lat": 44.775,
+   "lon": -122.615,
+   "precision": "village",
+   "basis": "BPA report; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "event": "residence",
+   "year": 2018,
+   "name": "Charbonneau, Wilsonville, Oregon",
+   "lat": 45.2998,
+   "lon": -122.7737,
+   "precision": "village",
+   "basis": "Oregonian obituary; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k6"
+   ],
+   "event": "work",
+   "year": null,
+   "name": "Tempelhof, Berlin",
+   "lat": 52.473,
+   "lon": 13.402,
+   "precision": "village",
+   "basis": "2020 obituary, no year given; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k6"
+   ],
+   "event": "work",
+   "year": null,
+   "name": "Wiesbaden Air Base, Germany",
+   "lat": 50.05,
+   "lon": 8.325,
+   "precision": "village",
+   "basis": "2020 obituary, no year given; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k6"
+   ],
+   "event": "work",
+   "year": null,
+   "name": "Bolling Air Force Base, Washington, D.C.",
+   "lat": 38.843,
+   "lon": -77.016,
+   "precision": "village",
+   "basis": "2020 obituary, no year given; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k6"
+   ],
+   "event": "work",
+   "year": 1985,
+   "name": "Randolph Air Force Base, Texas",
+   "lat": 29.53,
+   "lon": -98.279,
+   "precision": "village",
+   "basis": "2020 obituary; well-known place centre, approximate"
+  },
+  {
+   "person_ids": [
+    "k6"
+   ],
+   "event": "residence",
+   "year": 2020,
+   "name": "Converse, Texas",
+   "lat": 29.518,
+   "lon": -98.316,
+   "precision": "village",
+   "basis": "2020 obituary; well-known place centre, approximate"
+  }
+ ],
+ "tree_errors": [
+  {
+   "person_ids": [
+    14
+   ],
+   "problem": "The tree gives Bornheim as the place of death.",
+   "evidence": "Death entry 76/I of 1955 says he died at home at Feldbergstrasse 29. That street is in the Westend as far as I know; the entry does not name a district. https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=4334441&selectId=147981605",
+   "suggested_fix": "Use Frankfurt am Main, Feldbergstrasse 29."
+  },
+  {
+   "person_ids": [
+    30
+   ],
+   "problem": "The tree's exact death date, 1 December 1916, still has no record behind it.",
+   "evidence": "The casualty list gives no death date. https://files.genealogy.net/verlustlisten/17951.jpeg",
+   "suggested_fix": "Keep the date marked as tree only."
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "problem": "The Oregonian obituary and the Academy tribute print the birthplace as Darla-Husky.",
+   "evidence": "The Bonneville report p. 60 has Husby, Sweden. https://www.bpa.gov/-/media/Aep/environmental-initiatives/cultural-resources/transmission-projects/bpa-high-voltage-context.pdf",
+   "suggested_fix": "Keep Husby; Darla-Husky looks like a garbled Dalarna-Husby."
+  },
+  {
+   "person_ids": [
+    "k4"
+   ],
+   "problem": "The site cites the Bonneville biography as p. 59.",
+   "evidence": "The section on Stig (2.6.1) was reported as p. 60 when I read it. https://www.bpa.gov/-/media/Aep/environmental-initiatives/cultural-resources/transmission-projects/bpa-high-voltage-context.pdf",
+   "suggested_fix": "Check the page number."
+  },
+  {
+   "person_ids": [
+    "k4",
+    "k5"
+   ],
+   "problem": "Sixty-two years of marriage ending in July 2015 implies a wedding about 1953, when Stig was 19 or 20.",
+   "evidence": "https://nap.nationalacademies.org/read/26492/chapter/4",
+   "suggested_fix": "Ask the family for the wedding date; do not print a calculated year."
+  }
+ ],
+ "stories": [
+  {
+   "title": "The innkeeper's son marries",
+   "year": "1901",
+   "facts": [
+    "Georg was a merchant and his father an innkeeper. https://digitalisate-he.arcinsys.de/hstam/903/9615/00262.jpg",
+    "Ernestine's father was also a merchant. https://digitalisate-he.arcinsys.de/hstam/903/9615/00262.jpg",
+    "He signed the register as Jacob Marx. https://digitalisate-he.arcinsys.de/hstam/903/9615/00262.jpg",
+    "Sixteen years later the army listed him as Jakob, born the same day, dead of illness. https://files.genealogy.net/verlustlisten/17951.jpeg"
+   ],
+   "why": "It puts trades and a signature to names that were only dates, and links the soldier to the bridegroom."
+  },
+  {
+   "title": "The bank clerk of Feldbergstrasse",
+   "year": "1955",
+   "facts": [
+    "Jossy's father Friedrich was a bank employee. https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=4334441&selectId=147981605",
+    "He died at home on 24 January 1955, less than three months after her Brooklyn wedding (30 Oct 1954, from the tree). https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=4334441&selectId=147981605"
+   ],
+   "why": "It is the first record of his work and address."
+  },
+  {
+   "title": "The man who made the lab write things down",
+   "year": "1974",
+   "facts": [
+    "Stig required his engineers to write up their tests. https://www.bpa.gov/-/media/Aep/environmental-initiatives/cultural-resources/transmission-projects/bpa-high-voltage-context.pdf",
+    "He rose to laboratory director in November 1977. https://nap.nationalacademies.org/read/26492/chapter/4",
+    "He was elected to the National Academy of Engineering in 1989. https://nap.nationalacademies.org/read/26492/chapter/4",
+    "He later joined a technology mission to Saudi Arabia. https://nap.nationalacademies.org/read/26492/chapter/4"
+   ],
+   "why": "A colleague's account shows how he worked, not just his titles."
+  }
+ ],
+ "not_found": [
+  "Georg Marx's death entry: the name indexes for Standesamt II (1916, 1917), and the first two 1917 volumes of Standesamt V, show no Georg or Jacob Marx. Standesamt I and IV 1917 were read for the first volume only. December 1916 pages of V showed none. Offices III and IV for 1916, I for 1916, and later 1917 volumes were not checked.",
+  "Georg Marx's unit and grave: one web search found nothing. The Volksbund grave search was not tried.",
+  "Jacob H. Marx, died 18 Apr 1909: not in the Standesamt II index for 1909. The V index (HStAM 903 Nr. 8609) was opened, but its M pages were not reached.",
+  "HStAM 903 Nr. 322, cited by the tree: not opened.",
+  "LAGIS register search for Bornheim: results never loaded.",
+  "Frankfurt address books: the one search hit opened was the city gazette for 1916. GenWiki's list is behind a bot check, which I left alone.",
+  "Britta's maiden name: three searches, plus Stig's obituary, the Academy tribute and the BPA report. None gives it.",
+  "The Swedish Roots in Oregon collection guide (Archives West): only the first 100,000 of 232,925 characters were read, with no Annestrand.",
+  "Patents for Stig Annestrand: not searched.",
+  "Barbara Lee and Klara Bischoff: one search for a 2012 obituary found no match.",
+  "Bob Lee's grave: one search found no entry.",
+  "War damage in Bornheim itself: the pages opened do not describe it.",
+  "Fischer births and 1892 marriage, and the Koehler, Lohrmann, Becker and Volz lines: not searched in the registers."
+ ],
+ "leads": [
+  "Marriage 311/1925, Standesamt Frankfurt II, HStAM 903 Nr. 10053: the image at the expected place is withheld for privacy. Write to the Institut fuer Stadtgeschichte Frankfurt, info.amt47@stadt-frankfurt.de. https://digitalisate-he.arcinsys.de/hstam/903/10053/00025.jpg",
+  "Birth 176/1902, Standesamt Frankfurt II (Friedrich Fischer): ask the same archive. City guide says births are online only to 1898. https://www.stadtgeschichte-ffm.de/download.php?itemID=540",
+  "Margarete Marx nee Becker: Standesamt V, 1916, volume from 5 August, page 242. Free online once the volume is found under STA 12. https://arcinsys.hessen.de/arcinsys/showItemsList.action?nodeId=g215264",
+  "Georg Marx's death entry may name his unit. Continue in the free name indexes, STA 9, HStAM 903 Nr. 8640-8649 for 1916-1917. https://arcinsys.hessen.de/arcinsys/showItemsList.action?nodeId=g215261",
+  "Ernestine Krebs, died 15 Mar 1965: the city guide says deaths are online through 1965. Try HStAM 903 Nr. 322 first. https://arcinsys.hessen.de/arcinsys/identifierSearch.action?preset=true",
+  "The 1955 death was reported by a merchant named Georg Schell. Ask the family whether he was a relative; he could lead to Jossy's siblings. https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=4334441&selectId=147981605",
+  "Bob Lee's service file from the US National Personnel Records Center would name his units. Next of kin can request it.",
+  "Britta's Swedish parish or tax records would give her maiden name. Her forenames and 2015 death date should make a search possible."
+ ]
+}

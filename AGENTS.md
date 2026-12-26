@@ -1,0 +1,97 @@
+# Arnold and Undeutsch family tree: instructions for AI agents
+
+Tim Arnold is researching his own family (Arnold, Undeutsch), his wife Kelly's (Annestrand, Lee) and the family of Elizabeth Hillman (Hillman, Werstler), the mother of his children Simon and Ruth. This folder holds the records, the data and a browsable site built from them.
+
+**Read first:** `FAMILY-HISTORY-FOR-LLM.md` is everything known, generated from the data. It is about 1.2 MB, so search it, don't load it whole. `ancestry-research-instructions.md` is what to look for next. `family-tree-plan-2026-12-23.md` is the running diary. `docs/WORK-LOG.md` holds older notes.
+
+## Rules that don't bend
+
+1. **Everything starts unproven.** Grade every link from a person to their child: proven, probable, possible, unresolved or disproven. Nothing counts as proven just because a tree, an index or an agent's notes say so.
+2. **No fact without a source someone can open.** Same name is not same person. Match at least two more details: spouse, place, age, trade, house number.
+3. **Look at the picture of the record yourself.** Notes that came with past scans were often wrong in small ways: hours, ages, trades, who the informant was. Read the scan, then write.
+4. **Only Tim marks a proof as checked.** That is `CK` in `family.json`, or the button in the app.
+5. **Don't censor.** Causes of death, jail, divorce, debt, slavery, children born outside marriage: say what the record says, plainly. Never crop or soften it. If something hard turns up, tell Tim.
+6. **Never include a Social Security number.** Black it out on the image. Never put an Ancestry GEDCOM export in this folder: it holds living people's birth dates and numbers.
+7. **Don't research living people.** Elizabeth, her parents Bradley Hillman and Valerie Werstler, and the children are out of scope. James and Dorothy Werstler may be living: only what links generations.
+8. **Don't publish, push, email or post anything without Tim's yes.** See `docs/PUBLISHING.md`.
+9. Don't get around logins, CAPTCHAs or blocks. Ask Tim to fetch the page. Ancestry blocks automated browsers.
+10. Don't copy modern copyrighted text. Link to it and say what it says in our own words.
+
+## How Tim likes it
+
+- Plain, warm, short words. Guesses must sound like guesses.
+- Every source gets a name and an image saved here. If we can't show one, make a card. A link alone is not enough.
+- Cursive is transcribed. German, Latin, Hungarian and Swedish are translated.
+- Strong maybes go on the tree with a full entry. Their border is dashed because the grade is below proven.
+- An unknown partner is a "?" box, never "Wife of X". Each person is entered once.
+- Add history around the ancestor: what was going on there then. Keep it apart from what we know about the person.
+- The book and stories are separated by family. Good stories matter.
+- He enjoys seeing how far back one line can go. The longest is Undeutsch, to 1506.
+
+## Commands
+
+```
+sh setup.sh                  # once: makes .venv, installs what is needed, builds
+sh scripts/build.sh          # rebuild site/ and FAMILY-HISTORY-FOR-LLM.md (about a minute)
+.venv/bin/python scripts/test.py   # clicks through the app at computer and phone size
+PACK=1 sh scripts/build.sh   # only for a Claude artifact: bundles small images to stay under 512 files
+```
+
+After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean something is lost. A test run must show no `FAIL` and `errors []` twice. If you add a story or a chapter, update the count in `scripts/test.py`. Then look at the changed people on a phone-size screen.
+
+`site/` is generated and ignored by git. **Never keep the only copy of anything in `site/`.** Two scans were lost that way once.
+
+## Where things live
+
+| Path | What |
+|---|---|
+| `data/family.json` | People, sources, grades. The main file |
+| `data/lives_extra.json`, `data/journeys.json`, `data/tree_facts.json` | Map events and voyages |
+| `data/app.json` | Which records belong to which story |
+| `capture/records/` + `records.json` | Record images, with text, marked regions, transcription, translation |
+| `capture/sources/sources.json` | One entry per source, with an image or a card's facts |
+| `capture/originals/` | Images used by the page that have no other home |
+| `src/book.md` | The book |
+| `src/old/page.html` | Stories, open questions and answered questions. Data only, not shown |
+| `src/app.js`, `tree.js`, `places.js`, `app.css` | The app: views, circle, map, styles |
+| `static/` | Portraits, map tiles, Leaflet. Copied into `site/` as they are |
+| `research/` | Raw findings and full scans, by batch |
+| `private/` | Everything Tim uploaded, as it came. Not in git |
+
+## data/family.json
+
+- `P` Tim's side, `KP` Kelly's (`k`), `HP` Elizabeth's (`h`). A row is `[id, short name, full name, dates, note, 1]`. In `P` the id is a number, in the others a string. **Father is 2n, mother is 2n+1**: Tim 1, father 2, mother 3; Kelly k1, father k2.
+- `E` `{id: [level, source keys]}`. Level: 3 documented, 2 partly, 1 tree only. The keys are single characters run together.
+- `Q` `{key: [title, link]}`. Get unused keys from `free_keys()` in `scripts/records.py`.
+- `GR` `{id: [grade, why, what would settle it]}`. 4 proven, 3 probable, 2 possible, 1 unresolved, 0 disproven.
+- `TR` `{id: {b, w, n, o, c}}`: birth country, work, number of children, place of origin, cause of death. A **new birth country needs a color** in the 'born' list in `src/tree.js`, or the app breaks. Work is one of: Church and mission; Factory and labor; Farming; Household service; Military; Milling; Office, business, school; Trades and crafts.
+- `ST` stories per person. `FD` exact dates. `SAME` one ancestor reached by two paths. `MV` moves drawn in the circle. `CK` proofs Tim has checked.
+
+## Grading
+
+- **Proven:** a record we have read that names both people and says how they're related, or two independent later records.
+- **Probable:** a death certificate or obituary alone, one household in a census, or several clues that agree.
+- **Possible:** one weak source, or a good fit that could be someone else.
+- An index or transcript is probable at best until we see the page.
+- Don't say "proven" anywhere unless `GR` says 4.
+
+## Adding a find
+
+1. Save the scans in `research/<batch>/` and read them.
+2. Copy `docs/example-update.py` and change it. `scripts/records.py` has `record`, `card`, `person`, `life` and `edit`.
+3. Update the note of everyone it touches, the story in `src/old/page.html`, the book, and the open or answered questions.
+4. Add a dated note to the plan. Cross the item off `ancestry-research-instructions.md` and add what comes next.
+5. Build, test, look, commit.
+
+Stories: `<article id="story-1903">` in date order. Link records and people through `data/app.json` and `ST`.
+Book: `# Title | years` starts a chapter, `% key | Title | subtitle` a family. `[[32|John]]` links a person, `[^x]` is a footnote, `!record-id|Region|Caption` shows a record or one marked part of it. Figures need a blank line before and after.
+New map places: add a line to `GZ` in `scripts/build_map.py`.
+
+## Research tricks that worked
+
+- Reverse the name change first. Boehm was Böhm, and Pőhm in older Hungarian books. Trabue was Trabuc.
+- Find what the place was called and who ruled it then. Deutschkreutz was Németkeresztúr, Hungary, until 1921.
+- **Write down house numbers.** One proved useful where names were too common.
+- Go past church books: tax lists, rent books, court books, wills, newspapers, printed local histories.
+- Read the neighbors, godparents, witnesses and informants.
+- If the usual archive has nothing, try every other state or province before stopping.

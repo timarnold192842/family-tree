@@ -1,0 +1,3508 @@
+{
+ "88": {
+  "b": 1812,
+  "d": 1866,
+  "only": [
+   [
+    1812,
+    "stdennis",
+    "baptized"
+   ],
+   [
+    1839,
+    "stcolumb",
+    "married"
+   ],
+   [
+    1840,
+    "stdennis",
+    "worked"
+   ],
+   [
+    1852,
+    "caradoc",
+    "lived"
+   ],
+   [
+    1866,
+    "caradoc",
+    "died"
+   ]
+  ]
+ },
+ "89": {
+  "b": 1814,
+  "d": 1855,
+  "only": [
+   [
+    1839,
+    "stcolumb",
+    "married"
+   ],
+   [
+    1840,
+    "stdennis",
+    "lived"
+   ],
+   [
+    1852,
+    "caradoc",
+    "lived"
+   ],
+   [
+    1855,
+    "caradoc",
+    "died"
+   ]
+  ]
+ },
+ "44": {
+  "only": [
+   [
+    1841,
+    "stdennis",
+    "born"
+   ],
+   [
+    1852,
+    "caradoc",
+    "lived"
+   ],
+   [
+    1874,
+    "merritt",
+    "lived"
+   ],
+   [
+    1929,
+    "baycity",
+    "died"
+   ]
+  ]
+ },
+ "45": {
+  "only": [
+   [
+    1846,
+    "caradoc",
+    "born"
+   ],
+   [
+    1874,
+    "merritt",
+    "lived"
+   ],
+   [
+    1929,
+    "baycity",
+    "died"
+   ]
+  ]
+ },
+ "192": {
+  "d": 1845,
+  "add": [
+   [
+    1810,
+    "abtloebnitz",
+    "married Dorothea"
+   ],
+   [
+    1816,
+    "schkolen",
+    "rented the castle mill"
+   ]
+  ]
+ },
+ "96": {
+  "b": 1819,
+  "d": 1880,
+  "only": [
+   [
+    1819,
+    "schkolen",
+    "born"
+   ],
+   [
+    1848,
+    "berlin",
+    "married"
+   ]
+  ]
+ },
+ "97": {
+  "b": 1821,
+  "d": 1890,
+  "only": [
+   [
+    1821,
+    "luckenwalde",
+    "born"
+   ],
+   [
+    1848,
+    "berlin",
+    "married"
+   ]
+  ]
+ },
+ "48": {
+  "only": [
+   [
+    1848,
+    "berlin",
+    "born"
+   ],
+   [
+    1875,
+    "teltow",
+    "lived"
+   ],
+   [
+    1883,
+    "berlin",
+    "died"
+   ]
+  ]
+ },
+ "24": {
+  "d": 1935,
+  "only": [
+   [
+    1875,
+    "teltow",
+    "born"
+   ],
+   [
+    1900,
+    "erfurt",
+    "lived"
+   ],
+   [
+    1923,
+    "gotha",
+    "lived"
+   ]
+  ]
+ },
+ "25": {
+  "b": 1876,
+  "d": 1932,
+  "only": [
+   [
+    1900,
+    "erfurt",
+    "lived"
+   ]
+  ]
+ },
+ "12": {
+  "only": [
+   [
+    1900,
+    "erfurt",
+    "born"
+   ],
+   [
+    1922,
+    "leuna",
+    "lived"
+   ],
+   [
+    1923,
+    "newyork",
+    "arrived"
+   ],
+   [
+    1924,
+    "hamilton",
+    "married"
+   ],
+   [
+    1951,
+    "hamilton",
+    "died"
+   ]
+  ]
+ },
+ "13": {
+  "only": [
+   [
+    1904,
+    "deutschkreutz",
+    "born"
+   ],
+   [
+    1923,
+    "newyork",
+    "arrived"
+   ],
+   [
+    1924,
+    "hamilton",
+    "married"
+   ],
+   [
+    1992,
+    "columbus",
+    "died"
+   ]
+  ]
+ },
+ "27": {
+  "only": [
+   [
+    1873,
+    "deutschkreutz",
+    "born"
+   ],
+   [
+    1923,
+    "newyork",
+    "arrived"
+   ],
+   [
+    1962,
+    "hamilton",
+    "died"
+   ]
+  ]
+ },
+ "32": {
+  "only": [
+   [
+    1828,
+    "neuendettelsau",
+    "born"
+   ],
+   [
+    1853,
+    "newyork",
+    "arrived"
+   ],
+   [
+    1853,
+    "frankenlust",
+    "married"
+   ],
+   [
+    1854,
+    "monitor",
+    "farmed"
+   ],
+   [
+    1900,
+    "westbay",
+    "died"
+   ]
+  ]
+ },
+ "33": {
+  "only": [
+   [
+    1853,
+    "frankenlust",
+    "married"
+   ],
+   [
+    1854,
+    "monitor",
+    "lived"
+   ],
+   [
+    1915,
+    "monitor",
+    "died"
+   ]
+  ]
+ },
+ "34": {
+  "only": [
+   [
+    1846,
+    "unterschwaningen",
+    "born"
+   ],
+   [
+    1853,
+    "frankenlust",
+    "lived"
+   ],
+   [
+    1880,
+    "monitor",
+    "farmed"
+   ],
+   [
+    1915,
+    "baycity",
+    "died"
+   ]
+  ]
+ },
+ "7": {
+  "only": [
+   [
+    1928,
+    "frankfurt",
+    "born"
+   ],
+   [
+    1951,
+    "newyork",
+    "lived"
+   ],
+   [
+    1957,
+    "columbus",
+    "lived"
+   ],
+   [
+    2020,
+    "columbus",
+    "died"
+   ]
+  ]
+ },
+ "6": {
+  "add": [
+   [
+    1954,
+    "newyork",
+    "married"
+   ]
+  ]
+ },
+ "1536": {
+  "b": 1662,
+  "d": 1737,
+  "only": [
+   [
+    1662,
+    "unterreichenau",
+    "born"
+   ],
+   [
+    1688,
+    "pausa",
+    "rented a mill"
+   ],
+   [
+    1697,
+    "unterreichenau",
+    "bought the mill"
+   ],
+   [
+    1737,
+    "unterreichenau",
+    "died"
+   ]
+  ]
+ },
+ "k4": {
+  "b": 1933,
+  "d": 2018,
+  "only": [
+   [
+    1933,
+    "husby",
+    "born"
+   ],
+   [
+    1958,
+    "stockholm",
+    "studied"
+   ],
+   [
+    1966,
+    "ludvika",
+    "lived"
+   ],
+   [
+    1967,
+    "portland",
+    "lived"
+   ],
+   [
+    2018,
+    "portland",
+    "died"
+   ]
+  ]
+ },
+ "k6": {
+  "b": 1937,
+  "d": 2020,
+  "only": [
+   [
+    1937,
+    "risingfawn",
+    "born"
+   ],
+   [
+    1950,
+    "newsalem",
+    "lived"
+   ],
+   [
+    1955,
+    "risingfawn",
+    "registered for the draft"
+   ],
+   [
+    1958,
+    "tempelhof",
+    "served"
+   ],
+   [
+    1960,
+    "tempelhof",
+    "married Barbara, place not known"
+   ],
+   [
+    1962,
+    "wiesbaden",
+    "served"
+   ],
+   [
+    1964,
+    "fairfax",
+    "son Tommy was born"
+   ],
+   [
+    1964,
+    "washington",
+    "served"
+   ],
+   [
+    1985,
+    "converse",
+    "lived"
+   ],
+   [
+    2020,
+    "converse",
+    "died"
+   ]
+  ]
+ },
+ "k7": {
+  "b": 1939,
+  "d": 2012,
+  "only": [
+   [
+    1939,
+    "berlin",
+    "born"
+   ],
+   [
+    1960,
+    "berlin",
+    "married Bob, place not known"
+   ],
+   [
+    1962,
+    "wiesbaden",
+    "lived"
+   ],
+   [
+    1964,
+    "fairfax",
+    "son Tommy was born"
+   ],
+   [
+    1964,
+    "washington",
+    "lived"
+   ],
+   [
+    1985,
+    "converse",
+    "lived"
+   ],
+   [
+    2012,
+    "converse",
+    "died"
+   ]
+  ]
+ },
+ "3072": {
+  "b": 1623,
+  "d": 1683,
+  "only": [
+   [
+    1623,
+    "unterreichenau",
+    "born"
+   ],
+   [
+    1683,
+    "unterreichenau",
+    "died"
+   ]
+  ]
+ },
+ "66": {
+  "b": 1806,
+  "d": 1887,
+  "only": [
+   [
+    1806,
+    "neuendettelsau",
+    "lived"
+   ],
+   [
+    1853,
+    "newyork",
+    "arrived"
+   ],
+   [
+    1854,
+    "frankenlust",
+    "lived"
+   ],
+   [
+    1887,
+    "frankenlust",
+    "died"
+   ]
+  ]
+ },
+ "67": {
+  "b": 1805,
+  "d": 1885,
+  "only": [
+   [
+    1805,
+    "neuendettelsau",
+    "lived"
+   ],
+   [
+    1853,
+    "newyork",
+    "arrived"
+   ],
+   [
+    1854,
+    "frankenlust",
+    "lived"
+   ]
+  ]
+ },
+ "68": {
+  "b": 1821,
+  "d": 1892,
+  "only": [
+   [
+    1846,
+    "unterschwaningen",
+    "lived"
+   ],
+   [
+    1853,
+    "frankenlust",
+    "lived"
+   ],
+   [
+    1870,
+    "monitor",
+    "farmed"
+   ]
+  ]
+ },
+ "69": {
+  "b": 1818,
+  "d": 1890,
+  "only": [
+   [
+    1846,
+    "unterschwaningen",
+    "lived"
+   ],
+   [
+    1853,
+    "frankenlust",
+    "lived"
+   ],
+   [
+    1870,
+    "monitor",
+    "farmed"
+   ]
+  ]
+ },
+ "70": {
+  "b": 1826,
+  "d": 1886,
+  "only": [
+   [
+    1853,
+    "newyork",
+    "arrived"
+   ],
+   [
+    1854,
+    "frankenlust",
+    "lived"
+   ],
+   [
+    1886,
+    "frankenlust",
+    "died"
+   ]
+  ]
+ },
+ "71": {
+  "b": 1827,
+  "d": 1885,
+  "only": [
+   [
+    1853,
+    "newyork",
+    "arrived"
+   ],
+   [
+    1854,
+    "frankenlust",
+    "lived"
+   ],
+   [
+    1885,
+    "frankenlust",
+    "died"
+   ]
+  ]
+ },
+ "76": {
+  "b": 1763,
+  "d": 1837,
+  "only": [
+   [
+    1763,
+    "grunwald",
+    "born"
+   ],
+   [
+    1837,
+    "grunwald",
+    "died"
+   ]
+  ]
+ },
+ "77": {
+  "b": 1782,
+  "d": 1850,
+  "only": [
+   [
+    1782,
+    "grunwald",
+    "born"
+   ],
+   [
+    1850,
+    "grunwald",
+    "died"
+   ]
+  ]
+ },
+ "152": {
+  "b": 1730,
+  "d": 1794,
+  "only": [
+   [
+    1730,
+    "grunwald",
+    "born"
+   ],
+   [
+    1794,
+    "grunwald",
+    "died"
+   ]
+  ]
+ },
+ "14": {
+  "b": 1902,
+  "d": 1955,
+  "only": [
+   [
+    1902,
+    "frankfurt",
+    "born"
+   ],
+   [
+    1955,
+    "frankfurt",
+    "died"
+   ]
+  ]
+ },
+ "60": {
+  "add": [
+   [
+    1901,
+    "frankfurt",
+    "kept an inn"
+   ]
+  ]
+ },
+ "4": {
+  "b": 1931,
+  "d": 2014,
+  "only": [
+   [
+    1931,
+    "baycity",
+    "born"
+   ],
+   [
+    1950,
+    "valparaiso",
+    "studied"
+   ],
+   [
+    1951,
+    "tampa",
+    "played football"
+   ],
+   [
+    1953,
+    "baycity",
+    "married"
+   ],
+   [
+    1988,
+    "midland",
+    "lived"
+   ],
+   [
+    1991,
+    "salem",
+    "retired"
+   ],
+   [
+    2014,
+    "salem",
+    "died"
+   ]
+  ]
+ },
+ "5": {
+  "b": 1933,
+  "d": 2011,
+  "only": [
+   [
+    1933,
+    "baycity",
+    "born"
+   ],
+   [
+    1953,
+    "baycity",
+    "married"
+   ],
+   [
+    1988,
+    "midland",
+    "lived"
+   ],
+   [
+    1991,
+    "salem",
+    "retired"
+   ],
+   [
+    2011,
+    "salem",
+    "died"
+   ]
+  ]
+ },
+ "176": {
+  "b": 1786,
+  "d": 1867,
+  "only": [
+   [
+    1786,
+    "stdennis",
+    "baptized"
+   ],
+   [
+    1811,
+    "ststephen",
+    "married"
+   ],
+   [
+    1812,
+    "menna",
+    "farmed"
+   ],
+   [
+    1867,
+    "menna",
+    "died"
+   ]
+  ]
+ },
+ "352": {
+  "b": 1761,
+  "d": 1819,
+  "only": [
+   [
+    1761,
+    "stdennis",
+    "baptized"
+   ],
+   [
+    1819,
+    "stdennis",
+    "died"
+   ]
+  ]
+ },
+ "k5": {
+  "b": 1934,
+  "d": 2015,
+  "only": [
+   [
+    1934,
+    "nysund",
+    "born"
+   ],
+   [
+    1966,
+    "ludvika",
+    "lived"
+   ],
+   [
+    1967,
+    "portland",
+    "lived"
+   ],
+   [
+    2015,
+    "portland",
+    "died"
+   ]
+  ]
+ },
+ "178": {
+  "b": 1787,
+  "d": 1841,
+  "only": [
+   [
+    1814,
+    "stcolumb",
+    "married"
+   ],
+   [
+    1841,
+    "stcolumb",
+    "lived"
+   ]
+  ]
+ },
+ "56": {
+  "b": 1845,
+  "d": 1884,
+  "only": [
+   [
+    1845,
+    "fulda",
+    "born"
+   ],
+   [
+    1884,
+    "fulda",
+    "died"
+   ]
+  ]
+ },
+ "58": {
+  "b": 1840,
+  "d": 1892,
+  "only": [
+   [
+    1867,
+    "oberstoppel",
+    "lived"
+   ]
+  ]
+ },
+ "59": {
+  "b": 1840,
+  "d": 1892,
+  "only": [
+   [
+    1867,
+    "oberstoppel",
+    "lived"
+   ],
+   [
+    1892,
+    "burghaun",
+    "lived"
+   ]
+  ]
+ },
+ "k8": {
+  "b": 1898,
+  "d": 1968,
+  "only": [
+   [
+    1898,
+    "garpenberg",
+    "born"
+   ],
+   [
+    1910,
+    "hedemora",
+    "lived"
+   ],
+   [
+    1924,
+    "husby",
+    "lived"
+   ]
+  ]
+ },
+ "k9": {
+  "b": 1902,
+  "d": 1972,
+  "only": [
+   [
+    1902,
+    "husby",
+    "born"
+   ]
+  ]
+ },
+ "k10": {
+  "b": 1911,
+  "d": 1988,
+  "only": [
+   [
+    1912,
+    "gullspang",
+    "lived"
+   ],
+   [
+    1930,
+    "gullspang",
+    "lived"
+   ],
+   [
+    1934,
+    "nysund",
+    "married"
+   ]
+  ]
+ },
+ "k11": {
+  "b": 1910,
+  "d": 1980,
+  "only": [
+   [
+    1910,
+    "mariestad",
+    "born"
+   ],
+   [
+    1930,
+    "nysund",
+    "lived"
+   ]
+  ]
+ },
+ "k16": {
+  "b": 1866,
+  "d": 1936,
+  "only": [
+   [
+    1866,
+    "garpenberg",
+    "born"
+   ],
+   [
+    1900,
+    "hedemora",
+    "farmed at Vibberbo"
+   ],
+   [
+    1910,
+    "hedemora",
+    "lived"
+   ]
+  ]
+ },
+ "k17": {
+  "b": 1872,
+  "d": 1942,
+  "only": [
+   [
+    1872,
+    "hedemora",
+    "born"
+   ]
+  ]
+ },
+ "k18": {
+  "b": 1873,
+  "d": 1943,
+  "only": [
+   [
+    1873,
+    "husby",
+    "born"
+   ]
+  ]
+ },
+ "k19": {
+  "b": 1877,
+  "d": 1947,
+  "only": [
+   [
+    1877,
+    "husby",
+    "born"
+   ]
+  ]
+ },
+ "k20": {
+  "b": 1889,
+  "d": 1959,
+  "only": [
+   [
+    1930,
+    "gullspang",
+    "lived"
+   ]
+  ]
+ },
+ "k21": {
+  "b": 1892,
+  "d": 1962,
+  "only": [
+   [
+    1910,
+    "rudskoga",
+    "lived with her parents"
+   ],
+   [
+    1930,
+    "gullspang",
+    "lived"
+   ]
+  ]
+ },
+ "k23": {
+  "b": 1892,
+  "d": 1962,
+  "only": [
+   [
+    1892,
+    "mariestad",
+    "born"
+   ]
+  ]
+ },
+ "k34": {
+  "b": 1844,
+  "d": 1914,
+  "only": [
+   [
+    1844,
+    "hedemora",
+    "born"
+   ]
+  ]
+ },
+ "k35": {
+  "b": 1847,
+  "d": 1917,
+  "only": [
+   [
+    1847,
+    "hedemora",
+    "born"
+   ]
+  ]
+ },
+ "k46": {
+  "b": 1844,
+  "d": 1914,
+  "only": [
+   [
+    1910,
+    "mariestad",
+    "lived"
+   ]
+  ]
+ },
+ "k47": {
+  "b": 1854,
+  "d": 1924,
+  "only": [
+   [
+    1910,
+    "mariestad",
+    "lived"
+   ]
+  ]
+ },
+ "57": {
+  "b": 1847,
+  "d": 1883,
+  "only": [
+   [
+    1847,
+    "fulda",
+    "born"
+   ],
+   [
+    1883,
+    "fulda",
+    "died"
+   ]
+  ]
+ },
+ "112": {
+  "b": 1784,
+  "d": 1851,
+  "only": [
+   [
+    1784,
+    "fulda",
+    "born"
+   ],
+   [
+    1851,
+    "fulda",
+    "died"
+   ]
+  ]
+ },
+ "113": {
+  "b": 1815,
+  "d": 1885,
+  "only": [
+   [
+    1844,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "114": {
+  "b": 1821,
+  "d": 1891,
+  "only": [
+   [
+    1846,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "115": {
+  "b": 1821,
+  "d": 1891,
+  "only": [
+   [
+    1846,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "224": {
+  "b": 1750,
+  "d": 1820,
+  "only": [
+   [
+    1784,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "228": {
+  "b": 1785,
+  "d": 1855,
+  "only": [
+   [
+    1814,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "229": {
+  "b": 1790,
+  "d": 1860,
+  "only": [
+   [
+    1814,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "230": {
+  "b": 1790,
+  "d": 1860,
+  "only": [
+   [
+    1820,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "231": {
+  "b": 1795,
+  "d": 1865,
+  "only": [
+   [
+    1820,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "460": {
+  "only": [
+   [
+    1787,
+    "fulda",
+    "lived"
+   ]
+  ],
+  "d": 1831
+ },
+ "461": {
+  "only": [
+   [
+    1787,
+    "fulda",
+    "married"
+   ]
+  ],
+  "d": 1829
+ },
+ "k12": {
+  "b": 1917,
+  "d": 1967,
+  "only": [
+   [
+    1917,
+    "cedartown",
+    "born"
+   ],
+   [
+    1920,
+    "aragon",
+    "lived"
+   ],
+   [
+    1930,
+    "pinelog",
+    "worked on the farm"
+   ],
+   [
+    1940,
+    "risingfawn",
+    "farmed"
+   ],
+   [
+    1950,
+    "newsalem",
+    "drove a lumber truck"
+   ],
+   [
+    1967,
+    "chattanooga",
+    "managed a tire shop"
+   ],
+   [
+    1967,
+    "chattanooga",
+    "died"
+   ],
+   [
+    1967,
+    "sulphursprings",
+    "buried"
+   ]
+  ]
+ },
+ "k13": {
+  "b": 1916,
+  "d": 1997,
+  "only": [
+   [
+    1920,
+    "risingfawn",
+    "lived"
+   ],
+   [
+    1937,
+    "risingfawn",
+    "lived"
+   ],
+   [
+    1950,
+    "newsalem",
+    "lived"
+   ],
+   [
+    1967,
+    "chattanooga",
+    "lived"
+   ],
+   [
+    1997,
+    "hamiltonco",
+    "died"
+   ],
+   [
+    1997,
+    "sulphursprings",
+    "buried"
+   ]
+  ]
+ },
+ "k24": {
+  "b": 1898,
+  "d": 1985,
+  "only": [
+   [
+    1900,
+    "wolfpen",
+    "lived"
+   ],
+   [
+    1917,
+    "aragon",
+    "married Mary Lou"
+   ],
+   [
+    1920,
+    "aragon",
+    "farmed"
+   ],
+   [
+    1930,
+    "pinelog",
+    "farmed"
+   ],
+   [
+    1936,
+    "risingfawn",
+    "lived"
+   ],
+   [
+    1940,
+    "sulphursprings",
+    "lived"
+   ],
+   [
+    1985,
+    "sulphursprings",
+    "buried"
+   ]
+  ]
+ },
+ "k25": {
+  "b": 1898,
+  "d": 1936,
+  "only": [
+   [
+    1900,
+    "cedartown",
+    "lived"
+   ],
+   [
+    1910,
+    "aragon",
+    "lived"
+   ],
+   [
+    1917,
+    "aragon",
+    "married Homer"
+   ],
+   [
+    1930,
+    "pinelog",
+    "lived"
+   ],
+   [
+    1936,
+    "risingfawn",
+    "died"
+   ],
+   [
+    1936,
+    "sulphursprings",
+    "buried"
+   ]
+  ]
+ },
+ "k51": {
+  "b": 1863,
+  "d": 1928,
+  "only": [
+   [
+    1880,
+    "stilesboro",
+    "lived"
+   ],
+   [
+    1900,
+    "cedartown",
+    "lived"
+   ],
+   [
+    1910,
+    "aragon",
+    "lived"
+   ],
+   [
+    1920,
+    "aragon",
+    "farmed"
+   ],
+   [
+    1928,
+    "cedartown",
+    "died"
+   ]
+  ]
+ },
+ "k48": {
+  "b": 1861,
+  "d": 1922,
+  "only": [
+   [
+    1861,
+    "pickens",
+    "born"
+   ],
+   [
+    1877,
+    "canton",
+    "married Celia"
+   ],
+   [
+    1900,
+    "wolfpen",
+    "farmed"
+   ],
+   [
+    1910,
+    "wolfpen",
+    "worked as a logger"
+   ],
+   [
+    1922,
+    "wolfpen",
+    "died"
+   ]
+  ]
+ },
+ "k49": {
+  "b": 1855,
+  "d": 1901,
+  "only": [
+   [
+    1877,
+    "canton",
+    "married John"
+   ],
+   [
+    1900,
+    "wolfpen",
+    "lived"
+   ],
+   [
+    1901,
+    "wolfpen",
+    "died"
+   ]
+  ]
+ },
+ "k50": {
+  "b": 1862,
+  "d": 1919,
+  "only": [
+   [
+    1870,
+    "cartersville",
+    "lived"
+   ],
+   [
+    1880,
+    "stilesboro",
+    "farmed"
+   ],
+   [
+    1900,
+    "cedartown",
+    "farmed"
+   ],
+   [
+    1910,
+    "aragon",
+    "farmed"
+   ],
+   [
+    1919,
+    "aragon",
+    "buried"
+   ]
+  ]
+ },
+ "k101": {
+  "b": 1836,
+  "d": 1885,
+  "only": [
+   [
+    1836,
+    "rabun",
+    "born"
+   ],
+   [
+    1853,
+    "cassville",
+    "married John"
+   ],
+   [
+    1870,
+    "cartersville",
+    "kept house"
+   ],
+   [
+    1880,
+    "stilesboro",
+    "kept house"
+   ]
+  ]
+ },
+ "193": {
+  "d": 1845,
+  "only": [
+   [
+    1810,
+    "abtloebnitz",
+    "married Johann Gottlob"
+   ],
+   [
+    1819,
+    "schkolen",
+    "lived"
+   ]
+  ],
+  "b": 1788
+ },
+ "386": {
+  "b": 1755,
+  "d": 1815,
+  "only": [
+   [
+    1810,
+    "abtloebnitz",
+    "taught school"
+   ]
+  ]
+ },
+ "k100": {
+  "b": 1833,
+  "d": 1868,
+  "only": [
+   [
+    1850,
+    "cassville",
+    "worked on a farm"
+   ],
+   [
+    1853,
+    "cassville",
+    "married Margaret"
+   ]
+  ]
+ },
+ "k98": {
+  "b": 1811,
+  "d": 1885,
+  "only": [
+   [
+    1811,
+    "ncarolina",
+    "born"
+   ],
+   [
+    1860,
+    "cassville",
+    "farmed"
+   ],
+   [
+    1864,
+    "cassville",
+    "was on the militia roll"
+   ],
+   [
+    1870,
+    "cartersville",
+    "farmed"
+   ],
+   [
+    1880,
+    "cassville",
+    "lived"
+   ]
+  ]
+ },
+ "k99": {
+  "b": 1817,
+  "d": 1885,
+  "only": [
+   [
+    1817,
+    "ncarolina",
+    "born"
+   ],
+   [
+    1860,
+    "cassville",
+    "lived"
+   ],
+   [
+    1870,
+    "cartersville",
+    "lived"
+   ],
+   [
+    1880,
+    "cassville",
+    "lived"
+   ]
+  ]
+ },
+ "k26": {
+  "b": 1883,
+  "d": 1941,
+  "only": [
+   [
+    1909,
+    "risingfawn",
+    "married Callie"
+   ],
+   [
+    1920,
+    "risingfawn",
+    "farmed"
+   ],
+   [
+    1940,
+    "risingfawn",
+    "farmed"
+   ]
+  ]
+ },
+ "k27": {
+  "b": 1888,
+  "d": 1988,
+  "only": [
+   [
+    1900,
+    "risingfawn",
+    "lived with her parents"
+   ],
+   [
+    1909,
+    "risingfawn",
+    "married Edward"
+   ],
+   [
+    1920,
+    "risingfawn",
+    "lived"
+   ],
+   [
+    1950,
+    "risingfawn",
+    "lived"
+   ]
+  ]
+ },
+ "k102": {
+  "b": 1814,
+  "d": 1885,
+  "only": [
+   [
+    1814,
+    "scarolina",
+    "born"
+   ],
+   [
+    1830,
+    "abbeville",
+    "probably lived with his parents"
+   ],
+   [
+    1850,
+    "cartersville",
+    "lived with his parents"
+   ],
+   [
+    1852,
+    "cassville",
+    "married Polly"
+   ],
+   [
+    1860,
+    "cartersville",
+    "farmed"
+   ],
+   [
+    1870,
+    "cartersville",
+    "worked on a farm"
+   ],
+   [
+    1880,
+    "stilesboro",
+    "farmed"
+   ]
+  ]
+ },
+ "k103": {
+  "b": 1836,
+  "d": 1868,
+  "only": [
+   [
+    1852,
+    "cassville",
+    "married George"
+   ],
+   [
+    1860,
+    "cartersville",
+    "lived"
+   ]
+  ]
+ },
+ "k53": {
+  "b": 1855,
+  "d": 1925,
+  "only": [
+   [
+    1920,
+    "risingfawn",
+    "lived"
+   ]
+  ]
+ },
+ "k54": {
+  "b": 1858,
+  "d": 1935,
+  "only": [
+   [
+    1858,
+    "alabama",
+    "born"
+   ],
+   [
+    1900,
+    "risingfawn",
+    "farmed"
+   ]
+  ]
+ },
+ "k55": {
+  "b": 1861,
+  "d": 1950,
+  "only": [
+   [
+    1900,
+    "risingfawn",
+    "lived"
+   ]
+  ]
+ },
+ "k203": {
+  "b": 1816,
+  "d": 1860,
+  "only": [
+   [
+    1816,
+    "scarolina",
+    "born"
+   ],
+   [
+    1850,
+    "cassville",
+    "lived"
+   ]
+  ]
+ },
+ "k205": {
+  "b": 1785,
+  "d": 1872,
+  "only": [
+   [
+    1785,
+    "scarolina",
+    "born"
+   ],
+   [
+    1830,
+    "abbeville",
+    "probably lived"
+   ],
+   [
+    1850,
+    "cartersville",
+    "lived"
+   ],
+   [
+    1870,
+    "cartersville",
+    "lived"
+   ]
+  ]
+ },
+ "23": {
+  "b": 1882,
+  "d": 1908,
+  "only": [
+   [
+    1882,
+    "merritt",
+    "born"
+   ],
+   [
+    1908,
+    "baycity",
+    "died"
+   ]
+  ]
+ },
+ "64": {
+  "add": [
+   [
+    1827,
+    "neuendettelsau",
+    "married Kunigunda"
+   ]
+  ]
+ },
+ "65": {
+  "add": [
+   [
+    1827,
+    "neuendettelsau",
+    "married George Leonhard"
+   ]
+  ]
+ },
+ "k204": {
+  "b": 1785,
+  "d": 1857,
+  "only": [
+   [
+    1785,
+    "scarolina",
+    "born"
+   ],
+   [
+    1830,
+    "abbeville",
+    "probably lived"
+   ],
+   [
+    1850,
+    "cartersville",
+    "farmed"
+   ]
+  ]
+ },
+ "k36": {
+  "b": 1848,
+  "d": 1930,
+  "only": [
+   [
+    1848,
+    "husby",
+    "born"
+   ],
+   [
+    1880,
+    "husby",
+    "farmed"
+   ],
+   [
+    1930,
+    "husby",
+    "lived with Frida"
+   ]
+  ]
+ },
+ "k37": {
+  "b": 1847,
+  "d": 1917,
+  "only": [
+   [
+    1847,
+    "husby",
+    "born"
+   ],
+   [
+    1910,
+    "husby",
+    "lived"
+   ]
+  ]
+ },
+ "k38": {
+  "b": 1850,
+  "d": 1920,
+  "only": [
+   [
+    1850,
+    "husby",
+    "born"
+   ],
+   [
+    1890,
+    "husby",
+    "lived"
+   ]
+  ]
+ },
+ "k39": {
+  "b": 1847,
+  "d": 1917,
+  "only": [
+   [
+    1847,
+    "husby",
+    "born"
+   ],
+   [
+    1890,
+    "husby",
+    "lived"
+   ]
+  ]
+ },
+ "k42": {
+  "b": 1865,
+  "d": 1935,
+  "only": [
+   [
+    1865,
+    "rudskoga",
+    "born"
+   ],
+   [
+    1910,
+    "rudskoga",
+    "farmed"
+   ]
+  ]
+ },
+ "k43": {
+  "b": 1870,
+  "d": 1940,
+  "only": [
+   [
+    1870,
+    "rudskoga",
+    "born"
+   ],
+   [
+    1910,
+    "rudskoga",
+    "lived"
+   ]
+  ]
+ },
+ "k86": {
+  "b": 1835,
+  "d": 1905,
+  "only": [
+   [
+    1835,
+    "rudskoga",
+    "born"
+   ],
+   [
+    1880,
+    "rudskoga",
+    "farmed"
+   ]
+  ]
+ },
+ "k87": {
+  "b": 1833,
+  "d": 1903,
+  "only": [
+   [
+    1833,
+    "rudskoga",
+    "born"
+   ],
+   [
+    1880,
+    "rudskoga",
+    "lived"
+   ]
+  ]
+ },
+ "h4": {
+  "b": 1923,
+  "d": 2015,
+  "only": [
+   [
+    1923,
+    "greenems",
+    "born"
+   ],
+   [
+    1950,
+    "tucson",
+    "lived"
+   ],
+   [
+    2015,
+    "tucson",
+    "died"
+   ]
+  ]
+ },
+ "h8": {
+  "only": [
+   [
+    1922,
+    "wilkesgax",
+    "married"
+   ],
+   [
+    1935,
+    "neely",
+    "lived"
+   ],
+   [
+    1972,
+    "neely",
+    "died"
+   ]
+  ],
+  "b": 1892,
+  "d": 1972
+ },
+ "h9": {
+  "only": [
+   [
+    1922,
+    "wilkesgax",
+    "married"
+   ],
+   [
+    1935,
+    "neely",
+    "lived"
+   ],
+   [
+    1974,
+    "neely",
+    "died"
+   ]
+  ],
+  "b": 1901,
+  "d": 1974
+ },
+ "h46": {
+  "b": 1824,
+  "d": 1903,
+  "only": [
+   [
+    1824,
+    "warrenri",
+    "born"
+   ],
+   [
+    1857,
+    "kansascity",
+    "lived"
+   ],
+   [
+    1886,
+    "belton",
+    "lived"
+   ]
+  ]
+ },
+ "h47": {
+  "b": 1837,
+  "d": 1894,
+  "only": [
+   [
+    1837,
+    "scarolina",
+    "born"
+   ],
+   [
+    1857,
+    "kansascity",
+    "lived"
+   ],
+   [
+    1886,
+    "belton",
+    "lived"
+   ]
+  ]
+ },
+ "h94": {
+  "b": 1795,
+  "d": 1870,
+  "only": [
+   [
+    1795,
+    "scarolina",
+    "born"
+   ]
+  ]
+ },
+ "h95": {
+  "b": 1805,
+  "d": 1863,
+  "only": [
+   [
+    1805,
+    "scarolina",
+    "born"
+   ]
+  ]
+ },
+ "h20": {
+  "b": 1866,
+  "d": 1951,
+  "only": [
+   [
+    1866,
+    "smithms",
+    "born"
+   ],
+   [
+    1870,
+    "jasperms",
+    "lived"
+   ],
+   [
+    1880,
+    "smithms",
+    "lived"
+   ],
+   [
+    1888,
+    "bandera",
+    "married"
+   ],
+   [
+    1900,
+    "bandera",
+    "lived"
+   ],
+   [
+    1910,
+    "browntx",
+    "lived"
+   ],
+   [
+    1920,
+    "quinlan",
+    "lived"
+   ],
+   [
+    1951,
+    "quinlan",
+    "died"
+   ]
+  ]
+ },
+ "h21": {
+  "b": 1870,
+  "d": 1954,
+  "only": [
+   [
+    1870,
+    "kaufmantx",
+    "born"
+   ],
+   [
+    1880,
+    "bandera",
+    "lived"
+   ],
+   [
+    1888,
+    "bandera",
+    "married"
+   ],
+   [
+    1900,
+    "bandera",
+    "lived"
+   ],
+   [
+    1910,
+    "browntx",
+    "lived"
+   ],
+   [
+    1920,
+    "quinlan",
+    "lived"
+   ],
+   [
+    1954,
+    "quinlan",
+    "died"
+   ]
+  ]
+ },
+ "h724": {
+  "b": 1667,
+  "d": 1724,
+  "only": [
+   [
+    1667,
+    "montauban",
+    "born at"
+   ],
+   [
+    1701,
+    "kingwilliam",
+    "settled in"
+   ]
+  ]
+ },
+ "h90": {
+  "b": 1795,
+  "d": 1835,
+  "only": [
+   [
+    1834,
+    "louisville",
+    "pastor at"
+   ]
+  ]
+ },
+ "h363": {
+  "b": 1729,
+  "d": 1822,
+  "only": [
+   [
+    1729,
+    "kingwilliam",
+    "born in"
+   ]
+  ]
+ },
+ "h42": {
+  "b": 1849,
+  "d": 1944,
+  "only": [
+   [
+    1849,
+    "itawamba",
+    "born"
+   ],
+   [
+    1870,
+    "kaufmantx",
+    "lived"
+   ],
+   [
+    1880,
+    "bandera",
+    "lived"
+   ],
+   [
+    1900,
+    "devine",
+    "lived"
+   ],
+   [
+    1944,
+    "devine",
+    "died"
+   ]
+  ]
+ },
+ "h43": {
+  "b": 1851,
+  "d": 1939,
+  "only": [
+   [
+    1870,
+    "kaufmantx",
+    "lived"
+   ],
+   [
+    1880,
+    "bandera",
+    "lived"
+   ],
+   [
+    1900,
+    "devine",
+    "lived"
+   ],
+   [
+    1939,
+    "devine",
+    "died"
+   ]
+  ]
+ },
+ "h84": {
+  "b": 1826,
+  "d": 1915,
+  "only": [
+   [
+    1846,
+    "itawamba",
+    "married"
+   ],
+   [
+    1860,
+    "itawamba",
+    "lived"
+   ],
+   [
+    1870,
+    "kaufmantx",
+    "lived"
+   ]
+  ]
+ },
+ "h85": {
+  "b": 1830,
+  "d": 1883,
+  "only": [
+   [
+    1846,
+    "itawamba",
+    "married"
+   ],
+   [
+    1860,
+    "itawamba",
+    "lived"
+   ],
+   [
+    1870,
+    "kaufmantx",
+    "lived"
+   ]
+  ]
+ },
+ "h168": {
+  "b": 1805,
+  "d": 1889,
+  "only": [
+   [
+    1823,
+    "lauderdaleal",
+    "married"
+   ],
+   [
+    1837,
+    "itawamba",
+    "lived"
+   ],
+   [
+    1869,
+    "elmo",
+    "lived"
+   ],
+   [
+    1889,
+    "elmo",
+    "died"
+   ]
+  ]
+ },
+ "h169": {
+  "b": 1807,
+  "d": 1897,
+  "only": [
+   [
+    1823,
+    "lauderdaleal",
+    "married"
+   ],
+   [
+    1837,
+    "itawamba",
+    "lived"
+   ],
+   [
+    1869,
+    "elmo",
+    "lived"
+   ],
+   [
+    1897,
+    "elmo",
+    "died"
+   ]
+  ]
+ },
+ "h338": {
+  "b": 1777,
+  "d": 1841,
+  "only": [
+   [
+    1820,
+    "lauderdaleal",
+    "lived"
+   ],
+   [
+    1841,
+    "itawamba",
+    "died"
+   ]
+  ]
+ },
+ "h339": {
+  "b": 1781,
+  "d": 1868,
+  "only": [
+   [
+    1868,
+    "itawamba",
+    "died"
+   ]
+  ]
+ },
+ "h40": {
+  "b": 1843,
+  "only": [
+   [
+    1870,
+    "jasperms",
+    "lived"
+   ],
+   [
+    1880,
+    "smithms",
+    "lived"
+   ],
+   [
+    1900,
+    "bandera",
+    "lived"
+   ]
+  ]
+ },
+ "h41": {
+  "b": 1844,
+  "only": [
+   [
+    1870,
+    "jasperms",
+    "lived"
+   ]
+  ]
+ },
+ "h81": {
+  "b": 1800,
+  "only": [
+   [
+    1870,
+    "jasperms",
+    "lived"
+   ]
+  ]
+ },
+ "h86": {
+  "b": 1828,
+  "d": 1890,
+  "only": [
+   [
+    1863,
+    "coosa",
+    "lived"
+   ],
+   [
+    1870,
+    "itawamba",
+    "lived"
+   ]
+  ]
+ },
+ "h87": {
+  "b": 1833,
+  "d": 1915,
+  "only": [
+   [
+    1863,
+    "coosa",
+    "lived"
+   ],
+   [
+    1870,
+    "itawamba",
+    "lived"
+   ]
+  ]
+ },
+ "h171": {
+  "b": 1814,
+  "d": 1880,
+  "only": [
+   [
+    1843,
+    "itawamba",
+    "married"
+   ],
+   [
+    1880,
+    "kaufmantx",
+    "died"
+   ]
+  ]
+ },
+ "h172": {
+  "b": 1785,
+  "only": [
+   [
+    1840,
+    "autauga",
+    "lived"
+   ],
+   [
+    1850,
+    "autauga",
+    "lived"
+   ]
+  ]
+ },
+ "h173": {
+  "only": [
+   [
+    1840,
+    "autauga",
+    "lived"
+   ]
+  ]
+ },
+ "h16": {
+  "only": [
+   [
+    1862,
+    "neely",
+    "born"
+   ],
+   [
+    1929,
+    "neely",
+    "lived"
+   ],
+   [
+    1935,
+    "neely",
+    "died"
+   ]
+  ],
+  "b": 1862,
+  "d": 1935
+ },
+ "h17": {
+  "only": [
+   [
+    1929,
+    "neely",
+    "lived"
+   ],
+   [
+    1932,
+    "neely",
+    "died"
+   ]
+  ],
+  "b": 1861,
+  "d": 1932
+ },
+ "h18": {
+  "only": [
+   [
+    1893,
+    "wilkesgax",
+    "married"
+   ]
+  ],
+  "b": 1868,
+  "d": 1936
+ },
+ "h19": {
+  "only": [
+   [
+    1867,
+    "wilkesgax",
+    "born"
+   ],
+   [
+    1893,
+    "wilkesgax",
+    "married"
+   ]
+  ],
+  "b": 1867,
+  "d": 1936
+ },
+ "h32": {
+  "only": [
+   [
+    1829,
+    "wilcoxal",
+    "born"
+   ],
+   [
+    1860,
+    "neely",
+    "lived"
+   ],
+   [
+    1916,
+    "neely",
+    "died"
+   ]
+  ],
+  "b": 1829,
+  "d": 1916
+ },
+ "h33": {
+  "only": [
+   [
+    1860,
+    "neely",
+    "lived"
+   ],
+   [
+    1873,
+    "neely",
+    "died"
+   ]
+  ],
+  "b": 1840,
+  "d": 1873
+ },
+ "h36": {
+  "only": [
+   [
+    1808,
+    "elbertgax",
+    "born"
+   ],
+   [
+    1885,
+    "wilkesgax",
+    "died"
+   ]
+  ],
+  "b": 1808,
+  "d": 1885
+ },
+ "h37": {
+  "only": [
+   [
+    1885,
+    "wilkesgax",
+    "lived"
+   ]
+  ],
+  "b": 1836,
+  "d": 1913
+ },
+ "h38": {
+  "only": [
+   [
+    1817,
+    "wilkesgax",
+    "born"
+   ],
+   [
+    1858,
+    "wilkesgax",
+    "married"
+   ],
+   [
+    1873,
+    "wilkesgax",
+    "died"
+   ]
+  ],
+  "b": 1817,
+  "d": 1873
+ },
+ "h39": {
+  "only": [
+   [
+    1858,
+    "wilkesgax",
+    "married"
+   ],
+   [
+    1898,
+    "wilkesgax",
+    "died"
+   ]
+  ],
+  "b": 1839,
+  "d": 1898
+ },
+ "h64": {
+  "only": [
+   [
+    1779,
+    "lexsc",
+    "born"
+   ],
+   [
+    1829,
+    "wilcoxal",
+    "lived"
+   ],
+   [
+    1837,
+    "wilcoxal",
+    "died"
+   ]
+  ],
+  "b": 1779,
+  "d": 1837
+ },
+ "h65": {
+  "only": [
+   [
+    1799,
+    "lexsc",
+    "born"
+   ],
+   [
+    1829,
+    "wilcoxal",
+    "lived"
+   ],
+   [
+    1858,
+    "neely",
+    "died"
+   ]
+  ],
+  "b": 1799,
+  "d": 1858
+ },
+ "h72": {
+  "only": [
+   [
+    1808,
+    "elbertgax",
+    "married"
+   ]
+  ],
+  "b": 1789
+ },
+ "h73": {
+  "only": [
+   [
+    1808,
+    "elbertgax",
+    "married"
+   ]
+  ],
+  "b": 1788
+ },
+ "h144": {
+  "only": [
+   [
+    1838,
+    "elbertgax",
+    "died"
+   ]
+  ],
+  "b": 1760,
+  "d": 1838
+ },
+ "h146": {
+  "only": [
+   [
+    1818,
+    "elbertgax",
+    "died"
+   ]
+  ],
+  "b": 1760,
+  "d": 1818
+ },
+ "h288": {
+  "only": [
+   [
+    1792,
+    "elbertgax",
+    "died"
+   ]
+  ],
+  "b": 1736,
+  "d": 1792
+ },
+ "h6": {
+  "only": [
+   [
+    1926,
+    "champaign",
+    "born"
+   ],
+   [
+    1950,
+    "champaign",
+    "lived"
+   ]
+  ],
+  "b": 1926
+ },
+ "h7": {
+  "only": [
+   [
+    1930,
+    "cylon",
+    "born"
+   ],
+   [
+    1940,
+    "riverfalls",
+    "lived"
+   ]
+  ],
+  "b": 1930
+ },
+ "h12": {
+  "only": [
+   [
+    1897,
+    "kolomea",
+    "born"
+   ],
+   [
+    1910,
+    "chicago99",
+    "lived"
+   ],
+   [
+    1920,
+    "champaign",
+    "married"
+   ],
+   [
+    1930,
+    "champaign",
+    "lived"
+   ],
+   [
+    1950,
+    "champaign",
+    "lived"
+   ],
+   [
+    1959,
+    "tucson",
+    "died"
+   ]
+  ],
+  "b": 1897,
+  "d": 1959
+ },
+ "h13": {
+  "only": [
+   [
+    1910,
+    "champaign",
+    "lived"
+   ],
+   [
+    1920,
+    "champaign",
+    "married"
+   ],
+   [
+    1950,
+    "champaign",
+    "lived"
+   ],
+   [
+    1959,
+    "tucson",
+    "lived"
+   ]
+  ],
+  "b": 1902,
+  "d": 1996
+ },
+ "h14": {
+  "only": [
+   [
+    1930,
+    "cylon",
+    "lived"
+   ]
+  ],
+  "b": 1890
+ },
+ "h15": {
+  "only": [
+   [
+    1930,
+    "cylon",
+    "lived"
+   ],
+   [
+    1940,
+    "riverfalls",
+    "lived"
+   ]
+  ],
+  "b": 1909
+ },
+ "h24": {
+  "only": [
+   [
+    1902,
+    "kolomea",
+    "lived"
+   ],
+   [
+    1910,
+    "chicago99",
+    "lived"
+   ],
+   [
+    1920,
+    "chicago99",
+    "lived"
+   ]
+  ],
+  "b": 1872
+ },
+ "h25": {
+  "only": [
+   [
+    1910,
+    "chicago99",
+    "lived"
+   ],
+   [
+    1920,
+    "chicago99",
+    "lived"
+   ]
+  ],
+  "b": 1880
+ },
+ "h26": {
+  "only": [
+   [
+    1897,
+    "champaign",
+    "married"
+   ],
+   [
+    1910,
+    "champaign",
+    "lived"
+   ]
+  ],
+  "b": 1872
+ },
+ "h27": {
+  "only": [
+   [
+    1897,
+    "champaign",
+    "married"
+   ],
+   [
+    1910,
+    "champaign",
+    "lived"
+   ]
+  ],
+  "b": 1873
+ },
+ "h192": {
+  "only": [
+   [
+    1775,
+    "weisenheim",
+    "born"
+   ],
+   [
+    1840,
+    "landestreu",
+    "died"
+   ]
+  ],
+  "b": 1775,
+  "d": 1840
+ },
+ "h384": {
+  "only": [
+   [
+    1736,
+    "herxheim",
+    "born"
+   ],
+   [
+    1784,
+    "weisenheim",
+    "lived"
+   ],
+   [
+    1790,
+    "landestreu",
+    "died"
+   ]
+  ],
+  "b": 1736,
+  "d": 1790
+ },
+ "226": {
+  "only": [
+   [
+    1783,
+    "dammersbach",
+    "born"
+   ],
+   [
+    1806,
+    "fulda",
+    "married"
+   ],
+   [
+    1815,
+    "dammersbach",
+    "lived"
+   ]
+  ],
+  "b": 1783,
+  "d": 1830
+ },
+ "227": {
+  "only": [
+   [
+    1785,
+    "fulda",
+    "born"
+   ],
+   [
+    1806,
+    "fulda",
+    "married"
+   ],
+   [
+    1815,
+    "dammersbach",
+    "lived"
+   ]
+  ],
+  "b": 1785
+ },
+ "452": {
+  "only": [
+   [
+    1756,
+    "steinhaus",
+    "born"
+   ],
+   [
+    1779,
+    "dammersbach",
+    "married"
+   ],
+   [
+    1783,
+    "dammersbach",
+    "lived"
+   ]
+  ],
+  "b": 1756
+ },
+ "453": {
+  "only": [
+   [
+    1751,
+    "dammersbach",
+    "born"
+   ],
+   [
+    1779,
+    "dammersbach",
+    "married"
+   ],
+   [
+    1783,
+    "dammersbach",
+    "lived"
+   ]
+  ],
+  "b": 1751
+ },
+ "454": {
+  "only": [
+   [
+    1785,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "455": {
+  "only": [
+   [
+    1785,
+    "fulda",
+    "lived"
+   ]
+  ]
+ },
+ "904": {
+  "only": [
+   [
+    1756,
+    "steinhaus",
+    "lived"
+   ]
+  ]
+ },
+ "905": {
+  "only": [
+   [
+    1756,
+    "steinhaus",
+    "lived"
+   ]
+  ]
+ },
+ "906": {
+  "only": [
+   [
+    1740,
+    "dammersbach",
+    "married"
+   ],
+   [
+    1751,
+    "dammersbach",
+    "lived"
+   ]
+  ]
+ },
+ "907": {
+  "only": [
+   [
+    1740,
+    "dammersbach",
+    "married"
+   ],
+   [
+    1751,
+    "dammersbach",
+    "lived"
+   ]
+  ]
+ },
+ "1812": {
+  "only": [
+   [
+    1729,
+    "dammersbach",
+    "lived"
+   ]
+  ]
+ },
+ "98328": {
+  "only": [
+   [
+    1506,
+    "unterreichenau",
+    "farmed"
+   ]
+  ]
+ },
+ "49160": {
+  "only": [
+   [
+    1506,
+    "unterreichenau",
+    "farmed"
+   ]
+  ]
+ },
+ "49164": {
+  "only": [
+   [
+    1541,
+    "unterreichenau",
+    "farmed"
+   ]
+  ]
+ },
+ "24580": {
+  "only": [
+   [
+    1541,
+    "unterreichenau",
+    "farmed"
+   ]
+  ]
+ },
+ "24576": {
+  "only": [
+   [
+    1542,
+    "wallengrun",
+    "lived"
+   ]
+  ],
+  "d": 1583
+ },
+ "h725": {
+  "only": [
+   [
+    1685,
+    "hague",
+    "born"
+   ],
+   [
+    1700,
+    "kingwilliam",
+    "arrived"
+   ]
+  ],
+  "d": 1731
+ },
+ "h1450": {
+  "only": [
+   [
+    1651,
+    "rouen",
+    "born"
+   ],
+   [
+    1685,
+    "hague",
+    "lived"
+   ],
+   [
+    1700,
+    "kingwilliam",
+    "arrived"
+   ]
+  ],
+  "b": 1651,
+  "d": 1701
+ },
+ "h1451": {
+  "only": [
+   [
+    1685,
+    "hague",
+    "lived"
+   ],
+   [
+    1700,
+    "kingwilliam",
+    "arrived"
+   ]
+  ]
+ },
+ "h1448": {
+  "only": [
+   [
+    1629,
+    "montauban",
+    "born"
+   ]
+  ],
+  "b": 1629
+ },
+ "h1449": {
+  "only": [
+   [
+    1646,
+    "montauban",
+    "married"
+   ]
+  ]
+ },
+ "h2896": {
+  "only": [
+   [
+    1615,
+    "montauban",
+    "lived"
+   ]
+  ],
+  "d": 1632
+ },
+ "h2897": {
+  "only": [
+   [
+    1629,
+    "montauban",
+    "lived"
+   ]
+  ],
+  "b": 1597,
+  "d": 1632
+ },
+ "h5792": {
+  "only": [
+   [
+    1590,
+    "montauban",
+    "lived"
+   ]
+  ]
+ },
+ "h5793": {
+  "only": [
+   [
+    1590,
+    "montauban",
+    "lived"
+   ]
+  ]
+ },
+ "h2900": {
+  "only": [
+   [
+    1633,
+    "rouen",
+    "married"
+   ]
+  ],
+  "b": 1607,
+  "d": 1691
+ },
+ "h2901": {
+  "only": [
+   [
+    1633,
+    "rouen",
+    "married"
+   ]
+  ],
+  "b": 1612
+ },
+ "h2902": {
+  "only": [
+   [
+    1653,
+    "hague",
+    "married"
+   ]
+  ],
+  "b": 1620
+ },
+ "h2903": {
+  "only": [
+   [
+    1653,
+    "hague",
+    "married"
+   ]
+  ],
+  "b": 1633,
+  "d": 1721
+ },
+ "h1454": {
+  "only": [
+   [
+    1700,
+    "kingwilliam",
+    "arrived"
+   ]
+  ],
+  "d": 1746
+ },
+ "h1453": {
+  "only": [
+   [
+    1714,
+    "kingwilliam",
+    "lived"
+   ]
+  ]
+ },
+ "26": {
+  "only": [
+   [
+    1870,
+    "deutschkreutz",
+    "born"
+   ],
+   [
+    1903,
+    "deutschkreutz",
+    "died"
+   ]
+  ],
+  "b": 1870,
+  "d": 1903
+ },
+ "52": {
+  "only": [
+   [
+    1870,
+    "deutschkreutz",
+    "lived"
+   ]
+  ],
+  "d": 1903
+ },
+ "53": {
+  "only": [
+   [
+    1903,
+    "deutschkreutz",
+    "lived"
+   ]
+  ]
+ },
+ "54": {
+  "only": [
+   [
+    1873,
+    "deutschkreutz",
+    "lived"
+   ]
+  ]
+ },
+ "55": {
+  "only": [
+   [
+    1873,
+    "deutschkreutz",
+    "lived"
+   ]
+  ]
+ }
+}

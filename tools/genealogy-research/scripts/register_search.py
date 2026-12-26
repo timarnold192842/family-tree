@@ -1,0 +1,529 @@
+#!/usr/bin/env python3
+"""Register structured search leads into an existing case's CSV registers.
+
+Stdlib only. Supports JSON inputs with:
+  - "source": "manual"       (any website, archive, book, or database search)
+  - "source": "familysearch" (saved lawful FamilySearch fragment candidates)
+  - "source": "gwar"         (saved GWAR WWI search hits)
+
+Saves raw JSON snapshots with SHA-256 checksums under <case-dir>/sources/<source>/,
+appends deduplicated rows to artifact-register.csv and search-log.csv atomically,
+and strictly marks imported items as `lead-only` with blank `independence_group`
+(never creating persons, claims, or relationships automatically).
+
+Usage:
+  python3 scripts/register_search.py --case-dir ~/family-cases/my-case --input search.json --research-goal "Check parish births 1875-1882"
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import io
+import json
+import math
+import os
+import re
+import sys
+import tempfile
+import urllib.parse
+from contextlib import contextmanager
+from datetime import datetime, timezone
+from pathlib import Path
+
+SKILL_ROOT = Path(__file__).resolve().parent.parent
+GWAR_CARD_PAGES = ("chelovek_donesenie", "chelovek_gospital", "chelovek_plen")
+MANUAL_TEXT_FIELDS = (
+    "source_url_or_path", "repository_or_archive", "archival_reference",
+    "record_date", "place_as_written", "names_as_written", "language_script", "summary",
+)
+MANUAL_ITEM_KEYS = {"id", "source_title", "snapshot", *MANUAL_TEXT_FIELDS}
+
+
+class RegisterError(ValueError):
+    pass
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def ensure_outside_skill(path: Path) -> Path:
+    resolved = path.expanduser().resolve()
+    if resolved.is_relative_to(SKILL_ROOT):
+        raise RegisterError(f"Refusing to write case data inside skill repository ({SKILL_ROOT}).")
+    return resolved
+
+
+def canonical_json(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+
+
+def unique_fields(pairs: list[tuple[str, object]]) -> dict:
+    record = dict(pairs)
+    if len(record) != len(pairs):
+        raise RegisterError("Duplicate JSON field. Check the original export before importing.")
+    return record
+
+
+def finite_number(token: str) -> float:
+    value = float(token)
+    if not math.isfinite(value):
+        raise RegisterError("Nonfinite JSON number. Check the original export before importing.")
+    return value
+
+
+def load_json(payload: bytes) -> dict:
+    record = json.loads(payload.decode("utf-8-sig"), object_pairs_hook=unique_fields,
+                        parse_float=finite_number, parse_constant=finite_number)
+    if not isinstance(record, dict):
+        raise RegisterError("Expected a JSON object in the search export or snapshot.")
+    if re.search(rb"\\u[dD][89a-fA-F]", payload):
+        try:
+            json.dumps(record, ensure_ascii=False).encode("utf-8")
+        except UnicodeEncodeError:
+            raise RegisterError("Invalid Unicode in the export or snapshot. Check for an unpaired surrogate.") from None
+    return record
+
+
+def fingerprint(obj) -> str:
+    return hashlib.sha256(canonical_json(obj).encode("utf-8")).hexdigest()[:16]
+
+
+@contextmanager
+def case_lock(lock_path: Path):
+    """Exclusive lockfile guard preventing concurrent read-modify-write races."""
+    try:
+        fd = os.open(str(lock_path), os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
+    except FileExistsError as exc:
+        raise RegisterError(
+            f"Case register is currently locked ({lock_path}). Wait for the other process or remove a stale lock."
+        ) from exc
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as handle:
+            handle.write(f"pid={os.getpid()} started={utc_now()}\n")
+        yield
+    finally:
+        lock_path.unlink(missing_ok=True)
+
+
+def atomic_write_bytes(target: Path, data: bytes) -> None:
+    target.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(prefix=".tmp-", dir=str(target.parent))
+    try:
+        with os.fdopen(fd, "wb") as handle:
+            handle.write(data)
+        os.replace(tmp_name, target)
+    except BaseException:
+        Path(tmp_name).unlink(missing_ok=True)
+        raise
+
+
+def read_register(path: Path, id_field: str) -> tuple[list[str], list[dict[str, str]]]:
+    with path.open("r", encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle, strict=True)
+        try:
+            fields = list(reader.fieldnames or [])
+            rows = list(reader)
+        except csv.Error as exc:
+            raise RegisterError(f"Malformed CSV in {path.name}: {exc}") from exc
+        if not fields or id_field not in fields:
+            raise RegisterError(f"Invalid CSV register: {path.name}")
+        headers = [field.strip() for field in fields]
+        if "" in headers or len(headers) != len(set(headers)):
+            raise RegisterError(f"Blank or duplicate CSV column in {path.name}")
+    if any(None in r or any(v is None for v in r.values()) for r in rows):
+        raise RegisterError(f"Malformed CSV row in {path.name}")
+    ids = [r[id_field] for r in rows]
+    if any(not v for v in ids) or len(set(ids)) != len(ids):
+        raise RegisterError(f"Blank or duplicate {id_field} in {path.name}")
+    for number, value in enumerate(ids, 2):
+        if value != value.strip():
+            raise RegisterError(f"{path.name}: row {number} has outer whitespace in {id_field}")
+        if "," in value or ";" in value:
+            raise RegisterError(f"{path.name}: row {number} has a list separator in {id_field}")
+    return fields, rows
+
+
+def save_register(path: Path, fields: list[str], rows: list[dict[str, str]]) -> None:
+    buf = io.StringIO(newline="")
+    writer = csv.DictWriter(buf, fieldnames=fields)
+    writer.writeheader()
+    writer.writerows(rows)
+    atomic_write_bytes(path, buf.getvalue().encode("utf-8"))
+
+
+def next_number(rows: list[dict[str, str]], field: str, prefix: str) -> int:
+    pattern = re.compile(re.escape(prefix) + r"(\d+)")
+    return max((int(m[1]) for row in rows if (m := pattern.fullmatch(row[field]))), default=0) + 1
+
+
+def next_id(rows: list[dict[str, str]], field: str, prefix: str) -> str:
+    return f"{prefix}{next_number(rows, field, prefix):04d}"
+
+
+def strip_capture_ts(value):
+    if isinstance(value, dict):
+        return {k: strip_capture_ts(v) for k, v in value.items() if k != "captured_at"}
+    if isinstance(value, list):
+        return [strip_capture_ts(v) for v in value]
+    return value
+
+
+def snapshot_key(source: str, identity: str, snapshot) -> str:
+    cleaned = strip_capture_ts(snapshot)
+    if source == "gwar" and isinstance(cleaned, dict):
+        cleaned = {k: v for k, v in cleaned.items() if k not in ("_score", "sort", "_explanation")}
+    return fingerprint({"source": source, "id": identity, "snapshot": cleaned})
+
+
+def manual_items(data: dict) -> list[dict]:
+    domain, query = data.get("source_or_domain"), data.get("query")
+    if not isinstance(domain, str) or not domain.strip():
+        raise RegisterError("manual input requires non-empty string 'source_or_domain'")
+    if not (isinstance(query, dict) and query) and not (isinstance(query, str) and query.strip()):
+        raise RegisterError("manual input requires non-empty string or object 'query'")
+    if "captured_at" in data and not isinstance(data["captured_at"], str):
+        raise RegisterError("'captured_at' must be a string")
+    if not isinstance(data.get("items"), list):
+        raise RegisterError("manual input requires 'items' list (empty list if 0 hits)")
+    out: list[dict] = []
+    for idx, item in enumerate(data["items"], 1):
+        if not isinstance(item, dict):
+            raise RegisterError(f"manual item #{idx} must be a JSON object")
+        unknown = sorted(set(item) - MANUAL_ITEM_KEYS)
+        if unknown:
+            raise RegisterError(f"manual item #{idx} has unknown fields: {', '.join(unknown)}")
+        for req in ("id", "source_title"):
+            if not isinstance(item.get(req), str) or not item[req].strip():
+                raise RegisterError(f"manual item #{idx} requires non-empty string '{req}'")
+        for tf in MANUAL_TEXT_FIELDS:
+            if tf in item and not isinstance(item[tf], str):
+                raise RegisterError(f"manual item #{idx} field '{tf}' must be a string")
+        if "snapshot" in item and not isinstance(item["snapshot"], dict):
+            raise RegisterError(f"manual item #{idx} field 'snapshot' must be an object")
+        out.append({
+            "id": item["id"],
+            "snapshot": {"source_or_domain": domain.strip(), **item},
+            "captured_at": data.get("captured_at", ""),
+            "source_title": item["source_title"],
+            **{f: item.get(f, "") for f in MANUAL_TEXT_FIELDS if f not in ("repository_or_archive", "summary")},
+            "repository_or_archive": item.get("repository_or_archive") or "verify from source",
+            "summary": item.get("summary") or "Search lead; verify original record and identity.",
+        })
+    return out
+
+
+def valid_collector_id(value: object) -> bool:
+    return (isinstance(value, str) and bool(value.strip())) or (type(value) is int and value > 0)
+
+
+def fs_items(data: dict) -> list[dict]:
+    candidates = data.get("candidates")
+    if not isinstance(candidates, list):
+        raise RegisterError("familysearch input requires a 'candidates' list")
+    out: list[dict] = []
+    for index, cand in enumerate(candidates, 1):
+        label = f"FamilySearch candidate #{index}"
+        if not isinstance(cand, dict):
+            raise RegisterError(f"{label} must be a JSON object")
+        record, rid = cand.get("record"), cand.get("rid")
+        if not valid_collector_id(rid):
+            raise RegisterError(f"{label} requires a nonblank string or positive integer 'rid'")
+        if not isinstance(record, dict):
+            raise RegisterError(f"{label} requires a 'record' object")
+        if not isinstance(record.get("persons"), dict) or not record["persons"]:
+            raise RegisterError(f"{label} requires a nonempty 'record.persons' object")
+        for field in ("browser_url", "captured_at"):
+            if field in record and not isinstance(record[field], str):
+                raise RegisterError(f"{label} field 'record.{field}' must be text")
+        people = record["persons"]
+        names = []
+        for number, person in enumerate(people.values(), 1):
+            person_label = f"{label} record.persons entry #{number}"
+            if not isinstance(person, dict):
+                raise RegisterError(f"{person_label} must be an object")
+            if "ark" in person and not isinstance(person["ark"], str):
+                raise RegisterError(f"{person_label} field 'ark' must be text")
+            variants = person.get("names")
+            if variants in (None, "", []):
+                variants = person.get("name", [])
+            if isinstance(variants, str):
+                variants = [variants]
+            if not isinstance(variants, list) or not all(isinstance(n, str) for n in variants):
+                raise RegisterError(f"{person_label} requires 'names' or 'name' as text or a list of strings")
+            names.extend(n for n in variants if n.strip())
+        principal = next((pid for pid, p in people.items() if p.get("principal")), next(iter(people)))
+        ark = people[principal].get("ark", "")
+        if record.get("browser_url"):
+            url = record["browser_url"]
+        elif ark.startswith("https://www.familysearch.org/"):
+            url = ark
+        else:
+            try:
+                scheme = urllib.parse.urlsplit(ark).scheme
+            except ValueError:
+                raise RegisterError(f"{label} has an invalid 'ark' locator") from None
+            url = ("https://www.familysearch.org/ark:/61903/1:1:" + urllib.parse.quote(ark, safe="")
+                   if ark and not scheme else "")
+        locations = cand.get("locations", [])
+        ref = {
+            "RID": rid if record.get("identifier_kind") != "local-browser-observation" else "",
+            "local_observation_id": rid if record.get("identifier_kind") == "local-browser-observation" else "",
+            "locations": locations,
+        }
+        out.append({
+            "id": str(rid),
+            "snapshot": record,
+            "locations": locations,
+            "captured_at": record.get("captured_at", ""),
+            "source_title": f"FamilySearch index entry {rid}",
+            "source_url_or_path": url,
+            "repository_or_archive": "FamilySearch; verify holding archive",
+            "archival_reference": json.dumps(ref, ensure_ascii=False, sort_keys=True),
+            "names_as_written": "; ".join(dict.fromkeys(names)),
+            "summary": "FamilySearch index lead; verify scan image, identity, and kinship.",
+        })
+    return out
+
+
+def gwar_items(data: dict) -> list[dict]:
+    if not isinstance(data.get("hits"), list):
+        raise RegisterError("gwar input requires a 'hits' list")
+    out: list[dict] = []
+    for index, hit in enumerate(data["hits"], 1):
+        if not isinstance(hit, dict) or not isinstance(hit.get("_source"), dict):
+            raise RegisterError(f"GWAR hit #{index} requires a '_source' object")
+        if not valid_collector_id(hit.get("_id")):
+            raise RegisterError(f"GWAR hit #{index} requires a nonblank string or positive integer '_id'")
+        src = hit["_source"]
+        ident = "|".join(str(hit.get(f, "")) for f in ("_index", "_type", "_id"))
+        name = " ".join(str(src.get(f) or "") for f in ("last_name", "first_name", "middle_name")).strip()
+        url = "https://gwar.mil.ru/heroes/"
+        if hit.get("_type") in GWAR_CARD_PAGES and re.fullmatch(r"[0-9]+", str(hit["_id"])):
+            url += f"{hit['_type']}{hit['_id']}/"
+        place = ", ".join(
+            str(src[f]) for f in ("birth_place", "birth_place_volost", "birth_place_uezd", "birth_place_gubernia")
+            if src.get(f)
+        )
+        out.append({
+            "id": ident,
+            "snapshot": hit,
+            "captured_at": data.get("captured_at", ""),
+            "source_title": f"GWAR — {name or hit['_id']}",
+            "source_url_or_path": url,
+            "repository_or_archive": "GWAR (RGVIA); verify original card image",
+            "archival_reference": json.dumps({
+                "card": ident,
+                "documents_pages": src.get("documents_pages", {}),
+                "military_unit_name": src.get("military_unit_name", ""),
+            }, ensure_ascii=False, sort_keys=True),
+            "record_date": str(src.get("event_date_from") or ""),
+            "place_as_written": place,
+            "names_as_written": name,
+            "summary": "WWI GWAR card lead; verify place meaning and identity on the scan.",
+        })
+    return out
+
+
+def has_query_value(value: object) -> bool:
+    if isinstance(value, dict):
+        return any(has_query_value(v) for v in value.values())
+    if isinstance(value, list):
+        return any(has_query_value(v) for v in value)
+    if isinstance(value, str):
+        return bool(value.strip())
+    return type(value) in (int, float)
+
+
+def register(case_dir: Path, input_path: Path, research_goal: str) -> dict:
+    if not research_goal.strip():
+        raise RegisterError("Supply a nonblank research goal.")
+    case = ensure_outside_skill(case_dir)
+    raw_bytes = input_path.expanduser().read_bytes()
+    data = load_json(raw_bytes)
+    source = data.get("source")
+    if source not in ("manual", "familysearch", "gwar"):
+        raise RegisterError("Input JSON must declare 'source' as 'manual', 'familysearch', or 'gwar'")
+
+    items = {"manual": manual_items, "familysearch": fs_items, "gwar": gwar_items}[source](data)
+    coverage = data.get("coverage")
+    if source == "manual" and coverage is None:
+        coverage = {"complete": False}
+    if not isinstance(coverage, dict) or type(coverage.get("complete")) is not bool:
+        raise RegisterError("Input JSON must include coverage object with boolean 'complete'")
+    query = data.get("query")
+    has_query = isinstance(query, (str, dict, list)) and has_query_value(query)
+    if coverage.get("unresolved_pages") or coverage.get("blocked_pages") or (not items and not has_query):
+        coverage = {**coverage, "complete": False}
+
+    for req_file in ("person-register.csv", "artifact-register.csv", "claims-register.csv",
+                     "relationship-register.csv", "search-log.csv"):
+        if not ensure_outside_skill(case / req_file).is_file():
+            raise RegisterError(
+                f"Missing {req_file} in {case}. Run `python3 scripts/evidence_audit.py --init --case-dir {case}` first."
+            )
+
+    with case_lock(case / ".register-search.lock"):
+        artifact_path, log_path = case / "artifact-register.csv", case / "search-log.csv"
+        artifact_fields, artifacts = read_register(artifact_path, "artifact_id")
+        log_fields, logs = read_register(log_path, "search_id")
+        required_log = {"timestamp", "research_goal", "query", "source_or_domain", "filters",
+                        "result_status", "artifact_ids", "blocker", "next_step"}
+        required_artifact = {"captured_at", "source_title", "source_url_or_path", "source_type",
+                             "originality", "directness", "status", "provenance_level", "access_notes",
+                             "sha256", "reliability_notes", "independence_group"}
+        required_artifact.update(k for k in MANUAL_TEXT_FIELDS if any(item.get(k) for item in items))
+        for path, missing in ((log_path, required_log.difference(log_fields)),
+                              (artifact_path, required_artifact.difference(artifact_fields) if items else set())):
+            if missing:
+                raise RegisterError(f"{path.name}: missing columns: {', '.join(sorted(missing))}")
+
+        keyed_items = {}
+        for item in items:
+            keyed_items.setdefault(snapshot_key(source, item["id"], item["snapshot"]), item)
+        prior: dict[str, dict[str, str]] = {}
+        for artifact in artifacts:
+            for note in artifact.get("access_notes", "").split(";"):
+                if key_match := re.fullmatch(r"source_key=([0-9a-f]{16})", note.strip()):
+                    key = key_match[1]
+                    if key not in keyed_items:
+                        continue
+                    if key in prior and prior[key] is not artifact:
+                        raise RegisterError(
+                            f"{prior[key]['artifact_id']} and {artifact['artifact_id']} share a source_key. "
+                            "Review the artifact register before reuse."
+                        )
+                    prior[key] = artifact
+
+        # Check each reused snapshot once, before writing any new files.
+        source_dir = ensure_outside_skill(case / "sources" / source)
+        if not source_dir.is_relative_to(case):
+            raise RegisterError("Keep the snapshot inside the private case directory.")
+        for key, artifact in prior.items():
+            path = source_dir / f"{key}.json"
+            if path.is_symlink() or not path.is_file():
+                raise RegisterError(f"{artifact['artifact_id']}: missing or linked snapshot {path.name}. Check the original.")
+            if hashlib.sha256(path.read_bytes()).hexdigest() != artifact["sha256"].strip().lower():
+                raise RegisterError(f"{artifact['artifact_id']}: snapshot {path.name} differs from its stored SHA-256.")
+        first_number = next_number(artifacts, "artifact_id", "A-")
+        artifact_ids: list[str] = []
+        added = 0
+
+        for key, item in keyed_items.items():
+            marker = f"source_key={key}"
+            if key in prior:
+                artifact_ids.append(prior[key]["artifact_id"])
+                continue
+
+            snap_path = ensure_outside_skill(source_dir / f"{key}.json")
+            if not snap_path.is_relative_to(case):
+                raise RegisterError("Keep the snapshot inside the private case directory.")
+            payload = {
+                "source": source,
+                "source_record_id": item["id"],
+                "record": item["snapshot"],
+                "locations": item.get("locations", []),
+                "registered_at": utc_now(),
+            }
+            snap_bytes = (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+            if snap_path.exists():
+                snap_bytes = snap_path.read_bytes()
+                existing_snap = load_json(snap_bytes)
+                if (
+                    existing_snap.get("source_record_id") != item["id"]
+                    or strip_capture_ts(existing_snap.get("record")) != strip_capture_ts(item["snapshot"])
+                ):
+                    raise RegisterError(f"Existing snapshot {snap_path.name} does not match incoming record {item['id']}")
+            else:
+                atomic_write_bytes(snap_path, snap_bytes)
+
+            aid = f"A-{first_number + added:04d}"
+            row = {f: "" for f in artifact_fields}
+            row.update({k: v for k, v in item.items() if k in row})
+            row.update({
+                "artifact_id": aid,
+                "captured_at": item["captured_at"] or utc_now(),
+                "source_url_or_path": item["source_url_or_path"] or str(snap_path),
+                "source_type": "unknown" if source == "manual" else "index",
+                "originality": "unknown" if source == "manual" else "index",
+                "directness": "lead-only",
+                "status": "lead-only",
+                "provenance_level": (
+                    "manual-lead; original unverified" if source == "manual" else "index-located; original unverified"
+                ),
+                "access_notes": f"{marker}; snapshot={snap_path.relative_to(case)}",
+                "sha256": hashlib.sha256(snap_bytes).hexdigest(),
+                "reliability_notes": "Unverified lead; inspect original record and assign independence_group.",
+            })
+            artifacts.append(row)
+            artifact_ids.append(aid)
+            added += 1
+
+        artifact_ids = list(dict.fromkeys(artifact_ids))
+        complete = coverage["complete"] and not data.get("blocked")
+        if complete:
+            result_status = "found" if artifact_ids else "not-found"
+        else:
+            result_status = "blocked" if data.get("blocked") else "partial"
+
+        log_key = fingerprint({
+            "source": source, "query": data.get("query"), "coverage": coverage,
+            "artifacts": artifact_ids, "goal": research_goal, "input": fingerprint(data),
+        })
+        log_marker = f"search_key={log_key}"
+        new_log = not any(log_marker in r.get("filters", "") for r in logs)
+        if new_log:
+            lrow = {f: "" for f in log_fields}
+            lrow.update({
+                "search_id": next_id(logs, "search_id", "S-"),
+                "timestamp": utc_now(),
+                "research_goal": research_goal,
+                "query": json.dumps(data.get("query"), ensure_ascii=False, sort_keys=True),
+                "source_or_domain": {"familysearch": "familysearch.org", "gwar": "gwar.mil.ru"}.get(source)
+                or data["source_or_domain"],
+                "filters": json.dumps({
+                    "key": log_marker,
+                    "coverage": coverage,
+                    "input": str(input_path.expanduser().resolve()),
+                    "sha256": hashlib.sha256(raw_bytes).hexdigest(),
+                }, ensure_ascii=False, sort_keys=True),
+                "result_status": result_status,
+                "artifact_ids": ";".join(artifact_ids),
+                "blocker": json.dumps(data["blocked"], ensure_ascii=False) if data.get("blocked") else "",
+                "next_step": "Verify originals, disambiguate candidates, and assign independence_group.",
+            })
+            logs.append(lrow)
+
+        if added:
+            save_register(artifact_path, artifact_fields, artifacts)
+        if new_log:
+            save_register(log_path, log_fields, logs)
+        return {
+            "added_artifacts": added,
+            "artifact_ids": artifact_ids,
+            "added_search_log": new_log,
+            "result_status": result_status,
+            "claims_created": 0,
+            "persons_created": 0,
+            "relationships_created": 0,
+        }
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--case-dir", required=True, type=Path, help="Existing initialized case directory")
+    ap.add_argument("--input", required=True, type=Path, help="Search JSON (source: manual | familysearch | gwar)")
+    ap.add_argument("--research-goal", required=True, help="Research question addressed by this search")
+    args = ap.parse_args(argv)
+    try:
+        out = register(args.case_dir, args.input, args.research_goal)
+        print(json.dumps(out, indent=2, ensure_ascii=False))
+        return 0
+    except (RegisterError, OSError, ValueError, KeyError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
