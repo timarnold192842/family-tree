@@ -14,3 +14,6 @@ Started December 26, 2026, 9:20 p.m. Tim gave 6 to 12 hours, helpers as needed. 
 7. 28 to 14, 44 to 22, 88 to 44, 96 to 48, 129 to 64.
 
 Then depth first on the longest lines, then breadth at generations 5 to 8.
+- 9:25 p.m. Five helpers out: Michigan, Teltow, Saxony, South, Ontario.
+- 9:30 Tim asked for the Bischoff line too (k7, k15). Sixth helper out. Father unknown; SS-5 request 57451 is waiting.
+- 9:50 Frankfurt: births of 1901 and 1902 are held by the city archive and can be ordered. Letter drafted for Tim: research/frankfurt-births-1901-1902.md. The Bischoff helper was stopped by a safety filter before it did any work. Not redone.
