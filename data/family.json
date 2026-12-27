@@ -2494,8 +2494,8 @@
    "k104",
    "",
    "Lewis R. Powell",
-   "born about 1792 to 1798",
-   "Perhaps Pete's father. He was a farmer in Walker County, Georgia. In 1850 he said he was born in Virginia, and in 1860 in Georgia. In 1850 he had a boy of 11 in the house whose name looks like Severe. His wife then, Elizabeth, was 23, too young to be the boy's mother. The younger Lewis R. Powell next door was probably a son.",
+   "born about 1792 to 1804",
+   "Perhaps Pete's father. He was in Hall County, Georgia, in 1820 and 1830, with a wife and young children, and later a farmer in Walker County. In 1850 he said he was born in Virginia, and in 1860 in Georgia. In 1850 he had a boy of 11 in the house whose name looks like Severe. His wife then, Elizabeth, was 23, too young to be the boy's mother. The younger Lewis R. Powell next door was probably a son. A Newton Powell, who lived two doors from Pete in 1870, may have been another son. If Newton's death certificate names his father, that would help.",
    1
   ],
   [
@@ -2547,11 +2547,19 @@
    1
   ],
   [
+   "k216",
+   "Slaton",
+   "Elisha Slayton",
+   "living 1830",
+   "Possibly Benjamin's father. In 1830 he was between 40 and 50, the head of a household of thirteen in Jackson County, Alabama. Ten years later four Slayton homes stood side by side in DeKalb County, the next county, and the older woman with F. Slayton was probably his widow, Susan. The name was spelled both Slaton and Slayton.",
+   1
+  ],
+  [
    "k217",
    "Slaton",
    "Susan Slaton",
    "born about 1790",
-   "Probably Benjamin's mother. She was born in Georgia. She was living in his house in DeKalb County, Alabama, in 1850 and still there in 1860, at 68. The census says she couldn't read or write. Slaton was her married name. Her husband may have been Elisha Slayton, who was in Jackson County, Alabama, in 1830 with a household that fits by age. That's only a lead.",
+   "Probably Benjamin's mother. She was born in Georgia. She was living in his house in DeKalb County, Alabama, in 1850 and still there in 1860, at 68. The census says she couldn't read or write. Slaton was her married name. Her husband may have been Elisha Slayton.",
    1
   ]
  ],
@@ -4523,6 +4531,18 @@
   "ᓛ": [
    "W. P. W. Phillimore, editor, Cornwall Parish Registers: Marriages, volume 10, St Stephen in Brannel, page 69. Internet Archive",
    "https://archive.org/details/cornwallparishr01rowegoog/page/n81"
+  ],
+  "ᓜ": [
+   "1830 U.S. census, Jackson County, Alabama. Internet Archive",
+   "https://archive.org/details/populationsc18300001unit/page/n165"
+  ],
+  "ᓝ": [
+   "1840 U.S. census, DeKalb County, Alabama, page 5. Internet Archive",
+   "https://archive.org/details/populationsc18400004unit/page/n13"
+  ],
+  "ᓞ": [
+   "1830 U.S. census, Hall County, Georgia, sheet 72, line 3. Internet Archive",
+   "https://archive.org/details/populationsc18300018unit/page/n143"
   ]
  },
  "REC": {
@@ -9241,7 +9261,7 @@
   ],
   "k108": [
    2,
-   "ᐴᑃᒤᒥᓌᓍ"
+   "ᐴᑃᒤᒥᓌᓍᓝ"
   ],
   "k109": [
    2,
@@ -9373,7 +9393,7 @@
   ],
   "k217": [
    2,
-   "ᒤᒥ"
+   "ᒤᒥᓜᓝ"
   ],
   "12314": [
    3,
@@ -9425,7 +9445,7 @@
   ],
   "k104": [
    2,
-   "ᓉ"
+   "ᓉᓞ"
   ],
   "24614": [
    2,
@@ -9446,6 +9466,10 @@
   "49156": [
    2,
    "ᓙ"
+  ],
+  "k216": [
+   2,
+   "ᓜᓝ"
   ]
  },
  "FD": {
@@ -13315,6 +13339,9 @@
   },
   "49156": {
    "b": "Germany"
+  },
+  "k216": {
+   "b": "United States"
   }
  },
  "GR": {
@@ -15391,6 +15418,11 @@
    2,
    "In March 1558 a Jacob Kemnitz is the brother of Anna, Conrad's daughter. He was probably the Jacob the elder who died by 1596, but no page says he was the same man.",
    "A page that ties the Jacob of 1558 to the Jacob who died in 1596."
+  ],
+  "k216": [
+   2,
+   "His household of 1830 fits by age: Benjamin would have been about 21, and five other Slatons who lived near Benjamin in 1860 fit as his brothers. One of them was called Elisha, and so was one of Benjamin's sons. But no page names Benjamin's father.",
+   "An estate paper for Elisha or Susan Slaton, DeKalb or Jackson County, Alabama, 1830 to 1845."
   ]
  },
  "CK": [

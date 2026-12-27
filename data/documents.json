@@ -9688,6 +9688,74 @@
   "u": "Only Henry is named, so this rests on the ages. The index says three people were enslaved here. They're counted on the facing page, which we haven't seen."
  },
  {
+  "id": "1830-census-elisha-slayton-jackson",
+  "f": "documents/1830-census-elisha-slayton-jackson.jpg",
+  "t": "thumbs/1830-census-elisha-slayton-jackson.webp",
+  "w": 1900,
+  "h": 404,
+  "d": "1830",
+  "y": 1830,
+  "title": "Elisha Slayton's household",
+  "kind": "Census",
+  "g": "Records",
+  "text": "In 1830 the census named only the head of each house and counted everyone else by age. Elisha Slayton, in Jackson County, Alabama, had a big family: a man and a woman who were probably he and his wife, nine other boys and young men, and two girls. The ages fit Benjamin, about 21, his mother, Susan, and the Slatons who lived near them later.",
+  "p": [
+   "k216",
+   "k217",
+   "k108"
+  ],
+  "place": "Jackson County, Alabama",
+  "src": "1830 U.S. census, Jackson County, Alabama. Internet Archive",
+  "url": "https://archive.org/details/populationsc18300001unit/page/n165",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Elisha Slayton",
+    "Ages are counted in the columns to the right.",
+    0.045,
+    0.78,
+    0.945,
+    0.095
+   ]
+  ],
+  "o": "Elisha Slayton: males, 2 under 5, 2 of 5 to 10, 2 of 10 to 15, 2 of 15 to 20, 1 of 20 to 30, 1 of 40 to 50. Females, 2 of 5 to 10, 1 of 30 to 40",
+  "e": "",
+  "u": "Nobody but Elisha is named, so this can't show that Benjamin was his son."
+ },
+ {
+  "id": "1830-census-lewis-powell-hall",
+  "f": "documents/1830-census-lewis-powell-hall.jpg",
+  "t": "thumbs/1830-census-lewis-powell-hall.webp",
+  "w": 2200,
+  "h": 667,
+  "d": "1830",
+  "y": 1830,
+  "title": "Lewis R. Powell in Hall County",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Lewis R. Powell was in Hall County, Georgia, in 1830, with a wife, four small boys and a girl. He was there in 1820 too. He's probably the Lewis R. Powell who was in Walker County by 1850 with a boy called Severe in the house. Pete Powell wasn't born until 1838.",
+  "p": [
+   "k104"
+  ],
+  "place": "Hall County, Georgia",
+  "src": "1830 U.S. census, Hall County, Georgia, sheet 72, line 3. Internet Archive",
+  "url": "https://archive.org/details/populationsc18300018unit/page/n143",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Lewis R. Powell",
+    "He was put down as 20 to 30.",
+    0.09,
+    0.63,
+    0.9,
+    0.115
+   ]
+  ],
+  "o": "Lewis R Powell: males, 3 under 5, 1 of 5 to 10, 1 of 20 to 30. Females, 1 of 10 to 15, 1 of 20 to 30",
+  "e": "",
+  "u": "His ages don't agree. This page makes him born after 1800, and the 1850 census about 1792."
+ },
+ {
   "id": "fulda-1802",
   "f": "documents/fulda-1802.jpg",
   "t": "documents/fulda-1802.jpg",
@@ -9912,6 +9980,41 @@
   "o": "",
   "e": "",
   "u": "No one but Peter is named, so this is a good fit and not proof. The marks sit a little higher than the names. We counted the columns on the full page."
+ },
+ {
+  "id": "1840-census-slayton-dekalb",
+  "f": "documents/1840-census-slayton-dekalb.jpg",
+  "t": "thumbs/1840-census-slayton-dekalb.webp",
+  "w": 2200,
+  "h": 911,
+  "d": "1840",
+  "y": 1840,
+  "title": "Four Slayton homes in a row",
+  "kind": "Census",
+  "g": "Records",
+  "text": "By 1840 four Slayton households stood together on the DeKalb County list: E., F., W. M. and a J. or I. Slayton. F. is probably Benjamin F. He was between 30 and 40, and a woman between 40 and 50 was in his house. She was probably Susan. In 1860 William, Elisha, Stephen, Samuel and George Slaton lived near Benjamin, and the first four said they were born in Georgia, as he did.",
+  "p": [
+   "k108",
+   "k217",
+   "k216"
+  ],
+  "place": "DeKalb County, Alabama",
+  "src": "1840 U.S. census, DeKalb County, Alabama, page 5. Internet Archive",
+  "url": "https://archive.org/details/populationsc18400004unit/page/n13",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "The Slaytons",
+    "E., F., W. M. and J. or I. Slayton, one after another.",
+    0.04,
+    0.725,
+    0.76,
+    0.24
+   ]
+  ],
+  "o": "E. Slayton\nF. Slayton\nW. M. Slayton\nJ. [or I.] Slayton",
+  "e": "",
+  "u": "The census doesn't say how the four were related. The older Elisha isn't there. He had probably died or moved."
  },
  {
   "id": "heppenheim-1847",

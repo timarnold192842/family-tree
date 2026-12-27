@@ -1,0 +1,88 @@
+[
+ {
+  "child": "k108 Benjamin F. Slaton",
+  "parent": "Elisha Slayton (Slaton)",
+  "role": "father",
+  "dates": "born 1780 to 1790; gone from the DeKalb County lists by 1840",
+  "place": "Jackson County, Alabama, 1830; probably from Wilkes County, Georgia",
+  "source": "1830 U.S. census, Jackson County, Alabama; 1840 U.S. census, DeKalb County, Alabama, page 5; 1860 U.S. census, DeKalb County, Alabama, dwellings 130, 202, 240, 253, 255, 481",
+  "url": "https://archive.org/details/populationsc18400004unit/page/n13",
+  "image": "1840-dekalb-al-slayton-households.jpg",
+  "crop": "1840-dekalb-al-slayton-households-crop.jpg",
+  "words": "No page states a relationship. 1830: \"Elisha Slayton\". 1840, four lines running: \"E. Slayton\", \"F. Slayton\", \"W. M. Slayton\", \"J. (or I.) Slayton\".",
+  "translation": "",
+  "matches": [
+   "Benjamin about 21 in 1830: one man of 20 to 30",
+   "Susan 38 to 41 in 1830: one woman of 30 to 40; one of 40 to 50 with F. Slayton in 1840",
+   "The five Slatons of 1860 born in Georgia or Alabama, William 49, Elisha 45, Stephen C. 43, Samuel 42, George 32, each fit a son of 1830",
+   "Two boys under 5 in 1830, two boys of 10 to 15 with F. in 1840",
+   "A son of Benjamin's is called Elisha; William and Elisha each have a daughter Susan"
+  ],
+  "rival": "Another Slaton with children the same ages, for instance a brother of Elisha's; none seen in Jackson 1830 or DeKalb 1840. Two boys of 5 to 10 in 1830 are not accounted for, and J. Slayton of 1840 isn't identified.",
+  "grade_suggested": "possible",
+  "why": "The ages fit very well across thirty years, but the lists name only heads of house and no record calls Benjamin his son. An estate paper could settle it."
+ },
+ {
+  "child": "k52 Pete (Sevier) Powell",
+  "parent": "k104 Lewis R. Powell",
+  "role": "father",
+  "dates": "born 1792 to 1804",
+  "place": "Hall County, Georgia, 1820 and 1830; Walker County, Georgia, 1850 and 1860",
+  "source": "1830 U.S. census, Hall County, Georgia, sheet 72, line 3; 1820 U.S. census, Hall County, Georgia, stamped page 138",
+  "url": "https://archive.org/details/populationsc18300018unit/page/n143",
+  "image": "1830-hall-ga-lewis-r-powell.jpg",
+  "crop": "1830-hall-ga-lewis-r-powell-crop.jpg",
+  "words": "\"Lewis R Powell\", 1830; \"Lewis R. Powel\", 1820. Neither states anything about Sevier, who wasn't born.",
+  "translation": "",
+  "matches": [
+   "Same unusual name and initial",
+   "He had an earlier wife and children from about 1820, so he was of an age to be Sevier's father",
+   "One of three boys under 5 in 1830 fits Lewis R. junior, born about 1829",
+   "A descendant's page lists Sevier and Newton as his sons by a first wife, Sarah; it cites no source"
+  ],
+  "rival": "Grandfather or uncle. Or the Hall County man is another Lewis R. Powell: the 1830 age, 20 to 30, is too young for either later age.",
+  "grade_suggested": "possible",
+  "why": "The new pages show the man's earlier life, not the link. The link still rests on the 1850 and 1860 houses in Walker County, where no relationship is written."
+ },
+ {
+  "child": "Newton Powell",
+  "parent": "Lewis R. Powell",
+  "role": "father",
+  "dates": "born about 1831 to 1834; said to have died October 10, 1910",
+  "place": "said to be Hall County, Georgia; died Texarkana, Texas",
+  "source": "1860 U.S. census, Dade County, Georgia, 1214th District, Trenton post office, July 20, dwelling 419, lines 17 to 20; with Pat (Powell) Springer, Lewis R. Powell, Hall County GAGenWeb",
+  "url": "https://archive.org/details/populationschedu118unit/page/n464",
+  "image": "1860-dade-ga-newton-powell-lucinda.jpg",
+  "crop": "1860-dade-ga-newton-powell-lucinda-crop.jpg",
+  "words": "Census: \"Newton Powell 28 ... Lucinda 25 ... Caleb (?) 11 ... Leander 6\". It gives no parents. Web page: \"Newton Powell - born 1831 in Hall Co. Ga., married Lucinda Mayhan\".",
+  "translation": "",
+  "matches": [
+   "The web page's wife, Lucinda, is on the 1860 page",
+   "He called a son Leander; Lewis R. Powell had a Leander, 6, at home in 1850",
+   "1860 gives Newton's birthplace as Tennessee, as it does for the 20-year-old Sevier in Lewis's house",
+   "He lodged with a Mahan widow two doors from Sevier in 1870"
+  ],
+  "rival": "Another Powell's son. 1870 says he was born in Georgia. He wasn't found in 1850.",
+  "grade_suggested": "possible",
+  "why": "A family page with no source, plus names that repeat. His 1910 Texas death certificate may name his parents."
+ },
+ {
+  "child": "k52 Pete (Sevier) Powell",
+  "parent": "Sarah, birth name unknown",
+  "role": "mother",
+  "dates": "",
+  "place": "Hall County, Georgia",
+  "source": "Pat (Powell) Springer, Lewis R. Powell, Hall County GAGenWeb",
+  "url": "https://thegagenweb.com/gahall/photos/people/LewisRPowell1.htm",
+  "image": "1830-hall-ga-lewis-r-powell.jpg",
+  "crop": "1830-hall-ga-lewis-r-powell-crop.jpg",
+  "words": "\"married a Sarah before moving to Hall County\"",
+  "translation": "",
+  "matches": [
+   "The 1830 list has a woman of 20 to 30 in the house, no name"
+  ],
+  "rival": "Any other first wife",
+  "grade_suggested": "unresolved",
+  "why": "Tree only. Don't add her name yet."
+ }
+]

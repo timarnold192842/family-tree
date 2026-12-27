@@ -37,3 +37,6 @@ The list from last night still stands: `../2026-12-26-keystones/needs-tim.md`. N
 
 - **Cornwall, a library or HathiTrust:** Phillimore, *Cornwall Parish Registers: Marriages*, volume 16 (Thomas Hawken and Ann Morrish, St Columb Major, August 4, 1792; Richard Hawken and Elizabeth Hicks, St Petrock Minor, 1763) and volume 14 (Jonathan Coad and Dorothy Thomas, St Columb Minor, 1770).
 - **Trelavour, the Griggs' farm, in the Middle Ages:** https://archive.org/details/cornishlandsofar0000unse (free loan with an account). In the index: Trelavour, Gregory, Grigor, Grigg. A John Gregory held it about 1480. Did Gregory become Grigg? Only a guess.
+
+- **Newton Powell's death certificate, Texas, October 10, 1910, Texarkana, Bowie County.** FamilySearch, "Texas Deaths, 1890-1976", or Ancestry. Who was his father? If it says Lewis Powell, that helps show who Pete's father was (k52 to k104).
+- **Slaton estates and marriages, Alabama:** DeKalb and Jackson Counties, 1830 to 1845, Elisha or Susan Slaton or Slayton, with the heirs named. And DeKalb County, June 1849 to June 1850: Benjamin F. Slaton and Jane.

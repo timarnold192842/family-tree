@@ -11305,5 +11305,63 @@
   "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n81",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓜ",
+  "name": "1830 U.S. census, Jackson County, Alabama. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1830",
+  "viewed": "December 27, 2026",
+  "doc": "1830-census-elisha-slayton-jackson",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k216",
+   "k217",
+   "k108"
+  ],
+  "url": "https://archive.org/details/populationsc18300001unit/page/n165",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓝ",
+  "name": "1840 U.S. census, DeKalb County, Alabama, page 5. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1840",
+  "viewed": "December 27, 2026",
+  "doc": "1840-census-slayton-dekalb",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k108",
+   "k217",
+   "k216"
+  ],
+  "url": "https://archive.org/details/populationsc18400004unit/page/n13",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓞ",
+  "name": "1830 U.S. census, Hall County, Georgia, sheet 72, line 3. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1830",
+  "viewed": "December 27, 2026",
+  "doc": "1830-census-lewis-powell-hall",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k104"
+  ],
+  "url": "https://archive.org/details/populationsc18300018unit/page/n143",
+  "note": "",
+  "covers": []
  }
 ]

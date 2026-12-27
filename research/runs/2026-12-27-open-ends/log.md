@@ -25,3 +25,4 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 10:35 Blind reading: 45 to 22 stays probable (eight children named, Martha counts seven). Ships Rhein and Marco Polo and the Erwin farm added (apply10).
 - 10:36 Blind reading of 1596, 1571, 1558 agrees on the names. 24578 Jacob Kemnitz probable, 49156 Conrad possible, story 1596 written (apply11).
 - 10:39 cornwall done: no new link, printed marriage pages found. The OPC Database now bars us; the helper ran eight searches there before reading that. Closed in the brief.
+- 10:56 slaton done: k216 Elisha Slayton added as possible, Lewis R. Powell in Hall County 1820 and 1830 (apply13).

@@ -11204,5 +11204,90 @@
   "original": "Robert Grigg, of Dennis, & Ann Coad ... 27 July 1811",
   "english": "",
   "unsure": "This is a printed copy of the register, made about 1900, not the page they signed."
+ },
+ {
+  "file": "1830-census-elisha-slayton-jackson.jpg",
+  "date": "1830",
+  "title": "Elisha Slayton's household",
+  "kind": "Census",
+  "text": "In 1830 the census named only the head of each house and counted everyone else by age. Elisha Slayton, in Jackson County, Alabama, had a big family: a man and a woman who were probably he and his wife, nine other boys and young men, and two girls. The ages fit Benjamin, about 21, his mother, Susan, and the Slatons who lived near them later.",
+  "people": [
+   "k216",
+   "k217",
+   "k108"
+  ],
+  "place": "Jackson County, Alabama",
+  "source": "1830 U.S. census, Jackson County, Alabama. Internet Archive",
+  "url": "https://archive.org/details/populationsc18300001unit/page/n165",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Elisha Slayton",
+    "note": "Ages are counted in the columns to the right.",
+    "x": 0.045,
+    "y": 0.78,
+    "w": 0.945,
+    "h": 0.095
+   }
+  ],
+  "original": "Elisha Slayton: males, 2 under 5, 2 of 5 to 10, 2 of 10 to 15, 2 of 15 to 20, 1 of 20 to 30, 1 of 40 to 50. Females, 2 of 5 to 10, 1 of 30 to 40",
+  "english": "",
+  "unsure": "Nobody but Elisha is named, so this can't show that Benjamin was his son."
+ },
+ {
+  "file": "1840-census-slayton-dekalb.jpg",
+  "date": "1840",
+  "title": "Four Slayton homes in a row",
+  "kind": "Census",
+  "text": "By 1840 four Slayton households stood together on the DeKalb County list: E., F., W. M. and a J. or I. Slayton. F. is probably Benjamin F. He was between 30 and 40, and a woman between 40 and 50 was in his house. She was probably Susan. In 1860 William, Elisha, Stephen, Samuel and George Slaton lived near Benjamin, and the first four said they were born in Georgia, as he did.",
+  "people": [
+   "k108",
+   "k217",
+   "k216"
+  ],
+  "place": "DeKalb County, Alabama",
+  "source": "1840 U.S. census, DeKalb County, Alabama, page 5. Internet Archive",
+  "url": "https://archive.org/details/populationsc18400004unit/page/n13",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "The Slaytons",
+    "note": "E., F., W. M. and J. or I. Slayton, one after another.",
+    "x": 0.04,
+    "y": 0.725,
+    "w": 0.76,
+    "h": 0.24
+   }
+  ],
+  "original": "E. Slayton\nF. Slayton\nW. M. Slayton\nJ. [or I.] Slayton",
+  "english": "",
+  "unsure": "The census doesn't say how the four were related. The older Elisha isn't there. He had probably died or moved."
+ },
+ {
+  "file": "1830-census-lewis-powell-hall.jpg",
+  "date": "1830",
+  "title": "Lewis R. Powell in Hall County",
+  "kind": "Census",
+  "text": "Lewis R. Powell was in Hall County, Georgia, in 1830, with a wife, four small boys and a girl. He was there in 1820 too. He's probably the Lewis R. Powell who was in Walker County by 1850 with a boy called Severe in the house. Pete Powell wasn't born until 1838.",
+  "people": [
+   "k104"
+  ],
+  "place": "Hall County, Georgia",
+  "source": "1830 U.S. census, Hall County, Georgia, sheet 72, line 3. Internet Archive",
+  "url": "https://archive.org/details/populationsc18300018unit/page/n143",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Lewis R. Powell",
+    "note": "He was put down as 20 to 30.",
+    "x": 0.09,
+    "y": 0.63,
+    "w": 0.9,
+    "h": 0.115
+   }
+  ],
+  "original": "Lewis R Powell: males, 3 under 5, 1 of 5 to 10, 1 of 20 to 30. Females, 1 of 10 to 15, 1 of 20 to 30",
+  "english": "",
+  "unsure": "His ages don't agree. This page makes him born after 1800, and the 1850 census about 1792."
  }
 ]
