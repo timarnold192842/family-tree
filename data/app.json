@@ -395,6 +395,34 @@
     "1910-census-draves-kraft-beaver",
     "1914-03-27-death-caroline-rezek-draves"
    ]
+  },
+  "1678": {
+   "docs": []
+  },
+  "1687a": {
+   "docs": []
+  },
+  "1698a": {
+   "docs": []
+  },
+  "1715": {
+   "docs": []
+  },
+  "1870a": {
+   "docs": [
+    "1870-08-04-census-bartow-countryman",
+    "1880-06-23-census-bartow-countryman",
+    "1853-11-24-marriage-countryman-crow",
+    "1932-08-28-death-james-madison-countryman"
+   ]
+  },
+  "1900a": {
+   "docs": [
+    "1900-census-powell-dade-county",
+    "1880-06-census-powell-walker-county",
+    "1910-04-29-census-powell-slaton-dade-county",
+    "1920-02-06-census-dade-powell"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

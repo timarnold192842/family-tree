@@ -1,0 +1,303 @@
+[
+ {
+  "id": "new-1678",
+  "number": 16,
+  "year": "1678",
+  "title": "Rebecca's wish",
+  "text": "When Rebecca Hase lay dying in Pausa, she begged her husband not to forsake their two youngest children. The older ones had already had more from her than those two ever would.\n\nHer husband was Wolfgang Hase, who had been the town's mayor. On March 5, 1678 he wrote down what he meant to do about it. The boy, Wolff Heinrich, was to have the house for 100 gulden. The girl, Anna Maria, was to get 20 gulden \"in memory of her mother.\" He asked his other children to take it gently and keep the peace.\n\nHe had married again by then, and his second wife was in the room and put her seal to it. The town clerk noted that his first wife had \"loved him, honored him and looked after his household well.\" The older children had been well raised, he added. Some had studied and some had learned good trades. Wolfgang couldn't find it in his heart to do otherwise.\n\nOne December morning in 1690 the councilmen came to his room and found him in bed, old and weak. His youngest son, a tailor now, had been nursing him. So Wolfgang left Wolff Heinrich something more: two ponds and a meadow below the Butterberg. Rebecca and her sister had once shared a pond there, from their father.",
+  "history": "Pausa's council kept a town book, and people had their sales, loans, promises and family settlements copied into it. That's how a private wish made at a sickbed in the 1670s can still be read.",
+  "people": [
+   "6157",
+   "6156",
+   "3078",
+   "12314"
+  ],
+  "records": [],
+  "cards": [
+   "ᑑ",
+   "ᓂ"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-deeper-lines/saxony3/1678-pausa-mayor-wolfgang-hase-will.jpg and -will-2.jpg (his own text, the date, both seals, and the clerk's entry)",
+   "research/runs/2026-12-26-deeper-lines/saxony3/1685-pausa-rebecca-mother-of-hans-georg-hase.jpg (names Rebecca as mother of the two youngest)",
+   "research/runs/2026-12-26-keystones/saxony-3/1657-pausa-rebecca-nagler-wife-of-wolfgang-hase.jpg and -2.jpg (the shared pond below the Butterberg, November 9, 1657)",
+   "research/runs/2026-12-26-keystones/saxony-3/1690-pausa-wolfgang-hase-last-wishes.jpg (December 14; the two ponds)"
+  ],
+  "small": "Pausa town books nos. 004, 006 and 007 (in German), Saxon State Archive, Dresden. The archive doesn't allow the pages to be shown",
+  "link_grades": {
+   "6156 is father of 3078": "proven",
+   "6157 is mother of 3078": "probable in GR. See notes.md: the clerk's entry of 1678 calls her his first wife, which should settle it",
+   "12314 is father of 6157": "proven"
+  },
+  "doubts": [
+   "The will doesn't give the wife's name. It comes from the 1685 page, which calls Rebecca the mother of Wolff Heinrich and Anna Maria.",
+   "That one of the two ponds of 1690 was Rebecca's pond of 1657 is a good fit (same place, and he bought out her sister), but no page says it. The text only says she once shared a pond there.",
+   "The year 1690 isn't on the page image I opened, only 'the 14th of this month, December.' It comes from the helper's notes and the leaves around it.",
+   "I read the clerk's entry of 1678 myself, once. No second reader has done that page. 'Loved him' may be written 'ihm,' which doesn't change the sense.",
+   "The notes say his other children objected in 1690. That page isn't among our images, so I left it out."
+  ],
+  "picture_wanted": "Our own source cards only. Saxon State Archive scans can't be shown.",
+  "already_told_nearby": "One short passage in the book, 'The mill on the little river.' The clerk's words, the second wife's seal and the 1690 ending aren't told anywhere.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1762",
+  "number": 17,
+  "year": "1698 to 1762",
+  "title": "One meadow, three women",
+  "text": "Johann Frotzscher of Pausa owned a meadow with a little pond in it. When his children divided his land in 1698, they drew lots, and the meadow went to his daughter Catharina Hase. It was put down at 20 gulden.\n\nAfter she died, her heirs drew lots in their turn, about 1721. The meadow and \"the little pond\" fell to her daughter Anna Margaretha, who had married the shoemaker Zisch. Now it was worth 28 gulden. She also got a garden by the road. That was more than her share, so she owed 10 gulden to her dead sister's five children.\n\nAnna Margaretha was dead by December 1736. Her husband gave her land to their three children, and there it is again, last on a list of ten: a bit of meadow and a little pond, 16 gulden. This time it must have gone to Anna Dorothea, the miller Simon Undeutsch's wife, because it was hers when she died.\n\nThat was in 1762, or not long before. Her five children took the meadow over together. One was Karl Heinrich, who would soon buy a mill of his own.\n\nIt went from mother to daughter to daughter for 64 years. The taxes on it hardly changed.",
+  "history": "In these Pausa pages daughters share land equally with sons, and the lots are made even with cash. But a married woman came to the town hall with her husband as her guardian, and a widow with some other man.",
+  "people": [
+   "6158",
+   "3079",
+   "1539",
+   "769",
+   "384",
+   "1538",
+   "768"
+  ],
+  "records": [],
+  "cards": [
+   "ᑏ",
+   "ᑍ",
+   "ᑉ",
+   "ᑆ"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-deeper-lines/saxony3/1698-pausa-johann-frotzscher-estate-3-hase-lot.jpg ('Bendewiesen, mit einem kleinen Teichlein,' 20 fl.)",
+   "research/runs/2026-12-26-deeper-lines/saxony3/1721-pausa-anna-catharina-hase-heirs-2.jpg and -3-lots.jpg ('Die Baindtwiese nebst dem Teichlein,' 28 fl.)",
+   "research/runs/2026-12-26-deeper-lines/saxony3/1736-pausa-zisch-hands-over-late-wife-anna-margaretha-hase.jpg (item 10, 16 fl.)",
+   "research/runs/2026-12-26-deeper-lines/saxony2/1762-pausa-simon-undeutsch-and-his-children.jpg (item 3, August 6, 1762)"
+  ],
+  "small": "Pausa town books nos. 009, 011, 012 and 015 (in German), Saxon State Archive, Dresden. The archive doesn't allow the pages to be shown",
+  "link_grades": {
+   "6158 to 3079, 3079 to 1539, 1539 to 769, 769 to 384": "all proven"
+  },
+  "doubts": [
+   "THREE women, not four. The ranked list miscounted: after Anna Dorothea the meadow went to her five children together.",
+   "No page says outright that Anna Dorothea drew the meadow in 1736. But items 8, 9 and 10 of that list come to 40 gulden, exactly a third of 120, and the same three pieces are in her estate in 1762.",
+   "The 1721 division has no date on the pages we hold. It follows a deed of February 11, 1721.",
+   "The tax is one 'schock' each time, but the small second tax reads 1 mark, then 4, then 1, then 1. So 'hardly changed.'",
+   "The changing prices are values put on it by the family or the court, not sales.",
+   "'Her dead sister': the five Falck children inherited from their grandmother in their mother's place, with their father as guardian. That their mother was dead is inferred. She was very likely the sister Catharina of 1694."
+  ],
+  "picture_wanted": "Our own source cards only. Saxon State Archive scans can't be shown. A simple line of four dates with the price at each would work well.",
+  "already_told_nearby": "Story 1698 tells the same division but not the meadow. Karl Heinrich's story is 1783.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1900p",
+  "number": 19,
+  "year": "1900",
+  "title": "Married 35 years. No, five.",
+  "text": "In 1900 a census taker in Dade County, Georgia, asked Pete Powell and his wife, Florida, how long they'd been married. He wrote 35 years. Then he crossed it out and put 5.\n\nThirty-five sounds about right. In August 1870 a farmer called Saviare Powell, very likely Pete, was living in the county with Florida, who was 18, and a girl of three. In 1880 they were still together, with that daughter and a small son.\n\nBut Florida said in 1900 that she had borne two children, and seven were living at home. The younger six were born between 1881 and 1893. One was Edward, 17, Kelly's ancestor.\n\nIn 1910 Edward was married, and his mother was living with him. She wasn't Florida. The census calls her May, and in 1920 Mary: a widow, who had borne nine children and couldn't read or write.\n\nSo we have a guess. Pete and Florida parted soon after 1880, and he had a family with Mary. About 1895 Florida came back, or they married again. We've found no divorce, and no marriage to Mary. If he did marry her while he was still married to Florida, that was bigamy. But nothing we've read says so.",
+  "history": "The 1900 and 1910 censuses asked every wife how many children she had borne and how many were living. Without that question we would have taken Florida for Edward's mother.",
+  "people": [
+   "k52",
+   "k53",
+   "k26"
+  ],
+  "records": [
+   "1900-census-powell-dade-county",
+   "1880-06-census-powell-walker-county",
+   "1910-04-29-census-powell-slaton-dade-county",
+   "1920-02-06-census-dade-powell"
+  ],
+  "cards": [],
+  "sources": [
+   "capture/records/1900-census-powell-dade-county.jpg",
+   "capture/records/1880-06-census-powell-walker-county.jpg",
+   "capture/records/1910-04-29-census-powell-slaton-dade-county.jpg",
+   "capture/records/1920-02-06-census-dade-powell.jpg",
+   "research/runs/2026-12-26-deeper-lines/south/1870-dade-ga-census-powell.jpg (August 6 and 9, 1870; not on the site)"
+  ],
+  "small": "1870 and 1900 censuses, Dade County, and 1880 census, Walker County, Georgia; 1910 and 1920 censuses, Dade County",
+  "link_grades": {
+   "k52 is father of k26": "probable",
+   "k53 is mother of k26": "probable",
+   "Saviare of 1870 and the Powell of 1880 are Pete": "probable: Florida, Nancy and Cricket tie the pages together"
+  },
+  "doubts": [
+   "Why the clerk changed 35 to 5 isn't known. It could be a plain slip. The parting and the return are a guess, and the story says so.",
+   "The list said Mary was called a widow 'while he was alive.' We can't show that. Pete's last certain record is 1900, and a Sevier Powell still owned land in 1908. He may have died before April 1910.",
+   "Hattie is down as born in February 1885 and Effie in July 1885. Both can't be right if they had one mother. Either a date is wrong, or the six had more than one.",
+   "Pete had a wife at home in August 1870. A month later the Klan whipped a Severe Powell, probably Pete, and told him it was over 'the woman he was keeping' (story 1870). I left this out so nobody takes that woman for Mary. Nothing names her.",
+   "A neighbor in 1880, 'M. Mayhan,' was looked at as a possible Mary. Nothing shows it, so she isn't in the story."
+  ],
+  "picture_wanted": "The 1900 record, cropped to the crossed-out 35 (region 'Married 5 years'). Ours.",
+  "already_told_nearby": "Notes for k52 and k53, and record captions. Story 1870 is about the whipping only.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1985k",
+  "number": 20,
+  "year": "1985",
+  "title": "The brother in the obituary",
+  "text": "Homer Lee died in January 1985, at 86. The Chattanooga papers listed the family he left, and near the end came \"a brother, Albert Lee, Rockmart, Ga.\" We had never heard of him.\n\nIn 1900 Homer was the baby of John and Celia Lee's eight children. We know all eight names, and none is Albert. Celia died the next year.\n\nBy 1910 John Lee, probably the same man, had been married again for four years. He was a logger for a sawmill, and the clerk made him 55. His wife, Fannie, was 24. She had borne three children, and one was living, but no child is listed in the house. Homer, who was 11, isn't there either. He isn't with his brothers, and we can't find him anywhere.\n\nWas Albert the child of that second marriage, or one born later? It would explain why nobody listed him in 1900. When John died in 1922 he was a widower again, and the son who answered the questions was Grady, from the first family.\n\nRockmart is in Polk County, where Homer married and first farmed. However they were related, somebody in 1985 knew Albert was Homer's brother and where he lived.",
+  "history": "Wolf Pen was iron-mining country. On the 1910 census page with two of Homer's brothers, neighbor boys of 9 and 7 are down as rock pickers at the ore washer.",
+  "people": [
+   "k24",
+   "k48",
+   "k49"
+  ],
+  "records": [
+   "1985-01-20-obituary-homer-lee",
+   "1985-01-21-death-notice-homer-lee",
+   "1900-06-04-census-wolf-pen-lee",
+   "1910-04-27-census-wolf-pen-john-lee",
+   "1910-04-25-census-wolf-pen-lee-brothers",
+   "1922-07-29-death-john-lee"
+  ],
+  "cards": [],
+  "sources": [
+   "capture/records/1985-01-20-obituary-homer-lee.jpg",
+   "capture/records/1900-06-04-census-wolf-pen-lee.jpg",
+   "capture/records/1910-04-27-census-wolf-pen-john-lee.jpg",
+   "capture/records/1910-04-25-census-wolf-pen-lee-brothers.jpg",
+   "capture/records/1922-07-29-death-john-lee.jpg"
+  ],
+  "small": "Chattanooga News-Free Press, January 20, 1985; 1900 and 1910 censuses, Wolf Pen, Georgia; John Lee's 1922 death certificate",
+  "link_grades": {
+   "k48 is father of k24": "probable",
+   "k49 is mother of k24": "probable",
+   "Albert is a son of John and Fannie": "a guess, no record",
+   "The John Lee of 1910 is k48": "probable: the place fits and a gravestone listing names a second wife, Frances. Age and birthplace are off"
+  },
+  "doubts": [
+   "Albert could also be a brother-in-law, a stepbrother, or one of the eight under another name.",
+   "John should have been 48 in April 1910, not 55, and the 1910 page says Georgia where 1900 says South Carolina.",
+   "Celia's death date rests on a gravestone listing.",
+   "Another helper (johnlee) is working on this family today. Check its results before this goes up.",
+   "Albert may have living children. The story names nobody but him. Homer's daughters are left unnamed."
+  ],
+  "picture_wanted": "Homer's obituary, cropped to 'a brother, Albert Lee' (region 'A brother'). Ours.",
+  "already_told_nearby": "Story 1900 says Homer can't be found in 1910. Story 1936 is about his Decembers. Neither mentions Albert, Fannie or John's second marriage.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1870c",
+  "number": 21,
+  "year": "1870 to 1880",
+  "title": "Where was John?",
+  "text": "On August 4, 1870, a census taker near Cartersville, Georgia, wrote \"Countryman\" and an age, 30, and left out the first name. He had to go back and squeeze in \"Margaret\" above the line. Below her came four children, from 15 down to 4. There was no husband.\n\nShe had married John F. Countryman in November 1853. The youngest boy was born about 1866, so John was probably still around when the war ended. By 1870 he was gone.\n\nYou'd suppose he had died. But in June 1880 another census taker came. Margaret was keeping house for her son James, 21, with her son Robert. Her son John, 18, had just married and lived next door. The form had one box for married and another for widowed or divorced. Her mark is in \"married.\" And still no husband is listed.\n\nMaybe the clerk ticked the wrong box. Or maybe John had left, and Margaret knew he was alive, or didn't know that he wasn't. The county has no will under his name. An index lists a J. F. Countryman in an Alabama regiment in 1865, and we can't tell if that was him.\n\nIn 1932 his son James's death certificate gave the father's name in full: John F. Countryman. It doesn't say what became of him.",
+  "history": "The Union army came through this part of Georgia in 1864, on the way to Atlanta, and burned the county seat, Cassville, that November. John S., Kelly's ancestor, was two.",
+  "people": [
+   "k101",
+   "k100",
+   "k50"
+  ],
+  "records": [
+   "1870-08-04-census-bartow-countryman",
+   "1880-06-23-census-bartow-countryman",
+   "1853-11-24-marriage-countryman-crow",
+   "1932-08-28-death-james-madison-countryman"
+  ],
+  "cards": [
+   "the source card 'Index to the wills, Bartow County, Georgia, 1836 to 1922: the letter C'"
+  ],
+  "sources": [
+   "capture/records/1870-08-04-census-bartow-countryman.jpg (lines 33 to 37)",
+   "capture/records/1880-06-23-census-bartow-countryman.jpg (lines 45 to 49; the columns are 9 single, 10 married, 11 widowed or divorced)",
+   "capture/records/1853-11-24-marriage-countryman-crow.jpg",
+   "capture/records/1932-08-28-death-james-madison-countryman.jpg",
+   "research/kelly-lee-next-findings-2026-12-23.md, section 8 (the Alabama index entry; I haven't seen the service record)"
+  ],
+  "small": "1870 and 1880 censuses, Bartow County, Georgia; 1853 marriage license; James M. Countryman's 1932 death certificate",
+  "link_grades": {
+   "k100 and k101 married": "proven by the 1853 license",
+   "k101 is mother of k50": "probable",
+   "k100 is father of k50": "probable"
+  },
+  "doubts": [
+   "The 1870 census doesn't state relationships, so 'children' is from the ages and the 1880 page.",
+   "1880 calls Margaret mother and Robert brother of James. That the J. S. next door is her son John is probable, not stated.",
+   "She is 30 in 1870 and 43 in 1880, so one age is wrong. She was probably 33.",
+   "One tick in one box is thin. The story gives the plain slip first.",
+   "'Probably still around when the war ended' assumes Robert, 4 in 1870 and 13 in 1880, was John's child.",
+   "We don't know if a search for John F. in 1880, in Georgia or Alabama, has been done. I found no note of one. It's the next step."
+  ],
+  "picture_wanted": "The 1870 record, cropped to 'Margaret' above the line. Ours. The 1880 page cropped to the tick marks would show the other half.",
+  "already_told_nearby": "Story 1864k and the book say Margaret was raising four children alone. The 'married' mark is only in a record caption.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1715",
+  "number": 24,
+  "year": "1715 to 1736",
+  "title": "Too old to manage",
+  "text": "In February 1715 the shoemaker Johann Zisch of Pausa sold his half of a house to his youngest son for 120 gulden. Then he thought of everything that could go wrong.\n\nHe'd have free lodging, laundry, baking, light and wood. While he was well he would sleep up in the loft. If God willed that he became bedridden, he was to have a bed in the parlor, and his son would nurse him as a child should. And if, \"against all hope,\" father and son couldn't get along, the son would pay him three thaler a year to live somewhere else.\n\nHe was too old to look after his fields, he said, so he gave them to his three children, who drew lots. He kept a few pieces to use for as long as he lived, with a garden and some fruit trees.\n\nOne of the three was Johann Georg, another shoemaker. In December 1736 he stood in the same town hall and gave the same reason: old age, and no longer able. He handed his own three children their late mother's land, \"to lighten his care and work.\" By the family tree he was about 66. He lived perhaps eleven years more.",
+  "history": "Our Pausa families made this kind of bargain again and again. In 1651 the widow Maria Hase gave up everything for her keep (story 1654). In 1731 the miller Caspar Undeutsch asked for two shirts a year and the fishing (story 1731).",
+  "people": [
+   "3076",
+   "1538",
+   "1539",
+   "769"
+  ],
+  "records": [],
+  "cards": [
+   "ᑋ",
+   "ᑉ"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-deeper-lines/saxony3/1715-pausa-johann-zisch-sells-house-to-youngest-son.jpg (folios 58b and 59)",
+   "research/runs/2026-12-26-deeper-lines/saxony3/1715-pausa-johann-zisch-to-his-three-children.jpg (the terms, and the date February 1, 1715) and -2.jpg (the lots)",
+   "research/runs/2026-12-26-deeper-lines/saxony3/1736-pausa-zisch-hands-over-late-wife-anna-margaretha-hase.jpg (December 5, 1736)",
+   "research/runs/2026-12-26-deeper-lines/saxony3/1747-pausa-zisch-estate-3-her-land.jpg (November 4, 1747, his heirs)"
+  ],
+  "small": "Pausa town books nos. 011, 012 and 014 (in German), Saxon State Archive, Dresden. The archive doesn't allow the pages to be shown",
+  "link_grades": {
+   "3076 is father of 1538": "proven",
+   "1538 is father of 769": "proven"
+  },
+  "doubts": [
+   "I read the 1715 terms myself. The first helper noted only that he 'kept a place to live, wash and bake.' A second reader should check 'auff dem Boden' (in the loft) and 'in der Stuben' (in the parlor).",
+   "The house sale is dated February 1, 1715. The gift of the fields comes right after it, and its own date is on a page we don't hold.",
+   "'To live somewhere else' is my reading of three thaler 'for house rent, wood, light, laundry and other free keep.'",
+   "Johann Georg's birth (1670) and death (1747) years are the tree's. The court only shows he was dead by November 4, 1747.",
+   "The shares were 103 gulden for the first two. The third runs onto a page we don't hold."
+  ],
+  "picture_wanted": "Our own source cards only. Saxon State Archive scans can't be shown.",
+  "already_told_nearby": "Only one line each in the notes for 3076 and 1538. The terms of 1715 aren't told anywhere.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1687z",
+  "number": 25,
+  "year": "1687",
+  "title": "What a son costs",
+  "text": "In January 1687 Hans Zisch the elder came before the council in Pausa to say who should have what when he was gone. He began with a bill.\n\nHis son Hans, a shoemaker, had cost him 15 gulden just to learn the trade. Count the fee to become a master, and the wedding, and it came to more than 80, never mind what else he'd spent during the apprenticeship. He had looked after the money the boy had from his dead mother for close to 30 years, and paid out every bit of it. He had bought his house as a burned-out lot and built it up himself, and he'd given his son half.\n\nSo he was living mostly on what his second wife, Catharina, had brought with her, and there might not be much left. He wanted her and their daughter, Maria, who was 9, to be looked after. The girl would have the other half of the house. Catharina could live there for life, with free firewood. And she was to have a cow, because she had brought a cow when she came.\n\nFather and son were on good enough terms. In 1696 they settled the rest between them, so there'd be no quarrel later. The page calls him \"his dear son.\" He wouldn't have to pay for the funeral.",
+  "history": "Hans's house was on a lot where another had burned. We don't know when that fire was, or whether it had to do with the Thirty Years' War, which had reached families here (story 1612).",
+  "people": [
+   "6152",
+   "3076",
+   "6153"
+  ],
+  "records": [],
+  "cards": [
+   "ᓁ",
+   "ᒿ",
+   "ᑋ"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-deeper-lines/saxony3/1687-pausa-hans-zisch-the-elder-will.jpg and -will-2.jpg (folios 383 to 384, January 10, 1687)",
+   "research/runs/2026-12-26-keystones/saxony-breadth/1696-pausa-zisch-father-and-son.jpg and -2.jpg (folios 61 to 62)",
+   "research/runs/2026-12-26-deeper-lines/saxony3/1674-pausa-hans-zisch-son-and-grandson-hans-georg.jpg (the half house, after the first wife's death)"
+  ],
+  "small": "Pausa town books nos. 005, 006 and 009 (in German), Saxon State Archive, Dresden. The archive doesn't allow the pages to be shown",
+  "link_grades": {
+   "6152 is father of 3076": "proven",
+   "6153 is mother of 3076": "probable, so the story says only 'his dead mother'"
+  },
+  "doubts": [
+   "Whether the 80 gulden includes the 15 isn't clear. The words are 'if he counted the master's right and the wedding, he could reckon over 80.'",
+   "'Bought his house as a burned-out lot': the sentence can also mean he bought only half the lot. 'Built everything himself' is clear.",
+   "Those 30 years don't fit well. His first wife seems to have been alive in 1659, and he settled with his son in 1674. He may have been rounding up.",
+   "1696: the reason for the funeral clause is on the page. The widow and daughter would pay because they were keeping all the household goods.",
+   "The 1696 agreement's own date isn't on the pages we hold. The entry above it is February 24, 1696, and the notes say February 27.",
+   "Read by one helper, and now by me. No blind reading."
+  ],
+  "picture_wanted": "Our own source cards only. Saxon State Archive scans can't be shown.",
+  "already_told_nearby": "Story 1654, 'The field behind the well,' ends with this will but has only the daughter's half house and field. Not the bill, the burned lot, the cow or the funeral. If both are up, link them.",
+  "status": "draft, not checked by Tim"
+ }
+]

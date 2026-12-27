@@ -1749,7 +1749,7 @@
    "Hase",
    "Rebecca Hase",
    "1621–1673",
-   "Probably the mother of Hans Georg, and the wife of Wolfgang Hase. On her sickbed she begged him to look after their two youngest. She had died by March 1678. She was a daughter of Mayor Simon Nagler. In 1657 she and her sister Catharina still owned a pond and a meadow together.",
+   "Probably the mother of Hans Georg, and the wife of Wolfgang Hase. She was his first wife. On her sickbed she begged him to look after their two youngest. She had died by March 1678. She was a daughter of Mayor Simon Nagler. In 1657 she and her sister Catharina still owned a pond and a meadow together.",
    0
   ],
   [
@@ -2439,7 +2439,7 @@
    "Margaret",
    "Margaret Crow",
    "born about 1836",
-   "John S. Countryman's mother. Her son's death certificate says she was born in Rabun County, in the mountains of northeast Georgia. The Crows and Countrymans already knew each other: a William Crow lived near Andrew Countryman in Habersham County in 1830, and that December a Peter Crow married a Nancy Countryman there. She married John F. Countryman in Cass County on November 24, 1853, when she was about 17. A William Crow who died in the county about 1867 is not her father: his children each took sixty dollars from the estate and she is not among them. In 1870 she had four children and no husband in the house. In 1880 she was still farming beside her sons. She's probably the Margaret Crow, 14, who lived with Nancy Crow in 1850. Her father may have been that Peter Crow. He was in Rabun County in 1840 with a girl under 5.",
+   "John S. Countryman's mother. Her son's death certificate says she was born in Rabun County, in the mountains of northeast Georgia. The Crows and Countrymans already knew each other: a William Crow lived near Andrew Countryman in Habersham County in 1830, and that December a Peter Crow married a Nancy Countryman there. She married John F. Countryman in Cass County on November 24, 1853, when she was about 17. A William Crow who died in the county about 1867 is not her father: his children each took sixty dollars from the estate and she is not among them. In 1870 she had four children and no husband in the house. In 1880 she was keeping house for her son James, with John next door. The clerk marked her married, not widowed, but listed no husband. She's probably the Margaret Crow, 14, who lived with Nancy Crow in 1850. Her father may have been that Peter Crow. He was in Rabun County in 1840 with a girl under 5.",
    1
   ],
   [
@@ -10096,7 +10096,8 @@
    1972
   ],
   "768": [
-   1731
+   1731,
+   "1698a"
   ],
   "89": [
    1839,
@@ -10223,14 +10224,16 @@
   "k50": [
    "1864k",
    1920,
-   1936
+   1936,
+   "1870a"
   ],
   "193": [
    1810
   ],
   "384": [
    1810,
-   1783
+   1783,
+   "1698a"
   ],
   "386": [
    1810
@@ -10243,10 +10246,12 @@
   ],
   "k100": [
    "1864k",
-   1850
+   1850,
+   "1870a"
   ],
   "k101": [
-   "1864k"
+   "1864k",
+   "1870a"
   ],
   "k102": [
    "1864k",
@@ -10255,7 +10260,8 @@
   ],
   "k26": [
    1945,
-   1988
+   1988,
+   "1900a"
   ],
   "k27": [
    1945,
@@ -10479,10 +10485,12 @@
    1698
   ],
   "6158": [
-   1698
+   1698,
+   "1698a"
   ],
   "3079": [
-   1698
+   1698,
+   "1698a"
   ],
   "385": [
    1783
@@ -10524,10 +10532,12 @@
    "1900d"
   ],
   "6152": [
-   1654
+   1654,
+   "1687a"
   ],
   "6153": [
-   1654
+   1654,
+   "1687a"
   ],
   "12306": [
    1654
@@ -10536,10 +10546,42 @@
    1654
   ],
   "k52": [
-   1870
+   1870,
+   "1900a"
   ],
   "k108": [
    "1860s"
+  ],
+  "6157": [
+   1678
+  ],
+  "6156": [
+   1678
+  ],
+  "3078": [
+   1678
+  ],
+  "12314": [
+   1678
+  ],
+  "3076": [
+   "1687a",
+   1715
+  ],
+  "1539": [
+   "1698a",
+   1715
+  ],
+  "769": [
+   "1698a",
+   1715
+  ],
+  "1538": [
+   "1698a",
+   1715
+  ],
+  "k53": [
+   "1900a"
   ]
  },
  "DC": {
@@ -14076,7 +14118,7 @@
   ],
   "6157": [
    3,
-   "In 1685 her children Heinrich and Anna Maria call Hans Georg their brother. He could be a half brother, but their father wrote that the older children had more from their mother, which sounds like the same woman.",
+   "In 1685 her children Heinrich and Anna Maria call Hans Georg their brother. In 1678 the clerk calls their mother Wolfgang's first wife, and Wolfgang wrote that the older children had more from their mother than the two youngest. So Hans Georg was very likely hers too, but no page says it in one sentence.",
    "A page that calls Rebecca Hans Georg's mother."
   ],
   "6158": [

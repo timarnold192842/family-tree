@@ -483,7 +483,7 @@ The other half of the family started a few miles west. [[k100|John F. Countryman
 
 !1853-11-24-marriage-countryman-crow|The license|Their marriage license. The justice of the peace who married them was a Crow as well.
 
-The two families went back further than that. In 1850 John F. was living with Andrew and Polly Countryman, who were his grandparents or his parents. In 1830 Andrew was up in the hills of Habersham County. His next-door neighbor was Anderson Massey, and a William Crow was four names away. By 1840 Andrew had moved to Cass County, and Anderson Massey was next door again.[^cass40] That December a Peter Crow married a Nancy Countryman there.[^hab]
+The two families went back further than that. In 1850 John F. was living with Andrew and Polly Countryman, who were his grandparents or his parents. In 1830 Andrew was up in the hills of Habersham County. His next-door neighbor was Anderson Massey, and a William Crow was four names away. That December a Peter Crow married a Nancy Countryman there.[^hab] By 1840 Andrew had moved to Cass County, and Anderson Massey was next door again.[^cass40]
 
 !1830-census-habersham-countryman|Yarbor, Crow and Ponder|Andrew's neighbors in 1830. The census taker spelled Crow with an E.
 

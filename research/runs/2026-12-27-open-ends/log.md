@@ -4,3 +4,7 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 
 - 08:40 Started. Inbox is empty. Sweden's images: 503 at 08:39.
 - 08:42 Tim said go. Sweden is down for Tim too: image 503, viewer can't load its manifest. Helpers started: pausa, bavarians, klan, johnlee, stories. Muehltroff waits for pausa, same archive.
+- 08:48 Bavarian State Library site refused the bavarians helper (bot guard). Stopped there, API included. 1852 and 1853 volumes are on needs-tim.md. The 1851 volume is on the Internet Archive and is being read.
+- 08:50 Stories helper done: seven drafts, five corrections. Blind reader started on 1678, 1685, 1687, 1715 and the 1880 census tick.
+- 08:56 Blind reading back. 6157 stays probable. Six stories and the corrections applied and built; no. 20 waits for johnlee.
+- 09:01 Tests ran on the six-story build.
