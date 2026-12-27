@@ -1,6 +1,14 @@
 # Family tree: status and plan
 
 
+## December 26, night: the long run for deeper lines
+
+Report: `research/runs/2026-12-26-deeper-lines/report.md`. Nine new people, 23 links stronger, 6 weaker. Nothing before 1506.
+
+- **The best new source:** the Pausa and Mühltroff court books, 1549 on, free on the Saxon State Archive site. Start at https://www.saechsische-gerichtsbuecher.de/ortsuche/. Show cards, not images, until the archive says yes.
+- **The second best:** U.S. census film for Georgia, 1830 to 1910, on the Internet Archive. No login and no name index.
+- **Don't merge:** Jobst Undeutsch of Dröswein, dead by 1612, is not our miller. Veit Undeutsch of Wallengrün is not shown to be Jobst's father. The Naglers, Seusels and Hartmanns of Pausa are not shown to be ours.
+
 ## New, December 24: the Hillman and Werstler families
 
 Elizabeth Hillman, the mother of Tim's children, is now on the tree as `h1`, with her own two family colours. Her ancestors are numbered h2, h3, h4 ... in `data/family.json` under `HP`, the same way Kelly's are under `KP`.

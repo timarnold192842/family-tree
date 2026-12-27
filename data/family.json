@@ -1395,9 +1395,9 @@
   [
    769,
    "",
-   "Anna D. Zisch",
-   "1712–1762",
-   "",
+   "Anna Dorothea Zisch",
+   "died 1762",
+   "Mother of Karl Heinrich, and a shoemaker's daughter from Pausa. She was married to Simon Undeutsch by 1736. She died not long before August 1762 and left her children six pieces of land outside the town. Some of it had come from her mother and some from her father.",
    0
   ],
   [
@@ -1579,17 +1579,17 @@
   [
    1538,
    "",
-   "Hanss G. Zisch",
+   "Johann Georg Zisch",
    "1670–1747",
-   "",
+   "Father of Anna Dorothea. A shoemaker in Pausa. In 1736 he told the court he was too old to manage, and gave his children their late mother's land. He had died by November 1747.",
    0
   ],
   [
    1539,
    "",
-   "Anna M. Hase",
-   "died 1725",
-   "",
+   "Anna Margaretha Hase",
+   "died before December 1736",
+   "Mother of Anna Dorothea. She was born a Hase. Her mother left her a share in the family's land in 1721. She had died by December 1736.",
    0
   ],
   [
@@ -1649,19 +1649,27 @@
    0
   ],
   [
+   3076,
+   "Zisch",
+   "Johann Zisch",
+   "living 1715",
+   "Father of Johann Georg. A shoemaker in Pausa. In February 1715 he divided his land among his three children.",
+   1
+  ],
+  [
    3078,
    "",
-   "Hans G. H. W. Hase",
-   "",
-   "",
+   "Hans Georg Hase",
+   "died 1684",
+   "Probably the father of Anna Margaretha. He died before December 5, 1684, and left a widow and five children. His father was still living.",
    0
   ],
   [
    3079,
    "",
-   "Catherina Frotzscher",
-   "died 1721",
-   "",
+   "Anna Catharina Frotzscher",
+   "died by 1721",
+   "Mother of Anna Margaretha. She was widowed in 1684 with five children. In 1698 she had a share of her father's land.",
    0
   ],
   [
@@ -1697,35 +1705,43 @@
    0
   ],
   [
+   6152,
+   "Zisch",
+   "Hans Zisch",
+   "living 1674",
+   "Probably the father of Johann. By 1674 his first wife had died and he had married again. He promised half a field to his little grandson, Hans Georg.",
+   1
+  ],
+  [
    6156,
    "",
    "Wolfgang Hase",
    "1616–1691",
-   "Father of Hans. The tree gives his birthplace as Pausa, Saxony.",
+   "Father of Hans Georg. He was probably mayor of Pausa for a time. In 1678 he wrote down what he wanted for his children. His late wife had begged him in her illness not to forsake the two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price and the girl 20 gulden, in memory of her mother. He had eight children in all.",
    0
   ],
   [
    6157,
-   "",
-   "Rebecca Nagler",
+   "Hase",
+   "Rebecca Hase",
    "1621–1673",
-   "Mother of Hans. The tree gives her birthplace as Pausa, Saxony.",
+   "Probably the mother of Hans Georg, and the wife of Wolfgang Hase. On her sickbed she begged him to look after their two youngest. She had died by March 1678. The family tree says she was born a Nagler. We looked for that in the court books and haven't found it.",
    0
   ],
   [
    6158,
    "",
-   "Hans Frotzscher",
-   "1620–1698",
-   "Father of Catherina. The tree gives his birthplace as Pausa, Saxony.",
+   "Johann Frotzscher",
+   "died 1698",
+   "Father of Anna Catharina. He was a town councilman in Pausa. He left a widow and five children.",
    0
   ],
   [
    6159,
    "",
-   "Catharina Steinmüller",
+   "Catharina Frotzscher",
    "1625–1711",
-   "Mother of Catherina. The tree gives her birthplace as Zeulenroda, Thuringia.",
+   "Mother of Anna Catharina. When her husband died in 1698 she gave the children some of her share. Each of them promised her half a measure of grain a year for life. The family tree gives her maiden name as Steinmüller, but no page we've read does.",
    0
   ],
   [
@@ -4039,6 +4055,26 @@
   "ᑈ": [
    "Pausa town book no. 001: the brothers Gall and Jacob Undeutsch, 1593",
    "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat"
+  ],
+  "ᑉ": [
+   "Pausa town books nos. 012 and 014: the Zisch family and Simon Undeutsch, 1736 and 1747",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1607c264-d7bd-41d1-b5f6-a8802c44476d#digitalisat"
+  ],
+  "ᑋ": [
+   "Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat"
+  ],
+  "ᑍ": [
+   "Pausa town books nos. 006 and 011: Hans Georg Hase's widow and heirs, 1684 and 1721",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat"
+  ],
+  "ᑏ": [
+   "Pausa town book no. 009: Johann Frotzscher's estate, 1698",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat"
+  ],
+  "ᑑ": [
+   "Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
   ]
  },
  "REC": {
@@ -8810,6 +8846,50 @@
   "12290": [
    2,
    "ᑇ"
+  ],
+  "3076": [
+   3,
+   "ᑋ"
+  ],
+  "6152": [
+   3,
+   "ᑋ"
+  ],
+  "769": [
+   3,
+   "ᑉᑆ"
+  ],
+  "1538": [
+   3,
+   "ᑉᑋ"
+  ],
+  "1539": [
+   3,
+   "ᑉᑍ"
+  ],
+  "3078": [
+   3,
+   "ᑍᑑ"
+  ],
+  "3079": [
+   3,
+   "ᑍᑏ"
+  ],
+  "6158": [
+   3,
+   "ᑏ"
+  ],
+  "6159": [
+   3,
+   "ᑏ"
+  ],
+  "6156": [
+   3,
+   "ᑑ"
+  ],
+  "6157": [
+   3,
+   "ᑑ"
   ]
  },
  "FD": {
@@ -12399,6 +12479,13 @@
   },
   "1433": {
    "b": "England"
+  },
+  "3076": {
+   "b": "Germany",
+   "w": "Trades and crafts"
+  },
+  "6152": {
+   "b": "Germany"
   }
  },
  "GR": {
@@ -13193,9 +13280,9 @@
    ""
   ],
   "769": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Karl's mother."
+   4,
+   "She was Simon's wife in 1736 and 1747, and Karl was born about 1740. In 1762 Simon's late wife left her children land, and three of the pieces are the ones Anna Dorothea was given in 1747.",
+   ""
   ],
   "922": [
    4,
@@ -13273,14 +13360,14 @@
    ""
   ],
   "1538": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Anna's father."
+   4,
+   "In 1736 he handed land to \"his three children,\" and Anna Dorothea, wife of Simon Undeutsch, is one of them.",
+   ""
   ],
   "1539": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Anna's mother."
+   4,
+   "The 1736 court book calls her Johann Georg Zisch's late wife, born Hase, and passes her land to his three children, Anna Dorothea among them.",
+   ""
   ],
   "2818": [
    3,
@@ -13313,14 +13400,14 @@
    "A record that names Caspar's mother."
   ],
   "3078": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Anna's father."
+   3,
+   "In 1684 his widow, Catharina, had five children. In 1721 the late Anna Catharina Hase had five heirs, and Anna Margaretha was one. No page names father and daughter together.",
+   "The children's names in the 1684 inventory."
   ],
   "3079": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Anna's mother."
+   4,
+   "The division of 1721 says Anna Margaretha, wife of Hans Georg Zisch, and the others were sharing what \"their late mother\" left. The heading names her as Anna Catharina Hase.",
+   ""
   ],
   "6144": [
    3,
@@ -13343,24 +13430,24 @@
    "A record that names Margaretha's mother."
   ],
   "6156": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Hans's father."
+   4,
+   "In 1685 Heinrich and Anna Maria Hase, children of Wolff Hase, call Hans Georg Hase their brother. His will of 1678 names the two of them.",
+   ""
   ],
   "6157": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Hans's mother."
+   3,
+   "In 1685 her children Heinrich and Anna Maria call Hans Georg their brother. He could be a half brother, but their father wrote that the older children had more from their mother, which sounds like the same woman.",
+   "A page that calls Rebecca Hans Georg's mother."
   ],
   "6158": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Catherina's father."
+   4,
+   "The division of his estate in 1698 lists the widow Catharina Hase as one of his five children.",
+   ""
   ],
   "6159": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Catherina's mother."
+   4,
+   "The 1698 division calls the widow \"their dear mother,\" and Catharina Hase was one of the five children. This proves her first name only.",
+   ""
   ],
   "12288": [
    4,
@@ -13404,8 +13491,8 @@
   ],
   "12314": [
    1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Rebecca's father."
+   "The online tree says Rebecca was a Nagler and gives no source. We looked in the Pausa court books and found no page that gives her maiden name. The book that would have held Simon Nagler's estate, 1625 to 1649, isn't there.",
+   "Rebecca's marriage, about 1640, or her burial in 1673, in the Pausa church books."
   ],
   "12315": [
    1,
@@ -14389,6 +14476,16 @@
    3,
    "Richard was baptized at St Issey in 1737, by a transcript that names his parents. The place and his age at burial fit our Richard, but no record says he is the same man.",
    "The bishop's copy of the St Issey register, 1737, and Richard's marriage of 1763."
+  ],
+  "3076": [
+   4,
+   "The Pausa court book of 1715 names Hans Georg Zisch, shoemaker, as one of Johann Zisch's three children.",
+   ""
+  ],
+  "6152": [
+   3,
+   "In 1674 Hans Zisch settled with his son and left land to a grandson, Hans Georg. The son isn't named on that page, but Johann had a son Hans Georg of about the right age.",
+   "Hans Zisch's will of January 10, 1687, in Pausa town book no. 006, with a second reading."
   ]
  },
  "CK": [

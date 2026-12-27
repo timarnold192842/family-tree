@@ -9541,5 +9541,128 @@
   "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᑉ",
+  "name": "Pausa town books nos. 012 and 014: the Zisch family and Simon Undeutsch, 1736 and 1747",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 012 and 014",
+  "date": "1736 to 1747",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "On December 5, 1736 Johann Georg Zisch, shoemaker, was too old to manage. He gave his three children the land of his late wife, Anna Margaretha, born Hase.",
+   "The children were Johann Georg, Johann Christoph and Anna Dorothea, wife of Simon Undeutsch, the miller.",
+   "On November 4, 1747, after he died, the three divided what he left.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "769",
+   "1538",
+   "1539"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1607c264-d7bd-41d1-b5f6-a8802c44476d#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑋ",
+  "name": "Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 005 and 011",
+  "date": "1674 to 1715",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "In 1674 Hans Zisch, who had married again, settled with his son over what the son's mother had left. Half a field was to go to a grandson, Hans Georg.",
+   "In 1715 Johann Zisch, shoemaker, divided his land among his three children, Hans Georg, Maria and one more.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "1538",
+   "3076",
+   "6152"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑍ",
+  "name": "Pausa town books nos. 006 and 011: Hans Georg Hase's widow and heirs, 1684 and 1721",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006 and 011",
+  "date": "1684 to 1721",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "In December 1684 Catharina, widow of Hans Georg Hase, and their five children were given guardians.",
+   "In 1721 five heirs divided the estate of Anna Catharina Hase, \"their late mother.\" One was Anna Margaretha, wife of Hans Georg Zisch.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "1539",
+   "3078",
+   "3079"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑏ",
+  "name": "Pausa town book no. 009: Johann Frotzscher's estate, 1698",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 009",
+  "date": "1698",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Johann Frotzscher was a citizen and town councilman.",
+   "He left a widow, Catharina, and five children. One was the widow Catharina Hase.",
+   "The widow gave her children 58 gulden of her share. Each promised \"their dear mother\" half a measure of grain a year for life.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "3079",
+   "6158",
+   "6159"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑑ",
+  "name": "Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006",
+  "date": "1678 to 1685",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "The writer says his late wife begged him in her illness not to forsake the two youngest children, who had had less from their mother than the others.",
+   "So his son Wolff Heinrich was to have the house for 100 gulden, and the youngest daughter, Anna Maria, 20 gulden in memory of her mother. He had eight children.",
+   "In 1685 Heinrich and Anna Maria are called children of Rebecca, the late wife of Wolff Hase. They had sold land to their brother Hans Georg while he was alive.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "3078",
+   "6156",
+   "6157"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
+  "note": "",
+  "covers": []
  }
 ]

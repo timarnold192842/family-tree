@@ -11,6 +11,14 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 - [ ] **Q4. (Tried December 26: the Library of Congress server was failing. The Greene County Herald to 1922 has now been read by date. Left there: April 7 and 28, 1916, and the image of December 12, 1919.) Newspapers, Library of Congress.** Virginia Green Hillman (died October 16, 1932), Charles M. Hillman (July 25, 1935), Greene County, Mississippi. Rev. John Slater Willson (died August 1835, Louisville).
 - [x] **Q5. The Luthers of Warren, Rhode Island.** Joseph Hill Luther and Nancy Marvell (parents of h46), in printed town records and histories.
 
+## Next, from the deeper-lines run
+
+- [ ] **Q12. Sweden, when the images are back.** Test https://lbiiif.riksarkivet.se/arkis!F0007974_00065/full/max/0/default.jpg. Then follow `research/runs/2026-12-26-deeper-lines/sweden/notes.md`, Rudskoga first.
+- [ ] **Q13. Pausa town book no. 008 (1692 to 1694),** page by page, for Wolfgang Hase's estate. Then no. 005, folios 100 and 104. Saxon State Archive, slowly.
+- [ ] **Q14. Mühltroff books nos. 058 and 059,** page by page, for the father of Gall and Jacob Undeutsch.
+- [ ] **Q15. Census film on the Internet Archive:** John Lee, about 9, in 1870; Pete Powell as a boy, 1850 and 1860, Walker County; Benjamin Slaton, 1850 and 1860, DeKalb County, Alabama.
+- [ ] **Q16. Hans Zisch's will of 1687** (Pausa no. 006, folio 383) needs a blind second reading. It could prove 6152.
+
 ## Leads found along the way
 
 - [x] **Q6. Finish Q2.** Done for every family record. 22 maps, photographs and views were left out.

@@ -1,0 +1,269 @@
+[
+ {
+  "child": "384 Karl Heinrich Undeutsch",
+  "parent": "Anna Dorothea Zisch (769)",
+  "role": "mother",
+  "dates": "November 4, 1747, with August 6, 1762",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 014, folios 1 to 3, scans 29 to 31; with Nr. 015, folios 295 to 296, scans 325 and 326",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1607c264-d7bd-41d1-b5f6-a8802c44476d#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1747-pausa-zisch-estate-3-her-land.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1747-pausa-zisch-estate-3-her-land-crop-land.jpg",
+  "words": "Anna Dorothea gebl. Zischin cum Curatore ihren Ehemann Mstr Simon Undeutschen, Bürgern und Tischlern allhier, wie auch Zoitz Müllern ... Das Dritte Looß Anna Dorothea Undeutschin gebl. Zischin",
+  "translation": "Anna Dorothea, born Zisch, with her husband as guardian, Master Simon Undeutsch, citizen and cabinetmaker here, also Zoitz miller ... The third lot: Anna Dorothea Undeutsch, born Zisch",
+  "matches": [
+   "Simon's wife in December 1736 and in November 1747; Karl was born in 1740 (tree)",
+   "The three plots she drew in 1747 (hintere Lohe, alte Leiten, Lösseweg), with the same dues, are plots 4, 5 and 6 that Simon's children, Carl Heinrich among them, took over in 1762 from his late wife",
+   "The other three plots of 1762 match plots 8, 9 and 10 of her mother's land listed in 1736"
+  ],
+  "rival": "A second wife of Simon after 1747: the 1762 land rules it out",
+  "grade_suggested": "proven",
+  "why": "Two sources read together. The 1762 page does not give her name; the land does."
+ },
+ {
+  "child": "769 Anna Dorothea Zisch",
+  "parent": "Johann Georg Zisch the elder (1538)",
+  "role": "father",
+  "dates": "December 5, 1736, and November 4, 1747",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 014, folios 1 to 3, scans 29 to 31; and Nr. 012, folio 230b, scan 234",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1607c264-d7bd-41d1-b5f6-a8802c44476d#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1747-pausa-zisch-estate-anna-dorothea-undeutsch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1747-pausa-zisch-estate-anna-dorothea-undeutsch-crop-heirs.jpg",
+  "words": "Johann Georg Zischens, Bürgers und Schuhmachers allhier nachgelaßene Erben, benamentlich 1.) Herr Johann Georg Zisch, Raths Verwandter allhier, 2.) Herr Johann Christoph Zisch, Bürger und Schuhmacher zu Zeulenroda, 3.) Anna Dorothea gebl. Zischin",
+  "translation": "The heirs left by Johann Georg Zisch, citizen and shoemaker here, by name: 1. Johann Georg Zisch, councilman here; 2. Johann Christoph Zisch, citizen and shoemaker at Zeulenroda; 3. Anna Dorothea, born Zisch",
+  "matches": [
+   "husband by name, trade and mill",
+   "death by November 1747 matches the tree",
+   "1736 deed names the same three children"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "Two records, each naming father, daughter and her husband."
+ },
+ {
+  "child": "769 Anna Dorothea Zisch",
+  "parent": "Anna Margaretha Hase (1539)",
+  "role": "mother",
+  "dates": "December 5, 1736",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 012, folio 230b, scan 234",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1325adc5-d1df-4e7b-ae2a-4ce8d26cdb2e#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1736-pausa-zisch-hands-over-late-wife-anna-margaretha-hase.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1736-pausa-zisch-hands-over-late-wife-anna-margaretha-hase-crop-children.jpg",
+  "words": "an seine 3 Kinder benanntl. Johann George, Johann Christophen und Annen Dorotheen, verehlichte Untetschin seiner seel. Frauen, weyl. Annen Margarethen, einer gebohrenen Haßin, nachgelaßene Grundstücke zu übergeben",
+  "translation": "to hand over to his three children, named Johann George, Johann Christoph and Anna Dorothea, married Undeutsch, the land left by his late wife, the late Anna Margaretha, born Hase",
+  "matches": [
+   "son-in-law \"Mstr Simon Untetsch, Bürger und Tischler zu Pausa und Erbmüller zur Zotzmühle\"",
+   "she was dead by 1736 (tree: died 1725)"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "Mother, maiden name, daughter and son-in-law on one page."
+ },
+ {
+  "child": "1538 Johann Georg Zisch",
+  "parent": "Johann (Hans) Zisch the younger, shoemaker (new, 3076)",
+  "role": "father",
+  "dates": "February 1, 1715",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 011, folios 58b to 62, scans 106 to 112",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1715-pausa-johann-zisch-to-his-three-children.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1715-pausa-johann-zisch-to-his-three-children-crop-children.jpg",
+  "words": "Mstr Johann Zisch, Bürger und Schuhmacher allhier, sambt seinen drey Kindtern, nahmentlich Mstr Hannß Georg Zischens, ebenfals Bürger und Schuhmacher, dann Maria Mstr Michel Reichmanns ... Eheweib ... und Mstr [Johann] Friedrich Zisch",
+  "translation": "Master Johann Zisch, citizen and shoemaker here, with his three children, by name Master Hans Georg Zisch, also citizen and shoemaker, Maria the wife of Master Michel Reichmann, and Master Johann Friedrich Zisch",
+  "matches": [
+   "same trade and town",
+   "land on the Schiefer, the Anewand and by the Wegdebach goes to Johann Georg in 1715 and is in his estate in 1747",
+   "1674: Hans Zisch the elder names his grandson Hans Georg"
+  ],
+  "rival": "His own son Johann Georg the younger, treasurer and councilman in the 1740s: a generation later",
+  "grade_suggested": "proven",
+  "why": "Date is of the house sale just before it on the same leaf; the division follows directly and its own date was not read."
+ },
+ {
+  "child": "Johann (Hans) Zisch the younger (3076)",
+  "parent": "Hans Zisch the elder (new, 6152)",
+  "role": "father",
+  "dates": "November (?) 10, 1674, and January 10, 1687",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 005, folios 660 to 661b, scans 717 to 719; and Nr. 006, folios 383 to 384b, scans 417 to 419",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=e69a8f80-3fb9-41c3-8e35-9ab31efabb02#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1674-pausa-hans-zisch-son-and-grandson-hans-georg.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1674-pausa-hans-zisch-son-and-grandson-hans-georg-crop-grandson.jpg",
+  "words": "Vergleich Zwischen Hanßen Zischen und seinem Sohn. Nachdeme ermeltes Zischens Eheweib verstorben, undt derselbige sich anderweit verehliget ... So soll dießer andere halbe theil seinem Eniglein Hans Georgen zufallen",
+  "translation": "Agreement between Hans Zisch and his son. Since the said Zisch's wife has died and he has married again ... this other half shall fall to his little grandson Hans Georg",
+  "matches": [
+   "1687 will: \"Sein Sohn, Hanß Zisch, Schuster\"",
+   "grandson Hans Georg fits 1538, born 1670",
+   "the plots of 1674 (Schiefer, hintere Lohe, Schregel, Taßlerin) turn up again in Johann's hands in 1715"
+  ],
+  "rival": "None: only one Zisch family seen in the registers",
+  "grade_suggested": "proven",
+  "why": "Three generations on one page."
+ },
+ {
+  "child": "Johann (Hans) Zisch the younger (3076)",
+  "parent": "a daughter of Lorenz Hase and his wife Maria (would be 6153; first name unknown)",
+  "role": "mother",
+  "dates": "December 1, 1651, and December 15, 1654",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 47b, scan 63; and folios 114 to 114b, scans 156 and 157",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1651-pausa-widow-of-lorenz-hase-and-son-in-law-hans-zisch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1651-pausa-widow-of-lorenz-hase-and-son-in-law-hans-zisch-crop-names.jpg",
+  "words": "Handlung Lorenz Haasen seel. Witben mit ihrem Eydmann Hansen Zischen ... Lorenz Haasen seel. hinterlaßene Witbe Maria",
+  "translation": "Dealing of the widow of the late Lorenz Hase with her son-in-law Hans Zisch ... Maria, the widow left by the late Lorenz Hase",
+  "matches": [
+   "Hans Zisch the elder was Lorenz Hase's son-in-law in 1651 to 1654",
+   "his wife had died and he had remarried by November 1674, when his grown son claimed his mother's share"
+  ],
+  "rival": "An earlier wife. The 1687 will says he kept the son's maternal share \"an die 30 Jahr\", which could mean the mother died before the 1651 deed",
+  "grade_suggested": "possible",
+  "why": "No page says the son's mother was the Hase daughter. Lorenz Hase's own link to 6156 is not known."
+ },
+ {
+  "child": "1539 Anna Margaretha Hase",
+  "parent": "Anna Catharina Frotzscher (3079)",
+  "role": "mother",
+  "dates": "1721, entered after a deed of February 11, 1721",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 011, folios 367 to 370, scans 450 to 453",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1721-pausa-anna-catharina-hase-heirs-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1721-pausa-anna-catharina-hase-heirs-2-crop-zisch.jpg",
+  "words": "Erbtheilung Zwischen Annen Catharinen Haßin seel. hinterlaßene Erben ... Anna Margaretha Zischin mit ihrem Ehemann Mstr Hanß George Zischen, bestätigten Curatore ... ihrer seelig verstorbenen Mutter und resp. Große Mutter",
+  "translation": "Division among the heirs left by the late Anna Catharina Hase ... Anna Margaretha Zisch with her husband Master Hans George Zisch, confirmed guardian ... their late mother, and for some grandmother",
+  "matches": [
+   "death by 1721 matches the tree",
+   "a meadow on the Bänden with a small pond, and a garden on the Straße, are in her estate; the meadow with the pond is in the Zisch list of 1736"
+  ],
+  "rival": "Catharina, widow of the tailor Hans Adam Hase: a different woman, born Eckner, with other children (Nr. 011, folios 18 and 168; Nr. 009 register)",
+  "grade_suggested": "proven",
+  "why": "Says mother in words."
+ },
+ {
+  "child": "1539 Anna Margaretha Hase",
+  "parent": "Hans Georg Hase, tanner (3078)",
+  "role": "father",
+  "dates": "December 5, 1684",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006, folios 302 to 305, scans 341 to 344; with Nr. 011, folios 367 to 370, and the register of Nr. 009, folio 96",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1684-pausa-hans-georg-hase-inventory.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1684-pausa-hans-georg-hase-inventory-crop-names.jpg",
+  "words": "Ist uff ansuchen Catharinen, Hanß Georg Haßens Seel. w. Johann Fuchs und denen Fünff Kindern in der Inventur benahmet Johann Merckel zu Vormunden Judicialiter bestetiget worden",
+  "translation": "At the request of Catharina, widow of the late Hans Georg Hase, Johann Fuchs [for her] and Johann Merckel for the five children named in the inventory were confirmed in court as guardians",
+  "matches": [
+   "widow is \"Frauen Annen Catharinen, Meister Hanß George Haßen Witben\" in the register of Nr. 009",
+   "five children in 1684, five heirs in 1721",
+   "his sister was Blandina; a daughter in 1721 is Blandina"
+  ],
+  "rival": "Hans Adam Hase: he died only about 1711 and his widow was another Catharina",
+  "grade_suggested": "proven",
+  "why": "No single page names father and daughter together. The mother, the five children and the widowhood join the two."
+ },
+ {
+  "child": "3079 Anna Catharina Frotzscher",
+  "parent": "Johann (Hans) Frotzscher, councilman (6158)",
+  "role": "father",
+  "dates": "1698",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 009, folios 198 to 202 and on, scans 204 to 208",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1698-pausa-johann-frotzscher-estate.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1698-pausa-johann-frotzscher-estate-crop-heirs.jpg",
+  "words": "Erbtheilung Über Herr Johann Frotzschers weyl. Bürgers und Raths verwanden alhier zu Pausa seel. Verlaßenschafft ... Fr. Catharina Haßin Witbe, mit ihrem Curatorn Meister Hannß Fuchßen Bürgern und Riemern",
+  "translation": "Division of the estate of Johann Frotzscher, late citizen and councilman here at Pausa ... Mrs. Catharina Hase, widow, with her guardian Master Hans Fuchs, citizen and strap maker",
+  "matches": [
+   "died 1698, as in the tree",
+   "guardian Hans Fuchs is the Johann Fuchs of 1684",
+   "her lot in 1698 (meadow on the Bänden with a small pond, garden on the Straße, meadow by the Mühlgraben, Schregel) is the land her daughters divide in 1721"
+  ],
+  "rival": "The other widow Catharina Hase, born Eckner: her husband was still alive in 1698",
+  "grade_suggested": "proven",
+  "why": "He had died eleven weeks before. Heirs: widow Catharina and five children, Catharina, David, Magdalena, Hans George and Martin."
+ },
+ {
+  "child": "3079 Anna Catharina Frotzscher",
+  "parent": "Catharina, wife of Johann Frotzscher (6159, tree: Steinmüller)",
+  "role": "mother",
+  "dates": "1698",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 009, folios 200b to 201, scan 207",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1698-pausa-johann-frotzscher-estate-2-mother-and-lots.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1698-pausa-johann-frotzscher-estate-2-mother-and-lots-crop-mother.jpg",
+  "words": "Und weiln die witbe so gütig gewesen und von ihrer portion 58 fl. 14 gl. denen Kindern gutwillig geschencket, so haben sie solches mit schuldigem danck acceptirt, und dagegen versprochen gedachter ihrer lieben Mutter ... Ein jedes Kindt",
+  "translation": "And since the widow was so kind as to give the children 58 gulden 14 groschen of her share, they accepted with due thanks and promised in return to their said dear mother ... each child",
+  "matches": [
+   "first name Catharina",
+   "she owned land at Zeulenroda, the birthplace in the tree",
+   "the five children include Catharina Hase"
+  ],
+  "rival": "A stepmother: nothing suggests one, and the text says mother",
+  "grade_suggested": "proven",
+  "why": "The mother is proven under her first name. Her maiden name, Steinmüller, is still tree only."
+ },
+ {
+  "child": "3078 Hans Georg Hase",
+  "parent": "Wolfgang Hase, mayor of Pausa (6156)",
+  "role": "father",
+  "dates": "February 18, 1685; will of March 5, 1678",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006, folios 331b to 332, scan 372; folios 243b to 245, scans 280 and 281; folios 302 to 305",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1678-pausa-mayor-wolfgang-hase-will.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1678-pausa-mayor-wolfgang-hase-will-crop-sons.jpg",
+  "words": "[1685] Sie von ihrer Mutter Rebeccen B. Wolff Haßens geweßenen Eheweibes ... ihrem Bruder Hanß Georg Haßen noch bey seinem Leben ... [1678] meinen Sohn Wolff Heinrichen ... der jüngsten Tochter Annen Marien ... unter meine Acht Kinder",
+  "translation": "[1685] they had from their mother Rebecca, former wife of Mayor Wolff Hase ... sold to their brother Hans Georg Hase while he was still alive ... [1678] my son Wolff Heinrich ... my youngest daughter Anna Maria ... among my eight children",
+  "matches": [
+   "Wolff Heinrich and Anna Maria are siblings of Hans Georg in 1684 and 1685 and children of Wolfgang in 1678",
+   "1684: \"Das haus vom Vater\""
+  ],
+  "rival": "Other Hases of Pausa (Hans the shoemaker, Heinrich, Hans Adam): not children of this couple",
+  "grade_suggested": "proven",
+  "why": ""
+ },
+ {
+  "child": "3078 Hans Georg Hase",
+  "parent": "Rebecca, first wife of Mayor Wolfgang Hase (6157, tree: Nagler)",
+  "role": "mother",
+  "dates": "February 18, 1685 (day a little unclear)",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006, folios 331b to 332, scan 372",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1685-pausa-rebecca-mother-of-hans-georg-hase.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1685-pausa-rebecca-mother-of-hans-georg-hase-crop-rebecca.jpg",
+  "words": "Wie das Sie von ihrer Mutter Rebeccen B. Wolff Haßens geweßenen Eheweibes, Ein stück Feldt an der Pfarr [...], dann ein stücklein Wießen gegen Linden ... Ihrem Bruder Hanß Georg Haßen",
+  "translation": "that they had from their mother Rebecca, former wife of Mayor Wolff Hase, a piece of field by the parish [word unclear], and a small meadow toward Linda ... to their brother Hans Georg Hase",
+  "matches": [
+   "first name, husband and town",
+   "dead by March 1678 and he had remarried (tree: died 1673)"
+  ],
+  "rival": "Wolfgang's second wife, Catharina: named as his present wife in 1679 and 1680",
+  "grade_suggested": "proven",
+  "why": "Proven under her first name only. The surname Nagler is still tree only."
+ },
+ {
+  "child": "6157 Rebecca",
+  "parent": "Simon Nagler (12314)",
+  "role": "father",
+  "dates": "",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 80, scan 108",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1653-pausa-wolfgang-hase-and-simon-nagler-heirs.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony3/1653-pausa-wolfgang-hase-and-simon-nagler-heirs-crop-nagler.jpg",
+  "words": "neben Hans Dietzschen und H Simon Naglers seel. Erben gelegen",
+  "translation": "lying beside Hans Dietzsch and the heirs of the late Mr. Simon Nagler",
+  "matches": [
+   "Simon Nagler was dead and had heirs by April 4, 1653",
+   "Wolfgang Hase bought the field next to theirs"
+  ],
+  "rival": "Any other Rebecca of Pausa. No page read gives Wolfgang's wife a maiden name",
+  "grade_suggested": "unresolved",
+  "why": "A neighbor is not a father-in-law. No town book survives from 1625 to 1649, when Simon's estate was divided."
+ }
+]
