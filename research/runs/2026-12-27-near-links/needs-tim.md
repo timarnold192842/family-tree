@@ -11,3 +11,5 @@ Start with `../2026-12-27-open-ends/needs-tim-top.md`. New ones go here.
 
 - **(No hurry. Tim knows these links are right, December 27.) Family papers: Josepha's (Jossy's) German birth certificate, 1928, or any passport, marriage or immigration paper that names her parents.** 41 ancestors rest on Friedrich Fischer (14) as her father and 18 on Hermine Marx (15) as her mother, and all we have is her obituary.
 - **Ancestry, Michigan marriages, film 70:** Ernest Grigg and Emma Kleinert, December 1901, both sets of parents. Then August Kleinert, about 1900, and Edward Kleinert's death certificate, for a home village.
+
+- **Dade County, Georgia, marriages, about 1878 to 1880 (Ancestry collection 4766): John Slaton, Slayton or Slatin and Laura Guinn, Gwinn or Guin.** It would show whether she was born a Guinn. Her death certificate, after April 1950, should name her father.

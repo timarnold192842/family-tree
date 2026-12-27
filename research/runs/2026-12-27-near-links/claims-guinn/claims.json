@@ -1,0 +1,82 @@
+[
+ {
+  "where": "k110, k111 (reason for the grade)",
+  "kind": "too sure",
+  "now": "But no page calls Laura a Guinn, and hers gives her parents' birthplace as Georgia, not Tennessee.",
+  "source_says": "True, but one-sided. Flavius Guinn, named as Covington's son in 1880, also has both parents down as born in Georgia in 1900 (picture checked) and in 1910 (from the batch notes). So the birthplace counts for little against her.",
+  "source": "research/runs/2026-12-27-near-links/lee-1910/1900-dade-ga-census-flavius-guinn-crop.jpg; 1880-dade-ga-census-covington-guinn-and-elizabeth-mckay-crop.jpg, lines 16 to 19; research/runs/2026-12-27-near-links/lee-1910/notes.md",
+  "replace_with": "But no page calls Laura a Guinn. Her parents are down as born in Georgia, and Covington and Evaline were born in Tennessee. The 1900 census makes the same slip for Flavius Guinn, who was Covington's son."
+ },
+ {
+  "where": "k110, k111 (reason for the grade)",
+  "kind": "source missing",
+  "now": "In 1910 Solon Guinn, who was very probably of this family, lived two doors from Laura and John. Laura's daughter Callie had Guinn as a middle name.",
+  "source_says": "Both hold up. Solon, 32, was next door to Covington in 1880. In 1910 he has wife Ada and sons Canova and Cecil, the same as Francis S. Guinn in 1920, and a Francis, 1, was in Covington's house in 1850. The two pages cite only the 1870 census. The 1910 record on the site is cropped to dwellings 218 and 219, so Solon (dwelling 216) can't be seen on it. Also new: our own 1920 picture has Canova, Cecil and Lacy Guinn on lines 51 to 53, right above John Slaton on line 54. The Guinns were next door then.",
+  "source": "research/runs/2026-12-27-near-links/lee-1910/1910-dade-ga-census-solon-guinn-and-laura-slaton-crop.jpg; 1880 crop, lines 16 to 23; 1850 crop; 1920 card for Francis S. Guinn; capture/records/1920-02-06-census-dade-powell.jpg, lines 51 to 54 (key Я); capture/records/1988-11-28-obituary-callie-powell.jpg (key ᒠ)",
+  "replace_with": "In 1910 Solon Guinn, who was very probably of this family, lived two doors from Laura and John, and in 1920 he was next door. Laura's daughter Callie had Guinn as a middle name. [Add keys ᑅ, Я and ᒠ to both people, and records or cards for 1880 and for Solon's lines in 1910.]"
+ },
+ {
+  "where": "k110, k111 (what would settle it)",
+  "kind": "unsupported",
+  "now": "The marriage of John Slaton and Laura, Dade County, Georgia, about 1878 to 1880.",
+  "source_says": "It could show she was born a Guinn, not who her father was. The 1909 Dade County license we hold doesn't name parents. Married 21 years in June 1900 and 31 in April 1910 points to about 1878 or 1879.",
+  "source": "capture/records/1909-01-31-marriage-powell-slaton.jpg; 1900 and 1910 censuses. needs-tim.md, line 15, makes the same claim",
+  "replace_with": "Laura's death certificate, after April 1950, or Covington Guinn's estate papers, if they name her. Her marriage to John Slaton, Dade County, Georgia, about 1878 or 1879, could show whether she was born a Guinn."
+ },
+ {
+  "where": "k111 note",
+  "kind": "source missing",
+  "now": "In 1870 she was keeping house for Covington Guinn, and was very probably his wife.",
+  "source_says": "The 1880 census calls Eveline, 55, his wife. No hedge is needed.",
+  "source": "research/runs/2026-12-27-near-links/lee-1910/1880-dade-ga-census-covington-guinn-and-elizabeth-mckay-crop.jpg, line 17",
+  "replace_with": "In 1870 she was keeping house at Covington Guinn's, and the 1880 census calls her his wife. [Add the 1880 census as a source.]"
+ },
+ {
+  "where": "record 1870-06-census-dade-guinn, caption",
+  "kind": "too sure",
+  "now": "One is \"Lorrah L.,\" 9, born in Georgia.",
+  "source_says": "I read Lorrah, then a letter most like this clerk's L, but not certain. The marked region and transcription say so. The caption doesn't.",
+  "source": "research/runs/2026-12-27-near-links/lee-1910/1870-dade-ga-census-covington-guinn-crop.jpg, line 16; 1870-dade-ga-census-guinn-letter-comparison.png",
+  "replace_with": "One is Lorrah, 9, born in Georgia. Her middle letter is probably an L. [In the grade reason and k55's note, say \"Lorrah, 9\" or \"a girl called Lorrah, 9\".]"
+ },
+ {
+  "where": "record 1870-06-census-dade-guinn, marked regions",
+  "kind": "wrong",
+  "now": ".0,.16,.62,.205 and .0,.585,.62,.635",
+  "source_says": "Both are on the right lines but sit low. The first cuts the top off Covington's name, and both run into the line below.",
+  "source": "Boxes drawn on research/runs/2026-12-27-near-links/lee-1910/1870-dade-ga-census-covington-guinn-crop.jpg",
+  "replace_with": ".0,.152,.62,.192 and .0,.583,.62,.618"
+ },
+ {
+  "where": "k55 new passage",
+  "kind": "source missing",
+  "now": "Callie's middle name was Guinn",
+  "source_says": "True: the Chattanooga papers of November 28, 1988 print \"Callie Guinn Slaton Powell\". It isn't only from the online tree. The 1900, 1920 and 1930 censuses have the initial G. Laura's page doesn't cite the obituaries.",
+  "source": "capture/records/1988-11-28-obituary-callie-powell.jpg (ᒠ), 1988-11-28-death-notice-callie-powell.jpg (ᒡ)",
+  "replace_with": "Keep the words. Add keys ᒠ and ᒡ to k55."
+ },
+ {
+  "where": "k55 note",
+  "kind": "unsupported",
+  "now": "In every census we have after Callie married, the two lived near each other: next door in 1910, two doors apart in 1920 and 1940, and next door again in 1950, when Laura was 89.",
+  "source_says": "We also hold 1930. The Powells are the last house on that sheet, and no Slaton is on the 50 lines above them. We don't hold the next sheet.",
+  "source": "capture/records/1930-04-14-census-dade-powell.jpg, lines 51 to 100",
+  "replace_with": "After Callie married, the two lived near each other in four censuses: next door in 1910, two doors apart in 1920 and 1940, and next door again in 1950, when Laura was 89."
+ },
+ {
+  "where": "k54 note",
+  "kind": "too sure",
+  "now": "They were very probably his parents.",
+  "source_says": "Jane's own page says \"Probably John's mother\", because three censuses put his mother's birthplace as Alabama, not Tennessee.",
+  "source": "data/family.json, k109 note and grade; capture/records/ 1900, 1910 and 1920 censuses",
+  "replace_with": "Benjamin was very probably his father, and Jane was probably his mother."
+ },
+ {
+  "where": "k27 note",
+  "kind": "wrong",
+  "now": "She lost her husband in 1941 and her oldest daughter, Maude, fourteen months later.",
+  "source_says": "Edward died April 21, 1941 and Maude June 12, 1942: nine days short of fourteen months.",
+  "source": "capture/records/1941-04-22-obituary-edward-powell.jpg, 1942-06-14-death-notice-maude-stalvey.jpg",
+  "replace_with": "She lost her husband in 1941 and her oldest daughter, Maude, almost fourteen months later."
+ }
+]

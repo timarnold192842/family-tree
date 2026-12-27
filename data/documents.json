@@ -5006,30 +5006,6 @@
   "u": ""
  },
  {
-  "id": "c-769e92",
-  "f": "documents/c-769e92.jpg",
-  "t": "documents/c-769e92.jpg",
-  "w": 1260,
-  "h": 881,
-  "d": "",
-  "y": 0,
-  "title": "1870 census, Dade County, Georgia, dwelling 103: the Guinns",
-  "kind": "Archive card",
-  "g": "Sources",
-  "text": "",
-  "p": [
-   "k55"
-  ],
-  "place": "",
-  "src": "1870 census, Dade County, Georgia, dwelling 103: the Guinns, National Archives microfilm M593, reel 146, on the Internet Archive, 1870",
-  "url": "https://archive.org/details/populationschedu0146unit",
-  "lic": "",
-  "r": [],
-  "o": "",
-  "e": "",
-  "u": ""
- },
- {
   "id": "c-61534f",
   "f": "documents/c-61534f.jpg",
   "t": "documents/c-61534f.jpg",
@@ -13290,6 +13266,49 @@
   "u": ""
  },
  {
+  "id": "1870-06-census-dade-guinn",
+  "f": "documents/1870-06-census-dade-guinn.jpg",
+  "t": "thumbs/1870-06-census-dade-guinn.webp",
+  "w": 2200,
+  "h": 968,
+  "d": "1870-06",
+  "y": 1870,
+  "title": "Covington Guinn's house, and Lorrah, 9",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Covington C. Guinn, 59, a farmer with land worth $4,000, was at Rising Fawn in June 1870 with Evaline, 45, and ten young people from 25 down to 1. One is Lorrah, 9, born in Georgia. Her middle letter is probably an L. This clerk spelled Laura that way for other girls too. Laura L. Slaton was born in January 1861, so she may be this girl.",
+  "p": [
+   "k55",
+   "k110",
+   "k111"
+  ],
+  "place": "Rising Fawn, Dade County, Georgia",
+  "src": "1870 U.S. census, Dade County, Georgia, post office Rising Fawn, dwelling 103, lines 8 to 19. National Archives film M593, reel 146. Internet Archive",
+  "url": "https://archive.org/details/populationschedu0146unit/page/n264",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Lorrah L., 9",
+    "The middle letter is probably an L.",
+    0.0,
+    0.6368,
+    0.62,
+    0.0515
+   ],
+   [
+    "Covington C. Guinn, 59",
+    "A farmer born in Tennessee.",
+    0.0,
+    0.0029,
+    0.62,
+    0.0588
+   ]
+  ],
+  "o": "8 Guinn Covington C., 59, farmer, $4,000, $1,546, Tennessee\n9 Evaline, 45, keeping house, Tennessee\n10 Mary A., 25, Georgia\n11 Julia, 18\n12 Manerva, 16\n13 Lurinda [?] M., 14\n14 Jesse B., 13\n15 Charles A., 11\n16 Lorrah L. [?], 9\n17 Flavius N., 6\n18 Gustavus A., 3\n19 Virgil P., 1",
+  "e": "",
+  "u": "This census doesn't say how people in a house were related, and nothing on the page ties Lorrah to John Slaton."
+ },
+ {
   "id": "1870-06-10-census-bangor-zill",
   "f": "documents/1870-06-10-census-bangor-zill.jpg",
   "t": "thumbs/1870-06-10-census-bangor-zill.webp",
@@ -14608,6 +14627,56 @@
   "o": "",
   "e": "",
   "u": "The wife's name looks like Phillomen, not Wilhelmine."
+ },
+ {
+  "id": "1880-census-dade-guinn",
+  "f": "documents/1880-census-dade-guinn.jpg",
+  "t": "thumbs/1880-census-dade-guinn.webp",
+  "w": 2200,
+  "h": 388,
+  "d": "1880",
+  "y": 1880,
+  "title": "Covington and Evaline Guinn ten years later",
+  "kind": "Census",
+  "g": "Records",
+  "text": "In 1880 Covington Guinn, 69, was still farming in Dade County. The page calls Evaline, 55, his wife, and lists four sons, Flavius, 16, among them. The girls have all gone. Laura Slaton, 19, was married by then. Next door was Solen Guinn, 32. An Elizabeth, 77, is down as \"mother,\" with a surname like McKay.",
+  "p": [
+   "k110",
+   "k111"
+  ],
+  "place": "Dade County, Georgia",
+  "src": "1880 U.S. census, Dade County, Georgia, dwellings 250 and 251, lines 16 to 25. National Archives film T9, reel 142. Internet Archive",
+  "url": "https://archive.org/details/10thcensus0142unit/page/n631",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Covington and Evaline",
+    "Head and wife.",
+    0.0222,
+    0.0385,
+    0.9556,
+    0.1923
+   ],
+   [
+    "Elizabeth, mother, 77",
+    "Whose mother she was isn't clear.",
+    0.0222,
+    0.6154,
+    0.9556,
+    0.0897
+   ],
+   [
+    "Solen Guinn, 32",
+    "Next door.",
+    0.0222,
+    0.7051,
+    0.9556,
+    0.1026
+   ]
+  ],
+  "o": "16 Guinn Covington, 69, farmer, Tennessee\n17 Eveline, 55, wife, Tennessee\n18 Runyan [?], 23, son\n19 Flavius, 16, son\n20 Gustavus, 13, son\n21 Virgal, 11, son\n22 McKay Elizabeth, 77, mother, widowed\n23 Guinn Solen, 32, farmer\n24 Sarah, 28, wife",
+  "e": "",
+  "u": "The page doesn't say how Solen was related. Elizabeth's surname may be McKaig, a family of the same county."
  },
  {
   "id": "1880-01-14-settlement-andrew-w-countryman",

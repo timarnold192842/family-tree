@@ -11560,28 +11560,6 @@
   "covers": []
  },
  {
-  "key": "ᓨ",
-  "name": "1870 census, Dade County, Georgia, dwelling 103: the Guinns",
-  "kind": "source",
-  "publisher": "National Archives microfilm M593, reel 146, on the Internet Archive",
-  "date": "1870",
-  "viewed": "December 27, 2026",
-  "doc": "",
-  "file": "",
-  "card": true,
-  "facts": [
-   "Covington C. Guinn, 59, a farmer born in Tennessee, with Evaline, 45, and ten children. One is \"Lorrah,\" 9, born in Georgia.",
-   "Laura Slaton was born in January 1861, so the age fits. Laura's parents are down as born in Georgia, though, not Tennessee.",
-   "No page we've read calls Laura Slaton a Guinn. The name comes from an online tree, where her daughter is Callie Guinn Slaton."
-  ],
-  "people": [
-   "k55"
-  ],
-  "url": "https://archive.org/details/populationschedu0146unit",
-  "note": "",
-  "covers": []
- },
- {
   "key": "ᓩ",
   "name": "An index entry for Karl Gunnar Annestrand",
   "kind": "source",
@@ -11849,6 +11827,45 @@
    "46"
   ],
   "url": "",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓶ",
+  "name": "1870 U.S. census, Dade County, Georgia, post office Rising Fawn, dwelling 103, lines 8 to 19. National Archives film M593, reel 146. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1870-06",
+  "viewed": "December 27, 2026",
+  "doc": "1870-06-census-dade-guinn",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k55",
+   "k110",
+   "k111"
+  ],
+  "url": "https://archive.org/details/populationschedu0146unit/page/n264",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓷ",
+  "name": "1880 U.S. census, Dade County, Georgia, dwellings 250 and 251, lines 16 to 25. National Archives film T9, reel 142. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1880",
+  "viewed": "December 27, 2026",
+  "doc": "1880-census-dade-guinn",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k110",
+   "k111"
+  ],
+  "url": "https://archive.org/details/10thcensus0142unit/page/n631",
   "note": "",
   "covers": []
  }

@@ -1,0 +1,46 @@
+[
+ {
+  "child": "k55",
+  "parent": "Covington C. Guinn",
+  "role": "father",
+  "dates": "born about 1811, living 1880",
+  "place": "Rising Fawn, Dade County, Georgia",
+  "source": "1870 U.S. census, Dade County, Georgia, dwelling 103, family 105, line 16; NARA M593 roll 146",
+  "url": "https://archive.org/details/populationschedu0146unit/page/n264",
+  "image": "research/runs/2026-12-27-near-links/lee-1910/1870-dade-ga-census-covington-guinn.jpg",
+  "crop": "research/runs/2026-12-27-near-links/lee-1910/1870-dade-ga-census-covington-guinn-crop.jpg",
+  "words": "Guinn Covington C. 59 ... Lorrah L. (or C.) 9 F W ... Georgia. The 1870 census doesn't state relationships. No page calls Laura Slaton a Guinn.",
+  "translation": "",
+  "matches": [
+   "first name, and probably the middle initial L",
+   "age: 9 in June 1870; Laura was born January 1861",
+   "born Georgia",
+   "same district; gone from the Guinn home by 1880, when Laura Slaton, 19, was married",
+   "1910: Francis Solon Guinn, very probably from the same home, is two houses before the Slatons",
+   "her daughter Callie's middle name was Guinn"
+  ],
+  "rival": "Lorrah Lindsey, 11, Dade County 1870, born Tennessee, age two years off. Only Dade was read for rivals; a Laura from Walker County or Alabama isn't ruled out.",
+  "grade_suggested": "probable",
+  "why": "Several clues agree, and the birthplace objection has fallen away. Low end of probable. Possible is fair if you want a page that states it. The Dade County marriage, about 1879, would settle it."
+ },
+ {
+  "child": "k55",
+  "parent": "Evaline Guinn, birth name perhaps McKaig",
+  "role": "mother",
+  "dates": "born about 1825, living 1880",
+  "place": "Dade County, Georgia",
+  "source": "1880 U.S. census, Dade County, Georgia, ED 39, dwelling 250, lines 16 to 22",
+  "url": "https://archive.org/details/10thcensus0142unit/page/n631",
+  "image": "research/runs/2026-12-27-near-links/lee-1910/1880-dade-ga-census-covington-guinn-and-elizabeth-mckay.jpg",
+  "crop": "research/runs/2026-12-27-near-links/lee-1910/1880-dade-ga-census-covington-guinn-and-elizabeth-mckay-crop.jpg",
+  "words": "Guinn Covington 69; Eveline 55 wife; ... McKay Elizabeth 77 Mother, widowed",
+  "translation": "",
+  "matches": [
+   "same clerk writes McKay for the widow Lina McKaig",
+   "Elizabeth McKaig, widow, 69, in 1870"
+  ],
+  "rival": "Elizabeth could be Covington's stepmother or another kind of 'mother'. Birthplace: Tennessee in 1880, North Carolina in 1870.",
+  "grade_suggested": "possible",
+  "why": "Mother-daughter tie to Evaline is inferred; depends on Laura being a Guinn."
+ }
+]

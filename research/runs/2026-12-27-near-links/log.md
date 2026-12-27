@@ -13,3 +13,6 @@ Branch run/2026-12-27-near-links, from run/2026-12-27-open-ends at a618ae7. Tim 
 - 17:59 michigan-index done: no new parent. Emma Kleinert found as a maid in 1900 (apply5 written, not run). Waiting for saxony and lee-1910.
 - 18:07 Tim: links in living memory (4 to 8 and 9, 5 to 10 and 11, 6 to 12 and 13, 7 to 14 and 15) are secure. Grades stay; no more searches. Written into AGENTS.md.
 - 18:14 Emma Kleinert checked and published (apply5).
+- 18:20 lee-1910 done: all of Bartow read, no Homer. Laura Slaton probably a Guinn: k110, k111 to be added as possible (apply6).
+- 18:24 Guinns checked and published as possible (apply6).
+- 18:24 Tim: a picture for every story. 24 have none, 47 only documents. Four helpers, story-pics/.

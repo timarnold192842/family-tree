@@ -2263,7 +2263,7 @@
    "Callie",
    "Callie Guinn Slaton",
    "1888–1988",
-   "Mallie's mother, and one of John and Laura Slaton's eight children. She married Edward Powell in Dade County on January 31, 1909, at 20. She lost her husband in 1941 and her oldest daughter, Maude, fourteen months later. In 1950 she was a widow, living with her son's family on Cane Springs Road. Her mother, Laura, was next door, at 89. She died on November 26, 1988, her 100th birthday. She was living at a nursing home in Trenton by then. She was a Methodist, and she had 23 grandchildren, 57 great-grandchildren and 26 great-great-grandchildren. She is buried at Miller Cemetery, near Rising Fawn. Her obituary has a photograph of her.",
+   "Mallie's mother, and one of John and Laura Slaton's eight children. She married Edward Powell in Dade County on January 31, 1909, at 20. She lost her husband in 1941 and her oldest daughter, Maude, almost fourteen months later. In 1950 she was a widow, living with her son's family on Cane Springs Road. Her mother, Laura, was next door, at 89. She died on November 26, 1988, her 100th birthday. She was living at a nursing home in Trenton by then. She was a Methodist, and she had 23 grandchildren, 57 great-grandchildren and 26 great-great-grandchildren. She is buried at Miller Cemetery, near Rising Fawn. Her obituary has a photograph of her.",
    1
   ],
   [
@@ -2415,7 +2415,7 @@
    "John",
    "John C. Slaton",
    "born 1858",
-   "Callie's father, a farmer in Dade County, Georgia, born in Alabama in January 1858. In 1900 he and Laura had been married 21 years and had eight children, all living. In 1920 they had a mortgaged farm two doors from Edward and Callie Powell. A widowed daughter, Lidia Keith, and her son Leon lived with them. He had died by 1940. In 1870, at 12, he was with Benjamin and Jane Slaton in DeKalb County, Alabama. They were very probably his parents. In 1880 he and Laura had a baby and lived next door to them in Georgia. In 1908 a state report on iron ore named the land of a John Slaton near Rising Fawn, beside a Powell's. That's probably him.",
+   "Callie's father, a farmer in Dade County, Georgia, born in Alabama in January 1858. In 1900 he and Laura had been married 21 years and had eight children, all living. In 1920 they had a mortgaged farm two doors from Edward and Callie Powell. A widowed daughter, Lidia Keith, and her son Leon lived with them. He had died by 1940. In 1870, at 12, he was with Benjamin and Jane Slaton in DeKalb County, Alabama. Benjamin was very probably his father, and Jane was probably his mother. In 1880 he and Laura had a baby and lived next door to them in Georgia. In 1908 a state report on iron ore named the land of a John Slaton near Rising Fawn, beside a Powell's. That's probably him.",
    1
   ],
   [
@@ -2423,7 +2423,7 @@
    "Laura",
    "Laura L. Slaton",
    "born 1861",
-   "Callie's mother, born in Georgia in January 1861. She had eight children, and all of them were living in 1900. In every census we have after Callie married, the two lived near each other: next door in 1910, two doors apart in 1920 and 1940, and next door again in 1950, when Laura was 89. Her grandson Leon Keith helped carry the coffin of Callie's daughter Maude in 1942. Slaton was her married name. An online tree calls her daughter Callie Guinn Slaton, and a Laura Guinn of the right age was in Dade County in 1870. That may be her maiden name, but the birthplaces don't agree.",
+   "Callie's mother, born in Georgia in January 1861. She had eight children, and all of them were living in 1900. After Callie married, the two lived near each other in four censuses: next door in 1910, two doors apart in 1920 and 1940, and next door again in 1950, when Laura was 89. Her grandson Leon Keith helped carry the coffin of Callie's daughter Maude in 1942. Slaton was her married name. She may have been born a Guinn. Callie's middle name was Guinn, and in 1870 a girl called Lorrah, 9, was in Covington Guinn's house at Rising Fawn. In 1910 a Solon Guinn lived two doors from her. No page we've read says it outright.",
    1
   ],
   [
@@ -2512,6 +2512,22 @@
    "Jane Slaton",
    "born about 1813 to 1822",
    "Probably John's mother. She was born in Tennessee. In 1870 she was with Benjamin and John, 12, at Valley Head, Alabama, and in 1880 she and Benjamin lived next door to John. Slaton was her married name. She had married Benjamin by December 1850.",
+   1
+  ],
+  [
+   "k110",
+   "Guinn",
+   "Covington C. Guinn",
+   "born about 1811",
+   "Possibly the father of Laura. He was born in Tennessee and farmed at Rising Fawn, in Dade County, Georgia. In 1870 his land was worth $4,000, and there were ten young people in the house besides him and Evaline.",
+   1
+  ],
+  [
+   "k111",
+   "",
+   "Evaline Guinn",
+   "born about 1825",
+   "Possibly the mother of Laura. She was born in Tennessee. In 1870 she was keeping house at Covington Guinn's, and the 1880 census calls her his wife. We don't know the name she was born with.",
    1
   ],
   [
@@ -4580,10 +4596,6 @@
    "John Posey and his neighbors, 1850, and the Poseys of Henderson County, North Carolina",
    "https://archive.org/details/storyofhenderson00patt"
   ],
-  "ᓨ": [
-   "1870 census, Dade County, Georgia, dwelling 103: the Guinns",
-   "https://archive.org/details/populationschedu0146unit"
-  ],
   "ᓩ": [
    "An index entry for Karl Gunnar Annestrand",
    ""
@@ -4635,6 +4647,14 @@
   "ᓵ": [
    "1920 U.S. census, Merritt Township, Bay County, Michigan: William and August Kleinert",
    ""
+  ],
+  "ᓶ": [
+   "1870 U.S. census, Dade County, Georgia, post office Rising Fawn, dwelling 103, lines 8 to 19. National Archives film M593, reel 146. Internet Archive",
+   "https://archive.org/details/populationschedu0146unit/page/n264"
+  ],
+  "ᓷ": [
+   "1880 U.S. census, Dade County, Georgia, dwellings 250 and 251, lines 16 to 25. National Archives film T9, reel 142. Internet Archive",
+   "https://archive.org/details/10thcensus0142unit/page/n631"
   ]
  },
  "REC": {
@@ -8769,7 +8789,7 @@
   ],
   "k55": [
    3,
-   "ѠЯЏњѫᐴᑅᓨ"
+   "ѠЯЏњѫᐴᑅᓶᒠᒡ"
   ],
   "k203": [
    2,
@@ -9574,6 +9594,14 @@
   "24577": [
    1,
    "ᒍ"
+  ],
+  "k110": [
+   2,
+   "ᓶᓷᑅЯᒠ"
+  ],
+  "k111": [
+   2,
+   "ᓶᓷᑅЯᒠ"
   ]
  },
  "FD": {
@@ -13528,6 +13556,13 @@
   },
   "k216": {
    "b": "United States"
+  },
+  "k110": {
+   "b": "United States",
+   "w": "Farming"
+  },
+  "k111": {
+   "b": "United States"
   }
  },
  "GR": {
@@ -15609,6 +15644,16 @@
    2,
    "His household of 1830 fits by age: Benjamin would have been about 21, and five other Slatons who lived near Benjamin in 1860 fit as his brothers. One of them was called Elisha, and so was one of Benjamin's sons. But no page names Benjamin's father.",
    "An estate paper for Elisha or Susan Slaton, DeKalb or Jackson County, Alabama, 1830 to 1845."
+  ],
+  "k110": [
+   2,
+   "Lorrah, 9, born in Georgia, was in this house in 1870, and Laura L. Slaton was born there in January 1861. In 1910 Solon Guinn, who was very probably of this family, lived two doors from Laura and John, and in 1920 he was next door. Laura's daughter Callie had Guinn as a middle name. But no page calls Laura a Guinn. Her parents are down as born in Georgia, and Covington and Evaline were born in Tennessee. The 1900 census makes the same slip for Flavius Guinn, who was Covington's son.",
+   "Laura's death certificate, after April 1950, or Covington Guinn's estate papers, if they name her. Her marriage to John Slaton, about 1878 or 1879, could show whether she was born a Guinn."
+  ],
+  "k111": [
+   2,
+   "Lorrah, 9, born in Georgia, was in this house in 1870, and Laura L. Slaton was born there in January 1861. In 1910 Solon Guinn, who was very probably of this family, lived two doors from Laura and John, and in 1920 he was next door. Laura's daughter Callie had Guinn as a middle name. But no page calls Laura a Guinn. Her parents are down as born in Georgia, and Covington and Evaline were born in Tennessee. The 1900 census makes the same slip for Flavius Guinn, who was Covington's son.",
+   "Laura's death certificate, after April 1950, or Covington Guinn's estate papers, if they name her. Her marriage to John Slaton, about 1878 or 1879, could show whether she was born a Guinn."
   ]
  },
  "CK": [
