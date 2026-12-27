@@ -14,7 +14,7 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 ## Next, from the deeper-lines run
 
 - [ ] **Q12. Sweden, when the images are back.** Test https://lbiiif.riksarkivet.se/arkis!F0007974_00065/full/max/0/default.jpg. Then follow `research/runs/2026-12-26-deeper-lines/sweden/notes.md`, Rudskoga first.
-- [ ] **Q13. Pausa town book no. 008 (1692 to 1694),** page by page, for Wolfgang Hase's estate. Then no. 005, folios 100 and 104. Saxon State Archive, slowly.
+- [x] **Q13. (Done: the estate is in no. 007, folios 106 to 112.) Pausa town book no. 008 (1692 to 1694),** page by page, for Wolfgang Hase's estate. Then no. 005, folios 100 and 104. Saxon State Archive, slowly.
 - [ ] **Q14. Mühltroff books nos. 058 and 059,** page by page, for the father of Gall and Jacob Undeutsch.
 - [ ] **Q15. Census film on the Internet Archive:** John Lee, about 9, in 1870; Pete Powell as a boy, 1850 and 1860, Walker County; Benjamin Slaton, 1850 and 1860, DeKalb County, Alabama.
 - [x] **Q16. (Done December 26. 6152 is proven, by an agreement of 1696.) Hans Zisch's will of 1687** (Pausa no. 006, folio 383) needs a blind second reading. It could prove 6152.
@@ -30,7 +30,7 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 
 ## From the keystone run
 
-- [ ] **Q17. Pausa town book no. 004, folio 193, October 1, 1656:** a Caspar Undeutsch lends 6 thaler to Maria, Michael Lahren's daughter, of Elsterberg. Seen only through the back of the page. Who was he? Our Caspar was baptized in 1662.
+- [x] **Q17. Pausa town book no. 004, folio 143 (first read as 193), October 1, 1656:** read in full. A Caspar Undeutsch lends 6 thaler to Maria, Michael Lahren's daughter, of Elsterberg. No kin named. He was probably Gall's son, Simon's brother. Our Caspar was baptized in 1662.
 - [ ] **Q18. Kochville, 1880 census:** Andreas Gerhäuser's house, which states how people were related.
 - [ ] **Q19. Löhe's Kirchliche Mittheilungen, 1851 to 1853,** page images on the Internet Archive, for the home villages of the Frankenlust settlers.
 - [ ] **Q20. Oelsnitz book no. 397 (Raschau, 1683 to 1732)** for an Abraham Eisenschmidt at the Steinmühle. Saxon State Archive, slowly.

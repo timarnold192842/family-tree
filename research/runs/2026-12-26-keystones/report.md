@@ -11,9 +11,13 @@ Goal: settle the question marks that the most people rest on, then widen. Hillma
 - **Hans Zisch to Johann (6152).** An agreement between father and son, 1696.
 - **Matthes Frotzscher to Johann (12316), new.** Hans bought the tan house from the late Matthes's other children, 1658.
 
+- **Simon Nagler to Rebecca (12314), 1657.** This joins the older Naglers to the tree: Lorenz (24628), 1615, and Mayor Hans Nagler (49256), about 1608, both proven too.
+- **Caspar Seusel (49258) and his father, Mayor Hans Seusel (98516), new.** Caspar was Lorenz Nagler's father-in-law. That Caspar's daughter was Simon's mother is probable.
+- **Hans Georg Hase to Anna Margaretha (3078), 1694.**
+
 ## New, not proven
-- Probable: a daughter of Lorenz Hase as Johann Zisch's mother (6153), with Lorenz and Maria Hase (12306, 12307). Susan Slaton (k217).
-- Possible: Andreas Gerhäuser (140), father of Georg Andreas. Simon Nagler as Rebecca's father (12314).
+- Probable: Maria Hase as Johann Zisch's mother (6153), with Lorenz and Maria Hase (12306, 12307). Susan Slaton (k217).
+- Possible: Andreas Gerhäuser (140), father of Georg Andreas. Rebecca Nagler (12317), as the mother of Johann Frotzscher.
 
 ## Weaker than we thought
 - **August and Wilhelmine Pomerening (38, 39)** were probably not Matilda's parents. They came in 1874. She gave 1887, 1891 and 1893.

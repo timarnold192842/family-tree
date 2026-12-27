@@ -2,7 +2,7 @@
 
 1. **Ancestry: Herman Draves and Matilda, marriage, Bay County, Michigan, 1894 or 1895.** Copy both sets of parents and her birthplace. It says whether the Pomerenings are ours.
 2. **Archion, Teltow, "Taufen 1865-1894": Karl Undeutsch, August to December 1875.** Everyone behind Friedrich Undeutsch rests on this one page.
-3. **Archion, Pausa baptisms:** Caspar Undeutsch, March 8, 1662. Simon Undeutsch, 1707, for Caspar's wife. Johann Zisch, about 1640 to 1650, for his mother. Hans Frotzscher, October 20, 1620, for his mother.
+3. **Archion, Pausa baptisms:** Caspar Undeutsch, March 8, 1662. Simon Undeutsch, 1707, for Caspar's wife. Johann Zisch, about 1640 to 1650, for his mother. Hans Frotzscher, October 20, 1620, for his mother. Rebecca Nagler, about August 25, 1621, for her mother. Wolfgang Hase, about November 6, 1616, for his father.
 4. **Archion, Neuendettelsau marriage, February 10, 1672.** Any Archion pass ends; ours runs out January 22, 2027.
 5. **Archion, Strassberg:** Rosina Eisenschmidt's two marriages, Freund (about 1757 to 1766) and Undeutsch (about 1770).
 6. **Ancestry, "Ansbach, Germany, Lutheran Parish Register Extracts":** Johann Georg Gerhäuser, March 21, 1836, and Georg Andreas, about 1826. Also Kolb, Reussing, Rödel and Zill.

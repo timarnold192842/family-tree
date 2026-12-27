@@ -1677,7 +1677,7 @@
    "",
    "Hans Georg Hase",
    "died 1684",
-   "Probably the father of Anna Margaretha. He died before December 5, 1684, and left a widow and five children. His father was still living.",
+   "Father of Anna Margaretha. He died before December 5, 1684, and left a widow and five children. His father was still living.",
    0
   ],
   [
@@ -1730,10 +1730,10 @@
   ],
   [
    6153,
-   "? Hase",
-   "? Hase",
    "",
-   "Hans Zisch's first wife, and very probably the mother of his son Johann. We don't know her first name. She was the daughter of Lorenz and Maria Hase. She had died before her husband married again.",
+   "Maria Hase",
+   "",
+   "Hans Zisch's first wife, and very probably the mother of his son Johann. Hans's wife was called Maria in 1659, when she sold a strip of field she had from her father. She was the daughter of Lorenz and Maria Hase. She had died before her husband married again.",
    1
   ],
   [
@@ -1741,7 +1741,7 @@
    "",
    "Wolfgang Hase",
    "1616–1691",
-   "Father of Hans Georg. He was probably mayor of Pausa for a time. In 1678 he wrote down what he wanted for his children. His late wife had begged him in her illness not to forsake the two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price and the girl 20 gulden, in memory of her mother. He had eight children in all.",
+   "Father of Hans Georg. He was mayor of Pausa more than once, and signed the town book in 1657, 1659 and 1660. In 1678 he wrote down what he wanted for his children. His late wife had begged him in her illness not to forsake the two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price and the girl 20 gulden, in memory of her mother. He had eight children in all.",
    0
   ],
   [
@@ -1749,7 +1749,7 @@
    "Hase",
    "Rebecca Hase",
    "1621–1673",
-   "Probably the mother of Hans Georg, and the wife of Wolfgang Hase. On her sickbed she begged him to look after their two youngest. She had died by March 1678. The family tree says she was born a Nagler. The court books don't say so, but her husband had meadows from his late father-in-law, and the Naglers had land beside them.",
+   "Probably the mother of Hans Georg, and the wife of Wolfgang Hase. On her sickbed she begged him to look after their two youngest. She had died by March 1678. She was a daughter of Mayor Simon Nagler. In 1657 she and her sister Catharina still owned a pond and a meadow together.",
    0
   ],
   [
@@ -1853,7 +1853,7 @@
    "",
    "Simon Nagler",
    "1588–1633",
-   "Father of Rebecca. The tree gives his birthplace as Pausa, Saxony.",
+   "Father of Rebecca, and mayor of Pausa. He and his brother Johann, a court chaplain, and their sister Rebecca divided their parents' estate in 1615. He left at least two daughters, Rebecca and Catharina. The family tree gives his dates.",
    0
   ],
   [
@@ -1869,7 +1869,15 @@
    "",
    "Matthes Frotzscher",
    "died before July 1658",
-   "Father of Johann, who is called Hans in the older pages. He had a tan house in Pausa, and children from two marriages. Five of them were still young enough to need guardians when their brother Hans bought the tan house in 1658. Johann was from the first marriage. We don't know his mother's name.",
+   "Father of Johann, who is called Hans in the older pages. He had a tan house in Pausa, and children from two marriages. Five of them were still young enough to need guardians when their brother Hans bought the tan house in 1658. Johann was from the first marriage. His mother may have been Rebecca Nagler.",
+   1
+  ],
+  [
+   12317,
+   "",
+   "Rebecca Nagler",
+   "living 1615",
+   "Perhaps the mother of Johann. She was a daughter of Lorenz Nagler, and in 1615 she was the wife of a Matthes Frotzscher in Pausa. If that is our Matthes, and she was his first wife, Tim comes down from Lorenz twice.",
    1
   ],
   [
@@ -1941,7 +1949,7 @@
    "",
    "Lorenz Nagler",
    "1554–1615",
-   "Father of Simon. The tree gives his birthplace as Pausa, Saxony. In 1541 a Hans Nagler paid rent in Pausa.",
+   "Father of Simon. He lived at Pausa, and bought a house there from his father-in-law, Caspar Seusel, in 1585. His son Johann became a chaplain at the court of the elector's widow. His children divided what he left in April 1615.",
    0
   ],
   [
@@ -1949,7 +1957,7 @@
    "",
    "Anna Seusel",
    "1563–1611",
-   "Mother of Simon. The tree gives her birthplace as Pausa, Saxony. Families named Seußelt were farming at Unterpirk, near Pausa, in 1506 and 1541.",
+   "Probably the mother of Simon. Lorenz Nagler married a daughter of Caspar Seusel by 1585. The page doesn't give her name. The family tree calls her Anna. Simon's mother had died by 1615.",
    0
   ],
   [
@@ -1993,11 +2001,35 @@
    0
   ],
   [
+   49256,
+   "",
+   "Hans Nagler",
+   "died by about 1608",
+   "Father of Lorenz, and once mayor of Pausa. He left five children. Two of his sons, Johann and Georg, were pastors. His house stood in the town, and he had set its price himself, 150 gulden, while he was alive. Among the bills his children paid were cloth for the burial and beer when they divided the estate.",
+   1
+  ],
+  [
+   49258,
+   "",
+   "Caspar Seusel",
+   "living 1588",
+   "Father of Lorenz Nagler's wife. He was a councilman of Pausa, and in 1574 a warden of the town's common chest. In 1585 he sold his house to his son-in-law, Lorenz.",
+   1
+  ],
+  [
    98328,
    "",
    "Hans Hadlach",
    "living 1506",
    "Possibly the father of Georg. In 1506 he had a whole farm at Unterreichenau. Twice a year he paid his lord 17 groschen and some pennies, two hens, two cheeses and some oats. He is one of the two oldest people on the whole tree.",
+   1
+  ],
+  [
+   98516,
+   "",
+   "Hans Seusel",
+   "living 1574",
+   "Father of Caspar. He was mayor of Pausa in 1574, when he and Caspar traded fields.",
    1
   ]
  ],
@@ -4347,6 +4379,34 @@
   "ᓁ": [
    "Pausa town book no. 006: the will of Hans Zisch the elder, 1687",
    "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
+  ],
+  "ᓂ": [
+   "Pausa town book no. 004: Rebecca and Catharina, Simon Nagler's daughters, 1657",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat"
+  ],
+  "ᓃ": [
+   "Pausa town book no. 008: the four daughters of Hans Georg Hase, 1694",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=c7479b2f-01e0-454e-bf2f-6a8a09171868#digitalisat"
+  ],
+  "ᓄ": [
+   "Pausa town book no. 004: Maria, wife of Hans Zisch, 1659",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat"
+  ],
+  "ᓅ": [
+   "Pausa town book no. 003: the heirs of Lorenz Nagler, 1615 and 1617",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat"
+  ],
+  "ᓆ": [
+   "Pausa town book no. 002: the heirs of Mayor Hans Nagler, about 1608",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat"
+  ],
+  "ᓇ": [
+   "Pausa town book no. 001: Lorenz Nagler, son-in-law of Caspar Seusel, 1588",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat"
+  ],
+  "ᓈ": [
+   "Pausa town book no. 001: Mayor Hans Seusel and his son Caspar, 1574",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat"
   ]
  },
  "REC": {
@@ -9153,15 +9213,15 @@
   ],
   "1539": [
    3,
-   "ᑉᑍ"
+   "ᑉᑍᓃ"
   ],
   "3078": [
    3,
-   "ᑍᑑ"
+   "ᑍᑑᓃ"
   ],
   "3079": [
    3,
-   "ᑍᑏ"
+   "ᑍᑏᓃ"
   ],
   "6158": [
    3,
@@ -9173,11 +9233,11 @@
   ],
   "6156": [
    3,
-   "ᑑᒧᒨ"
+   "ᑑᒧᒨᓂᓃ"
   ],
   "6157": [
    3,
-   "ᑑᒨ"
+   "ᑑᒨᓂ"
   ],
   "19": [
    2,
@@ -9200,8 +9260,8 @@
    "ᒤᒥ"
   ],
   "12314": [
-   2,
-   "ᒨ"
+   3,
+   "ᒨᓂᓅ"
   ],
   "140": [
    1,
@@ -9209,11 +9269,11 @@
   ],
   "12316": [
    3,
-   "ᒾ"
+   "ᒾᓅ"
   ],
   "6153": [
    2,
-   "ᓀᓁ"
+   "ᓀᓁᓄ"
   ],
   "12306": [
    2,
@@ -9222,6 +9282,30 @@
   "12307": [
    2,
    "ᓀ"
+  ],
+  "24628": [
+   3,
+   "ᓅᓆᓇ"
+  ],
+  "24629": [
+   2,
+   "ᓇ"
+  ],
+  "49256": [
+   3,
+   "ᓆ"
+  ],
+  "49258": [
+   3,
+   "ᓇᓈ"
+  ],
+  "98516": [
+   3,
+   "ᓈ"
+  ],
+  "12317": [
+   2,
+   "ᓅ"
   ]
  },
  "FD": {
@@ -12988,6 +13072,18 @@
   },
   "12307": {
    "b": "Germany"
+  },
+  "49256": {
+   "b": "Germany"
+  },
+  "49258": {
+   "b": "Germany"
+  },
+  "98516": {
+   "b": "Germany"
+  },
+  "12317": {
+   "b": "Germany"
   }
  },
  "GR": {
@@ -13893,7 +13989,7 @@
   ],
   "3072": [
    3,
-   "Caspar's deed says he bought the mill from his brother Simon, and that their father had owned it before. It doesn't give the father's first name. Tax records name a Simon as owner in 1681 and 1683, and he was very likely Gall's son. The only other Undeutsch miller there, a Caspar, had died by 1678 and had no son Simon.",
+   "Caspar's deed says he bought the mill from his brother Simon, and that their father had owned it before. It doesn't give the father's first name. Tax records name a Simon as owner in 1681 and 1683, and he was very likely Gall's son. The only other Undeutsch miller there, a Caspar, had died by 1678 and had no son Simon. In 1660 Simon was a miller, and Hans Undeutsch, the town miller, was his brother.",
    "Caspar's baptism at Pausa, March 8, 1662, naming both parents."
   ],
   "3073": [
@@ -13902,9 +13998,9 @@
    "A record that names Caspar's mother."
   ],
   "3078": [
-   3,
-   "In 1684 his widow, Catharina, had five children. In 1721 the late Anna Catharina Hase had five heirs, and Anna Margaretha was one. No page names father and daughter together.",
-   "The children's names in the 1684 inventory."
+   4,
+   "The Pausa town book of March 23, 1694 names Anna Margaretha among the children Hans Georg Hase left, and Wolfgang Hase as their grandfather.",
+   ""
   ],
   "3079": [
    4,
@@ -13992,9 +14088,9 @@
    "A record that names Wolfgang's mother."
   ],
   "12314": [
-   2,
-   "The online tree says Rebecca was a Nagler. In 1651 her husband had meadows from his late father-in-law, who isn't named. Simon Nagler's heirs had land in the same place. It fits, but it isn't proof.",
-   "Rebecca's burial, about 1673 to 1678, or her marriage, about 1640, in the Pausa church books."
+   4,
+   "The Pausa town book of November 9, 1657 calls Rebecca, wife of Mayor Wolfgang Hase, a daughter left by Mayor Simon Nagler.",
+   ""
   ],
   "12315": [
    1,
@@ -14042,14 +14138,14 @@
    "A record that names Eva's mother."
   ],
   "24628": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Simon's father."
+   4,
+   "In 1615 Simon is one of Lorenz Nagler's three heirs, and another page of the same book calls Lorenz the father of Simon's brother Johann.",
+   ""
   ],
   "24629": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Simon's mother."
+   3,
+   "In 1588 Lorenz Nagler is called Caspar Seusel's son-in-law. Simon was born that year, by the tree. But the daughter isn't named, and Lorenz could have married twice.",
+   "Simon Nagler's baptism at Pausa, about 1588, naming his mother."
   ],
   "24630": [
    1,
@@ -15007,7 +15103,7 @@
   ],
   "6153": [
    3,
-   "Hans Zisch was the son-in-law of Lorenz Hase's widow, who gave him a field behind the well. In 1687 Hans the elder left a field behind the well to his daughter, so he was the same man. The papers know of only one wife before Catharina. But he says he held his son's share from his mother for close to 30 years, which could put her death before the Hase papers.",
+   "Hans Zisch was the son-in-law of Lorenz Hase's widow, who gave him a field behind the well. In 1687 Hans the elder left a field behind the well to his daughter, so he was the same man. The papers know of only one wife before Catharina. But no page calls her Johann's mother.",
    "Johann Zisch's baptism at Pausa, about 1640 to 1650, on Archion."
   ],
   "12306": [
@@ -15019,6 +15115,26 @@
    3,
    "In 1651 and 1654 she deals with her son-in-law, Hans Zisch, and the 1654 page mentions the daughter. It doesn't say outright that the daughter was hers as well as Lorenz's.",
    "A marriage record for Hans Zisch and a daughter of Lorenz Hase."
+  ],
+  "49256": [
+   4,
+   "The division of his estate, about 1608, lists Lorenz Nagler among his heirs and calls Hans their dear father.",
+   ""
+  ],
+  "49258": [
+   4,
+   "In 1588 the Pausa town book calls Lorenz Nagler his son-in-law, three times.",
+   ""
+  ],
+  "98516": [
+   4,
+   "The Pausa town book of 1574 calls Caspar Seusel \"his son.\" We take him to be the Caspar who sold his house in 1585.",
+   ""
+  ],
+  "12317": [
+   2,
+   "Johann was from Matthes Frotzscher's first marriage, and was born about 1620 by the tree. In 1615 a Matthes Frotzscher was married to Rebecca Nagler. Nothing says he was the same Matthes, or that she was still living in 1620.",
+   "Hans Frotzscher's baptism at Pausa, October 20, 1620, naming his mother."
   ]
  },
  "CK": [
@@ -15987,7 +16103,9 @@
   "24631": "12291",
   "24586": "24582",
   "2832": "2818",
-  "2833": "2819"
+  "2833": "2819",
+  "24634": "24628",
+  "24635": "24629"
  },
  "CP": [
   [

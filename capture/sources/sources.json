@@ -10736,5 +10736,175 @@
   "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓂ",
+  "name": "Pausa town book no. 004: Rebecca and Catharina, Simon Nagler's daughters, 1657",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 160",
+  "date": "November 9, 1657",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Rebecca was the wife of Mayor Wolfgang Hase, and Catharina was the wife of Jacob, a miller. The page calls them both \"daughters left by Mayor Simon Nagler.\"",
+   "The sisters had shared a pond, a meadow and a small field, never divided. They priced it at 50 gulden and offered to draw lots.",
+   "Jacob and Catharina thought better of it, and let Wolfgang have their half for 27 gulden.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "6156",
+   "6157",
+   "12314"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓃ",
+  "name": "Pausa town book no. 008: the four daughters of Hans Georg Hase, 1694",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 008, folio 90",
+  "date": "March 23, 1694",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Anna Maria, Catharina, Anna Margaretha and Blandina were the children left by Hans Georg Hase, a citizen of Pausa.",
+   "They sold the land they had from their late grandfather, Mayor Wolfgang Hase, to Christian Ernst Seidel.",
+   "Their mother was still living. She isn't named.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "1539",
+   "3078",
+   "3079",
+   "6156"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=c7479b2f-01e0-454e-bf2f-6a8a09171868#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓄ",
+  "name": "Pausa town book no. 004: Maria, wife of Hans Zisch, 1659",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, scan 245",
+  "date": "June 25, 1659",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Maria, the wife of Hans Zisch, sold a strip of field she had from her father. The page doesn't name him.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "6152",
+   "6153"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓅ",
+  "name": "Pausa town book no. 003: the heirs of Lorenz Nagler, 1615 and 1617",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folios 164 to 171",
+  "date": "April 1615 to 1617",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "In April 1615 Lorenz Nagler's heirs divided what their father and late mother had left. They were Johann, chaplain at the court of the elector's widow, Simon, and Rebecca, the wife of Matthes Frotzscher.",
+   "A second page has Johann selling two small plots to \"his brother Simon Nagler,\" and calls Lorenz their dear father.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "12314",
+   "24628",
+   "24629",
+   "12317",
+   "12316"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓆ",
+  "name": "Pausa town book no. 002: the heirs of Mayor Hans Nagler, about 1608",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 002, folios 157 to 159",
+  "date": "about 1608",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Hans Nagler, once mayor of Pausa, had died. His heirs were Johann, pastor at Pausa, Georg, also a pastor, Lorenz, and two daughters, Margaretha and Katharina.",
+   "Johann took over the house for 150 gulden, the price their father had set while he lived.",
+   "The bills include cloth for the burial, a mourning band for Georg, beer at the division, and a maid's wages.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "24628",
+   "49256"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓇ",
+  "name": "Pausa town book no. 001: Lorenz Nagler, son-in-law of Caspar Seusel, 1588",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 293",
+  "date": "1585 to 1588",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Caspar Seusel sold his house on Easter Tuesday, 1585, to Lorenz Nagler, his son-in-law, for 65 gulden. By 1588 he had been paid.",
+   "The daughter isn't named. The surname is shortened on the page and could be read Seus.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "24628",
+   "24629",
+   "49258"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓈ",
+  "name": "Pausa town book no. 001: Mayor Hans Seusel and his son Caspar, 1574",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 10",
+  "date": "1574",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Mayor Hans Seusel traded a small field with \"Caspar Seusel, his son.\"",
+   "Caspar was a warden of the town's common chest that year.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "49258",
+   "98516"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "note": "",
+  "covers": []
  }
 ]

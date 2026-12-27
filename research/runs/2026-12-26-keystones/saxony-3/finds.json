@@ -1,0 +1,129 @@
+[
+ {
+  "child": "1539 Anna Margaretha Hase",
+  "parent": "Hans Georg Hase (3078)",
+  "role": "father",
+  "dates": "March 23, 1694; June 26, 1689; 1721",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 008, folio 90, scans 137 and 138; with Nr. 007, folio 45, scan 52; Nr. 011, folios 367 to 370, scans 450 to 453",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=c7479b2f-01e0-454e-bf2f-6a8a09171868#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1694-pausa-children-of-hans-georg-hase.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1694-pausa-children-of-hans-georg-hase-crop.jpg",
+  "words": "weyl: Hanßen Georg Haßens hiesig[en] Bürgers un[d] Lohgerbers hinterlaßene 4. Kindere Nahmentl. Anna Maria, Catharina, Anna Margaretha und Blandina, mit ihren gerichtl. constituirten Curatore H. Johann Merckeln ... ihre 4 theile von ihren Großvater Seel. H. B. Wolffgang Haßen ... ererbte Güttere",
+  "translation": "The four children left by the late Hans Georg Hase, citizen and tanner here, by name Anna Maria, Catharina, Anna Margaretha and Blandina, with their court-appointed guardian Johann Merckel ... their four shares of the property inherited from their late grandfather, Mayor Wolfgang Hase",
+  "matches": [
+   "The guardian Johann Merckel is the one appointed for the five children in 1684",
+   "The buyer, Christian Ernst Seidel, was married to the fifth child, Justina: the 1689 page calls her Hans Georg's daughter and Wolfgang's grandchild",
+   "1721: Justina, wife of Ernst Seidel, and Anna Margaretha, wife of Hans Georg Zisch, are co-heirs of the same mother",
+   "Trade: tanner"
+  ],
+  "rival": "None seen",
+  "grade_suggested": "proven",
+  "why": "Names father and daughter together. An ink blot sits on part of \"Maria\"; Anna Margaretha is broken over two lines but readable."
+ },
+ {
+  "child": "3078 Hans Georg Hase",
+  "parent": "Wolfgang Hase the elder, mayor (6156)",
+  "role": "father",
+  "dates": "April 18 and July 23, 1691",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 007, folios 106 to 112, scans 117 to 123; also folio 45, scan 52, and Nr. 008, folio 90, scan 137",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=6fdb72d5-da4a-40b5-8677-1b276f69a2db#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1691-pausa-wolfgang-hase-estate-eight-heirs.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1691-pausa-wolfgang-hase-estate-eight-heirs-crop.jpg",
+  "words": "Erbtheilung derer sämbtl. Haßischen Erben ... H. B. Wolffgang Haßen Sen: ... 4. Hanß Georg Haßens W. und Erben. 1689: meinem Encklein Justinen, weylandt Hanß Georg Haßens hinterlaßener Tochter",
+  "translation": "Division among all the Hase heirs ... Mayor Wolfgang Hase senior ... 4. the widow and heirs of Hans Georg Hase. 1689, Wolfgang speaking: to my grandchild Justina, daughter left by the late Hans Georg Hase",
+  "matches": [
+   "Eight shares, and the 1678 will says eight children",
+   "Already proven in our tree. These pages are independent"
+  ],
+  "rival": "His son Mayor Wolfgang Hase of Auma, who died before him: the pages keep father (\"Sen:\") and son apart",
+  "grade_suggested": "proven",
+  "why": "Two more records, independent of the 1685 page."
+ },
+ {
+  "child": "6157 Rebecca",
+  "parent": "Simon Nagler, mayor (12314)",
+  "role": "father",
+  "dates": "November 9, 1657; August 29, 1650",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folios 160 and 160b, scans 209 and 210; and folio 30, scan 43",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1657-pausa-rebecca-nagler-wife-of-wolfgang-hase.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1657-pausa-rebecca-nagler-wife-of-wolfgang-hase-crop.jpg",
+  "words": "Demnach H. Burgermeister Wolfgang Hasens Weib, Frau Rebecca, und Jacob Frantzens Weib, Frau Catharina, alß beiderseits H. B. Simon Naglers hinterlaßene Töchter, einen Teich sambt der anstosenden Wiesen und Äckerlein noch miteinander bis dahero ungetheilet gebrauchet",
+  "translation": "Whereas Mayor Wolfgang Hase's wife, Rebecca, and Jacob Frantz's wife, Catharina, both of them daughters left by Mayor Simon Nagler, have until now used a pond with the meadow and little field beside it together and undivided",
+  "matches": [
+   "First name, husband and his office",
+   "1650: Wolfgang Hase was guardian for Catharina, daughter of the late Simon Nagler",
+   "The pond lies below the Butterberg. In December 1690 Wolfgang left two ponds below the Butterberg to his youngest son",
+   "1651: Wolfgang's meadow in the Weida came from his late father-in-law"
+  ],
+  "rival": "None. No second Simon Nagler has been seen",
+  "grade_suggested": "proven",
+  "why": "Says daughter in words. Signed by Wolfgang Hase, Jacob Frantz and the guardian. This was graded possible."
+ },
+ {
+  "child": "1536 Caspar Undeutsch",
+  "parent": "Simon Undeutsch (3072)",
+  "role": "father",
+  "dates": "February 14, 1660, with 1653 and 1697",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 210b, scan 262; with folio 87, scan 119; Nr. 040, folio 23, scan 24",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1660-pausa-simon-undeutsch-zotz-mill-sells-to-brother-hans.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1660-pausa-simon-undeutsch-zotz-mill-sells-to-brother-hans-crop.jpg",
+  "words": "es hat Simon Unteutzsch, Müller auf der Zozmühlen, seinem Bruder, Hansen Unteutzschen, [Stadtmüllern] alhier, ohngefehr 7. Viertel weit Feld in der Lohe ... zu kommen laßen",
+  "translation": "Simon Undeutsch, miller at the Zotz mill, has let his brother Hans Undeutsch, [town miller] here, have about seven quarters of field in the Lohe",
+  "matches": [
+   "1653: Gall's children include Caspar, Hans and Simon, so this Simon is Gall's son",
+   "1697: Caspar buys the Zobs (Zotz) mill from his brother Simon, and their father owned it before",
+   "1681 and 1683: Simon is the owner",
+   "1690: the younger Simon is miller there (Nr. 007, folio 61, scan 69)"
+  ],
+  "rival": "The older Caspar, miller at Unterreichenau, dead by 1678: his children included no Simon. The Zotz mill had another miller",
+  "grade_suggested": "probable",
+  "why": "Closes the gap the last run named: Gall's son Simon really was the miller at the Zotz mill. But no page read names Caspar as his son. \"Stadtmüllern\" is blotted. The earlier run read this same page for the brothers only."
+ },
+ {
+  "child": "6153, first wife of Hans Zisch the elder: first name Maria",
+  "parent": "Lorenz Hase (12306)",
+  "role": "father",
+  "dates": "June 25, 1659",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, scan 245, right page (folio number blotted, between 193 and 197)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1659-pausa-maria-wife-of-hans-zisch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1659-pausa-maria-wife-of-hans-zisch-crop.jpg",
+  "words": "Maria, Hanßen Zischens Eheweib, in gegenwart und genehmhaltung gedachtes ihres Ehemannes ... Ihr von ihren Vater ererbtes Gewendtlein Acker ufn Riethsaam",
+  "translation": "Maria, wife of Hans Zisch, in the presence and with the agreement of her husband ... the strip of field on the Riethsaam she inherited from her father",
+  "matches": [
+   "Same town and husband",
+   "The papers know two wives, and the second, Catharina, came by November 1674",
+   "In 1687 Hans said he had kept his son's share from his mother about 30 years. A wife living in June 1659 fits that far better than one dead by 1644"
+  ],
+  "rival": "A wife we have not heard of. The father is not named on this page, and Lorenz Hase's widow was also a Maria",
+  "grade_suggested": "probable",
+  "why": "Gives a likely first name to 6153. It does not name Lorenz."
+ },
+ {
+  "child": "6158 Johann (Hans) Frotzscher",
+  "parent": "Rebecca Nagler, wife of Matthes Frotzscher in 1615 (would be 12317), daughter of Lorenz Nagler (24628)",
+  "role": "mother",
+  "dates": "April 17, 1615",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folio 164, scan 296; with Nr. 004, folio 174, scan 223",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1615-pausa-rebecca-nagler-wife-of-matthes-frotzscher.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-3/1615-pausa-rebecca-nagler-wife-of-matthes-frotzscher-crop.jpg",
+  "words": "Simon Nagler für sich ... undt Rebecca, Mattesen Fratzschers Haußwirtin",
+  "translation": "Simon Nagler for himself ... and Rebecca, wife of Matthes Frotzscher",
+  "matches": [
+   "Husband's name and town",
+   "Hans was from Matthes's first marriage, and the tree has him born in 1620, five years after this page"
+  ],
+  "rival": "An older Matthes Frotzscher, or a wife between Rebecca and Maria. Neither is ruled out",
+  "grade_suggested": "possible",
+  "why": "An idea to test, not a link to enter as fact. If true, Lorenz Nagler is an ancestor by two paths."
+ }
+]
