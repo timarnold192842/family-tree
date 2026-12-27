@@ -53,3 +53,10 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - [ ] **Q31. Mühltroff no. 061, scans 130 to 170,** for Christoph Hadlich, and Borna's court books, about 1606 to 1630, for Christoph Undeutsch, town judge. His heirs may name his father.
 - [ ] **Q32. The census name indexes** (`soundex1880..` to `soundex1920..` on the Internet Archive) for every southern and Michigan family still missing a census.
 - [ ] **Q33. The rest of Bartow County, 1910,** for Homer Lee, 11, and Albert, about 1. Wolf Pen and Pine Log are read.
+
+## Round three, December 27, afternoon (run `2026-12-27-near-links`), most ancestors first
+
+- [ ] **Q34. Wilhelm Undeutsch and Susanna Boehm to William (12, 13 to 6),** and John and Alma Arnold to Norman (8, 9 to 4): 1930, 1940 and 1950 censuses. The National Archives' own open storage has 1940 and 1950.
+- [ ] **Q35. William Grigg to his parents (88, 89 to 44):** the Michigan name indexes.
+- [ ] **Q36. Draves, Pomerening, Arndt, Zoellman and Kleinert** in the Michigan name indexes.
+- [ ] **Q37. Borna's court books,** with Q31.
