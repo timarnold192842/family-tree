@@ -1202,7 +1202,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: The division of his estate in 1698 lists the widow Catharina Hase as one of his five children.
   - What would settle it: 
   - Tree entries (unchecked): BIRT 20 OCT 1620 Pausa, Saxony, Prussia; DEAT 19 JUN 1698 Pausa, Saxony, Prussia
-  - Sources: Pausa town book no. 009: Johann Frotzscher's estate, 1698 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>; Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
+  - Sources: Pausa town book no. 009: Johann Frotzscher's estate, 1698 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>; Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>; Pausa town book no. 003: Matthes Frotzscher and the children of his first marriage, 1624 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
 - **6159. Catharina Frotzscher** (Tim's 10x great-grandmother; 1625–1711; documented; LINK PROVEN (not yet checked by a person)). Mother of Anna Catharina. When her husband died in 1698 she gave the children some of her share. Each of them promised her half a measure of grain a year for life. The family tree gives her maiden name as Steinmüller, but no page we've read does.
   - Why that grade: The 1698 division calls the widow "their dear mother," and Catharina Hase was one of the five children. This proves her first name only.
   - What would settle it: 
@@ -1240,11 +1240,11 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 - **12306. Lorenz Hase** (Tim's 11x great-grandfather; died before December 1651; partly documented; LINK PROBABLE). Father of Hans Zisch's first wife. He left a debt of 30 gulden, and his son-in-law paid the widow's half of it. We don't know if he was related to Wolfgang Hase, who lived in Pausa at the same time.
   - Why that grade: In 1651 and 1654 his widow deals with her son-in-law, Hans Zisch, and the 1654 page mentions the daughter. Her name isn't given.
   - What would settle it: A marriage record for Hans Zisch and a daughter of Lorenz Hase.
-  - Sources: Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
-- **12307. Maria Hase** (Tim's 11x great-grandmother; living 1654; partly documented; LINK PROBABLE). Mother of Hans Zisch's first wife. Hase was her married name, and we don't know the one she was born with. In 1651 she was too old to manage, and gave her son-in-law all she had in return for her keep. Three years later she had decided she would rather keep her own table.
+  - Sources: Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>; Pausa town book no. 003: the heirs of Fabian Düntzsch, 1618 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
+- **12307. Maria Hase** (Tim's 11x great-grandmother; living 1654; partly documented; LINK PROBABLE). Mother of Hans Zisch's first wife. She was probably born Maria Düntzsch. In January 1618 that Maria was the wife of a Lorenz Hase in Pausa. In 1651 she was too old to manage, and gave her son-in-law all she had in return for her keep. Three years later she had decided she would rather keep her own table.
   - Why that grade: In 1651 and 1654 she deals with her son-in-law, Hans Zisch, and the 1654 page mentions the daughter. It doesn't say outright that the daughter was hers as well as Lorenz's.
   - What would settle it: A marriage record for Hans Zisch and a daughter of Lorenz Hase.
-  - Sources: Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
+  - Sources: Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>; Pausa town book no. 003: the heirs of Fabian Düntzsch, 1618 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
 - **12312. Wolf Hase** (Tim's 11x great-grandfather; 1585–1641; tree only; LINK UNRESOLVED). Father of Wolfgang. The tree gives his birthplace as Greiz, Thuringia.
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Wolfgang's father.
@@ -1262,14 +1262,14 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Rebecca's mother.
   - Tree entries (unchecked): BIRT 10.05.1600; BAPM 1 Mertzen  1629 Mietersheim, Preußen, Baden; DEAT 1633
-- **12316. Matthes Frotzscher** (Tim's 11x great-grandfather; died before July 1658; documented; LINK PROVEN (not yet checked by a person)). Father of Johann, who is called Hans in the older pages. He had a tan house in Pausa, and children from two marriages. Five of them were still young enough to need guardians when their brother Hans bought the tan house in 1658. Johann was from the first marriage. His mother may have been Rebecca Nagler.
+- **12316. Matthes Frotzscher** (Tim's 11x great-grandfather; died before July 1658; documented; LINK PROVEN (not yet checked by a person)). Father of Johann, who is called Hans in the older pages. He had a tan house in Pausa, and children from two marriages. Five of them were still young enough to need guardians when their brother Hans bought the tan house in 1658. Johann was from the first marriage. His mother was Rebecca Nagler. In May 1624, before he married again, Matthes had it written down what her two children should get.
   - Why that grade: The Pausa town book of July 21, 1658 has Hans buying the tan house from his brothers and sisters, the children of the late Matthes Frotzscher. He is our Johann: both had a tan house and the house below the parsonage.
   - What would settle it: 
-  - Sources: Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>; Pausa town book no. 003: the heirs of Lorenz Nagler, 1615 and 1617 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat>
-- **12317. Rebecca Nagler** (Tim's 11x great-grandmother; living 1615; partly documented; LINK POSSIBLE). Perhaps the mother of Johann. She was a daughter of Lorenz Nagler, and in 1615 she was the wife of a Matthes Frotzscher in Pausa. If that is our Matthes, and she was his first wife, Tim comes down from Lorenz twice.
-  - Why that grade: Johann was from Matthes Frotzscher's first marriage, and was born about 1620 by the tree. In 1615 a Matthes Frotzscher was married to Rebecca Nagler. Nothing says he was the same Matthes, or that she was still living in 1620.
-  - What would settle it: Hans Frotzscher's baptism at Pausa, October 20, 1620, naming his mother.
-  - Sources: Pausa town book no. 003: the heirs of Lorenz Nagler, 1615 and 1617 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat>
+  - Sources: Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>; Pausa town book no. 003: the heirs of Lorenz Nagler, 1615 and 1617 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat>; Pausa town book no. 003: Matthes Frotzscher and the children of his first marriage, 1624 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
+- **12317. Rebecca Nagler** (Tim's 11x great-grandmother; died before May 1624; documented; LINK PROVEN (not yet checked by a person)). Mother of Johann, and a daughter of Lorenz Nagler. She was married to Matthes Frotzscher by April 1615 and had two children living in 1624, Johann and Anna. When Matthes was about to marry again, her clothes, her bedding and the land from her parents were set aside for them. Through her, Tim comes down from Lorenz a second time. Her niece, also Rebecca Nagler, married Wolfgang Hase.
+  - Why that grade: On May 20, 1624 the Pausa town book calls Johann and Anna the children of Matthes Frotzscher's first marriage, and names that wife as Rebecca, daughter of the late Lorenz Nagler. A second reader, not told what we hoped for, read it the same way. The page of 1658 also has Hans, our Johann, as a child of the first marriage.
+  - What would settle it: 
+  - Sources: Pausa town book no. 003: the heirs of Lorenz Nagler, 1615 and 1617 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat>; Pausa town book no. 003: Matthes Frotzscher and the children of his first marriage, 1624 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
 - **12318. Georg Steinmüller** (Tim's 11x great-grandfather; 1572–1640; tree only; LINK UNRESOLVED). Father of Catharina. The tree gives his birthplace as Zeulenroda, Thuringia.
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Catharina's father.
@@ -1298,6 +1298,10 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Catharina's father.
   - Tree entries (unchecked): BIRT 1538 Pausa, Zeulenroda, Reuss-Aeltere-Linie, Thuringen; DEAT 30 Dec 1599 Germany
+- **24614. Fabian Düntzsch** (Tim's 12x great-grandfather; died by January 1618; partly documented; LINK PROBABLE). Probably the father of Maria. He was a citizen of Pausa, with a house and land in the town and half a farm at Ebersgrün. He left three children. His son Barthel had moved to Lunnenburck, which is probably Lüneburg, and his brothers-in-law sent him his share.
+  - Why that grade: In January 1618 Maria, wife of Lorenz Hase, is one of the three children Fabian Düntzsch left. In 1651 a Maria is the widow of a Lorenz Hase in Pausa. We've met no other Lorenz Hase there, but no page says she was the same Maria.
+  - What would settle it: The marriage of Lorenz Hase and Maria Düntzsch at Pausa, before 1618, or a page that calls the widow of 1651 a Düntzsch.
+  - Sources: Pausa town book no. 003: the heirs of Fabian Düntzsch, 1618 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
 - **24626. Nicol Helmert** (Tim's 12x great-grandfather; 1552–1598; tree only; LINK UNRESOLVED). Father of Eva. The tree gives his birthplace as Pausa, Saxony.
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Eva's father.
@@ -2230,6 +2234,19 @@ When the miller Gall Undeutsch died at Wallengrün early in 1619, he left no wil
 Gall offered to buy the family mill. Thomas claimed it as the youngest son. The local lord doubted that Thomas could manage alone, so the family split it down the middle, half a mill each. Thomas also got 200 gulden, two cows and a young ox. Our line runs through Gall.
 
 Source: Kai Hering in the Erdachsenkurier <https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0>, the Pausa town paper, 2025, from court records in Dresden (in German). See Wallengrün on the map
+
+
+### 1624: Before he married again
+
+In May 1624 Matthes Frotzscher, a tanner in Pausa, wanted to get married. His first wife, Rebecca, was dead, and he had two children by her, Johann and Anna. So the family sat down with the mayor and the town clerk to settle what belonged to the children before a new wife moved in.
+
+They made a list of Rebecca's clothes, her bedding and the land she had from her parents. All of it was to go to Johann and Anna, ahead of any brothers and sisters still to come. Matthes added 10 gulden for each of them, "from a fatherly heart." The page gives a reason. A clergyman, Johann Nagler, had sold him land for less than a stranger would have paid. That was probably Rebecca's brother.
+
+The men signed at the bottom, one after another. Simon Nagler wrote "meine eigene handtschriefft," my own handwriting. He had been one of the heirs with Rebecca in 1615, so he was her brother. Matthes signed last. Both of them are Tim's ancestors.
+
+More children did come. In 1658, when Matthes was dead, Johann bought the tan house from the others. By then most people called him Hans.
+
+Source: Pausa town books nos. 003 and 004 (in German), Saxon State Archive, Dresden. The archive doesn't allow the pages to be shown
 
 
 ### 1654: The field behind the well
@@ -4185,6 +4202,8 @@ Some of those answers are in archives. The best ones are probably in a drawer at
 - `documents/c-6072a2.jpg` (Archive card, no date; people 24628, 49256): **Pausa town book no. 002: the heirs of Mayor Hans Nagler, about 1608**.  Source: Pausa town book no. 002: the heirs of Mayor Hans Nagler, about 1608, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 002, folios 157 to 159, about 1608 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat> 
 - `documents/c-4dddb3.jpg` (Archive card, no date; people 24628, 24629, 49258): **Pausa town book no. 001: Lorenz Nagler, son-in-law of Caspar Seusel, 1588**.  Source: Pausa town book no. 001: Lorenz Nagler, son-in-law of Caspar Seusel, 1588, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 293, 1585 to 1588 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat> 
 - `documents/c-04006b.jpg` (Archive card, no date; people 49258, 98516): **Pausa town book no. 001: Mayor Hans Seusel and his son Caspar, 1574**.  Source: Pausa town book no. 001: Mayor Hans Seusel and his son Caspar, 1574, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 10, 1574 and 1587 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat> 
+- `documents/c-72804e.jpg` (Archive card, no date; people 6158, 12316, 12317, 24628, 12314): **Pausa town book no. 003: Matthes Frotzscher and the children of his first marriage, 1624**.  Source: Pausa town book no. 003: Matthes Frotzscher and the children of his first marriage, 1624, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, May 20, 1624 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat> 
+- `documents/c-f1b0ed.jpg` (Archive card, no date; people 12307, 12306, 24614): **Pausa town book no. 003: the heirs of Fabian Düntzsch, 1618**.  Source: Pausa town book no. 003: the heirs of Fabian Düntzsch, 1618, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, January 1618 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat> 
 - `documents/c-905223.jpg` (Archive card, no date; people ): **The Great Revival of 1814, by Bernard Deacon**.  Source: The Great Revival of 1814, by Bernard Deacon, Cornish studies resources (from his book The Real World of Poldark), 2021-05-23 <https://bernarddeacon.com/2021/05/23/the-great-revival-of-1814/> 
 - `documents/c-377446.jpg` (Archive card, no date; people ): **James Polkinghorne**.  Source: James Polkinghorne, Wikipedia, read Dec 2026 <https://en.wikipedia.org/wiki/James_Polkinghorne> 
 - `documents/c-baa082.jpg` (Archive card, no date; people ): **Wrestling Between Devon and Cornwall, 1826**.  Source: Wrestling Between Devon and Cornwall, 1826, Cornish wrestling history site <https://www.cornishwrestling.co.uk/?p=76> 

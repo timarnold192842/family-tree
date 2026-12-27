@@ -33,7 +33,7 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 - [x] **Q17. Pausa town book no. 004, folio 143 (first read as 193), October 1, 1656:** read in full. A Caspar Undeutsch lends 6 thaler to Maria, Michael Lahren's daughter, of Elsterberg. No kin named. He was probably Gall's son, Simon's brother. Our Caspar was baptized in 1662.
 - [x] **Q18. Kochville, 1880 census:** Andreas Gerhäuser's house, which states how people were related.
 - [x] **Q19. Löhe's Kirchliche Mittheilungen, 1851 to 1853,** page images on the Internet Archive, for the home villages of the Frankenlust settlers.
-- [ ] **Q20. Oelsnitz book no. 397 (Raschau, 1683 to 1732)** for an Abraham Eisenschmidt at the Steinmühle. Saxon State Archive, slowly.
+- [x] **Q20. (Done: no Eisenschmidt in the book.) Oelsnitz book no. 397 (Raschau, 1683 to 1732)** for an Abraham Eisenschmidt at the Steinmühle. Saxon State Archive, slowly.
 - [ ] **Q21. The Klan case, United States against Tatum, 1872:** how did it end? The Atlanta Constitution on the Internet Archive.
 
 ## Queued December 27, in this order (run `2026-12-27-open-ends`)

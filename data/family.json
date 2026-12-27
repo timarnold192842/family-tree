@@ -1829,7 +1829,7 @@
    "",
    "Maria Hase",
    "living 1654",
-   "Mother of Hans Zisch's first wife. Hase was her married name, and we don't know the one she was born with. In 1651 she was too old to manage, and gave her son-in-law all she had in return for her keep. Three years later she had decided she would rather keep her own table.",
+   "Mother of Hans Zisch's first wife. She was probably born Maria Düntzsch. In January 1618 that Maria was the wife of a Lorenz Hase in Pausa. In 1651 she was too old to manage, and gave her son-in-law all she had in return for her keep. Three years later she had decided she would rather keep her own table.",
    1
   ],
   [
@@ -1869,15 +1869,15 @@
    "",
    "Matthes Frotzscher",
    "died before July 1658",
-   "Father of Johann, who is called Hans in the older pages. He had a tan house in Pausa, and children from two marriages. Five of them were still young enough to need guardians when their brother Hans bought the tan house in 1658. Johann was from the first marriage. His mother may have been Rebecca Nagler.",
+   "Father of Johann, who is called Hans in the older pages. He had a tan house in Pausa, and children from two marriages. Five of them were still young enough to need guardians when their brother Hans bought the tan house in 1658. Johann was from the first marriage. His mother was Rebecca Nagler. In May 1624, before he married again, Matthes had it written down what her two children should get.",
    1
   ],
   [
    12317,
    "",
    "Rebecca Nagler",
-   "living 1615",
-   "Perhaps the mother of Johann. She was a daughter of Lorenz Nagler, and in 1615 she was the wife of a Matthes Frotzscher in Pausa. If that is our Matthes, and she was his first wife, Tim comes down from Lorenz twice.",
+   "died before May 1624",
+   "Mother of Johann, and a daughter of Lorenz Nagler. She was married to Matthes Frotzscher by April 1615 and had two children living in 1624, Johann and Anna. When Matthes was about to marry again, her clothes, her bedding and the land from her parents were set aside for them. Through her, Tim comes down from Lorenz a second time. Her niece, also Rebecca Nagler, married Wolfgang Hase.",
    1
   ],
   [
@@ -1927,6 +1927,14 @@
    "1538–1599",
    "Father of Catharina. By the family's online tree he was also the father of Anna, who married Lucas Mesner. Both sisters are Tim's ancestors. The tree gives his birthplace as Pausa, Saxony, and doesn't name his wife.",
    0
+  ],
+  [
+   24614,
+   "",
+   "Fabian Düntzsch",
+   "died by January 1618",
+   "Probably the father of Maria. He was a citizen of Pausa, with a house and land in the town and half a farm at Ebersgrün. He left three children. His son Barthel had moved to Lunnenburck, which is probably Lüneburg, and his brothers-in-law sent him his share.",
+   1
   ],
   [
    24626,
@@ -4439,6 +4447,14 @@
   "ᓎ": [
    "1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, enumeration district 24, page 31, lines 42-49. Internet Archive",
    "https://archive.org/details/10thcensus0571unit/page/n774/mode/1up"
+  ],
+  "ᓏ": [
+   "Pausa town book no. 003: Matthes Frotzscher and the children of his first marriage, 1624",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
+  ],
+  "ᓐ": [
+   "Pausa town book no. 003: the heirs of Fabian Düntzsch, 1618",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
   ]
  },
  "REC": {
@@ -9257,7 +9273,7 @@
   ],
   "6158": [
    3,
-   "ᑏᒾ"
+   "ᑏᒾᓏ"
   ],
   "6159": [
    3,
@@ -9301,7 +9317,7 @@
   ],
   "12316": [
    3,
-   "ᒾᓅ"
+   "ᒾᓅᓏ"
   ],
   "6153": [
    2,
@@ -9309,11 +9325,11 @@
   ],
   "12306": [
    2,
-   "ᓀ"
+   "ᓀᓐ"
   ],
   "12307": [
    2,
-   "ᓀ"
+   "ᓀᓐ"
   ],
   "24628": [
    3,
@@ -9336,12 +9352,16 @@
    "ᓈ"
   ],
   "12317": [
-   2,
-   "ᓅ"
+   3,
+   "ᓅᓏ"
   ],
   "k104": [
    2,
    "ᓉ"
+  ],
+  "24614": [
+   2,
+   "ᓐ"
   ]
  },
  "FD": {
@@ -10500,7 +10520,8 @@
   ],
   "6158": [
    1698,
-   "1698a"
+   "1698a",
+   1624
   ],
   "3079": [
    1698,
@@ -10576,7 +10597,8 @@
    1678
   ],
   "12314": [
-   1678
+   1678,
+   1624
   ],
   "3076": [
    "1687a",
@@ -10596,6 +10618,12 @@
   ],
   "k53": [
    "1900a"
+  ],
+  "12316": [
+   1624
+  ],
+  "12317": [
+   1624
   ]
  },
  "DC": {
@@ -13182,6 +13210,9 @@
   "k104": {
    "b": "United States",
    "w": "Farming"
+  },
+  "24614": {
+   "b": "Germany"
   }
  },
  "GR": {
@@ -15230,14 +15261,19 @@
    ""
   ],
   "12317": [
-   2,
-   "Johann was from Matthes Frotzscher's first marriage, and was born about 1620 by the tree. In 1615 a Matthes Frotzscher was married to Rebecca Nagler. Nothing says he was the same Matthes, or that she was still living in 1620.",
-   "Hans Frotzscher's baptism at Pausa, October 20, 1620, naming his mother."
+   4,
+   "On May 20, 1624 the Pausa town book calls Johann and Anna the children of Matthes Frotzscher's first marriage, and names that wife as Rebecca, daughter of the late Lorenz Nagler. A second reader, not told what we hoped for, read it the same way. The page of 1658 also has Hans, our Johann, as a child of the first marriage.",
+   ""
   ],
   "k104": [
    2,
    "In 1850 a boy of 11 whose name looks like Severe was in his house. Pete was born in September 1838, and he's called Sever or Sevier in other records. But that census doesn't say how they were related. Pete said later that his parents were born in Georgia or Alabama, and Lewis said Virginia in 1850. In 1860 the household has a 20-year-old whose name could be Sevier, but the clerk marked that person as a woman born in Tennessee.",
    "Lewis Powell's estate papers, Walker County, Georgia, after 1860, naming his children."
+  ],
+  "24614": [
+   3,
+   "In January 1618 Maria, wife of Lorenz Hase, is one of the three children Fabian Düntzsch left. In 1651 a Maria is the widow of a Lorenz Hase in Pausa. We've met no other Lorenz Hase there, but no page says she was the same Maria.",
+   "The marriage of Lorenz Hase and Maria Düntzsch at Pausa, before 1618, or a page that calls the widow of 1651 a Düntzsch."
   ]
  },
  "CK": [

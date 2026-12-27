@@ -11023,5 +11023,58 @@
   "url": "https://archive.org/details/10thcensus0571unit/page/n774/mode/1up",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓏ",
+  "name": "Pausa town book no. 003: Matthes Frotzscher and the children of his first marriage, 1624",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003",
+  "date": "May 20, 1624",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Matthes Frotzscher was about to marry again. The page says how things should be with \"the children of his first marriage,\" whom he had with \"his dear wife Rebecca,\" daughter of the late Lorenz Nagler.",
+   "The two children are named: Johann and Anna.",
+   "They were to have their mother's clothes, bedding and the land she had from her parents, before any children of the second marriage. He promised each of them 10 gulden more.",
+   "Simon Nagler signed it in his own hand, and so did Matthes.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "6158",
+   "12316",
+   "12317",
+   "24628",
+   "12314"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓐ",
+  "name": "Pausa town book no. 003: the heirs of Fabian Düntzsch, 1618",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003",
+  "date": "January 1618",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Fabian Düntzsch, a citizen of Pausa, left three children: Barthel, who lived at \"Lunnenburck,\" probably Lüneburg; Katharina, wife of Thomas Hadlich; and Maria, wife of Lorenz Hase.",
+   "He had a house and land in Pausa and half a farm at Ebersgrün.",
+   "His sons-in-law bought out Barthel for 205 gulden. He took 96 in cash, and the rest was to be sent to him.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "12307",
+   "12306",
+   "24614"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
+  "note": "",
+  "covers": []
  }
 ]

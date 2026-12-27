@@ -1,0 +1,123 @@
+[
+ {
+  "child": "6158 Johann Frotzscher",
+  "parent": "Rebecca Nagler (12317 on our tree, graded possible), daughter of Lorenz Nagler (24628), dead by May 20, 1624",
+  "role": "mother",
+  "dates": "May 20, 1624",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folios 313 to 316, scans 596 to 602 (597 and 602 are the clearest)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1624-pausa-frotzscher-children-of-rebecca-nagler-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1624-pausa-frotzscher-children-of-rebecca-nagler-1-crop-children.jpg",
+  "words": "Vergleichung wie es zukünfftig mit Matthes Frotzschers Kindern erster Ehe, von seinem lieben weibe Rebeccen H. Lorentz Naglers sehliger gedechtniß eheleiblich[en] Tochter nach Gottes willen erzeuget, gehalten werden sollen ... beiden Kindern mit namen Johann vnd Anna",
+  "translation": "Settlement of how things are to be in future with Matthes Frotzscher's children of the first marriage, whom he had, by God's will, with his dear wife Rebecca, the late Lorenz Nagler's own daughter ... to both children, by name Johann and Anna",
+  "matches": [
+   "Matthes signs it himself, and so does Simon Nagler, her brother",
+   "1615: \"Rebecca\" already found as Matthes's wife (Nr. 003, folio 164, last run)",
+   "1658 and 1659: Hans, tanner, is a child of Matthes's first marriage and stepbrother to the others",
+   "The online tree has Johann baptized October 20, 1620, before this settlement"
+  ],
+  "rival": "A child Johann who died and a later Hans by the second wife: ruled out, since 1658 and 1659 make tanner Hans the child of the first marriage",
+  "grade_suggested": "proven",
+  "why": "Names mother, her father and the child on one page. The step to our councilman rests on the 1658 and 1659 pages. Needs a blind second reading."
+ },
+ {
+  "child": "6153 Maria Hase, wife of Hans Zisch the elder",
+  "parent": "Maria Düntzsch (12307), wife of Lorenz Hase: this gives her birth name",
+  "role": "mother",
+  "dates": "January 30, 1618",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, second folio 181 and 182, scans 366 and 367 (the book repeats folio numbers)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1618-pausa-fabian-duentzsch-heirs-lorenz-hase-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1618-pausa-fabian-duentzsch-heirs-lorenz-hase-1-crop-names.jpg",
+  "words": "Fabian Düntzsch Burger alhier ... drey Kinder als Barthel Düntzschen ..., Katharina Thomassen Hadlichs, vnd Maria Lorentzen Hasens haußfrau nach sich gelassen",
+  "translation": "Fabian Düntzsch, citizen here ... left three children: Barthel Düntzsch ..., Katharina, wife of Thomas Hadlich, and Maria, wife of Lorenz Hase",
+  "matches": [
+   "Husband Lorenz Hase and first name Maria: the widow of 1651 is Maria, widow of Lorenz Hase",
+   "same small town"
+  ],
+  "rival": "Another Lorenz Hase, or an earlier wife also called Maria. 33 years lie between the pages and no other Lorenz was seen in Nr. 002, 003 or 004",
+  "grade_suggested": "probable",
+  "why": "The 1618 page is clear. That the wife of 1618 is the widow of 1651 is very likely, but no page says so."
+ },
+ {
+  "child": "12307 Maria Düntzsch, wife of Lorenz Hase",
+  "parent": "Fabian Düntzsch (new, 24614), citizen of Pausa, dead by January 30, 1618",
+  "role": "father",
+  "dates": "January 30, 1618",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, second folio 181 and 182, scans 366 and 367",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1618-pausa-fabian-duentzsch-heirs-lorenz-hase-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1618-pausa-fabian-duentzsch-heirs-lorenz-hase-1-crop-names.jpg",
+  "words": "Erbteilung Fabian Düntzschen Erben, Lorentzen Hasen, Thomas Hadlichen vnd Barthel Düntzschen ... mit ihrem schwager Barthel Düntzschen",
+  "translation": "Division among the heirs of Fabian Düntzsch: Lorenz Hase, Thomas Hadlich and Barthel Düntzsch ... with their brother-in-law Barthel Düntzsch",
+  "matches": [
+   "Kinship stated three ways: child, heir, brother-in-law",
+   "He had a house and land in Pausa and half a farm at Ebersgrün. His son Barthel lived at Lüneburg"
+  ],
+  "rival": "None seen for the father",
+  "grade_suggested": "probable",
+  "why": "For the Maria of 1618 the page is plain, and the link would be proven. It is probable for our 12307 only because no page says the wife of 1618 is the widow of 1651. The mother is not named. Surname could be read Düntzsch, Düntsch or Dümpsch."
+ },
+ {
+  "child": "6145 Anna Hase",
+  "parent": "Michael Hase (12290)",
+  "role": "father",
+  "dates": "January 31, 1615",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, back of folio 188, scan 344",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1615-pausa-anna-hase-wife-of-gall-undeutsch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1615-pausa-anna-hase-wife-of-gall-undeutsch-crop-anna.jpg",
+  "words": "Als auch Georg Haß seines Brudern Michael Hasens seligen nachgelaßener tochter Anna, welche Galle Vndeutzsch [margin: Müller] zu Vnderreichenau geehlichet, deren Vormundt er gewesen",
+  "translation": "Georg Hase also owed money to Anna, the daughter left by his late brother Michael Hase, whom Gall Undeutsch, miller at Unterreichenau, had married, and whose guardian he had been",
+  "matches": [
+   "A second record beside the 1613 account",
+   "husband, trade and village named"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "Already proven. This is a shorter and clearer page, and it says Georg and Michael were brothers."
+ },
+ {
+  "child": "6156 Wolfgang Hase",
+  "parent": "Wolf Hase (12312)",
+  "role": "father",
+  "dates": "September 23, 1622",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, back of folio 278 and folio 279, scan 546",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1622-pausa-wolf-hase-brother-in-law-andreas-eckner.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1622-pausa-wolf-hase-brother-in-law-andreas-eckner-crop-left.jpg",
+  "words": "Andreas Eckner von seinem Schwager Wolff Hassen wiedererkaufft",
+  "translation": "which Andreas Eckner bought back from his brother-in-law Wolf Hase",
+  "matches": [
+   "A Wolf Hase lived at Pausa in 1615, 1618 and 1622, so the man in the tree is real",
+   "In 1651 mayor Wolfgang buys meadows from Andreas Eckner"
+  ],
+  "rival": "Any other Hase of Pausa: several families lived there",
+  "grade_suggested": "unresolved",
+  "why": "Shows the man lived, not that he was the father. Brother-in-law could mean his wife was an Eckner, or that Eckner's wife was a Hase."
+ },
+ {
+  "child": "12315 Margaretha Hartmann",
+  "parent": "Michael Hartmann (24630)",
+  "role": "father",
+  "dates": "December 14, 1624",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folios 328 and 329, scans 625 and 626",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1624-pausa-michael-hartmann-buys-field-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/pausa/1624-pausa-michael-hartmann-buys-field-2-crop-nagler.jpg",
+  "words": "Simon Nagler vnd Jacob Haußlett Michael Harttmans beystendere",
+  "translation": "Simon Nagler and Jacob Hausslett, Michael Hartmann's supporters",
+  "matches": [
+   "Simon Nagler stands by Michael Hartmann in a purchase"
+  ],
+  "rival": "A friend or fellow councilman could do the same",
+  "grade_suggested": "unresolved",
+  "why": "Fits a son-in-law. The page states no kinship and no daughter."
+ }
+]
