@@ -2239,7 +2239,7 @@
    "Homer",
    "Homer Eugene Lee",
    "1898–1985",
-   "Bob's grandfather, a Georgia farmer, and the youngest of John and Celia Lee's eight children in 1900. He married Mary Lou Countryman in Polk County on January 8, 1917, and in 1920 they were living on her mother's farm near Aragon. His mother died when he was two, and nobody has found him in the 1910 census. In 1918 he signed his draft card with an X. By 1930 he rented a farm at Pine Log, and by 1936 the family was at Rising Fawn. Mary Lou died there on his 38th birthday, and he was a widower for 48 years. By 1940 he lived at Sulphur Springs, on the Alabama line. His last home was at Cloudland, on the mountain in Georgia, and he belonged to Mount Carmel Baptist Church. He outlived his son Robert by 17 years. Robert's obituary, in January 1968, puts him at Head River, Georgia. His own obituary names a brother we didn't know about, Albert Lee of Rockmart. He may be a half-brother.",
+   "Bob's grandfather, a Georgia farmer, and the youngest of John and Celia Lee's eight children in 1900. He married Mary Lou Countryman in Polk County on January 8, 1917, and in 1920 they were living on her mother's farm near Aragon. His mother died when he was two, and nobody has found him in the 1910 census. In 1918 he signed his draft card with an X. By 1930 he rented a farm at Pine Log, and by 1936 the family was at Rising Fawn. Mary Lou died there on his 38th birthday, and he was a widower for 48 years. By 1940 he lived at Sulphur Springs, on the Alabama line. His last home was at Cloudland, on the mountain in Georgia, and he belonged to Mount Carmel Baptist Church. He outlived his son Robert by 17 years. Robert's obituary, in January 1968, puts him at Head River, Georgia. His own obituary names a brother, Albert Lee of Rockmart. In 1920 an Albert, 10, was living with their brother Grady. He was born about 1909, after Homer's mother died, so he was very likely a half-brother.",
    1
   ],
   [
@@ -2367,7 +2367,7 @@
    "John",
    "John Lee",
    "1861–1922",
-   "Homer's father, born in Pickens County, South Carolina, on June 22, 1861, two months after the Civil War began. He married Celia Posey on June 29, 1877, when he had just turned 16. In 1900 he rented a farm at Wolf Pen, in the iron-mining hills of Bartow County, Georgia. He couldn't read or write. Celia died the next year. He seems to have married again and worked as a logger. He died at Wolf Pen on July 29, 1922. The day and county of his birth come from a gravestone listing. The records disagree about him. The 1900 census agrees with 1861 and South Carolina, but puts both his parents down as born in Georgia. In 1910 he's 55, and born in Georgia, and his death certificate makes him about 65, born in Georgia. His parents haven't been found.",
+   "Homer's father, born in Pickens County, South Carolina, on June 22, 1861, two months after the Civil War began. He married Celia Posey on June 29, 1877, when he had just turned 16. In 1900 he rented a farm at Wolf Pen, in the iron-mining hills of Bartow County, Georgia. He couldn't read or write. Celia died the next year. He seems to have married again and worked as a logger. He died at Wolf Pen on July 29, 1922. The day and county of his birth come from a gravestone listing. The records disagree about him. The 1900 census agrees with 1861 and South Carolina, but puts both his parents down as born in Georgia. In 1910 he's 55, and born in Georgia, and his death certificate makes him about 65, born in Georgia. In 1920 he's 68, a widower living with his daughter Etta, and he and both his parents are down as born in South Carolina. His parents haven't been found.",
    1
   ],
   [
@@ -2527,7 +2527,7 @@
    "Nancy",
    "Nancy Crow",
    "born about 1816",
-   "Probably Margaret's mother, born in South Carolina. In 1850 she was in Cass County, Georgia, with Eli, 18, and Margaret, 14. Margaret told the 1880 census that her mother came from South Carolina, which matches. But the 1850 census doesn't say how the three were related, so she could be an older sister or an aunt. She may be the Nancy Countryman who married Peter Crow in December 1830, when she'd have been about 14 to 16. If so, Margaret and her husband, John Countryman, were probably related.",
+   "Probably Margaret's mother, born in South Carolina. In 1850 she was in Cass County, Georgia, with Eli, 18, and Margaret, 14. Margaret told the 1880 census that her mother came from South Carolina, which matches. But the 1850 census doesn't say how the three were related, so she could be an older sister or an aunt. She may be the Nancy Countryman who married Peter Crow in December 1830, when she'd have been about 14 to 16. If so, Margaret and her husband, John Countryman, were probably related. In 1880 she was a widow, keeping house with a grandson of 10, next door to E. M. Crow, who was probably the Eli of her 1850 household. Margaret lived about forty houses away.",
    1
   ],
   [
@@ -4547,6 +4547,18 @@
   "ᓟ": [
    "1900 U.S. census, Merritt Township, Bay County, Michigan, families 281 and 282, lines 72 to 75. Internet Archive",
    "https://archive.org/details/12thcensusofpopu701unit/page/n875/mode/1up"
+  ],
+  "ᓠ": [
+   "1920 U.S. census, Bartow County, Georgia, Wolf Pen, enumeration district 15, sheet 6B, lines 61 to 65. Internet Archive",
+   "https://archive.org/details/14thcensusofpopu235unit/page/n138"
+  ],
+  "ᓡ": [
+   "1920 U.S. census, Bartow County, Georgia, Wolf Pen, enumeration district 15, sheet 6A, lines 23 to 37. Internet Archive",
+   "https://archive.org/details/14thcensusofpopu235unit/page/n137"
+  ],
+  "ᓢ": [
+   "1880 U.S. census, Bartow County, Georgia, 851st district, enumeration district 3, page 29, dwellings 182 and 183. Internet Archive",
+   "https://archive.org/details/10thcensusl0134unit/page/n53"
   ]
  },
  "REC": {
@@ -8593,7 +8605,7 @@
   ],
   "k24": [
    3,
-   "ΩШЮДЕЖЛᐲᒞᒟᒛᒦ"
+   "ΩШЮДЕЖЛᐲᒞᒟᒛᒦᓠ"
   ],
   "k25": [
    3,
@@ -8605,7 +8617,7 @@
   ],
   "k48": [
    3,
-   "НШЩЊΨЂ"
+   "НШЩЊΨЂᓠᓡ"
   ],
   "k49": [
    3,
@@ -8685,7 +8697,7 @@
   ],
   "k203": [
    2,
-   "Їᐵ"
+   "Їᐵᓢ"
   ],
   "k205": [
    3,

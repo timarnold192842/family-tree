@@ -11325,5 +11325,112 @@
   "original": "72 Selwin Michel, head, Apr 1826, 74, married 49 years, Germany, 1873, farmer\n73 Jozanna, wife, Oct 1829, 70, 6 children, 3 living, 1873\n74 Zallman Henry, head, Aug 1856, 43, Germany, 1873, farmer\n75 Henrietta, wife, Apr 1862, 38, 1881",
   "english": "",
   "unsure": "Selwin isn't Zoellman, so this rests on the first names, his birth month and year, the year they came and the place. The Arndts were five houses on."
+ },
+ {
+  "file": "1920-01-census-wolf-pen-albert-lee.jpg",
+  "date": "1920-01",
+  "title": "Albert, Homer's brother",
+  "kind": "Census",
+  "text": "Albert C. Lee, 10, was living with Grady Lee and his family at Wolf Pen in January 1920. The page calls him Grady's brother. Grady was one of John and Celia Lee's children, and so was Homer. But Celia died in 1901, about eight years before Albert was born. So he was very likely John's son by his second wife, and Homer's half-brother. In 1985 Homer's obituary named \"a brother, Albert Lee, Rockmart.\"",
+  "people": [
+   "k48",
+   "k24"
+  ],
+  "place": "Wolf Pen, Bartow County, Georgia",
+  "source": "1920 U.S. census, Bartow County, Georgia, Wolf Pen, enumeration district 15, sheet 6B, lines 61 to 65. Internet Archive",
+  "url": "https://archive.org/details/14thcensusofpopu235unit/page/n138",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Albert C. Lee, brother, 10",
+    "note": "His father was born in South Carolina, his mother in Georgia.",
+    "x": 0.03,
+    "y": 0.68,
+    "w": 0.94,
+    "h": 0.16
+   },
+   {
+    "label": "Grady V. Lee",
+    "note": "Head of the house, 24, a farmer.",
+    "x": 0.03,
+    "y": 0.09,
+    "w": 0.94,
+    "h": 0.17
+   }
+  ],
+  "original": "61 Lee Grady V., head, 24, Georgia; father South Carolina, mother Georgia; farmer\n62 Sarah G., wife, 24\n63 Lelia P., daughter, 3\n64 Laura L., daughter, 1\n65 Lee Albert C., brother, 10, single; father South Carolina, mother Georgia",
+  "english": "",
+  "unsure": "The page doesn't say who Albert's parents were. That he's the Albert of Rockmart is likely, not shown."
+ },
+ {
+  "file": "1920-01-census-wolf-pen-john-lee-etta-bailey.jpg",
+  "date": "1920-01",
+  "title": "John Lee, father, 68",
+  "kind": "Census",
+  "text": "In January 1920 John W. Lee was a widower of 68, living with his daughter Etta Bailey at Wolf Pen. Etta, 29, was a widow herself, running the farm with four small children. John couldn't read or write. The page says he and both his parents were born in South Carolina. He died two years later.",
+  "people": [
+   "k48"
+  ],
+  "place": "Wolf Pen, Bartow County, Georgia",
+  "source": "1920 U.S. census, Bartow County, Georgia, Wolf Pen, enumeration district 15, sheet 6A, lines 23 to 37. Internet Archive",
+  "url": "https://archive.org/details/14thcensusofpopu235unit/page/n137",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "John W. Lee, father, 68",
+    "note": "South Carolina three times: for him, his father and his mother.",
+    "x": 0.03,
+    "y": 0.875,
+    "w": 0.94,
+    "h": 0.065
+   },
+   {
+    "label": "Etta Bailey, 29",
+    "note": "She was 11 in the 1900 census.",
+    "x": 0.03,
+    "y": 0.565,
+    "w": 0.94,
+    "h": 0.07
+   }
+  ],
+  "original": "32 Bailey Etta, head, 29, widowed, Georgia, farmer\n33 Maxie F., 10\n34 Cora L., 8\n35 Minnie D., 6\n36 C. E., son, 4\n37 Lee John W., father, 68, widowed, South Carolina, South Carolina, South Carolina",
+  "english": "",
+  "unsure": "His age keeps changing: 38 in 1900, 55 in 1910, 68 here. In 1900 his parents were down as born in Georgia. The next family, Joseph and Mary K. Bailey, may be another daughter's."
+ },
+ {
+  "file": "1880-06-21-census-nancy-crow-bartow.jpg",
+  "date": "1880-06-21",
+  "title": "Nancy Crow, next door to Eli",
+  "kind": "Census",
+  "text": "Nancy Crow, a widow, was keeping house in Bartow County in June 1880 with a grandson, Ed, 10. Next door was E. M. Crow, 48. Thirty years before, a Nancy Crow had two young people in her house: Eli M., 18, and Margaret, who was probably our Margaret. This looks like the same mother and son. Margaret Countryman was living about forty houses away.",
+  "people": [
+   "k203",
+   "k101"
+  ],
+  "place": "Bartow County, Georgia",
+  "source": "1880 U.S. census, Bartow County, Georgia, 851st district, enumeration district 3, page 29, dwellings 182 and 183. Internet Archive",
+  "url": "https://archive.org/details/10thcensusl0134unit/page/n53",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Nancy Crow, 60, widowed",
+    "note": "With Ed, 10, her grandson.",
+    "x": 0.04,
+    "y": 0.64,
+    "w": 0.95,
+    "h": 0.32
+   },
+   {
+    "label": "E. M. Crow, 48",
+    "note": "Next door, with his wife and two daughters.",
+    "x": 0.04,
+    "y": 0.09,
+    "w": 0.95,
+    "h": 0.54
+   }
+  ],
+  "original": "45 Crow E M, 48, married, farmer, Georgia, S.C., S.C.\n46 M S, 47, wife\n47 Martha, 18, daughter, Alabama\n48 Nancy E, 11, daughter, Georgia\n49 Crow Nancy, 60, widowed, keeps house, South Carolina, S.C., S.C.\n50 Ed, 10, grandson, going to school",
+  "english": "",
+  "unsure": "She should be about 65 by the 1850 census, and the page says 60. It doesn't say how she and E. M. were related, or mention Margaret."
  }
 ]

@@ -43,3 +43,6 @@ The list from last night still stands: `../2026-12-26-keystones/needs-tim.md`. N
 
 - **Kelly's family, a question:** which Rebel Drive-In was it, what did Mallie do there, and when did she start? Her obituary says she retired in 1981 after 34 years, but in 1950 the census has her with no job.
 - **Bartow County courthouse or Georgia Archives:** the Superior Court case of 1860, Yarborough against Jones, over Henry Yarborough's will. Why did the granddaughters sue, and who won?
+
+- **Ancestry, Georgia death certificates, Bartow County:** Etta Bailey and Mary K. Bailey (parents John Lee and Celia Posey?). Eli M. Crow, born about 1832 (his parents would be Margaret Countryman's too, if they were brother and sister). William E. Lee, born in South Carolina about 1843 (his parents may be John Lee's).
+- **Nancy Crow's estate, Bartow County, after 1880:** any heirs named Countryman would prove Margaret's mother.

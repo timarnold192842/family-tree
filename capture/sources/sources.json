@@ -11382,5 +11382,61 @@
   "url": "https://archive.org/details/12thcensusofpopu701unit/page/n875/mode/1up",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓠ",
+  "name": "1920 U.S. census, Bartow County, Georgia, Wolf Pen, enumeration district 15, sheet 6B, lines 61 to 65. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1920-01",
+  "viewed": "December 27, 2026",
+  "doc": "1920-01-census-wolf-pen-albert-lee",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k48",
+   "k24"
+  ],
+  "url": "https://archive.org/details/14thcensusofpopu235unit/page/n138",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓡ",
+  "name": "1920 U.S. census, Bartow County, Georgia, Wolf Pen, enumeration district 15, sheet 6A, lines 23 to 37. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1920-01",
+  "viewed": "December 27, 2026",
+  "doc": "1920-01-census-wolf-pen-john-lee-etta-bailey",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k48"
+  ],
+  "url": "https://archive.org/details/14thcensusofpopu235unit/page/n137",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓢ",
+  "name": "1880 U.S. census, Bartow County, Georgia, 851st district, enumeration district 3, page 29, dwellings 182 and 183. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1880-06-21",
+  "viewed": "December 27, 2026",
+  "doc": "1880-06-21-census-nancy-crow-bartow",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k203",
+   "k101"
+  ],
+  "url": "https://archive.org/details/10thcensusl0134unit/page/n53",
+  "note": "",
+  "covers": []
  }
 ]
