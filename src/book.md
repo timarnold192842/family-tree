@@ -513,7 +513,9 @@ In 1950 the family lived on top of the mountain. His father drove a lumber truck
 
 On his 18th birthday, February 15, 1955, Bob registered for the draft. The clerk wrote down a boy six feet one and a half inches tall and 158 pounds, with brown hair, blue eyes and a scar on his left leg.[^bobdraft] About three years later he joined the Air Force, and it sent him a very long way from Lookout Mountain.
 
-Robert and Mallie moved to Chattanooga, just over the state line, and he managed a tire shop. He died by suicide on December 30, 1967, in the Chattanooga jail. He was 50. The certificate says he had been there five hours, and that he hanged himself in his cell. It doesn't say why he was being held.[^cert67]
+Robert and Mallie moved to Chattanooga, just over the state line, and he managed a tire shop. On Saturday, December 30, 1967, at 5:45 in the evening, Highway Patrol officers arrested him for public drunkenness and put him in the county jail in Chattanooga. Five hours later the jailer, making his rounds, found him hanged in his cell.[^jail67] The medical examiner marked it as a suicide.[^cert67] He was 50. It was on the front page of the Sunday paper the next morning.
+
+!1967-12-31-robert-lee-county-jail|Why he was arrested|The News-Free Press, December 31, 1967. It has his age wrong: he was 50, not 40.
 
 Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] In 1940 Robert was farming his father-in-law's land. Edward died the next April. In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
 
@@ -548,6 +550,7 @@ Mallie lived thirty years after Robert, and they share a stone at Sulphur Spring
 [^will57]: [Will of Henry Yarborough](https://www.familysearch.org/ark:/61903/3:1:3QS7-893R-68C5), made May 10, 1852, proved November 2, 1857.
 [^nye]: [Marriage license](https://www.ancestry.com/search/collections/4766/records/729483), Bartow County, Georgia, page 427.
 [^ga1880]: [1880 U.S. census](https://www.ancestry.com/search/collections/6742/records/8241388), 851st militia district, Bartow County, Georgia, page 33.
+[^jail67]: "Man Hangs Self In County Jail," Chattanooga News-Free Press, December 31, 1967, page 1. It gives his address as 2100 Vance Avenue. The death certificate says 4107 Cleo Avenue.
 [^cert67]: [Tennessee death certificate](https://teva.contentdm.oclc.org/digital/collection/p15138coll54/id/395173), 1967, no. 67-034695. His gravestone says December 31.
 [^powell]: [Dade County Times](https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053747/1942-06-18/ed-1/seq-1/), June 18, 1942, page 1. It names Maude's sisters as Mrs. Robert Lee, Delilah and Bessie Powell. The census gives the Powells one other daughter, Lucile M., and Robert's death certificate says his wife was Mallie Lucille. In [1940](https://www.ancestry.com/search/collections/2442/records/48892791) the Powell daughter of her age had left home. The [1920](https://www.ancestry.com/search/collections/6061/records/7487645) and [1930](https://www.ancestry.com/search/collections/6224/records/19295739) censuses show a Powell daughter in Dade County who would be about Mallie's age.
 [^stone]: [Headstone photograph](https://www.findagrave.com/memorial/120164064/robert-o.-lee), Sulphur Springs Cemetery, DeKalb County, Alabama.

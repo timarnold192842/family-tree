@@ -4619,7 +4619,7 @@
   "date": "1967-12-30",
   "title": "Robert Lee's death certificate",
   "kind": "Death record",
-  "text": "Robert died by suicide in the Chattanooga jail on December 30, 1967, at 50. The certificate says he had been there five hours, and that he hanged himself from the bars of his cell. It doesn't say why he was being held. He lived at 4107 Cleo Avenue and managed Phil's Tire Shop. His son Alton gave the family details, including his mother's full name, Mallie Lucille Lee.",
+  "text": "Robert died by suicide in the Chattanooga jail on December 30, 1967, at 50. The certificate says he had been there five hours, and that he hanged himself from the bars of his cell. It doesn't say why he was being held, but the next day's newspaper does: public drunkenness. He lived at 4107 Cleo Avenue and managed Phil's Tire Shop. His son Alton gave the family details, including his mother's full name, Mallie Lucille Lee.",
   "people": [
    "k12",
    "k13",
@@ -4665,7 +4665,7 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "His Social Security number was already blacked out on the copy we were given. His gravestone says he died on December 31. The certificate calls his mother Mary Farr. She was Mary Lou Countryman in every other record, so that's a mistake. The doctor's signature is hard to read."
+  "unsure": "His Social Security number was already blacked out on the copy we were given. His gravestone says he died on December 31. The certificate calls his mother Mary Farr. She was Mary Lou Countryman in every other record, so that's a mistake. The doctor's signature is hard to read, but it fits Dr. George Beckman, the county medical examiner named in the newspaper. The box for medical examiner is marked. The paper gives a different address, 2100 Vance Avenue."
  },
  {
   "file": "1967-12-30-death-robert-owen-lee-page-2.jpg",
@@ -9308,5 +9308,48 @@
   "original": "",
   "english": "",
   "unsure": "It says he had brothers and sisters but does not name them, so it does not mention Charles. The paper misprints oldest as \"oldesa.\" The day of his birth is blurred, 10 or 16."
+ },
+ {
+  "file": "1967-12-31-robert-lee-county-jail.jpg",
+  "date": "1967-12-31",
+  "title": "Why Robert Lee was in jail",
+  "kind": "Newspaper",
+  "text": "The front page of the Sunday paper, the morning after Robert died. Highway Patrol officers arrested him for public drunkenness at 5:45 on Saturday evening, December 30, and put him in the county jail. Five hours later the jailer, Young Thomas, found him hanged in his cell as he made his rounds. The jailer said he had used his leather belt, tied to the bunk. Dr. George Beckman, the county medical examiner, pronounced him dead at the jail. His family asked for his body to go to the Lane Routh Funeral Home.",
+  "people": [
+   "k12"
+  ],
+  "place": "Chattanooga, Tennessee",
+  "source": "\"Man Hangs Self In County Jail,\" Chattanooga News-Free Press, December 31, 1967, page 1",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1967, probably still in copyright. Private copy saved by Tim from GenealogyBank. Check before publishing.",
+  "regions": [
+   {
+    "label": "Why he was arrested",
+    "note": "Public drunkenness. Highway Patrol officers arrested him at 5:45 p.m. on Saturday, December 30.",
+    "x": 0.0153,
+    "y": 0.2064,
+    "w": 0.9816,
+    "h": 0.2222
+   },
+   {
+    "label": "How he was found",
+    "note": "The jailer found him on his rounds, five hours later.",
+    "x": 0.0153,
+    "y": 0.4356,
+    "w": 0.9816,
+    "h": 0.2787
+   },
+   {
+    "label": "The medical examiner",
+    "note": "Dr. George Beckman pronounced him dead at the jail.",
+    "x": 0.0153,
+    "y": 0.7178,
+    "w": 0.9816,
+    "h": 0.0988
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The paper says he was 40 and lived at 2100 Vance Avenue, in Highland Park. He was 50, and his death certificate gives 4107 Cleo Avenue. We're still sure it's him: the full name, the day, the five hours in jail and the funeral home's name all fit the certificate, and Beckman fits the doctor's signature on it. The certificate says he hanged himself from the bars of the cell, and the paper says from the bunk. The story doesn't say where he was arrested or what led up to it. The full page is in the research folder, with strangers' Social Security numbers from a contest notice blacked out."
  }
 ]
