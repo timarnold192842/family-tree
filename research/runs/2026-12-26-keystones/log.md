@@ -32,3 +32,4 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 11:17 p.m. 29 new burials and 10 better (69 now), from our own death certificates and open lists. Left out: 6, h12, h18, h19, h35, h37, h144. A click list for Tim is graves/graves-for-tim.md. No stone photo with a usable licence was found.
 - 11:20 p.m. Several times above were guesses, up to an hour and a half fast. Corrected from git.
 - 11:22 Cornwall breadth back: no new generation. Deaths and farms added for 178, 179, 355, 358, 359. 718 and 719 lowered to possible, because two families fit.
+- 11:45 p.m. Tim's two fixes: tapping a group of cemeteries lists its people, and photos show in narrow boxes and on Kelly's side. Callie Powell's photo added. The first full test run stopped early on a mistake in a new test; fixed and run again in full.

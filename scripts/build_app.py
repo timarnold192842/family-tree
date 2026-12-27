@@ -181,7 +181,7 @@ else:
     for n,v in dk.items():open(f'site/cards/d{n}.js','w').write('Object.assign(window.CARDS=window.CARDS||{},'+json.dumps(dict(sorted(v.items())))+');')
     for ch in book:
         for k,q in sw.items():ch['h']=ch['h'].replace(f'src="{k}"',f'src="{q}"')
-C={'ctx':CT,'sr':SR,'docs':docs,'stories':stories,'book':book,'help':help_,'solved':solved,'sources':srcs,'photos':[int(os.path.basename(p)[:-4]) for p in glob.glob('site/photos/*.jpg')]}
+C={'ctx':CT,'sr':SR,'docs':docs,'stories':stories,'book':book,'help':help_,'solved':solved,'sources':srcs,'photos':sorted(os.path.basename(p)[:-4] for p in glob.glob('site/photos/*.jpg'))}
 s=json.dumps(C,ensure_ascii=False,separators=(',',':'));open('site/content.js','w').write('window.CONTENT=JSON.parse('+json.dumps(s,ensure_ascii=False).replace('</','<\\/').replace('\u2028','').replace('\u2029','')+');\n')
 for d in small:
     if full[d['id']] not in s and full[d['id']] not in ''.join(open(p).read() for p in glob.glob('site/*.html')+glob.glob('site/*.js')):os.remove('site/'+full[d['id']])

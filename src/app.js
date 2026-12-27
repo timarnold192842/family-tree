@@ -5,7 +5,7 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const doc=Object.fromEntries(C.docs.map(d=>[d.id,d])),story=Object.fromEntries(C.stories.map(s=>[s.id,s])),phone=matchMedia('(max-width:820px)');
 const color=k=>T.core(k)?'#f6ecd2':T.tint(k,'fam'),ini=k=>{const w=by[k][2].replace(/ (Jr|Sr)\./,'').split(' ');return w[0][0]+w[w.length-1][0]};
 const dash=k=>T.grade(k)!=null&&T.grade(k)<4;
-const av=k=>C.photos.includes(+k)?`<img class="av" src="photos/${k}.jpg" alt="">`:`<i class="av${dash(k)?' mb':''}" style="${dash(k)?'--c':'background'}:${color(k)}" aria-hidden="true">${ini(k)}</i>`;
+const av=k=>C.photos.includes(String(k))?`<img class="av" src="photos/${k}.jpg" alt="">`:`<i class="av${dash(k)?' mb':''}" style="${dash(k)?'--c':'background'}:${color(k)}" aria-hidden="true">${ini(k)}</i>`;
 const chip=k=>`<button type="button" class="chip" data-p="${k}">${av(k)}${esc(by[k][2])}</button>`;
 const WHO={'':"Tim's ",k:"Kelly's ",h:"Elizabeth's "},CORE={'1':"Kelly's husband, and Simon and Ruth's father",k1:"Tim's wife",h1:"Simon and Ruth's mother",s1:"Tim and Elizabeth's child",r1:"Tim and Elizabeth's child"};
 // with Simon or Ruth in the center, everyone above them is one step further away
