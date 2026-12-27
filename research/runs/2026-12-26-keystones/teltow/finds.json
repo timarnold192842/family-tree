@@ -1,0 +1,81 @@
+[
+ {
+  "child": "24",
+  "parent": "Friedrich Ludwig Alexander Undeutsch (48)",
+  "role": "father",
+  "dates": "tree only: born 1875-08-10",
+  "place": "tree only: Teltow",
+  "source": "No record found. Online tree only",
+  "url": "",
+  "image": "",
+  "crop": "",
+  "words": "",
+  "translation": "",
+  "matches": [
+   "third name Alexander, the name Friedrich went by in his son Hermann's 1906 marriage record",
+   "rare surname",
+   "Friedrich had a son born in Teltow in December 1879"
+  ],
+  "rival": "A child of another Undeutsch in Teltow. An unmarried woman of that name was there in 1889 (Berliner Neueste Nachrichten, 1889-10-22, p. 6). Not ruled out",
+  "grade_suggested": "possible",
+  "why": "No opened record names Karl's parents or birthplace. Teltow baptisms 1865-1894 on Archion, or his Erfurt marriage before January 15, 1900, should settle it."
+ },
+ {
+  "child": "24",
+  "parent": "Pauline Auguste Schenke (49)",
+  "role": "mother",
+  "dates": "",
+  "place": "",
+  "source": "No record found. Online tree only",
+  "url": "",
+  "image": "",
+  "crop": "",
+  "words": "",
+  "translation": "",
+  "matches": [],
+  "rival": "Rosina Pisarcz, Friedrich's wife by December 1879; or an unmarried Undeutsch woman",
+  "grade_suggested": "unresolved",
+  "why": "The marriage at Neukünkendorf (daughter church of Dobberzin), July 5, 1874, is tree only."
+ },
+ {
+  "child": "48",
+  "parent": "Gottlob Louis Undeutsch (96)",
+  "role": "father",
+  "dates": "1848-1849",
+  "place": "Berlin, Dreifaltigkeit",
+  "source": "Allgemeiner Wohnungsanzeiger für Berlin, 1849, p. 27 (supports; read with the marriage of September 24, 1848, no. 140, and the death record of July 17, 1883, no. 2243)",
+  "url": "https://archive.org/details/bub_gb_Pso-AAAAYAAJ/page/n32",
+  "image": "research/runs/2026-12-26-keystones/teltow/1849-berlin-address-book-p027-pastor-beneke.jpg",
+  "crop": "research/runs/2026-12-26-keystones/teltow/1849-berlin-address-book-p027-pastor-beneke-crop.jpg",
+  "words": "Beneke, C. G., Consistor.-Rath u. Prediger an d. Dreifaltigkeitskirche, Kochstr. 74.",
+  "translation": "Beneke, C. G., church councillor and preacher at Trinity Church, Kochstrasse 74.",
+  "matches": [
+   "the pastor of the 1848 marriage served the church where the tree puts Friedrich's baptism",
+   "father a tailor named Louis in both 1848 and 1883",
+   "mother Charlotte Tennius or Tenniges",
+   "age at death counts back to December 22, 1848"
+  ],
+  "rival": "None found. No Undeutsch household in the Berlin address books of 1844, 1849 or 1859",
+  "grade_suggested": "probable",
+  "why": "The address book states no kinship. The relationship rests on the 1883 death record. The baptism page of March 4, 1849 would prove it."
+ },
+ {
+  "child": "48",
+  "parent": "Johanne Charlotte Tennius (97)",
+  "role": "mother",
+  "dates": "1848-1849",
+  "place": "Berlin, Dreifaltigkeit",
+  "source": "As for 96",
+  "url": "https://archive.org/details/bub_gb_Pso-AAAAYAAJ/page/n32",
+  "image": "research/runs/2026-12-26-keystones/teltow/1849-berlin-address-book-p027-pastor-beneke.jpg",
+  "crop": "research/runs/2026-12-26-keystones/teltow/1849-berlin-address-book-p027-pastor-beneke-crop.jpg",
+  "words": "Beneke, C. G., Consistor.-Rath u. Prediger an d. Dreifaltigkeitskirche, Kochstr. 74.",
+  "translation": "Beneke, C. G., church councillor and preacher at Trinity Church, Kochstrasse 74.",
+  "matches": [
+   "as for 96"
+  ],
+  "rival": "None found",
+  "grade_suggested": "probable",
+  "why": "As for 96."
+ }
+]

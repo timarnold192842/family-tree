@@ -17,3 +17,9 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 9:25 p.m. Five helpers out: Michigan, Teltow, Saxony, South, Ontario.
 - 9:30 Tim asked for the Bischoff line too (k7, k15). Sixth helper out. Father unknown; SS-5 request 57451 is waiting.
 - 9:50 Frankfurt: births of 1901 and 1902 are held by the city archive and can be ordered. Letter drafted for Tim: research/frankfurt-births-1901-1902.md. The Bischoff helper was stopped by a safety filter before it did any work. Not redone.
+- 9:55 Another session is building the site plan (core-family-burials). Not this run's job.
+- 10:00 Teltow back: 48 to 24 not settled, stays possible. New: the Teltow baptism book on Archion is "Taufen 1865-1894". An unmarried Undeutsch woman was engaged in Teltow in 1889. Slips by the helper: one page of the Brandenburg archive catalog opened before reading that it bars robots; one request to the newspaper portal's API after its website had blocked us; broad process kills.
+- 9:58 Tim added 16 GenealogyBank pages (zip). A worker is reading and cropping them.
+- 10:03 Ontario back: 44 to 22 has a second census (1900). 88 to 44 stronger, still probable. 183 contradicted by Jane McIntyre's 1911 entry. Thomas Meager's mother is Ann, not Catherine.
+- 10:10 Newspapers read: Mabel's 1972 obituary names father Ernest Grigg and daughter Mrs. Norman (Janet) Arnold. Two Kinds of support for k26, k27, k24. Needs blind reading.
+- 10:35 Michigan back: Alma, Arthur and Ernest each a 'son' or 'daughter' on census pages. Mabel a granddaughter in 1910 with Ernest in the house. Doubt on 38 and 39 to 19.
