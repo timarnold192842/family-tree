@@ -2580,5 +2580,47 @@
   "original": "",
   "english": "",
   "unsure": ""
+ },
+ {
+  "file": "1852-loehe-newsletter-frankenlust.jpg",
+  "date": "1852",
+  "title": "Frankenlust, as described to people back home",
+  "kind": "Newspaper",
+  "text": "Pastor Löhe's mission paper told readers in Bavaria about Frankenlust in 1852, a year before the Arnolds and Gerhäusers sailed. It gives the founding day, the price of land and the state of the road. None of our families is named in it.",
+  "people": [
+   32,
+   33,
+   68,
+   70
+  ],
+  "place": "Frankenlust, Michigan",
+  "source": "Kirchliche Mittheilungen aus und über Nord-Amerika, 1852, Bavarian State Library (Bayerische Staatsbibliothek), Munich, no. 9, columns 65 and 66",
+  "url": "https://www.digitale-sammlungen.de/view/bsb10360827",
+  "licence": "No copyright. The library allows non-commercial use only.",
+  "regions": [],
+  "original": "Am 4. Julius 1848, am Festtag der amerikanischen Freiheit, an welchem das Land rings von Böller- und Flintenschüßen zur Freudenfeier erscholl, zogen 17 größtentheils arme Franken unter Anführung eines treuen Pastors, des Hannoveraners Ferd. Sievers, auf ein durch Freundeshände für sie erkauftes Areal von 600 bis 700 acres.",
+  "english": "On July 4, 1848, the feast of American freedom, when the land all around rang with the shots of mortars and muskets in celebration, 17 Franconians, most of them poor, led by a faithful pastor, Ferdinand Sievers of Hanover, moved onto 600 to 700 acres that friends had bought for them.",
+  "unsure": ""
+ },
+ {
+  "file": "1852-loehe-newsletter-tears-and-woods.jpg",
+  "date": "1852",
+  "title": "\"It isn't prettier than in Germany, but it's better\"",
+  "kind": "Newspaper",
+  "text": "The same paper printed a letter from a man in Saginaw City who had been badly homesick. He describes the woods, the fallen trees and the poor huts that newcomers found.",
+  "people": [
+   32,
+   33,
+   68,
+   70
+  ],
+  "place": "Saginaw City, Michigan",
+  "source": "Kirchliche Mittheilungen aus und über Nord-Amerika, 1852, Bavarian State Library (Bayerische Staatsbibliothek), Munich, no. 11, column 85",
+  "url": "https://www.digitale-sammlungen.de/view/bsb10360827",
+  "licence": "No copyright. The library allows non-commercial use only.",
+  "regions": [],
+  "original": "Schöner ist's nicht, als in Deutschland, aber beßer ist's. ... Der Anblik ist so armselig und traurig, daß die Leute, wenn sie hereinkommen, oft mit großen Erwartungen von dem herrlichen Lande, in Thränen ausbrechen und sich gar nicht zufrieden geben wollen. ... Eine öde Stille herrscht in diesen Wäldern, welche nur bisweilen durch das unheimliche Aechzen einer Eule oder das Pfuchzen der Eichhörnchen oder einen Wildruf unterbrochen wird. Singvögel gibt es gar nicht.",
+  "english": "It isn't prettier than in Germany, but it's better. ... The sight is so poor and sad that people coming in, often with great hopes of the splendid land, burst into tears and won't be comforted. ... A desolate silence rules in these woods, broken only now and then by the eerie groan of an owl, the hissing of the squirrels or a wild call. There are no songbirds at all.",
+  "unsure": ""
  }
 ]

@@ -253,7 +253,7 @@
    "Arnold",
    "John G. Arnold",
    "1828–1900",
-   "Born in Neuendettelsau, Bavaria, on August 21, 1828. He lost both his parents in 1840, when he was 11. He sailed from Harburg on the bark Celle and landed in New York in June 1853, aged 24. He built up several farms around Bay City. He was probably born in house 28, his mother's. A local list of emigrants has a Georg Arnold, farm servant, leaving for North America in 1853.",
+   "Born in Neuendettelsau, Bavaria, on August 21, 1828. He lost both his parents in 1840, when he was 11. He sailed from Harburg on the bark Celle and landed in New York in June 1853, aged 24. He built up several farms around Bay City. He was probably born in house 28, his mother's. A local list of emigrants has a Georg Arnold, farm servant, leaving for North America in 1853. In June 1880 the census counted him twice, in West Bay City and on his Monitor farm.",
    1
   ],
   [
@@ -4435,6 +4435,10 @@
   "ᓍ": [
    "1860 U.S. census, slave schedule, DeKalb County, Alabama, lines 21 to 26",
    "https://archive.org/details/populationschedu029unit/page/n352"
+  ],
+  "ᓎ": [
+   "1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, enumeration district 24, page 31, lines 42-49. Internet Archive",
+   "https://archive.org/details/10thcensus0571unit/page/n774/mode/1up"
   ]
  },
  "REC": {
@@ -7869,7 +7873,7 @@
   ],
   "16": [
    3,
-   "эgpmbO1"
+   "эgpmbO1ᓎ"
   ],
   "17": [
    3,
@@ -7897,11 +7901,11 @@
   ],
   "32": [
    3,
-   "ѕAgpbSE1ѥᑂᒩ"
+   "ѕAgpbSE1ѥᑂᒩᓎ"
   ],
   "33": [
    3,
-   "ыgbSE1ѥ"
+   "ыgbSE1ѥᓎ"
   ],
   "34": [
    3,
@@ -9945,7 +9949,8 @@
    1916
   ],
   "16": [
-   1890
+   1890,
+   "1880b"
   ],
   "17": [
    1890
@@ -9972,10 +9977,14 @@
   "32": [
    1853,
    1754,
-   1840
+   1840,
+   "1852a",
+   "1880b"
   ],
   "33": [
-   1853
+   1853,
+   "1852a",
+   "1880b"
   ],
   "34": [
    1852
@@ -10005,10 +10014,12 @@
    1840
   ],
   "68": [
-   1852
+   1852,
+   "1852a"
   ],
   "70": [
-   1853
+   1853,
+   "1852a"
   ],
   "71": [
    1853

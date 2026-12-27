@@ -10661,6 +10661,60 @@
   "u": ""
  },
  {
+  "id": "1852-loehe-newsletter-frankenlust",
+  "f": "documents/1852-loehe-newsletter-frankenlust.jpg",
+  "t": "thumbs/1852-loehe-newsletter-frankenlust.webp",
+  "w": 2200,
+  "h": 1587,
+  "d": "1852",
+  "y": 1852,
+  "title": "Frankenlust, as described to people back home",
+  "kind": "Newspaper",
+  "g": "The places",
+  "text": "Pastor Löhe's mission paper told readers in Bavaria about Frankenlust in 1852, a year before the Arnolds and Gerhäusers sailed. It gives the founding day, the price of land and the state of the road. None of our families is named in it.",
+  "p": [
+   "32",
+   "33",
+   "68",
+   "70"
+  ],
+  "place": "Frankenlust, Michigan",
+  "src": "Kirchliche Mittheilungen aus und über Nord-Amerika, 1852, Bavarian State Library (Bayerische Staatsbibliothek), Munich, no. 9, columns 65 and 66",
+  "url": "https://www.digitale-sammlungen.de/view/bsb10360827",
+  "lic": "No copyright. The library allows non-commercial use only.",
+  "r": [],
+  "o": "Am 4. Julius 1848, am Festtag der amerikanischen Freiheit, an welchem das Land rings von Böller- und Flintenschüßen zur Freudenfeier erscholl, zogen 17 größtentheils arme Franken unter Anführung eines treuen Pastors, des Hannoveraners Ferd. Sievers, auf ein durch Freundeshände für sie erkauftes Areal von 600 bis 700 acres.",
+  "e": "On July 4, 1848, the feast of American freedom, when the land all around rang with the shots of mortars and muskets in celebration, 17 Franconians, most of them poor, led by a faithful pastor, Ferdinand Sievers of Hanover, moved onto 600 to 700 acres that friends had bought for them.",
+  "u": ""
+ },
+ {
+  "id": "1852-loehe-newsletter-tears-and-woods",
+  "f": "documents/1852-loehe-newsletter-tears-and-woods.jpg",
+  "t": "thumbs/1852-loehe-newsletter-tears-and-woods.webp",
+  "w": 1067,
+  "h": 2200,
+  "d": "1852",
+  "y": 1852,
+  "title": "\"It isn't prettier than in Germany, but it's better\"",
+  "kind": "Newspaper",
+  "g": "The places",
+  "text": "The same paper printed a letter from a man in Saginaw City who had been badly homesick. He describes the woods, the fallen trees and the poor huts that newcomers found.",
+  "p": [
+   "32",
+   "33",
+   "68",
+   "70"
+  ],
+  "place": "Saginaw City, Michigan",
+  "src": "Kirchliche Mittheilungen aus und über Nord-Amerika, 1852, Bavarian State Library (Bayerische Staatsbibliothek), Munich, no. 11, column 85",
+  "url": "https://www.digitale-sammlungen.de/view/bsb10360827",
+  "lic": "No copyright. The library allows non-commercial use only.",
+  "r": [],
+  "o": "Schöner ist's nicht, als in Deutschland, aber beßer ist's. ... Der Anblik ist so armselig und traurig, daß die Leute, wenn sie hereinkommen, oft mit großen Erwartungen von dem herrlichen Lande, in Thränen ausbrechen und sich gar nicht zufrieden geben wollen. ... Eine öde Stille herrscht in diesen Wäldern, welche nur bisweilen durch das unheimliche Aechzen einer Eule oder das Pfuchzen der Eichhörnchen oder einen Wildruf unterbrochen wird. Singvögel gibt es gar nicht.",
+  "e": "It isn't prettier than in Germany, but it's better. ... The sight is so poor and sad that people coming in, often with great hopes of the splendid land, burst into tears and won't be comforted. ... A desolate silence rules in these woods, broken only now and then by the eerie groan of an owl, the hissing of the squirrels or a wild call. There are no songbirds at all.",
+  "u": ""
+ },
+ {
   "id": "1852-03-31-sheriff-sale-george-s-butler",
   "f": "documents/1852-03-31-sheriff-sale-george-s-butler.jpg",
   "t": "thumbs/1852-03-31-sheriff-sale-george-s-butler.webp",
@@ -12585,7 +12639,7 @@
   "title": "Arnold family lines, close up",
   "kind": "Census",
   "g": "Records",
-  "text": "A close-up of the Arnold family in 1870. The census taker drew a bracket beside two of the children and wrote \"twins.\"",
+  "text": "A close-up of the Arnold family in 1870. The census taker drew a bracket beside two of the children and wrote \"twins.\" The girl is Barbara. The boy's name is hard to read. The 1905 county history names a son Michael who died, and he may be this twin.",
   "p": [
    "32",
    "33",
@@ -13746,7 +13800,7 @@
   "title": "The Arnolds in West Bay City",
   "kind": "Census",
   "g": "Records",
-  "text": "The 1880 census page with George Arnold, 51, a farmer, his wife Anna B., 52, three daughters and their son John, 12. The Arnolds are the last family on the page. Many of their neighbors worked in mills.",
+  "text": "The 1880 census page with George Arnold, 51, a farmer, his wife Anna B., 52, three daughters and their son John, 12. The Arnolds are the last family on the page. Many of their neighbors worked in mills. \"Elisabeth\" is probably Barbara E., under her middle name. The family was counted a second time that month, on a farm in Monitor Township.",
   "p": [
    "32",
    "33",
@@ -13797,7 +13851,7 @@
   "title": "Arnold family in 1880, close up",
   "kind": "Census",
   "g": "Records",
-  "text": "A close-up of the Arnold family. George and Anna were both born in Bavaria, and all the children listed were born in Michigan.",
+  "text": "A close-up of the Arnold family. George and Anna were both born in Bavaria, and all the children listed were born in Michigan. \"Elisabeth\" is probably Barbara E., under her middle name. The family was counted a second time that month, on a farm in Monitor Township.",
   "p": [
    "32",
    "33",
@@ -14157,6 +14211,57 @@
   "o": "35 Klinert, Fredrick, W, M, 44, farmer, Prussia\n36 Rosa, W, F, 43, wife, housekeeping, Prussia\n37 Mina, W, F, 10, daughter, Prussia\n38 William, W, M, 8, son, Prussia\n39 Agust, W, M, 6, son, Prussia\n40 Bertha, W, F, 1, daughter, Mich",
   "e": "",
   "u": "Frederick's first name is squeezed in and partly overwritten."
+ },
+ {
+  "id": "1880-06-24-census-monitor-arnold",
+  "f": "documents/1880-06-24-census-monitor-arnold.jpg",
+  "t": "thumbs/1880-06-24-census-monitor-arnold.webp",
+  "w": 1900,
+  "h": 706,
+  "d": "1880-06-24",
+  "y": 1880,
+  "title": "The Arnolds counted again, in Monitor",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Nineteen days after the census found the Arnolds in West Bay City, another census taker wrote down the same family on a farm in Monitor Township. The county history of 1905 names the six children who grew up: Margaret, Barbara, George, Maria, Anna and John Michael. All six are here. The census taker made John Michael 13, though he was about to turn 12, and put Prussia for Bavaria.",
+  "p": [
+   "32",
+   "33",
+   "16"
+  ],
+  "place": "Monitor Township, Bay County, Michigan",
+  "src": "1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, enumeration district 24, page 31, lines 42-49. Internet Archive",
+  "url": "https://archive.org/details/10thcensus0571unit/page/n774/mode/1up",
+  "lic": "U.S. government record, public domain. The Internet Archive item shows no licence statement of its own.",
+  "r": [
+   [
+    "The Arnold family",
+    "Family 291, lines 42 to 49. The name is written Arnoldt.",
+    0.039,
+    0.5589,
+    0.9416,
+    0.4084
+   ],
+   [
+    "Michael, 13",
+    "John Michael Arnold, already down as a farmer.",
+    0.0909,
+    0.9061,
+    0.8896,
+    0.0653
+   ],
+   [
+    "Place and date",
+    "Monitor Township, June 24, 1880.",
+    0.1688,
+    0.3267,
+    0.7273,
+    0.1511
+   ]
+  ],
+  "o": "42 Arnoldt George, W, M, 50, farmer, Prussia\n43 Barbary, W, F, 50, wife, keeping house, Prussia\n44 Margret, W, F, 25, daughter, Michigan\n45 Barbary, W, F, 19, daughter, Michigan\n46 George, W, M, 18, son, farmer, Michigan\n47 Mary, W, F, 16, daughter, Michigan\n48 Annie, W, F, 15, daughter, Michigan\n49 Meichael, W, M, 13, son, farmer, Michigan",
+  "e": "",
+  "u": "That this is the same family is our conclusion. The names of the children match the 1905 history one by one. The ages are off by a year or more, and Barbara is 19 where we would expect about 22."
  },
  {
   "id": "1880-06-28-census-monitor-kolb",

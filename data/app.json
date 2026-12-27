@@ -423,6 +423,19 @@
     "1910-04-29-census-powell-slaton-dade-county",
     "1920-02-06-census-dade-powell"
    ]
+  },
+  "1852a": {
+   "docs": [
+    "1852-loehe-newsletter-frankenlust",
+    "1852-loehe-newsletter-tears-and-woods"
+   ]
+  },
+  "1880b": {
+   "docs": [
+    "1880-06-24-census-monitor-arnold",
+    "1880-06-05-census-arnold-family",
+    "history-of-bay-county-1905-page-681"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

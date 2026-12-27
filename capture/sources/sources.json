@@ -10997,5 +10997,25 @@
   "url": "https://archive.org/details/populationschedu029unit/page/n352",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓎ",
+  "name": "1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, enumeration district 24, page 31, lines 42-49. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1880-06-24",
+  "viewed": "December 27, 2026",
+  "doc": "1880-06-24-census-monitor-arnold",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   32,
+   33,
+   16
+  ],
+  "url": "https://archive.org/details/10thcensus0571unit/page/n774/mode/1up",
+  "note": "",
+  "covers": []
  }
 ]

@@ -1,0 +1,60 @@
+[
+ {
+  "child": "16",
+  "parent": "John G. Arnold",
+  "role": "father",
+  "dates": "June 1880",
+  "place": "Monitor Township, Bay County, Michigan",
+  "source": "1880 U.S. census, Monitor, Bay County, ED 24, family 291, lines 42-49 (T9 reel 571, frame n774)",
+  "url": "https://archive.org/details/10thcensus0571unit/page/n774/mode/1up",
+  "image": "research/runs/2026-12-27-open-ends/bavarians/1880-monitor-arnoldt-george-second-household.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/bavarians/1880-monitor-arnoldt-george-second-household-crop.jpg",
+  "words": "Arnoldt George 50 / Barbary, Wife, 50 / Margret, Daughter, 25 / Barbary, Daughter, 19 / George, Son, 18 / Mary, Daughter, 16 / Annie, Daughter, 15 / Meichael, Son, 13; parents born Prussia",
+  "translation": "",
+  "matches": [
+   "wife Barbara",
+   "children Margaret, Barbara, George, Mary, Annie and Michael, as in Bangor in 1870"
+  ],
+  "rival": "The West Bay City family of June 5, 1880 (George 51, Anna B. 52, Margaretta 22, Elisabeth 20, Anna 14, John 12), which fits the birth dates better",
+  "grade_suggested": "unresolved",
+  "why": "A caution about which census page is ours, not about the parent. One family counted twice, or two George Arnolds. The proven link rests on the 1905 history and the marriage index."
+ },
+ {
+  "child": "34",
+  "parent": "Katherine Reussing",
+  "role": "mother",
+  "dates": "June 28, 1880",
+  "place": "Monitor Township, Bay County, Michigan",
+  "source": "1880 U.S. census, Monitor, Bay County, ED 24, family 326, lines 46-47 (T9 reel 571, frame n779)",
+  "url": "https://archive.org/details/10thcensus0571unit/page/n779/mode/1up",
+  "image": "research/runs/2026-12-27-open-ends/bavarians/1880-monitor-kolb-mike-and-kate.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/bavarians/1880-monitor-kolb-mike-and-kate-crop.jpg",
+  "words": "Kolp Meike 52 / Kate, Wife, 62",
+  "translation": "",
+  "matches": [
+   "next door to Thomas and Margret Kolp"
+  ],
+  "rival": "A first wife, if the 1860 mark for a marriage that year is right",
+  "grade_suggested": "probable",
+  "why": "No change. States only that Kate was Mike's wife. Nothing on mother or stepmother."
+ },
+ {
+  "child": "70",
+  "parent": "Andreas Gerhäuser",
+  "role": "father",
+  "dates": "June 1880",
+  "place": "Kochville Township, Saginaw County, Michigan",
+  "source": "1880 U.S. census, Kochville, Saginaw County, ED 312, family 103, lines 20-25, and family 109, lines 14-17 (T9 reel 602, frames n535 and n536)",
+  "url": "https://archive.org/details/10thcensus0602unit/page/n535/mode/1up",
+  "image": "research/runs/2026-12-27-open-ends/bavarians/1880-kochville-gerhaeuser-andreas.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/bavarians/1880-kochville-gerhaeuser-andreas-crop.jpg",
+  "words": "Gerhaiser Andrew 56, farmer, Bavaria / Barbara, Wife, 53 / George, Son, 21 / John, Son, 17 / Mary, Daughter, 14 / Frederick, Son, 11",
+  "translation": "",
+  "matches": [
+   "George Gerhauser, 44, farmer, Bavaria, six families on (frame n536)"
+  ],
+  "rival": "George could be a cousin or nephew instead of a brother",
+  "grade_suggested": "possible",
+  "why": "No change. No parent or in-law in either house. Brothers is still a guess."
+ }
+]

@@ -374,7 +374,7 @@
   "date": "1870-06-11",
   "title": "Arnold family lines, close up",
   "kind": "Census",
-  "text": "A close-up of the Arnold family in 1870. The census taker drew a bracket beside two of the children and wrote \"twins.\"",
+  "text": "A close-up of the Arnold family in 1870. The census taker drew a bracket beside two of the children and wrote \"twins.\" The girl is Barbara. The boy's name is hard to read. The 1905 county history names a son Michael who died, and he may be this twin.",
   "people": [
    32,
    33,
@@ -419,7 +419,7 @@
   "date": "1880-06-05",
   "title": "The Arnolds in West Bay City",
   "kind": "Census",
-  "text": "The 1880 census page with George Arnold, 51, a farmer, his wife Anna B., 52, three daughters and their son John, 12. The Arnolds are the last family on the page. Many of their neighbors worked in mills.",
+  "text": "The 1880 census page with George Arnold, 51, a farmer, his wife Anna B., 52, three daughters and their son John, 12. The Arnolds are the last family on the page. Many of their neighbors worked in mills. \"Elisabeth\" is probably Barbara E., under her middle name. The family was counted a second time that month, on a farm in Monitor Township.",
   "people": [
    32,
    33,
@@ -464,7 +464,7 @@
   "date": "1880-06-05",
   "title": "Arnold family in 1880, close up",
   "kind": "Census",
-  "text": "A close-up of the Arnold family. George and Anna were both born in Bavaria, and all the children listed were born in Michigan.",
+  "text": "A close-up of the Arnold family. George and Anna were both born in Bavaria, and all the children listed were born in Michigan. \"Elisabeth\" is probably Barbara E., under her middle name. The family was counted a second time that month, on a farm in Monitor Township.",
   "people": [
    32,
    33,
@@ -10917,5 +10917,50 @@
   "original": "",
   "english": "",
   "unsure": ""
+ },
+ {
+  "file": "1880-06-24-census-monitor-arnold.jpg",
+  "date": "1880-06-24",
+  "title": "The Arnolds counted again, in Monitor",
+  "kind": "Census",
+  "text": "Nineteen days after the census found the Arnolds in West Bay City, another census taker wrote down the same family on a farm in Monitor Township. The county history of 1905 names the six children who grew up: Margaret, Barbara, George, Maria, Anna and John Michael. All six are here. The census taker made John Michael 13, though he was about to turn 12, and put Prussia for Bavaria.",
+  "people": [
+   32,
+   33,
+   16
+  ],
+  "place": "Monitor Township, Bay County, Michigan",
+  "source": "1880 U.S. census, Bay County, Michigan, National Archives microfilm T9, reel 571, enumeration district 24, page 31, lines 42-49. Internet Archive",
+  "url": "https://archive.org/details/10thcensus0571unit/page/n774/mode/1up",
+  "licence": "U.S. government record, public domain. The Internet Archive item shows no licence statement of its own.",
+  "regions": [
+   {
+    "label": "The Arnold family",
+    "note": "Family 291, lines 42 to 49. The name is written Arnoldt.",
+    "x": 0.039,
+    "y": 0.5589,
+    "w": 0.9416,
+    "h": 0.4084
+   },
+   {
+    "label": "Michael, 13",
+    "note": "John Michael Arnold, already down as a farmer.",
+    "x": 0.0909,
+    "y": 0.9061,
+    "w": 0.8896,
+    "h": 0.0653
+   },
+   {
+    "label": "Place and date",
+    "note": "Monitor Township, June 24, 1880.",
+    "x": 0.1688,
+    "y": 0.3267,
+    "w": 0.7273,
+    "h": 0.1511
+   }
+  ],
+  "original": "42 Arnoldt George, W, M, 50, farmer, Prussia\n43 Barbary, W, F, 50, wife, keeping house, Prussia\n44 Margret, W, F, 25, daughter, Michigan\n45 Barbary, W, F, 19, daughter, Michigan\n46 George, W, M, 18, son, farmer, Michigan\n47 Mary, W, F, 16, daughter, Michigan\n48 Annie, W, F, 15, daughter, Michigan\n49 Meichael, W, M, 13, son, farmer, Michigan",
+  "english": "",
+  "unsure": "That this is the same family is our conclusion. The names of the children match the 1905 history one by one. The ages are off by a year or more, and Barbara is 19 where we would expect about 22."
  }
 ]
