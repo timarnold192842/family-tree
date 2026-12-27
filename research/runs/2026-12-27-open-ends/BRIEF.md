@@ -43,3 +43,7 @@ Goal: prove or break the links that hold up the most people, then push lines fur
 - Write `notes.md` as you go, so nothing is lost if you stop. Use the real clock (`date`) for any time you write down.
 - Stop only your own processes, by their process number. Never stop anything by name.
 - Never use OpenStreetMap's Nominatim. The Library of Congress was refusing us yesterday: one try, then leave it.
+
+**Name indexes, found today:** the Internet Archive has the census Soundex cards on film, as separate items: `soundex1880..`, `soundex1900..`, `soundex1910..`, `soundex1920..`, then the state (`soundex1900mi181`). Search the API for `identifier:soundex1900ga*` and ask for `volume`, which lists the codes on each roll. 1880 covers only homes with a child of 10 or under. Baltimore arrivals, 1820 to 1897: `indextopassenger0001ciar` to `0171ciar`. Use these before reading a county page by page. Download no software or models.
+
+**Closed, December 27:** the Cornwall OPC Database (cornwall-opc-database.org). Its robots.txt now bars Claude agents. Don't open it. Always read a site's robots.txt by itself, before any other request.

@@ -149,7 +149,7 @@
    "Pomerening",
    "Matilda J. Pomerening",
    "1867–1963",
-   "Mother of Alma. She was born in Germany in November 1867 and came to America in 1887, 1891 or 1893. She told each census something different. She married Herman about 1894, and they had at least seven children. By the tree's dates, she lived to about 95.",
+   "Mother of Alma. She was born in Germany in November 1867 and came to America in 1887, 1891 or 1893. She told each census something different. A Mathilde of 22 with a surname like Pommeranning landed at Baltimore in June 1890, with a Ferdinand, 50, on the next line. If that was her, he may have been her father. We have no record that gives her maiden name. It comes from the family's online tree. She married Herman about 1894, and they had at least seven children. By the tree's dates, she lived to about 95.",
    0
   ],
   [
@@ -285,7 +285,7 @@
    "",
    "August Draves",
    "1837–1895",
-   "Father of Herman. By the tree's dates, he died in Beaver Township, Michigan, in February 1895.",
+   "Father of Herman. By the tree's dates, he died in Beaver Township, Michigan, in February 1895. The tree has him landing in New York in 1854, but that can't be right: his children were born in Germany from 1867 to 1883.",
    0
   ],
   [
@@ -333,7 +333,7 @@
    "",
    "Michael Zoellman",
    "1826–1910",
-   "Father of Florentine, and also written Zachman. The tree has him landing in New York from Bremen on March 3, 1873, but he died in Merritt Township, Bay County, on January 27, 1910. His certificate gives his father only as M. Zoellman. The doctor gave the cause as old age.",
+   "Father of Florentine, and also written Zachman. He landed in New York from Bremen on March 3, 1873, with Andres, 16, probably a son. He died in Merritt Township, Bay County, on January 27, 1910. His certificate gives his father only as M. Zoellman. The doctor gave the cause as old age.",
    0
   ],
   [
@@ -4483,6 +4483,14 @@
   "ᓕ": [
    "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 27",
    "https://archive.org/details/beitragekirchengeschichte121418981899/page/n234"
+  ],
+  "ᓖ": [
+   "Passenger list of the ship Rhein, Baltimore, June 20, 1890, sheets 4 and 6, numbers 178, 317 and 318. National Archives microfilm M255, reel 47. Internet Archive",
+   "https://archive.org/details/passengerlis18200047unit/page/n398/mode/1up"
+  ],
+  "ᓗ": [
+   "Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157, numbers 178 and 179. National Archives microfilm M237, reel 372. Internet Archive",
+   "https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up"
   ]
  },
  "REC": {
@@ -8505,7 +8513,7 @@
   ],
   "42": [
    3,
-   "ъщ"
+   "ъщᓗ"
   ],
   "43": [
    3,
@@ -9317,7 +9325,7 @@
   ],
   "19": [
    2,
-   "ᑒᑓᑥᒼ"
+   "ᑒᑓᑥᒼᓖ"
   ],
   "38": [
    2,
@@ -13420,12 +13428,12 @@
   ],
   "38": [
    1,
-   "The online tree gives this link, but it's probably wrong. A Matilda Pomerening was 17 in 1880, in Ecorse. Ours would have been 12, and she told three censuses she came in 1887 or later. An August and Minnie Pomaranky, in Homer in 1900, had come in 1874. They may be the same couple as in Ecorse, but the wife's name and age don't match.",
+   "The online tree gives this link, but it's probably wrong. A Matilda Pomerening was 17 in 1880, in Ecorse. Ours would have been 12, and she told three censuses she came in 1887 or later. An August and Minnie Pomaranky, in Homer in 1900, had come in 1874. They may be the same couple as in Ecorse, but the wife's name and age don't match. A Ferdinand Pomerening, who landed with a Mathilde of the right age in 1890, is a better guess.",
    "Herman Draves and Matilda's marriage record, Bay County, about 1894, naming her parents."
   ],
   "39": [
    1,
-   "The online tree gives this link, but it's probably wrong. A Matilda Pomerening was 17 in 1880, in Ecorse. Ours would have been 12, and she told three censuses she came in 1887 or later. An August and Minnie Pomaranky, in Homer in 1900, had come in 1874. They may be the same couple as in Ecorse, but the wife's name and age don't match.",
+   "The online tree gives this link, but it's probably wrong. A Matilda Pomerening was 17 in 1880, in Ecorse. Ours would have been 12, and she told three censuses she came in 1887 or later. An August and Minnie Pomaranky, in Homer in 1900, had come in 1874. They may be the same couple as in Ecorse, but the wife's name and age don't match. A Ferdinand Pomerening, who landed with a Mathilde of the right age in 1890, is a better guess.",
    "Herman Draves and Matilda's marriage record, Bay County, about 1894, naming her parents."
   ],
   "40": [
@@ -13455,7 +13463,7 @@
   ],
   "45": [
    3,
-   "Martha was William Grigg's wife in the 1880 census, with Ernest, 4, in the house. The census gives his relationship to William only.",
+   "In 1880 Ernest, 4, is William Grigg's son, and Martha is William's wife. In 1910 the census marks both of them as in a first marriage, 44 years long, and Ernest was born ten years into it. Martha said she had borne seven children. The censuses name eight as William's, but one of those, Thomas, was probably a nephew. No page calls Ernest her son outright.",
    "Ernest's death or marriage record, naming his mother."
   ],
   "46": [

@@ -25,3 +25,15 @@ The list from last night still stands: `../2026-12-26-keystones/needs-tim.md`. N
   2. Raab, Regesten, volume 2. In the index at the end, look up Wallengrün, Dröswein, Thierbach, Unterreichenau and Freund. https://www.digitale-sammlungen.de/view/bsb11836192?page=306,307 If it offers a PDF, save it in the inbox and we can search it here.
   3. Leipzig University students, 1559 to 1634: Undeutsch, Nagler, Hadlich, and Pausa in the place index. http://nbn-resolving.de/urn:nbn:de:hbz:061:1-494170 (not tested)
 - **Archion, Pausa:** the baptism of Simon Nagler, October 20, 1588 by the tree. Is the mother Anna?
+
+- **GenealogyBank, Bay City Times: perhaps the quickest proof of William Grigg's parents (44 to 88 and 89).** Obituaries of Robert Grigg, Merritt, August 26 to 30, 1921, and Anna De Graw, March 28 to 31, 1923. Look for "brother, William Grigg." Their death certificates already name Robert and Mary Ann as their parents. Then William himself, January 21 to 24, 1929, and Martha, October 14 to 17, 1929.
+- **Internet Archive, free loan with an account:** County Marriage Registers of Ontario, volume 27, Middlesex. Grigg, Griggs or Gregg, and Erwin, Irwin or Ervin, 1866 to 1867. https://archive.org/details/countymarriagere0027vari
+- **1891 census of Canada, Caradoc, division 1, page 40, lines 2 to 5:** where were Jane McIntyre Erwin's parents born, Ireland or Scotland?
+- **Kai Hering, a letter:** the exact words of the 1583 tax register for the mill at Wallengrün. Does it say "Jobst Undeutschs Söhne"? And is there a Simon Undeutsch at Wallengrün in the lists of 1542, 1551 or 1576?
+- **Archion, Thierbach church book:** the burial of Gall Undeutsch, early 1619, and of his widow, and the baptisms of his children, about 1583 to 1600.
+
+- **Matilda Draves's parents, now with a name to look for.** Ancestry, "Michigan, Marriage Records, 1867-1952", film 53: Herman Draves and Matilda, Bay County, March 10, 1895 by the tree. Is her father **Ferdinand** Pomerening? On the same film: Herman Pommering and Augusta Stroschein, about 1895. Same parents?
+- **Ancestry, "Hamburg Passenger Lists", August 30, 1873, Band 022, page 673:** who sailed with Florentine Zoellman (21)? Copy every name, age and the home village ("Liebowitz").
+
+- **Cornwall, a library or HathiTrust:** Phillimore, *Cornwall Parish Registers: Marriages*, volume 16 (Thomas Hawken and Ann Morrish, St Columb Major, August 4, 1792; Richard Hawken and Elizabeth Hicks, St Petrock Minor, 1763) and volume 14 (Jonathan Coad and Dorothy Thomas, St Columb Minor, 1770).
+- **Trelavour, the Griggs' farm, in the Middle Ages:** https://archive.org/details/cornishlandsofar0000unse (free loan with an account). In the index: Trelavour, Gregory, Grigor, Grigg. A John Gregory held it about 1480. Did Gregory become Grigg? Only a guess.

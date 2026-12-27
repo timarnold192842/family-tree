@@ -1,0 +1,63 @@
+[
+ {
+  "child": "19",
+  "parent": "Ferdinand Pomerening (Pommranning)",
+  "role": "father",
+  "dates": "June 20, 1890",
+  "place": "Bremen to Baltimore, ship Rhein",
+  "source": "Passenger lists of vessels arriving at Baltimore, 1820-1891 (National Archives M255), reel 47, ship Rhein, June 20, 1890, sheet 6, nos. 317 and 318",
+  "url": "https://archive.org/details/passengerlis18200047unit/page/n398/mode/1up",
+  "image": "research/runs/2026-12-27-open-ends/bay-arrivals/1890-baltimore-rhein-pommranning-mathilde-ferdinand.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/bay-arrivals/1890-baltimore-rhein-pommranning-mathilde-ferdinand-crop.jpg",
+  "words": "317 Mathilde Pommranning 22 f Servant Prussia / 318 Ferdinand \" 50 m Laborer. The list states no relationship.",
+  "translation": "",
+  "matches": [
+   "age 22 in June 1890 fits a birth in November 1867",
+   "she told the 1900 census she came in 1891",
+   "the family tree already cites June 20, 1890, Baltimore, for her",
+   "Hermann Pomerening, 25, on the same ship, sheet 4, no. 178, was going to Michigan"
+  ],
+  "rival": "August Pomerening of Ecorse (38), who had a Matilda, 17, in 1880: wrong age, already here. Another Mathilde Pommering, 22, landed June 18, 1889, with Aug., 28: very probably the married couple in Ann Arbor in 1900.",
+  "grade_suggested": "possible",
+  "why": "Name, age and year fit, and she traveled with a man old enough to be her father. But no relationship is written, he could be an uncle, she also gave 1887 and 1893, and nothing ties this girl to Herman Draves. Her marriage record of March 1895 should settle it."
+ },
+ {
+  "child": "19",
+  "parent": "August Christian Christlieb Pommerening",
+  "role": "father",
+  "dates": "1880 to 1890",
+  "place": "Ecorse, Wayne County; Baltimore",
+  "source": "1880 U.S. census, Ecorse, ED 250, family 331, set against the Baltimore list above",
+  "url": "https://archive.org/details/10thcensus0609unit/page/n722/mode/1up",
+  "image": "research/runs/2026-12-26-keystones/michigan/1880-ecorse-pomerening-august-matilda-17.jpg",
+  "crop": "research/runs/2026-12-26-keystones/michigan/1880-ecorse-pomerening-august-matilda-17-crop.jpg",
+  "words": "1880: Matilda, Daughter, 17, in the house of August Pomerening",
+  "translation": "",
+  "matches": [
+   "name only"
+  ],
+  "rival": "Ferdinand Pomerening, 50, who landed with a Mathilde, 22, in 1890",
+  "grade_suggested": "unresolved",
+  "why": "Evidence against the link. The Ecorse girl was born about 1863 and was here by 1880. The tree gives our Matilda a landing in 1890 as well. No record we have read names August as father of Matilda Draves. If the marriage record names someone else, mark it disproven, with 39 and everyone behind them."
+ },
+ {
+  "child": "21",
+  "parent": "Michael Zoellman",
+  "role": "father",
+  "dates": "March 3, 1873",
+  "place": "Bremen to New York, bark Marco Polo",
+  "source": "Passenger lists of vessels arriving at New York, 1820-1897 (National Archives M237), reel 372, list 157, nos. 178 and 179",
+  "url": "https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up",
+  "image": "research/runs/2026-12-27-open-ends/bay-arrivals/1873-new-york-marco-polo-zoellmann-michael-andres.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/bay-arrivals/1873-new-york-marco-polo-zoellmann-michael-andres-crop.jpg",
+  "words": "178 Michael Zoellmann 47 m labourer Germany / 179 Andres do 16 m",
+  "translation": "",
+  "matches": [
+   "age 47 fits April 1826",
+   "1873, as in the 1900 census"
+  ],
+  "rival": "",
+  "grade_suggested": "possible",
+  "why": "No change to the grade. It confirms his arrival, but Florentine is not with him. The Hamburg list of August 30, 1873, page 673, attached to her in the tree, should show who she traveled with."
+ }
+]

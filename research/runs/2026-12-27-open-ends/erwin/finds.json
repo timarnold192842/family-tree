@@ -1,0 +1,97 @@
+[
+ {
+  "child": "22",
+  "parent": "Martha J. Erwin (45)",
+  "role": "mother",
+  "dates": "married about 1866; Ernest born May 1876",
+  "place": "Merritt Township, Bay County, Michigan",
+  "source": "1910 U.S. census, Merritt Township, Bay County, Michigan, enumeration district 61, sheet 1A, family 12, lines 48 to 50 (T624 reel 636), read with the 1900 census (family 51) and the 1880 census (ED 30, page 18, lines 7 to 14)",
+  "url": "https://archive.org/details/13thcensus1910po636unit/page/n905/mode/1up",
+  "image": "research/runs/2026-12-27-open-ends/erwin/1910-merritt-william-martha-ernest.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/erwin/1910-merritt-william-martha-ernest-crop.jpg",
+  "words": "William, Head, 68, M1, 44; Martha, Wife, 64, M1, 44, 7 [born], 7 [living]; Ernest, Son, 34, Wd, [mother born] Can-English",
+  "translation": "",
+  "matches": [
+   "First marriage for both, 44 years in 1910, so before Ernest's birth",
+   "1900 also: 7 born, 7 living",
+   "Exactly seven children by name: Sarah, Elizabeth, Anna, William, Ernest, Dolly, Nettie",
+   "Ernest's mother born in Canada in 1880, 1900 and 1910"
+  ],
+  "rival": "An earlier wife of William: ruled out by M1 and 44 years. An eighth child, Thomas, 6 in 1880, is probably the nephew Thomas R. Hawes of 1900.",
+  "grade_suggested": "proven",
+  "why": "No single line says 'son of Martha'. The count and the marriage together do. Depends on reading M1, 44, 7 and 7: check blind."
+ },
+ {
+  "child": "44",
+  "parent": "Robert Grigg (88) and Mary Ann Meager (89)",
+  "role": "father",
+  "dates": "",
+  "place": "Caradoc, Ontario",
+  "source": "Nothing new found",
+  "url": "",
+  "image": "",
+  "crop": "",
+  "words": "",
+  "translation": "",
+  "matches": [],
+  "rival": "William, son of John and Hannah (see December 26 notes)",
+  "grade_suggested": "probable",
+  "why": "No open record names William with either parent. Marriage about 1866 or an obituary of Robert (1921) or Anna De Graw (1923) would settle it."
+ },
+ {
+  "child": "45",
+  "parent": "George Erwin Jr. (90) and Jane McIntyre (91)",
+  "role": "father",
+  "dates": "",
+  "place": "Caradoc, Ontario",
+  "source": "No new record of the link. Farm: 1878 atlas, page 58; voters' list 1881, page 4",
+  "url": "https://archive.org/details/McGillLibrary-rbsc_county-atlas-maps-middlesex_elfG1148M5H31878-22647/page/n70/mode/1up",
+  "image": "research/runs/2026-12-27-open-ends/erwin/1878-caradoc-atlas-map.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/erwin/1878-caradoc-atlas-map-crop-george-erwin.jpg",
+  "words": "George Erwin (map label; states no relationship)",
+  "translation": "",
+  "matches": [
+   "Lot 14, Range 1 South, as in the censuses by Cobban's transcript"
+  ],
+  "rival": "George Erwin of Stanley Township, Huron County",
+  "grade_suggested": "probable",
+  "why": "Rests on the 1929 death certificate plus transcripts. The 1851 and 1861 census pages would firm it up."
+ },
+ {
+  "child": "90",
+  "parent": "George Erwin Sr. (180) and Jane (181)",
+  "role": "father",
+  "dates": "came about 1829",
+  "place": "Caradoc, Ontario; Ireland",
+  "source": "1901 census of Canada, Caradoc, division 1, page 5, James Cobban's transcript",
+  "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=6466&lang=en-US",
+  "image": "",
+  "crop": "",
+  "words": "",
+  "translation": "",
+  "matches": [
+   "Same township",
+   "Elizabeth born in Canada about 1830 fits arrival in 1829"
+  ],
+  "rival": "",
+  "grade_suggested": "possible",
+  "why": "No record states he was the son."
+ },
+ {
+  "child": "91",
+  "parent": "Andrew McIntyre (182) and Margaret Covel (183)",
+  "role": "father",
+  "dates": "",
+  "place": "",
+  "source": "None",
+  "url": "",
+  "image": "",
+  "crop": "",
+  "words": "",
+  "translation": "",
+  "matches": [],
+  "rival": "Jane's 1911 death entry gives her mother as Jane McIntyre (transcript). An Andrew McIntyre in Dunwich, 1844, has no known tie.",
+  "grade_suggested": "unresolved",
+  "why": "No record names either of them as her parent."
+ }
+]

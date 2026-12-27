@@ -501,7 +501,7 @@
   "date": "1880-06-17",
   "title": "The Griggs in Merritt Township",
   "kind": "Census",
-  "text": "The 1880 census page with William Grigg, 39, a farmer born in England, his Canadian-born wife Martha and six children. Ernest, written \"Ernst,\" is 4. The three oldest children were born in Canada and the three youngest in Michigan, which dates the move to between about 1871 and 1874.",
+  "text": "The 1880 census page with William Grigg, 39, a farmer born in England, his Canadian-born wife Martha and six children. Ernest, written \"Ernst,\" is 4. The three oldest children were born in Canada and the page says the three youngest were born in Michigan, which dates the move to between about 1871 and 1874.",
   "people": [
    44,
    45,
@@ -547,7 +547,7 @@
   ],
   "original": "7 Grigg, William, W, M, 39, farmer, born England\n8 Martha, W, F, 34, wife, housekeeping, born Canada\n9 Sarah E, W, F, 13, daughter, at home, Canada\n10 Elizabeth A, W, F, 11, daughter, Canada\n11 Anna, W, F, 9, daughter, Canada\n12 William, W, M, 6, son, Mich (bracketed with Thomas)\n13 Thomas, W, M, 6, son, Mich\n14 Ernst, W, M, 4, son, Mich",
   "english": "",
-  "unsure": "The page letter is not visible. The bracket beside William and Thomas has no note."
+  "unsure": "The page letter is not visible. A bracket joins William and Thomas, both 6, as if they were twins. But Martha later said she had seven children, not eight, and in 1900 a nephew, Thomas R. Hawes, 26, was living with them. The Thomas here was probably that nephew."
  },
  {
   "file": "1880-06-17-census-grigg-family.jpg",
@@ -11114,5 +11114,67 @@
   "original": "Ego Georgius Naglerus Pausensis Variscus natus piis et honestis parentibus patre Johanne eius loci consule, matre Anna, Anno salutis 1566 in uigilia ascensionis ... O. Aeg. Hunnius 1. September 1600.",
   "english": "I, Georg Nagler of Pausa in the Vogtland, was born of godly and honest parents, my father Johannes, mayor of that place, and my mother Anna, in the year of salvation 1566 on the eve of Ascension Day ... Ordained by Aegidius Hunnius, September 1, 1600.",
   "unsure": "This is a printed copy, made about 1900. It names the mother of Georg, not of Lorenz."
+ },
+ {
+  "file": "1890-06-20-ship-rhein-mathilde-ferdinand.jpg",
+  "date": "1890-06-20",
+  "title": "Mathilde, 22, and Ferdinand, 50",
+  "kind": "Passenger list",
+  "text": "The ship Rhein reached Baltimore from Bremen on June 20, 1890. Mathilde \"Pommranning,\" 22, a servant, is on the list, and the next line is Ferdinand, 50, a laborer, with the same surname. She may be our Matilda, who told one census she came in 1891. If so, Ferdinand could be her father. On another sheet Hermann Pomerening, 25, was on his way to Michigan.",
+  "people": [
+   19
+  ],
+  "place": "Baltimore, Maryland",
+  "source": "Passenger list of the ship Rhein, Baltimore, June 20, 1890, sheets 4 and 6, numbers 178, 317 and 318. National Archives microfilm M255, reel 47. Internet Archive",
+  "url": "https://archive.org/details/passengerlis18200047unit/page/n398/mode/1up",
+  "licence": "U.S. government record, public domain. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Mathilde and Ferdinand",
+    "note": "Numbers 317 and 318. Two little marks under her surname repeat it for him.",
+    "x": 0.0556,
+    "y": 0.18,
+    "w": 0.5556,
+    "h": 0.2455
+   },
+   {
+    "label": "Hermann, bound for Michigan",
+    "note": "Number 178, on another sheet.",
+    "x": 0.0278,
+    "y": 0.66,
+    "w": 0.8333,
+    "h": 0.136
+   }
+  ],
+  "original": "317 Mathilde Pommranning, 22, f, Servant\n318 Ferdinand \", 50, m, Laborer\n\n178 Hermann Pomerening, 25, m, Labor[er], Michigan",
+  "english": "",
+  "unsure": "The list doesn't say how any of them were related, and nothing ties this Mathilde to Herman Draves. The middle of the surname is hard to read. A rival, Mathilde Pommering, 22, landed at Baltimore a year earlier, but she seems to have been the wife of an August in Ann Arbor."
+ },
+ {
+  "file": "1873-03-03-bark-marco-polo-michael-zoellmann.jpg",
+  "date": "1873-03-03",
+  "title": "Michael Zoellmann and Andres, 16",
+  "kind": "Passenger list",
+  "text": "The bark Marco Polo reached New York from Bremen on March 3, 1873. Michael Zoellmann, 47, a laborer, was in steerage with Andres, 16. No wife or daughters are with them. By the family tree, Florentine left Hamburg that August.",
+  "people": [
+   42
+  ],
+  "place": "New York",
+  "source": "Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157, numbers 178 and 179. National Archives microfilm M237, reel 372. Internet Archive",
+  "url": "https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up",
+  "licence": "U.S. government record, public domain. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Michael and Andres",
+    "note": "\"do\" means ditto: the same surname.",
+    "x": 0.04,
+    "y": 0.5109,
+    "w": 0.66,
+    "h": 0.337
+   }
+  ],
+  "original": "178 Michael Zoellmann, 47, m, labourer, Germany\n179 Andres do, 16, m",
+  "english": "",
+  "unsure": "The list doesn't say that Andres was his son. Our Michael would have been 46."
  }
 ]

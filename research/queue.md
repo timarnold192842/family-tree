@@ -15,7 +15,7 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 
 - [ ] **Q12. Sweden, when the images are back.** Test https://lbiiif.riksarkivet.se/arkis!F0007974_00065/full/max/0/default.jpg. Then follow `research/runs/2026-12-26-deeper-lines/sweden/notes.md`, Rudskoga first.
 - [x] **Q13. (Done: the estate is in no. 007, folios 106 to 112.) Pausa town book no. 008 (1692 to 1694),** page by page, for Wolfgang Hase's estate. Then no. 005, folios 100 and 104. Saxon State Archive, slowly.
-- [ ] **Q14. Mühltroff books nos. 058 and 059,** page by page, for the father of Gall and Jacob Undeutsch.
+- [ ] **Q14. (Running, second helper.) Mühltroff books nos. 058 and 059,** page by page, for the father of Gall and Jacob Undeutsch.
 - [x] **Q15. (Done: Pete Powell's possible father found. John Lee not found in Bartow or Cherokee.) Census film on the Internet Archive:** John Lee, about 9, in 1870; Pete Powell as a boy, 1850 and 1860, Walker County; Benjamin Slaton, 1850 and 1860, DeKalb County, Alabama.
 - [x] **Q16. (Done December 26. 6152 is proven, by an agreement of 1696.) Hans Zisch's will of 1687** (Pausa no. 006, folio 383) needs a blind second reading. It could prove 6152.
 
@@ -41,12 +41,12 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 and 1880, seven stories (six are up). Q14 follows Q20, because both use the Saxon archive.
 
 - [x] **Q22. Second look at last night's work.** Every link, caption and story added on December 26 and 27, against its scan, by a reader who didn't write it. No websites.
-- [ ] **Q23. (Running.) Bay County arrivals.** August Draves (36), Caroline Rezek (37), Michael Zoellman and Susanna Maschke (42, 43), Frederick Kleinert (46), Sophia Arndt (41). The 1870 to 1910 censuses on film: arrival years, parents or in-laws in the house, neighbors from the same village. Who were Matilda's people, if not the Pomerenings?
+- [x] **Q23. (Done: Ferdinand Pomerening, possible.) Bay County arrivals.** August Draves (36), Caroline Rezek (37), Michael Zoellman and Susanna Maschke (42, 43), Frederick Kleinert (46), Sophia Arndt (41). The 1870 to 1910 censuses on film: arrival years, parents or in-laws in the house, neighbors from the same village. Who were Matilda's people, if not the Pomerenings?
 - [x] **Q24. (Done: no proof. A Posey lead in North Carolina.) The Countrymans, Crows and Poseys.** John F. Countryman (k100) in 1880: alive elsewhere? Peter Crow's house in Rabun County, 1850. Posey, Yarbrough and Crow in Cass County, 1840. John T. Posey (k98) before Georgia.
 - [ ] **Q25. (Running.) The Slatons and Powells.** Benjamin Slaton's neighbors Stephen and William, and Elisha Slaton in 1820 and 1830. Lewis Powell in 1830 and 1840. Newton Powell, who lived two doors from Sevier in 1870, as a boy. Jackson County, Alabama, 1850.
 - [x] **Q26. (Done: not on the Internet Archive. Links on Tim's list. Two Nagler mothers found.) Undeutsch in old print.** Raab's Regesten, volume 2, and "Das Amt Plauen" (1506), if a free copy is open to us: Veit, Hans of Dröswein, Jobst.
-- [ ] **Q27. (Running.) The Erwins and McIntyres (180 to 183),** and Robert Grigg in Ontario: printed county histories and directories on the Internet Archive.
+- [x] **Q27. (Done: no new proof.) The Erwins and McIntyres (180 to 183),** and Robert Grigg in Ontario: printed county histories and directories on the Internet Archive.
 - [x] **Q28. (Done: 21 pictures, two homes.) More pictures of places.** The Cartersville mines (U.S. Geological Survey, Professional Paper 224), the 1940 census maps of Bartow and Chattanooga, Bay City directories page by page for addresses.
 - [ ] **Q29. Stories, third batch.** What the settlers found at Frankenlust (from the 1852 and 1853 newsletters), how the Klan case ended, Mallie's 34 years at the Rebel Drive-In (22), the granddaughters go to law (23).
-- [ ] **Q30. The Griggs before St Dennis.** St Austell registers in print, and the Osborne and Law marriage licence of July 27, 1721.
+- [x] **Q30. (Done: no earlier generation.) The Griggs before St Dennis.** St Austell registers in print, and the Osborne and Law marriage licence of July 27, 1721.
 - Every hour: Q12, Sweden. If the images come back, it goes to the front.

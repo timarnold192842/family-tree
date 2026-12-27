@@ -13570,6 +13570,39 @@
   "u": "We don't know how it ended. Later volumes may have the judgment."
  },
  {
+  "id": "1873-03-03-bark-marco-polo-michael-zoellmann",
+  "f": "documents/1873-03-03-bark-marco-polo-michael-zoellmann.jpg",
+  "t": "thumbs/1873-03-03-bark-marco-polo-michael-zoellmann.webp",
+  "w": 2200,
+  "h": 276,
+  "d": "1873-03-03",
+  "y": 1873,
+  "title": "Michael Zoellmann and Andres, 16",
+  "kind": "Passenger list",
+  "g": "Records",
+  "text": "The bark Marco Polo reached New York from Bremen on March 3, 1873. Michael Zoellmann, 47, a laborer, was in steerage with Andres, 16. No wife or daughters are with them. By the family tree, Florentine left Hamburg that August.",
+  "p": [
+   "42"
+  ],
+  "place": "New York",
+  "src": "Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157, numbers 178 and 179. National Archives microfilm M237, reel 372. Internet Archive",
+  "url": "https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up",
+  "lic": "U.S. government record, public domain. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Michael and Andres",
+    "\"do\" means ditto: the same surname.",
+    0.04,
+    0.5109,
+    0.66,
+    0.337
+   ]
+  ],
+  "o": "178 Michael Zoellmann, 47, m, labourer, Germany\n179 Andres do, 16, m",
+  "e": "",
+  "u": "The list doesn't say that Andres was his son. Our Michael would have been 46."
+ },
+ {
   "id": "1873-08-25-baptism-theresia-pultz",
   "f": "documents/1873-08-25-baptism-theresia-pultz.jpg",
   "t": "thumbs/1873-08-25-baptism-theresia-pultz.webp",
@@ -13876,6 +13909,32 @@
   "src": "New York Exhibition, 1853, from Frank Leslie's Historical Register, edited by Frank Norton, printed 1877",
   "url": "https://commons.wikimedia.org/wiki/File:New_York_Crystal_Palace,_The_American_Industrial_Exhibition,_1853.jpg",
   "lic": "Public domain",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "1878-caradoc-atlas-george-erwin-farm",
+  "f": "documents/1878-caradoc-atlas-george-erwin-farm.jpg",
+  "t": "thumbs/1878-caradoc-atlas-george-erwin-farm.webp",
+  "w": 1200,
+  "h": 825,
+  "d": "1878",
+  "y": 1878,
+  "title": "George Erwin's farm in Ontario",
+  "kind": "Map",
+  "g": "The places",
+  "text": "Look at the top left. George Erwin's farm is on lot 14, with a house and an orchard drawn on it. His daughter Martha had grown up in this township and was in Michigan by then. Peter Portsmouth, two lots down, was married to George's sister Rachel, by one researcher's account.",
+  "p": [
+   "90",
+   "91",
+   "45"
+  ],
+  "place": "Caradoc Township, Middlesex County, Ontario",
+  "src": "Illustrated Historical Atlas of the County of Middlesex, Ontario, 1878, page 58. McGill University Library, on the Internet Archive",
+  "url": "https://archive.org/details/McGillLibrary-rbsc_county-atlas-maps-middlesex_elfG1148M5H31878-22647/page/n70/mode/1up",
+  "lic": "Printed in 1878. Public domain.",
   "r": [],
   "o": "",
   "e": "",
@@ -14257,7 +14316,7 @@
   "title": "The Griggs in Merritt Township",
   "kind": "Census",
   "g": "Records",
-  "text": "The 1880 census page with William Grigg, 39, a farmer born in England, his Canadian-born wife Martha and six children. Ernest, written \"Ernst,\" is 4. The three oldest children were born in Canada and the three youngest in Michigan, which dates the move to between about 1871 and 1874.",
+  "text": "The 1880 census page with William Grigg, 39, a farmer born in England, his Canadian-born wife Martha and six children. Ernest, written \"Ernst,\" is 4. The three oldest children were born in Canada and the page says the three youngest were born in Michigan, which dates the move to between about 1871 and 1874.",
   "p": [
    "44",
    "45",
@@ -14303,7 +14362,7 @@
   ],
   "o": "7 Grigg, William, W, M, 39, farmer, born England\n8 Martha, W, F, 34, wife, housekeeping, born Canada\n9 Sarah E, W, F, 13, daughter, at home, Canada\n10 Elizabeth A, W, F, 11, daughter, Canada\n11 Anna, W, F, 9, daughter, Canada\n12 William, W, M, 6, son, Mich (bracketed with Thomas)\n13 Thomas, W, M, 6, son, Mich\n14 Ernst, W, M, 4, son, Mich",
   "e": "",
-  "u": "The page letter is not visible. The bracket beside William and Thomas has no note."
+  "u": "The page letter is not visible. A bracket joins William and Thomas, both 6, as if they were twins. But Martha later said she had seven children, not eight, and in 1900 a nephew, Thomas R. Hawes, 26, was living with them. The Thomas here was probably that nephew."
  },
  {
   "id": "1880-06-17-census-grigg-family",
@@ -15146,6 +15205,47 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1890-06-20-ship-rhein-mathilde-ferdinand",
+  "f": "documents/1890-06-20-ship-rhein-mathilde-ferdinand.jpg",
+  "t": "thumbs/1890-06-20-ship-rhein-mathilde-ferdinand.webp",
+  "w": 2200,
+  "h": 473,
+  "d": "1890-06-20",
+  "y": 1890,
+  "title": "Mathilde, 22, and Ferdinand, 50",
+  "kind": "Passenger list",
+  "g": "Records",
+  "text": "The ship Rhein reached Baltimore from Bremen on June 20, 1890. Mathilde \"Pommranning,\" 22, a servant, is on the list, and the next line is Ferdinand, 50, a laborer, with the same surname. She may be our Matilda, who told one census she came in 1891. If so, Ferdinand could be her father. On another sheet Hermann Pomerening, 25, was on his way to Michigan.",
+  "p": [
+   "19"
+  ],
+  "place": "Baltimore, Maryland",
+  "src": "Passenger list of the ship Rhein, Baltimore, June 20, 1890, sheets 4 and 6, numbers 178, 317 and 318. National Archives microfilm M255, reel 47. Internet Archive",
+  "url": "https://archive.org/details/passengerlis18200047unit/page/n398/mode/1up",
+  "lic": "U.S. government record, public domain. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Mathilde and Ferdinand",
+    "Numbers 317 and 318. Two little marks under her surname repeat it for him.",
+    0.0556,
+    0.18,
+    0.5556,
+    0.2455
+   ],
+   [
+    "Hermann, bound for Michigan",
+    "Number 178, on another sheet.",
+    0.0278,
+    0.66,
+    0.8333,
+    0.136
+   ]
+  ],
+  "o": "317 Mathilde Pommranning, 22, f, Servant\n318 Ferdinand \", 50, m, Laborer\n\n178 Hermann Pomerening, 25, m, Labor[er], Michigan",
+  "e": "",
+  "u": "The list doesn't say how any of them were related, and nothing ties this Mathilde to Herman Draves. The middle of the surname is hard to read. A rival, Mathilde Pommering, 22, landed at Baltimore a year earlier, but she seems to have been the wife of an August in Ann Arbor."
  },
  {
   "id": "frankfurt-1891",

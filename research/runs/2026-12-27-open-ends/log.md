@@ -20,3 +20,8 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 10:13 countryman done: nothing for the tree, a Posey lead. Started cornwall (Q30).
 - 10:15 places done: 21 pictures and two Arndt homes added (apply8).
 - 10:16 undeutsch-print done: Anna Seusel named by her son in 1614; Anna, wife of Hans Nagler, new (possible); Luther 1522.
+- 10:32 muehltroff and erwin done. Blind readings started: 1596, 1571, 1556, 1558 (Kemnitz, Veit) and the 1880 to 1910 Grigg censuses (45 to 22).
+- 10:33 bay-arrivals done: Ferdinand Pomerening a new candidate for Matilda's father (possible). Census name indexes found on the Internet Archive. Started soundex, for the Lees, Countrymans and Powells.
+- 10:35 Blind reading: 45 to 22 stays probable (eight children named, Martha counts seven). Ships Rhein and Marco Polo and the Erwin farm added (apply10).
+- 10:36 Blind reading of 1596, 1571, 1558 agrees on the names. 24578 Jacob Kemnitz probable, 49156 Conrad possible, story 1596 written (apply11).
+- 10:39 cornwall done: no new link, printed marriage pages found. The OPC Database now bars us; the helper ran eight searches there before reading that. Closed in the brief.

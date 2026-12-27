@@ -11177,5 +11177,41 @@
   "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n234",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓖ",
+  "name": "Passenger list of the ship Rhein, Baltimore, June 20, 1890, sheets 4 and 6, numbers 178, 317 and 318. National Archives microfilm M255, reel 47. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1890-06-20",
+  "viewed": "December 27, 2026",
+  "doc": "1890-06-20-ship-rhein-mathilde-ferdinand",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   19
+  ],
+  "url": "https://archive.org/details/passengerlis18200047unit/page/n398/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓗ",
+  "name": "Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157, numbers 178 and 179. National Archives microfilm M237, reel 372. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1873-03-03",
+  "viewed": "December 27, 2026",
+  "doc": "1873-03-03-bark-marco-polo-michael-zoellmann",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   42
+  ],
+  "url": "https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up",
+  "note": "",
+  "covers": []
  }
 ]
