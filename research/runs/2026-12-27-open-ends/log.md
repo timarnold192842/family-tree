@@ -12,3 +12,4 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 09:19 Tim asked for several more hours of queued work. Q22 to Q30 added to queue.md. Started Q22 and Q23. Ran Tesseract (Fraktur file downloaded with Tim's OK) over both Löhe volumes: 132 pages, none of our settlers by name in a first search.
 - 09:23 Bavarians helper done, no new parent. The two George Arnold households of 1880 are one family, by the 1905 history, page 681. Stories 'What they were told about Frankenlust' and 'Counted twice' built.
 - 09:30 Second look done: no wrong link. Corrections applied and built (apply3). Started slaton, undeutsch-print, and a blind reading for 6145 and 98516.
+- 09:36 6145 Anna Hase, mother of Simon, now proven after a blind reading (apply4).
