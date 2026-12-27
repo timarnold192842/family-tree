@@ -11048,5 +11048,71 @@
   "original": "",
   "english": "",
   "unsure": "Her first name isn't given. She was probably Nancy, who would have been about 16. That this Sevier Powell is our Pete is probable: he was in Walker County in 1880 with a daughter Nancy, 13."
+ },
+ {
+  "file": "1614-11-09-ordination-johannes-nagler.jpg",
+  "date": "1614-11-09",
+  "title": "Johannes Nagler names his parents",
+  "kind": "Church record",
+  "text": "When Johannes Nagler became a pastor in 1614, he wrote a short account of his life in Latin. He was born at Pausa on August 15, 1585, a son of Lorenz Nagler and Anna Seusel. He had been called to serve at Lichtenburg by the elector's widow, Hedwig. This is how we know Anna's first name. Johannes was the brother of our Simon Nagler.",
+  "people": [
+   24628,
+   24629,
+   12314
+  ],
+  "place": "Prettin, Saxony",
+  "source": "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 143",
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n352",
+  "licence": "Printed 1898 to 1900. Public domain.",
+  "regions": [
+   {
+    "label": "His parents",
+    "note": "\"Patre Laurentio Naglero, matre Anna Seuseliana.\"",
+    "x": 0.03,
+    "y": 0.125,
+    "w": 0.94,
+    "h": 0.135
+   },
+   {
+    "label": "The elector's widow",
+    "note": "She called him to Lichtenburg.",
+    "x": 0.03,
+    "y": 0.73,
+    "w": 0.94,
+    "h": 0.18
+   }
+  ],
+  "original": "Ego Johannes Naglerus Pausensis Variscus natus Anno 1585 die 15. Augusti Patre Laurentio Naglero, matre Anna Seuseliana. ... O. Balduin 9. Nov. 1614.",
+  "english": "I, Johannes Nagler of Pausa in the Vogtland, was born in the year 1585 on August 15. My father was Lorenz Nagler, my mother Anna Seusel. ... Ordained by Balduin, November 9, 1614.",
+  "unsure": "This is a printed copy, made about 1900. It names the mother of Johannes, not of Simon."
+ },
+ {
+  "file": "1600-09-01-ordination-georg-nagler.jpg",
+  "date": "1600-09-01",
+  "title": "Georg Nagler, the mayor's son",
+  "kind": "Church record",
+  "text": "Georg Nagler was born at Pausa in 1566, on the eve of Ascension Day. He says his father was Johannes, the mayor there, and his mother was Anna. He was a schoolmaster at Wilsdruff for eight years and became a pastor at Grumbach, nearby. He was a brother of our Lorenz.",
+  "people": [
+   49256,
+   49257,
+   24628
+  ],
+  "place": "Grumbach, Saxony",
+  "source": "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 27",
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n234",
+  "licence": "Printed 1898 to 1900. Public domain.",
+  "regions": [
+   {
+    "label": "His parents",
+    "note": "\"Patre Johanne eius loci consule, matre Anna.\"",
+    "x": 0.02,
+    "y": 0.14,
+    "w": 0.95,
+    "h": 0.33
+   }
+  ],
+  "original": "Ego Georgius Naglerus Pausensis Variscus natus piis et honestis parentibus patre Johanne eius loci consule, matre Anna, Anno salutis 1566 in uigilia ascensionis ... O. Aeg. Hunnius 1. September 1600.",
+  "english": "I, Georg Nagler of Pausa in the Vogtland, was born of godly and honest parents, my father Johannes, mayor of that place, and my mother Anna, in the year of salvation 1566 on the eve of Ascension Day ... Ordained by Aegidius Hunnius, September 1, 1600.",
+  "unsure": "This is a printed copy, made about 1900. It names the mother of Georg, not of Lorenz."
  }
 ]

@@ -1,0 +1,65 @@
+[
+ {
+  "child": "12314 Simon Nagler",
+  "parent": "Anna Seusel (24629)",
+  "role": "mother",
+  "dates": "Johannes born August 15, 1585; ordained November 9, 1614",
+  "place": "Pausa; Prettin",
+  "source": "Die in Wittenberg ordinierte Geistlichkeit, Beiträge zur sächsischen Kirchengeschichte 12 to 14 (1898 to 1900), page 143",
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n352",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/undeutsch-print/1614-prettin-johannes-nagler-ordained.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/undeutsch-print/1614-prettin-johannes-nagler-ordained-crop.jpg",
+  "words": "Ego Johannes Naglerus Pausensis Variscus natus Anno 1585 die 15. Augusti Patre Laurentio Naglero, matre Anna Seuseliana.",
+  "translation": "I, Johannes Nagler of Pausa in the Vogtland, was born August 15, 1585. My father was Lorenz Nagler and my mother Anna Seusel.",
+  "matches": [
+   "Pausa",
+   "father Lorenz",
+   "the Pausa book of 1615 has Johann, court chaplain, as Simon's brother and co-heir",
+   "1588: Lorenz is Caspar Seusel's son-in-law"
+  ],
+  "rival": "A second wife of Lorenz as Simon's mother. Nothing suggests one, and Lorenz was still called Seusel's son-in-law in 1588, Simon's birth year by the tree",
+  "grade_suggested": "probable",
+  "why": "She is named as mother of Simon's brother, not of Simon. Printed copy of a handwritten statement."
+ },
+ {
+  "child": "24629 Anna Seusel",
+  "parent": "Caspar Seusel (49258)",
+  "role": "father",
+  "dates": "1585 to 1614",
+  "place": "Pausa",
+  "source": "Die in Wittenberg ordinierte Geistlichkeit, Beiträge zur sächsischen Kirchengeschichte 12 to 14 (1898 to 1900), page 143, read with Pausa town book no. 001, 1588",
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n352",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/undeutsch-print/1614-prettin-johannes-nagler-ordained.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/undeutsch-print/1614-prettin-johannes-nagler-ordained-crop.jpg",
+  "words": "Ego Johannes Naglerus Pausensis Variscus natus Anno 1585 die 15. Augusti Patre Laurentio Naglero, matre Anna Seuseliana.",
+  "translation": "I, Johannes Nagler of Pausa in the Vogtland, was born August 15, 1585. My father was Lorenz Nagler and my mother Anna Seusel.",
+  "matches": [
+   "1588 page: Lorenz Nagler is Caspar Seusel's son-in-law",
+   "her surname Seusel, from her own son"
+  ],
+  "rival": "Another Seusel daughter as a first or second wife",
+  "grade_suggested": "proven",
+  "why": "Two independent sources: the town book gives the tie, her son gives her name. The first name no longer rests on the online tree. The proof needs both read together."
+ },
+ {
+  "child": "24628 Lorenz Nagler",
+  "parent": "Anna, surname unknown (new, 49257)",
+  "role": "mother",
+  "dates": "Georg born on the eve of Ascension, 1566; ordained September 1, 1600",
+  "place": "Pausa; Grumbach near Wilsdruff",
+  "source": "Die in Wittenberg ordinierte Geistlichkeit, Beiträge zur sächsischen Kirchengeschichte 12 to 14 (1898 to 1900), page 27",
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n234",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/undeutsch-print/1600-grumbach-georg-nagler-ordained.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/undeutsch-print/1600-grumbach-georg-nagler-ordained-crop.jpg",
+  "words": "Ego Georgius Naglerus Pausensis Variscus natus piis et honestis parentibus patre Johanne eius loci consule, matre Anna, Anno salutis 1566 in uigilia ascensionis",
+  "translation": "I, Georg Nagler of Pausa in the Vogtland, born of godly and honest parents, my father Johannes, mayor of that place, and my mother Anna, in 1566 on the eve of Ascension",
+  "matches": [
+   "Pausa",
+   "father mayor Hans or Johannes Nagler",
+   "the 1608 division names Georg, a pastor, as Lorenz's brother and co-heir"
+  ],
+  "rival": "An earlier wife of Hans. Lorenz was born about 1554 by the tree, 12 years before Georg",
+  "grade_suggested": "possible",
+  "why": "She is certainly Georg's mother. That she was Lorenz's too is only likely."
+ }
+]

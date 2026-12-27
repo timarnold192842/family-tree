@@ -10878,7 +10878,7 @@
   "card": true,
   "facts": [
    "Caspar Seusel sold his house on Easter Tuesday, 1585, to Lorenz Nagler, his son-in-law, for 65 gulden. By 1588 he had been paid.",
-   "The daughter isn't named. The surname is shortened on the page and could be read Seus.",
+   "The daughter isn't named here. The surname is shortened on the page and could be read Seus.",
    "The archive doesn't allow its pages to be shown without permission. The link opens the book."
   ],
   "people": [
@@ -11135,6 +11135,46 @@
    "5"
   ],
   "url": "https://archive.org/details/bay-city-directory-1952/page/n27/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓔ",
+  "name": "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 143",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1614-11-09",
+  "viewed": "December 27, 2026",
+  "doc": "1614-11-09-ordination-johannes-nagler",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   24628,
+   24629,
+   12314
+  ],
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n352",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓕ",
+  "name": "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 27",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1600-09-01",
+  "viewed": "December 27, 2026",
+  "doc": "1600-09-01-ordination-georg-nagler",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   49256,
+   49257,
+   24628
+  ],
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n234",
   "note": "",
   "covers": []
  }

@@ -7481,6 +7481,31 @@
   "u": "This is a printed copy from 1903 of a handwritten book in the state archive. Nobody named Undeutsch is in it. But it doesn't name the 68 householders of Pausa town, and Wallengrün belonged to another lord."
  },
  {
+  "id": "1522-luther-new-testament-undeutsch",
+  "f": "documents/1522-luther-new-testament-undeutsch.jpg",
+  "t": "thumbs/1522-luther-new-testament-undeutsch.webp",
+  "w": 1700,
+  "h": 260,
+  "d": "1522",
+  "y": 1522,
+  "title": "The word \"undeutsch\" in Luther's Bible",
+  "kind": "Book page",
+  "g": "The places",
+  "text": "Martin Luther used our surname as a plain word in his New Testament of 1522. In First Corinthians, chapter 14, two people who can't understand each other's speech are \"undeutsch\" to each other. Look for \"vndeutsch\" at the end of the second full line, and again in the third. The family's name turns up in the Vogtland 17 years later.",
+  "p": [
+   "24576",
+   "12288"
+  ],
+  "place": "Germany",
+  "src": "Das Newe Testament, 1522, First Corinthians 14:11. Internet Archive",
+  "url": "https://archive.org/details/1522-luther-nt/page/n252",
+  "lic": "Printed in 1522. Public domain.",
+  "r": [],
+  "o": "So ich nun nicht weiß der stimme deuttung, werde ich vndeutsch sein dem, der da redet, vnd der do redet, wirt mir vndeutsch sein.",
+  "e": "So if I don't know the meaning of the voice, I'll be undeutsch to the one who speaks, and the one who speaks will be undeutsch to me.",
+  "u": "The spelling suggests this copy was a reprint made in southern Germany. That it explains the surname is a theory."
+ },
+ {
   "id": "1533-urban-hadlach-pausa",
   "f": "documents/1533-urban-hadlach-pausa.jpg",
   "t": "thumbs/1533-urban-hadlach-pausa.webp",
@@ -7649,6 +7674,84 @@
   "o": "Undern Reichenaw erbzcins walpurgis im 41ten. 15 gr. Nickel Parth. 15 Augustin Samrath. 13 Urban Parth. 25 Endres Parth. 12 Michel Libolt. 17½ Jorg Hadlach. 12 Thomas Seyfridt. 10½ gr. Hans Noltell. 9 Nickel Haß. Summa 6 a. schock 9 gr.",
   "e": "Lower Reichenau, hereditary rents, Walpurgis 1541. 15 groschen, Nickel Parth. 15, Augustin Samrath. 13, Urban Parth. 25, Endres Parth. 12, Michel Libolt. 17½, Jorg Hadlach. 12, Thomas Seyfridt. 10½, Hans Noltell. 9, Nickel Haß. Total 6 old schock, 9 groschen.",
   "u": "The image joins the foot of page 79 to the top of page 80. The list gives rents, not family ties. A Nickel Haß also paid rent in the town of Pausa that year. He may be the same man."
+ },
+ {
+  "id": "1600-09-01-ordination-georg-nagler",
+  "f": "documents/1600-09-01-ordination-georg-nagler.jpg",
+  "t": "thumbs/1600-09-01-ordination-georg-nagler.webp",
+  "w": 1200,
+  "h": 419,
+  "d": "1600-09-01",
+  "y": 1600,
+  "title": "Georg Nagler, the mayor's son",
+  "kind": "Church record",
+  "g": "Records",
+  "text": "Georg Nagler was born at Pausa in 1566, on the eve of Ascension Day. He says his father was Johannes, the mayor there, and his mother was Anna. He was a schoolmaster at Wilsdruff for eight years and became a pastor at Grumbach, nearby. He was a brother of our Lorenz.",
+  "p": [
+   "49256",
+   "49257",
+   "24628"
+  ],
+  "place": "Grumbach, Saxony",
+  "src": "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 27",
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n234",
+  "lic": "Printed 1898 to 1900. Public domain.",
+  "r": [
+   [
+    "His parents",
+    "\"Patre Johanne eius loci consule, matre Anna.\"",
+    0.02,
+    0.14,
+    0.95,
+    0.33
+   ]
+  ],
+  "o": "Ego Georgius Naglerus Pausensis Variscus natus piis et honestis parentibus patre Johanne eius loci consule, matre Anna, Anno salutis 1566 in uigilia ascensionis ... O. Aeg. Hunnius 1. September 1600.",
+  "e": "I, Georg Nagler of Pausa in the Vogtland, was born of godly and honest parents, my father Johannes, mayor of that place, and my mother Anna, in the year of salvation 1566 on the eve of Ascension Day ... Ordained by Aegidius Hunnius, September 1, 1600.",
+  "u": "This is a printed copy, made about 1900. It names the mother of Georg, not of Lorenz."
+ },
+ {
+  "id": "1614-11-09-ordination-johannes-nagler",
+  "f": "documents/1614-11-09-ordination-johannes-nagler.jpg",
+  "t": "thumbs/1614-11-09-ordination-johannes-nagler.webp",
+  "w": 1200,
+  "h": 668,
+  "d": "1614-11-09",
+  "y": 1614,
+  "title": "Johannes Nagler names his parents",
+  "kind": "Church record",
+  "g": "Records",
+  "text": "When Johannes Nagler became a pastor in 1614, he wrote a short account of his life in Latin. He was born at Pausa on August 15, 1585, a son of Lorenz Nagler and Anna Seusel. He had been called to serve at Lichtenburg by the elector's widow, Hedwig. This is how we know Anna's first name. Johannes was the brother of our Simon Nagler.",
+  "p": [
+   "24628",
+   "24629",
+   "12314"
+  ],
+  "place": "Prettin, Saxony",
+  "src": "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 143",
+  "url": "https://archive.org/details/beitragekirchengeschichte121418981899/page/n352",
+  "lic": "Printed 1898 to 1900. Public domain.",
+  "r": [
+   [
+    "His parents",
+    "\"Patre Laurentio Naglero, matre Anna Seuseliana.\"",
+    0.03,
+    0.125,
+    0.94,
+    0.135
+   ],
+   [
+    "The elector's widow",
+    "She called him to Lichtenburg.",
+    0.03,
+    0.73,
+    0.94,
+    0.18
+   ]
+  ],
+  "o": "Ego Johannes Naglerus Pausensis Variscus natus Anno 1585 die 15. Augusti Patre Laurentio Naglero, matre Anna Seuseliana. ... O. Balduin 9. Nov. 1614.",
+  "e": "I, Johannes Nagler of Pausa in the Vogtland, was born in the year 1585 on August 15. My father was Lorenz Nagler, my mother Anna Seusel. ... Ordained by Balduin, November 9, 1614.",
+  "u": "This is a printed copy, made about 1900. It names the mother of Johannes, not of Simon."
  },
  {
   "id": "1628-pausa-town-view-dilich",

@@ -174,7 +174,7 @@ They traveled the world together and retired to South Carolina. Janet taught sci
 
 The Weida is hardly a river at all where our story starts. It rises in the hills near Pausa, in eastern Germany, and for its first few miles you could jump across it. But it falls just fast enough to turn a wheel. For more than two hundred years, a family with an odd surname made its living from that.
 
-*Undeutsch* means "un-German." Nobody is sure why. It may have been a nickname for a newcomer, or for someone whose speech was hard to follow.[^name]
+*Undeutsch* means "un-German." Nobody is sure why. It may have been a nickname for a newcomer, or for someone whose speech was hard to follow.[^name] Luther's New Testament of 1522 uses the word for two people who can't understand each other.
 
 Before the millers, there were farmers. In 1506 the district of Pausa made a list of what every household owed. At Unterreichenau, one of the villages, [[98328|Hans Hadlach]] had a whole farm. Each May Day he paid 17 groschen and a few pennies, and the same again at the end of September, with two hens and two cheeses. The last name on the list is just [[49160|Haße]]. He had half a farm and paid 9 groschen.
 

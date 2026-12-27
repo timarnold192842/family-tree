@@ -1965,7 +1965,7 @@
    "",
    "Anna Seusel",
    "1563–1611",
-   "Probably the mother of Simon. Lorenz Nagler married a daughter of Caspar Seusel by 1585. The page doesn't give her name. The family tree calls her Anna. Simon's mother had died by 1615.",
+   "Probably the mother of Simon. Lorenz Nagler married a daughter of Caspar Seusel by 1585. That page doesn't give her name, but her son Johannes does. In 1614, when he became a pastor, he wrote that his mother was Anna Seusel. Simon's mother had died by 1615.",
    0
   ],
   [
@@ -2013,7 +2013,15 @@
    "",
    "Hans Nagler",
    "died by about 1608",
-   "Father of Lorenz, and once mayor of Pausa. He left five children. Two of his sons, Johann and Georg, were pastors. His house stood in the town, and he had set its price himself, 150 gulden, while he was alive. Among the bills his children paid were cloth for the burial and beer when they divided the estate.",
+   "Father of Lorenz, and once mayor of Pausa. He was a tanner, by a printed list of pastors that includes his son. He left five children. Two of his sons, Johann and Georg, were pastors. His house stood in the town, and he had set its price himself, 150 gulden, while he was alive. Among the bills his children paid were cloth for the burial and beer when they divided the estate.",
+   1
+  ],
+  [
+   49257,
+   "",
+   "Anna Nagler",
+   "living 1566",
+   "Perhaps the mother of Lorenz. She was the wife of Mayor Hans Nagler, and had their son Georg in 1566, on the eve of Ascension Day. Georg became a pastor and wrote down his parents' names in 1600. We don't know the name she was born with.",
    1
   ],
   [
@@ -4467,6 +4475,14 @@
   "ᓓ": [
    "Bay City directories, 1948 and 1952",
    "https://archive.org/details/bay-city-directory-1952/page/n27/mode/1up"
+  ],
+  "ᓔ": [
+   "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 143",
+   "https://archive.org/details/beitragekirchengeschichte121418981899/page/n352"
+  ],
+  "ᓕ": [
+   "Georg Buchwald and Heinrich Johannes Scheuffler, \"Die in Wittenberg ordinierte Geistlichkeit,\" Beiträge zur sächsischen Kirchengeschichte, volumes 12 to 14 (1898 to 1900), page 27",
+   "https://archive.org/details/beitragekirchengeschichte121418981899/page/n234"
   ]
  },
  "REC": {
@@ -9345,19 +9361,19 @@
   ],
   "24628": [
    3,
-   "ᓅᓆᓇ"
+   "ᓅᓆᓇᓔᓕ"
   ],
   "24629": [
-   2,
-   "ᓇ"
+   3,
+   "ᓇᓔ"
   ],
   "49256": [
    3,
-   "ᓆ"
+   "ᓆᓕ"
   ],
   "49258": [
    3,
-   "ᓇᓈ"
+   "ᓇᓈᓔ"
   ],
   "98516": [
    3,
@@ -9374,6 +9390,10 @@
   "24614": [
    2,
    "ᓐ"
+  ],
+  "49257": [
+   2,
+   "ᓕ"
   ]
  },
  "FD": {
@@ -13226,6 +13246,9 @@
   },
   "24614": {
    "b": "Germany"
+  },
+  "49257": {
+   "b": "Germany"
   }
  },
  "GR": {
@@ -14286,7 +14309,7 @@
   ],
   "24629": [
    3,
-   "In 1588 Lorenz Nagler is called Caspar Seusel's son-in-law. Simon was born that year, by the tree. But the daughter isn't named, and Lorenz could have married twice.",
+   "In 1614 Simon's brother Johannes named his parents, Lorenz Nagler and Anna Seusel. In 1615 Johannes, Simon and their sister Rebecca divided what \"their father and late mother\" had left, which reads as one mother for all three. We've seen Johannes's statement only in a printed copy, and no page names Anna as Simon's mother.",
    "Simon Nagler's baptism at Pausa, about 1588, naming his mother."
   ],
   "24630": [
@@ -15265,7 +15288,7 @@
   ],
   "49258": [
    4,
-   "In 1588 the Pausa town book calls Lorenz Nagler his son-in-law, three times. That this daughter was called Anna comes only from the online tree.",
+   "In 1588 the Pausa town book calls Lorenz Nagler his son-in-law, three times. In 1614 Lorenz's son Johannes gave his mother's name as Anna Seusel.",
    ""
   ],
   "98516": [
@@ -15287,6 +15310,11 @@
    3,
    "In January 1618 Maria, wife of Lorenz Hase, is one of the three children Fabian Düntzsch left. In 1651 a Maria is the widow of a Lorenz Hase in Pausa. We've met no other Lorenz Hase there, but no page says she was the same Maria.",
    "The marriage of Lorenz Hase and Maria Düntzsch at Pausa, before 1618, or a page that calls the widow of 1651 a Düntzsch."
+  ],
+  "49257": [
+   2,
+   "In 1600 Lorenz's brother Georg named his parents as Johannes, mayor of Pausa, and Anna. But by the tree Lorenz was born about 12 years before Georg, so he could be from an earlier marriage.",
+   "A page that names Lorenz Nagler's mother."
   ]
  },
  "CK": [
