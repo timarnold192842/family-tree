@@ -7,3 +7,5 @@ Branch run/2026-12-27-near-links, from run/2026-12-27-open-ends at a618ae7. Tim 
 - 14:00 Tim asked how we know Gall Undeutsch died in the Thirty Years' War. We don't: only that he died about 1641. Fixed (apply1). Claim checker made a standing step (.claude/agents/claim-checker.md, AGENTS.md, the long-run skill). Two checkers out, over all bios and stories.
 - 14:10 Tests: one phone-size satellite check failed once (needs the internet), then see rerun result in this line: 0 failures.
 - 14:16 Claim checkers done: about 2,800 sentences, 147 flags. Applied (apply2, apply3). No other bio like Gall's.
+- 17:32 The session had ended early. Four helpers resumed, server and Sweden check restarted. Tim's-side fixes (apply3) were built but not tested; testing again.
+- 17:37 12 to 6 and 9 to 4 proven by the 1930 to 1950 censuses, read blind. The claim checker kept 8 and 13 at probable. Waiting for the tests on apply3 before applying.

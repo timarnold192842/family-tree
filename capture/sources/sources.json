@@ -2240,7 +2240,7 @@
    "5"
   ],
   "url": "https://www.tributearchive.com/obituaries/2331666/Norman-John-Arnold",
-  "note": "The part of the page we rechecked does not name his parents. Dorothy Cooper's obituary does.",
+  "note": "The part of the page we rechecked does not name his parents. Dorothy Cooper's obituary does. The Army and Dow Pacific come from the obituary too. We hold no copy to check.",
   "covers": [
    "footer:4",
    "book:norm"
@@ -10195,7 +10195,7 @@
   "card": true,
   "facts": [
    "On August 31, 1653 Simon Undeutsch bought out a nephew's share of a small field. He is called the son of Gallus Undeutsch. The ink is badly blotted, but two readers saw \"sein Sohn Simon.\"",
-   "The same day Gall's widow, with Mayor Wolfgang Hase as her guardian, sold her land to her children for 100 gulden: Caspar, Hans, Simon, Gall and Margaretha. They were to give her grain every St. Martin's Day in place of interest. Five gulden were set aside for the son of another daughter, Catharina.",
+   "The same day Gall's widow, with Mayor Wolfgang Hase as her guardian, sold her land to her children for 100 gulden, because working it had got too hard for her: Caspar, Hans, Simon, Gall and Margaretha. They were to give her grain every St. Martin's Day in place of interest. Five gulden were set aside for the son of another daughter, Catharina.",
    "In 1658 Anna Undeutsch, a widow, came to court with her son Gallus. He had borrowed 50 gulden from her to build a house, and had paid back half.",
    "Wolfgang Hase stood beside her as her guardian in court.",
    "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
@@ -11230,6 +11230,7 @@
    "Jacob Kemnitz the elder of Thierbach left three sons, Nicol, Thomas and Jacob, and four daughters, Ursula, Maria, Catharina and Barbara.",
    "There were three cows. Gall Undeutsch, Nicol Kemnitz and Philipp Gasser each got one \"on account of their wives.\"",
    "Each heir got a little over 32 gulden in cash, after the beer, bread, meat and spices for the division were paid for. The four sisters shared the linen and bedding.",
+   "He was said to have left five thalers to the youngest son of the late pastor. The heirs disputed it, and the court held the money.",
    "Nearly 400 old schock were still out on loan.",
    "The page doesn't say which daughter was married to Gall.",
    "The archive doesn't allow its pages to be shown without permission. The link opens the book."
@@ -11596,6 +11597,114 @@
   ],
   "people": [
    "k8"
+  ],
+  "url": "",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓪ",
+  "name": "How to Do Things, with a List of Residents of Monitor and nearby townships, Bay County, Michigan, 1919",
+  "kind": "source",
+  "publisher": "The Farm Journal, on the Internet Archive",
+  "date": "1919",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Page 23: John M. Arnold, wife Mary, children Adam, Alfred and Edmund. He owned 100 acres on road 71, Monitor Township, and had a Bell telephone.",
+   "The page itself is with the pictures of places."
+  ],
+  "people": [
+   "16",
+   "17"
+  ],
+  "url": "https://archive.org/details/baycountymichiga00unse/page/n50/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓫ",
+  "name": "1920 U.S. census, Merritt Township, Bay County, Michigan, family 132",
+  "kind": "source",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1920",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Mable, 16, is listed as a granddaughter in the house of William and Martha Grigg."
+  ],
+  "people": [
+   "11",
+   "44",
+   "45"
+  ],
+  "url": "",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓬ",
+  "name": "Mühltroff court book no. 062: the Pragers' farm, 1623",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 062",
+  "date": "December 3, 1623",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "The heirs of Adam Prager and his wife Ursula, both dead, sold their farm at Wallengrün to two of their own, Gall Undeutsch and Peter Lang.",
+   "The price was 1,600 thalers. The buyers said that was far too dear, and it was cut to 1,400.",
+   "The archive doesn't allow its pages to be shown without permission."
+  ],
+  "people": [
+   "12288",
+   "6144"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓭ",
+  "name": "Royal Cornwall Gazette, January 28, 1871: the death of Mary Meager",
+  "kind": "source",
+  "publisher": "A transcript online. We haven't seen the newspaper page",
+  "date": "January 28, 1871",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "January 28, 1871: Mary, wife of Mr. Thomas Meager, died on January 22 at Tredruston, St Breock, aged 77."
+  ],
+  "people": [
+   "178",
+   "179"
+  ],
+  "url": "",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓮ",
+  "name": "Bay City directory, 1929, from a typed copy",
+  "kind": "source",
+  "publisher": "Typed copy of the city directory",
+  "date": "1929",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Arthur Arndt worked at Schmidt Tire Shop on North Water Street."
+  ],
+  "people": [
+   "10"
   ],
   "url": "",
   "note": "",
