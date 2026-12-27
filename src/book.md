@@ -517,6 +517,10 @@ Robert and Mallie moved to Chattanooga, just over the state line, and he managed
 
 !1967-12-31-robert-lee-county-jail|Why he was arrested|The News-Free Press, December 31, 1967. It has his age wrong: he was 50, not 40.
 
+Two days later the same paper said he had died in a local hospital. We don't know who told it so.[^obit68] He left Mallie, five sons, three daughters and eight grandchildren. His father, Homer, was still living, at Head River, Georgia. Bob was with the Air Force in Germany. The funeral was on Thursday, January 4, and he was buried at Sulphur Springs.
+
+!1968-01-02-obituary-robert-lee|His son Bob|Robert's obituary, January 2, 1968. It names Bob and says where he was.
+
 Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] In 1940 Robert was farming his father-in-law's land. Edward died the next April. In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
 
 !1942-06-18-obituary-maude-powell-stalvey|Her mother and sisters|The county paper in June 1942. "Mrs. Robert Lee" is Mallie, and this is how we know she was a Powell.
@@ -551,6 +555,7 @@ Mallie lived thirty years after Robert, and they share a stone at Sulphur Spring
 [^nye]: [Marriage license](https://www.ancestry.com/search/collections/4766/records/729483), Bartow County, Georgia, page 427.
 [^ga1880]: [1880 U.S. census](https://www.ancestry.com/search/collections/6742/records/8241388), 851st militia district, Bartow County, Georgia, page 33.
 [^jail67]: "Man Hangs Self In County Jail," Chattanooga News-Free Press, December 31, 1967, page 1. It gives his address as 2100 Vance Avenue. The death certificate says 4107 Cleo Avenue.
+[^obit68]: Chattanooga News-Free Press, January 2, 1968, page 8, two notices.
 [^cert67]: [Tennessee death certificate](https://teva.contentdm.oclc.org/digital/collection/p15138coll54/id/395173), 1967, no. 67-034695. His gravestone says December 31.
 [^powell]: [Dade County Times](https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053747/1942-06-18/ed-1/seq-1/), June 18, 1942, page 1. It names Maude's sisters as Mrs. Robert Lee, Delilah and Bessie Powell. The census gives the Powells one other daughter, Lucile M., and Robert's death certificate says his wife was Mallie Lucille. In [1940](https://www.ancestry.com/search/collections/2442/records/48892791) the Powell daughter of her age had left home. The [1920](https://www.ancestry.com/search/collections/6061/records/7487645) and [1930](https://www.ancestry.com/search/collections/6224/records/19295739) censuses show a Powell daughter in Dade County who would be about Mallie's age.
 [^stone]: [Headstone photograph](https://www.findagrave.com/memorial/120164064/robert-o.-lee), Sulphur Springs Cemetery, DeKalb County, Alabama.

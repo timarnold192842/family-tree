@@ -9351,5 +9351,59 @@
   "original": "",
   "english": "",
   "unsure": "The paper says he was 40 and lived at 2100 Vance Avenue, in Highland Park. He was 50, and his death certificate gives 4107 Cleo Avenue. We're still sure it's him: the full name, the day, the five hours in jail and the funeral home's name all fit the certificate, and Beckman fits the doctor's signature on it. The certificate says he hanged himself from the bars of the cell, and the paper says from the bunk. The story doesn't say where he was arrested or what led up to it. The full page is in the research folder, with strangers' Social Security numbers from a contest notice blacked out."
+ },
+ {
+  "file": "1968-01-02-obituary-robert-lee.jpg",
+  "date": "1968-01-02",
+  "title": "Robert Lee's obituary",
+  "kind": "Obituary",
+  "text": "The Tuesday paper ran two notices for Robert: a short news item, and a longer one that lists his family. He left his wife, Mallie Lucille, five sons, three daughters, eight grandchildren, three sisters, and his father, Homer Lee, of Head River, Georgia. The first son named is Robert Lee Jr., with the U.S. Air Force in Germany. The funeral was set for 1 p.m. on Thursday, January 4, at Lane Funeral Home, with the Rev. James R. Lee. Robert belonged to a Baptist church and worked for Phil Tire Stores.",
+  "people": [
+   "k12",
+   "k13",
+   "k6",
+   "k24"
+  ],
+  "place": "Chattanooga, Tennessee",
+  "source": "Chattanooga News-Free Press, January 2, 1968, page 8",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1968, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names children who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "His son Bob",
+    "note": "Robert Lee Jr., of the U.S. Air Force, in Germany.",
+    "x": 0.0444,
+    "y": 0.6444,
+    "w": 0.9556,
+    "h": 0.0427
+   },
+   {
+    "label": "His wife",
+    "note": "Mrs. Mallie Lucille Lee.",
+    "x": 0.0444,
+    "y": 0.6251,
+    "w": 0.9556,
+    "h": 0.0234
+   },
+   {
+    "label": "His father",
+    "note": "Homer Lee, of Head River, Georgia, was still living.",
+    "x": 0.0444,
+    "y": 0.7726,
+    "w": 0.9556,
+    "h": 0.0262
+   },
+   {
+    "label": "Where it says he died",
+    "note": "A local hospital. His death certificate and the paper two days earlier both say the jail.",
+    "x": 0.0155,
+    "y": 0.1472,
+    "w": 0.9845,
+    "h": 0.0654
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The Chattanooga Times had printed nearly the same family notice the day before, January 1, on page 15. All three notices say he died in a local hospital. His death certificate and the News-Free Press of December 31 say he died in the county jail, and we go by those. We don't know who gave the paper the word hospital, or why. They give his age as 49, but he was 50. We don't know if the Rev. James R. Lee was a relative."
  }
 ]

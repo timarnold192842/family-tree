@@ -156,6 +156,15 @@ Everything is in `research/runs/2026-12-26-proven-links/`. Start with `report.md
 - The 1949 Newspapers.com clipping 208737496 is about someone else. Newspapers.com's Daily Times stops at 1963.
 - Unread: the Chattanooga Times of January 3, 1968 (obituary), and the Times of December 31, which may have its own story.
 
+**His obituary, too.** Chattanooga News-Free Press, Tuesday, January 2, 1968, page 8, two notices. Full page in `research/newspapers/`.
+
+- **k12 to k6 is now proven** (not yet checked by Tim): the 1950 census calls Bobby his son, and the obituary names Robert Lee Jr., U.S. Air Force, in Germany.
+- **Conflict:** both notices say he died in "a local hospital." The certificate and the December 31 story say the jail. Age given as 49; he was 50.
+- **Same notice, a day earlier:** Chattanooga Times, Monday, January 1, 1968, page 15, saved beside it. It also says "a local hospital" and "Robert O. Lee Jr., U.S. Air Force in Germany." It has Shelby J. where the other has Shelly A., and Shelby matches the 1950 census. Not a separate witness: it is plainly the same family notice.
+- **The address** is 4107 Cleo Avenue, as on the certificate. The 2100 Vance Avenue of December 31 is unexplained.
+- **Family:** wife Mallie Lucille; five sons and three daughters, two more than in 1950; eight grandchildren; father Homer Lee of Head River, Ga.
+- **Sisters, for Homer's line:** Mrs. Mary Lucille Milstead, Farwell, Texas; Mrs. Kathleen Forster and Mrs. Inez Harris, Head River. A fourth may be Mrs. Neil C. Gledhill, who died in 1956 (Dade County Times, August 30, 1956, page 6, computer-read text only). That would make five children, the number we have for Homer. If any of them has died, a death record could settle the mother's name, Countryman or Farr.
+
 ## How well proved it is (added December 23, 2026)
 
 Tim asked for the tree to be judged by the Genealogical Proof Standard and for the grade to show. Every link from a person to their child now has one, in `GR` in `data/family.json`.
@@ -467,7 +476,7 @@ Already searched on Ancestry, nothing found:
 - Celia Posey in the 1870 census
 - Homer Lee in the 1910 census, including the homes of his father, Will, Grady and Sims
 - John Lee (k48) in the 1870 census
-- Robert Lee Sr.'s obituary, Jan 1968
+- ~~Robert Lee Sr.'s obituary, Jan 1968~~ FOUND, News-Free Press, Jan 2, 1968, p. 8
 - Klara Bischoff in Berlin records
 - Karl Undeutsch's birth, Teltow, 1875
 - William Grigg's Ontario marriage, about 1866
@@ -485,7 +494,7 @@ For each: full-size page image, collection name, record URL, and exact text incl
 
 ### Do first
 1. **Mallie's obituary:** "Lee, Mollie Lucille (Mrs. Robert O., Sr.)," Chattanooga Free Press, Dec 24, 1997 (library index no. 355647). Ask the Chattanooga Public Library's local history department. Should name her siblings or parents.
-2. **Robert's obituary:** Chattanooga Times, Jan 3, 1968 (index no. 148360). Same request. The news report is FOUND: Chattanooga News-Free Press, Dec 31, 1967, p. 1.
+2. **Robert's obituary:** FOUND in the News-Free Press, Jan 2, 1968, p. 8. The Chattanooga Times version, Jan 3, 1968 (index no. 148360), is still on order from the library. The news report is FOUND: Chattanooga News-Free Press, Dec 31, 1967, p. 1.
 3. **Edward G. Powell's obituary:** Chattanooga Daily Times, Apr 22, 1941, page 7. Same request. Also Maude Stalvey, June 14, 1942.
 4. **Mallie's death certificate:** Tennessee, 1997, no. 51845. Should name both parents.
 
