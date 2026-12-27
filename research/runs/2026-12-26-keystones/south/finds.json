@@ -1,0 +1,123 @@
+[
+ {
+  "child": "k12 Robert Owen Lee Sr.",
+  "parent": "Mary Lou Countryman (k25)",
+  "role": "mother",
+  "dates": "1898-1936",
+  "place": "Polk and Dade counties, Georgia",
+  "source": "1940 U.S. census, Dade County, Georgia, militia district 1129, enumeration district 41-9, household 12, lines 45 to 48. National Archives T627 reel 662, image 826",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/dade-county/ed/41-9/m-t0627-00662-00826.jpg",
+  "image": "research/runs/2026-12-26-keystones/south/1940-dade-ga-census-homer-lee.jpg",
+  "crop": "research/runs/2026-12-26-keystones/south/1940-dade-ga-census-homer-lee-crop.jpg",
+  "words": "Lee, Homer, Head, M, W, 40, Wd ... Audrie, Daughter, 16 ... Cathaline, Daughter, 14 ... Inez, Daughter, 12",
+  "translation": "",
+  "matches": [
+   "three daughters match 1930",
+   "Homer a widower, as expected after December 1936"
+  ],
+  "rival": "\"Mary Farr\", named on the 1967 death certificate by a grandson of hers who was born after Mary Lou died",
+  "grade_suggested": "probable",
+  "why": "No change of grade. The page does not name Robert or his mother. It shows Homer had no second wife in 1940. A probable 1950 page has him widowed again."
+ },
+ {
+  "child": "k54 John C. Slaton",
+  "parent": "Benjamin F. Slaton (k108)",
+  "role": "father",
+  "dates": "born about 1809 to 1810",
+  "place": "Georgia; Valley Head, DeKalb County, Alabama",
+  "source": "1860 U.S. census, DeKalb County, Alabama, Northern Division, post office Valley Head, page 21 (number hard to read), dwelling 130, lines 27 to 33, August 3, 1860. National Archives M653 reel 9, Internet Archive PDF page 23",
+  "url": "https://archive.org/details/populationschedu009unit",
+  "image": "research/runs/2026-12-26-keystones/south/1860-dekalb-al-census-slayton.jpg",
+  "crop": "research/runs/2026-12-26-keystones/south/1860-dekalb-al-census-slayton-crop.jpg",
+  "words": "Benjamin F Sayton 51 M Farmer 1000 6000 Ga / Jane Slayton 40 Tenn / Susan Slaton 68 Ga / Elizabeth 9 / Martha 7 / Elisha 4 / John Slayton 2 Ala",
+  "translation": "",
+  "matches": [
+   "John, 2, fits January 1858",
+   "names, birthplaces and post office match 1870"
+  ],
+  "rival": "A nephew or grandson raised in the house. Nothing points to one.",
+  "grade_suggested": "probable",
+  "why": "Third census in a row to fit. None of the three states the relationship."
+ },
+ {
+  "child": "k54 John C. Slaton",
+  "parent": "Jane Slaton (k109), maiden name unknown",
+  "role": "mother",
+  "dates": "born about 1813 to 1822",
+  "place": "Tennessee; DeKalb County, Alabama",
+  "source": "1850 U.S. census, DeKalb County, Alabama, dwelling 462, lines 9 to 11, December 13, 1850. National Archives M432 reel 5, Internet Archive frame n19. With the 1860 page above",
+  "url": "https://archive.org/details/7thcensus0005unit",
+  "image": "research/runs/2026-12-26-keystones/south/1850-dekalb-al-census-slaton.jpg",
+  "crop": "research/runs/2026-12-26-keystones/south/1850-dekalb-al-census-slaton-crop.jpg",
+  "words": "Benjamin F Slaton 40 M farmer 1000 Ga [married within the year] 1 / Jane 30 F Ten 1 / Susan Slaton 61 F Ga",
+  "translation": "",
+  "matches": [
+   "Jane was with Benjamin in 1850 and 1860, before and after John was born",
+   "born Tennessee in 1850, 1860, 1870 and 1880"
+  ],
+  "rival": "A different mother is now unlikely, since Jane was his wife from about 1850",
+  "grade_suggested": "probable",
+  "why": "Removes the main doubt in our note, that she might have married Benjamin after John was born."
+ },
+ {
+  "child": "k108 Benjamin F. Slaton",
+  "parent": "Susan Slaton, maiden name unknown",
+  "role": "mother",
+  "dates": "born about 1789 to 1792",
+  "place": "Georgia; DeKalb County, Alabama",
+  "source": "Same 1850 page. Also the 1860 page, and 1840 U.S. census, DeKalb County, Alabama, page 5, F. Slayton (M704 reel 4, Internet Archive PDF page 14)",
+  "url": "https://archive.org/details/7thcensus0005unit",
+  "image": "research/runs/2026-12-26-keystones/south/1850-dekalb-al-census-slaton.jpg",
+  "crop": "research/runs/2026-12-26-keystones/south/1850-dekalb-al-census-slaton-crop.jpg",
+  "words": "Susan Slaton 61 F Ga",
+  "translation": "",
+  "matches": [
+   "in his house in 1850 and 1860",
+   "a woman of 40 to 50 with F. Slayton in 1840",
+   "surname, birthplace and age gap fit"
+  ],
+  "rival": "An aunt or a stepmother",
+  "grade_suggested": "probable",
+  "why": "No census states the relationship. Her age may read 60. By the 1860 age she would have been about 17 at his birth."
+ },
+ {
+  "child": "k108 Benjamin F. Slaton",
+  "parent": "Elisha Slaton",
+  "role": "father",
+  "dates": "",
+  "place": "Wilkes County, Georgia; DeKalb County, Alabama",
+  "source": "A. Evans Wynn, Southern Lineages: Records of Thirteen Families, 1940, pages 11 to 15, printed copies of Wilkes County papers. Also \"Slaton Saga,\" Tree Talk, page 60",
+  "url": "https://archive.org/details/vivianjordancoll15",
+  "image": "research/runs/2026-12-26-keystones/south/1940-book-southern-lineages-evans-p14.jpg",
+  "crop": "",
+  "words": "An appraisement given in his lifetime to legaties, Philip Starke, Elisha Slaton, Arden Evans ... Susannah Slaton, and Sarah Slaton, to make the three daughters equal",
+  "translation": "",
+  "matches": [
+   "a Susan of about the right age",
+   "Benjamin named a son Elisha",
+   "Georgia-born Elisha, Samuel and William Slaton in DeKalb County in 1860"
+  ],
+  "rival": "The book says Susan Evans married \"either Daniel or Kellis Slaton\"",
+  "grade_suggested": "possible",
+  "why": "Neither the book nor the part of the article that was read names Benjamin. Keep off the tree until a DeKalb estate or marriage is read."
+ },
+ {
+  "child": "k48 John Lee",
+  "parent": "James C. Lee and Nancy H. Lee",
+  "role": "father",
+  "dates": "",
+  "place": "Oconee County, South Carolina",
+  "source": "1880 U.S. census, Oconee County, South Carolina, Pulaski Township, enumeration district 124, page 4, dwelling 33, June 8, 1880. National Archives T9 reel 1236, Internet Archive PDF page 616. Also 1870, reel 1505",
+  "url": "https://archive.org/details/populationsc18801236unit",
+  "image": "research/runs/2026-12-26-keystones/south/1880-oconee-sc-census-james-c-lee.jpg",
+  "crop": "research/runs/2026-12-26-keystones/south/1880-oconee-sc-census-james-c-lee-crop.jpg",
+  "words": "Lee James C. 60 ... Nancy H. 56 wife ... Mary K 21 Daughter ... John W. 18 son, single, farm laborer",
+  "translation": "",
+  "matches": [
+   "J. W., 9, in 1870 matched our John by age and state"
+  ],
+  "rival": "",
+  "grade_suggested": "disproven",
+  "why": "This John W. was single and at home in South Carolina in June 1880. Ours had married in Georgia in June 1877."
+ }
+]

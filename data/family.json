@@ -1,6 +1,14 @@
 {
  "P": [
   [
+   1,
+   "Tim",
+   "Tim Arnold",
+   "",
+   "The son of Kevin Arnold and Barbara Undeutsch, and Kelly's husband. Simon and Ruth are his children with Elizabeth Camber.",
+   1
+  ],
+  [
    2,
    "Kevin",
    "Kevin Arnold",
@@ -1955,6 +1963,14 @@
  ],
  "KP": [
   [
+   "k1",
+   "Kelly",
+   "Kelly Annestrand",
+   "",
+   "Tim's wife, and the daughter of Peter Annestrand and Sharon Lee.",
+   1
+  ],
+  [
    "k2",
    "Peter",
    "Peter Nils-Erik Annestrand",
@@ -2375,7 +2391,7 @@
    "Slaton",
    "Benjamin F. Slaton",
    "born about 1809",
-   "Very probably John's father. He was born in Georgia, and so were both his parents. In 1870 he had a farm at Valley Head, Alabama, worth $400, with Jane, John, 12, and Mary J., 8. By 1880, at 71, he was farming in Dade County, Georgia, right next door to John and Laura. That census spelled the name Slayton.",
+   "Very probably John's father. He was born in Georgia, and so were both his parents. In 1870 he had a farm at Valley Head, Alabama, worth $400, with Jane, John, 12, and Mary J., 8. By 1880, at 71, he was farming in Dade County, Georgia, right next door to John and Laura. That census spelled the name Slayton. He and Jane had married about 1850.",
    1
   ],
   [
@@ -2383,7 +2399,7 @@
    "Slaton",
    "Jane Slaton",
    "born about 1813 to 1822",
-   "Probably John's mother. She was born in Tennessee. In 1870 she was with Benjamin and John, 12, at Valley Head, Alabama, and in 1880 she and Benjamin lived next door to John. Slaton was her married name.",
+   "Probably John's mother. She was born in Tennessee. In 1870 she was with Benjamin and John, 12, at Valley Head, Alabama, and in 1880 she and Benjamin lived next door to John. Slaton was her married name. She had married Benjamin by December 1850.",
    1
   ],
   [
@@ -2416,6 +2432,14 @@
    "Agnes Yarbrough",
    "born about 1785",
    "George's mother, born in South Carolina. She was probably in Abbeville District in 1830. In 1850 she was 65, at home with Henry and their grown sons. When Henry died in 1857, he left her everything for as long as she lived. In 1870 she was living next door to George. She's 89 there, which would make her a few years older than the 1850 census does. The 1850 census says she couldn't read or write.",
+   1
+  ],
+  [
+   "k217",
+   "Slaton",
+   "Susan Slaton",
+   "born about 1790",
+   "Probably Benjamin's mother. She was born in Georgia. She was living in his house in DeKalb County, Alabama, in 1850 and still there in 1860, at 68. The census says she couldn't read or write. Slaton was her married name.",
    1
   ]
  ],
@@ -2534,6 +2558,10 @@
   ],
   "x": [
    "Told to us by the family, December 2026",
+   ""
+  ],
+  "ᙵ": [
+   "Told by Tim, December 26, 2026",
    ""
   ],
   "A": [
@@ -4159,6 +4187,18 @@
   "ᒣ": [
    "Chattanooga Times, December 24, 1997, page B2",
    "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga"
+  ],
+  "ᒤ": [
+   "1850 U.S. census, DeKalb County, Alabama, dwelling 462",
+   "https://archive.org/details/7thcensus0005unit"
+  ],
+  "ᒥ": [
+   "1860 U.S. census, DeKalb County, Alabama, Valley Head, dwelling 130",
+   "https://archive.org/details/populationschedu009unit"
+  ],
+  "ᒦ": [
+   "1940 U.S. census, Dade County, Georgia, militia district 1129, enumeration district 41-9, household 12",
+   "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/dade-county/ed/41-9/m-t0627-00662-00826.jpg"
   ]
  },
  "REC": {
@@ -7515,6 +7555,26 @@
   ]
  },
  "E": {
+  "1": [
+   1,
+   "xᙵ"
+  ],
+  "k1": [
+   1,
+   "xᙵ"
+  ],
+  "h1": [
+   1,
+   "xᙵ"
+  ],
+  "s1": [
+   1,
+   "xᙵ"
+  ],
+  "r1": [
+   1,
+   "xᙵ"
+  ],
   "2": [
    3,
    "nj"
@@ -8185,11 +8245,11 @@
   ],
   "k24": [
    3,
-   "ΩШЮДЕЖЛᐲᒞᒟᒛ"
+   "ΩШЮДЕЖЛᐲᒞᒟᒛᒦ"
   ],
   "k25": [
    3,
-   "ЦЧЮДЕМΦᒞ"
+   "ЦЧЮДЕМΦᒞᒦ"
   ],
   "k51": [
    3,
@@ -8269,7 +8329,7 @@
   ],
   "k54": [
    3,
-   "ѠЯᐴᑅᑃ"
+   "ѠЯᐴᑅᑃᒥ"
   ],
   "k55": [
    3,
@@ -8326,10 +8386,6 @@
   "k87": [
    2,
    "զ"
-  ],
-  "h1": [
-   1,
-   "x"
   ],
   "h2": [
    2,
@@ -8861,11 +8917,11 @@
   ],
   "k108": [
    2,
-   "ᐴᑃ"
+   "ᐴᑃᒤᒥ"
   ],
   "k109": [
    2,
-   "ᐴᑃ"
+   "ᐴᑃᒤᒥ"
   ],
   "k202": [
    2,
@@ -8990,9 +9046,25 @@
   "21": [
    2,
    "ᑔᑢ"
+  ],
+  "k217": [
+   2,
+   "ᒤᒥ"
   ]
  },
  "FD": {
+  "h1": [
+   "Oct 27, 1985",
+   ""
+  ],
+  "s1": [
+   "Oct 21, 2013",
+   ""
+  ],
+  "r1": [
+   "Sep 30, 2015",
+   ""
+  ],
   "4": [
    "Sep 10, 1931",
    "Nov 23, 2014"
@@ -12593,6 +12665,9 @@
   },
   "6152": {
    "b": "Germany"
+  },
+  "k217": {
+   "b": "United States"
   }
  },
  "GR": {
@@ -12689,9 +12764,9 @@
    "Arthur's birth or marriage record, naming his mother."
   ],
   "22": [
-   3,
-   "Mabel's 1972 obituary calls her the former Mabel R. Grigg and names \"her father, Mr. Ernest Grigg of Bay City\", who was still living. In 1910 Mabel, 5, was a granddaughter in William Grigg's house, and Ernest, his widowed son, was living there. That fits, but the census doesn't say she was Ernest's. Only the obituary does.",
-   "A second record that calls Mabel Ernest's daughter, such as her birth or marriage record."
+   4,
+   "Two independent records fit together. Mabel's 1972 obituary names \"her father, Mr. Ernest Grigg of Bay City,\" who was still living. In 1910 Mabel, 5, was William Grigg's granddaughter, in the house where Ernest, his widowed son, was living. The obituary tells us which of William's children was her parent.",
+   ""
   ],
   "23": [
    3,
@@ -13770,7 +13845,7 @@
   ],
   "k25": [
    3,
-   "Robert was in the house with Homer and Mary Lou in 1920 and 1930, and was born ten months after they married. But his 1967 death certificate gives his mother's maiden name as Mary Farr, not Countryman. Homer's 1985 obituary names Mary Lou as his wife and no one called Farr, but it doesn't say who Robert's mother was.",
+   "Robert was in the house with Homer and Mary Lou in 1920 and 1930, and was born ten months after they married. His 1967 death certificate gives his mother as Mary Farr. But Homer was still a widower in 1940, and we found no Farr who fits. The son who gave the name was born after Mary Lou died.",
    "Robert's birth certificate or Social Security application, naming his mother."
   ],
   "k26": [
@@ -14557,12 +14632,12 @@
   ],
   "k108": [
    3,
-   "In 1870 John, 12, was in Benjamin's house in Alabama. In 1880 the two lived next door to each other in Georgia. The ages and birthplaces fit, but neither census says they were father and son.",
+   "John was in Benjamin's house in Alabama in 1860, at 2, and in 1870, at 12. In 1880 the two lived next door to each other in Georgia. The ages and birthplaces fit, but no census says they were father and son.",
    "A death certificate for John Slaton, naming his parents."
   ],
   "k109": [
    3,
-   "In 1870 Jane was in the house with Benjamin and John, 12. Her birthplace, Tennessee, matches what John said in 1880. But in 1900, 1910 and 1920 it says his mother was born in Alabama, so Jane could be a second wife.",
+   "Jane had married Benjamin by 1850, eight years before John was born, and John was with them in 1860 and 1870. In 1880 John said his mother was born in Tennessee, as Jane was. In 1900, 1910 and 1920 it says Alabama.",
    "A death certificate for John Slaton, naming his parents."
   ],
   "k202": [
@@ -14594,6 +14669,11 @@
    3,
    "In 1674 Hans Zisch settled with his son and left land to a grandson, Hans Georg. The son isn't named on that page, but Johann had a son Hans Georg of about the right age.",
    "Hans Zisch's will of January 10, 1687, in Pausa town book no. 006, with a second reading."
+  ],
+  "k217": [
+   3,
+   "She was in Benjamin's house in 1850 and 1860, about twenty years older than he was, with the same name and birthplace. Neither census says how they were related. She could be an aunt or a stepmother.",
+   "Benjamin's marriage record of about 1850, or an estate paper that names his mother."
   ]
  },
  "CK": [
@@ -14616,9 +14696,9 @@
   [
    "h1",
    "Elizabeth",
-   "Elizabeth Hillman",
-   "",
-   "The mother of Tim's children, Simon and Ruth. Her parents are Bradley Hillman and Valerie Werstler of Tucson. Jimmye and Helen Hillman's obituaries name her among their three grandchildren.",
+   "Elizabeth Camber",
+   "born 1985",
+   "Born Elizabeth Hillman, the daughter of Bradley Hillman and Valerie Werstler. She is the mother of Simon and Ruth.",
    1
   ],
   [
@@ -15563,5 +15643,33 @@
   "24586": "24582",
   "2832": "2818",
   "2833": "2819"
+ },
+ "CP": [
+  [
+   "s1",
+   "Simon",
+   "Simon Camber",
+   "born 2013",
+   "The child of Tim Arnold and Elizabeth Camber.",
+   1
+  ],
+  [
+   "r1",
+   "Ruth",
+   "Ruth Camber",
+   "born 2015",
+   "The child of Tim Arnold and Elizabeth Camber.",
+   1
+  ]
+ ],
+ "KD": {
+  "s1": [
+   "1",
+   "h1"
+  ],
+  "r1": [
+   "1",
+   "h1"
+  ]
  }
 }

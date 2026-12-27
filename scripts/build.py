@@ -17,7 +17,7 @@ LV={3:'Documented',2:'Partly documented',1:'Tree only'};LV_R='Records cited on A
 with open('site/evidence-log.csv','w',newline='',encoding='utf-8-sig') as f:
     w=csv.writer(f);GN=['Disproven','Unresolved','Possible','Probable','Proven'];CK=set(D.get('CK',[]))
     w.writerow(['Person number','Person','Dates','Link to their child','Why that grade','What would settle it','Checked by a person','Confidence about the person','Sources','Links'])
-    for p in D['P']+D['KP']+D.get('HP',[]):
+    for p in D['P']+D['KP']+D.get('HP',[])+D.get('CP',[]):
         k=str(p[0]);e=D['E'].get(k) or ([2,'R'] if k in D['REC'] else [1,'t'])
-        q=[D['Q'][c] for c in e[1]];gr=D.get('GR',{}).get(k) or [];w.writerow([k,p[2],p[3],GN[gr[0]] if gr else '',gr[1] if len(gr)>1 else '',gr[2] if len(gr)>2 else '',('yes' if k in CK else 'no') if gr and gr[0]==4 else '','Told to us by the family' if e[1]=='x' else LV_R if e[1]=='R' else LV[e[0]],'; '.join(x[0] for x in q),' ; '.join(x[1] for x in q if x[1])])
-print('built',len(D['P'])+len(D['KP'])+len(D.get('HP',[])),'people')
+        q=[D['Q'][c] for c in e[1]];gr=D.get('GR',{}).get(k) or [];w.writerow([k,p[2],p[3],GN[gr[0]] if gr else '',gr[1] if len(gr)>1 else '',gr[2] if len(gr)>2 else '',('yes' if k in CK else 'no') if gr and gr[0]==4 else '','Told to us by the family' if (e[0]==1 and e[1][:1]=='x') else LV_R if e[1]=='R' else LV[e[0]],'; '.join(x[0] for x in q),' ; '.join(x[1] for x in q if x[1])])
+print('built',len(D['P'])+len(D['KP'])+len(D.get('HP',[]))+len(D.get('CP',[])),'people')

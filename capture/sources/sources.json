@@ -2732,6 +2732,33 @@
   "covers": []
  },
  {
+  "key": "ᙵ",
+  "name": "Told by Tim, December 26, 2026",
+  "kind": "source",
+  "publisher": "Tim Arnold",
+  "date": "December 26, 2026",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Tim gave the names of Elizabeth, Simon and Ruth, and the days they were born.",
+   "Simon and Ruth are the children of Tim and Elizabeth.",
+   "Elizabeth was born Hillman, the daughter of Bradley Hillman and Valerie Werstler.",
+   "They are living, so we record only this and look nothing up."
+  ],
+  "people": [
+   "1",
+   "k1",
+   "h1",
+   "s1",
+   "r1"
+  ],
+  "url": "",
+  "note": "",
+  "covers": []
+ },
+ {
   "key": "Y",
   "name": "Notes on the history of the Weida mills near Pausa, part 5, by Kai Hering",
   "kind": "article",
@@ -10086,6 +10113,66 @@
    "k6"
   ],
   "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒤ",
+  "name": "1850 U.S. census, DeKalb County, Alabama, dwelling 462",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1850-12-13",
+  "viewed": "December 26, 2026",
+  "doc": "1850-12-13-census-slaton-dekalb",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k108",
+   "k109",
+   "k217"
+  ],
+  "url": "https://archive.org/details/7thcensus0005unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒥ",
+  "name": "1860 U.S. census, DeKalb County, Alabama, Valley Head, dwelling 130",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1860-08-03",
+  "viewed": "December 26, 2026",
+  "doc": "1860-08-03-census-slaton-dekalb",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k54",
+   "k108",
+   "k109",
+   "k217"
+  ],
+  "url": "https://archive.org/details/populationschedu009unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒦ",
+  "name": "1940 U.S. census, Dade County, Georgia, militia district 1129, enumeration district 41-9, household 12",
+  "kind": "record",
+  "publisher": "National Archives",
+  "date": "1940",
+  "viewed": "December 26, 2026",
+  "doc": "1940-census-homer-lee-dade",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k24",
+   "k25"
+  ],
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/dade-county/ed/41-9/m-t0627-00662-00826.jpg",
   "note": "",
   "covers": []
  }

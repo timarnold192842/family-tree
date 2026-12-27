@@ -161,6 +161,10 @@ Everything is in `research/runs/2026-12-26-proven-links/`. Start with `report.md
 
 **Dec 26, 2026: satellite and the mills.** The Places map has a Satellite switch. It loads open air photos from the internet, only when it is on. The mills at Unterreichenau and Wallengrün have a saved air photo and an old 1:25,000 survey sheet from Saxony's survey office, which dates it to 1909. The sheet prints "Zebaoths-M." right at our pin, so that spot is confirmed. It does not name a mill at Wallengrün, and it shows none at Oberreichenau. An older Saxon survey might.
 
+**Dec 26, 2026: core family, family switches and burials.** The site is now called Arnold Family Trees. Tim, Kelly, Elizabeth, Simon and Ruth have their own entries. Hillman and Werstler start switched off, and the switches work in every view. Burials is a new choice on the map: 39 people in 23 cemeteries, in `data/burials.json`. Coordinates are from OpenStreetMap, looked up once, by cemetery and town name only.
+
+Burials left out, for Tim: Helen Hillman (h5) was to be buried beside Jimmye, not confirmed. Henrietta Harder (h169): our source covers only her husband's grave. Caroline Rezek (37), Patrick Butler (h144) and George Snellings (h146): a stone or marker is mentioned, but not a cemetery we can place. The online tree also names a burial town, with no cemetery, for about 40 more people. Which cemetery in Tucson is Jimmye (h4) in?
+
 - **Every proven link was checked against its scan.** 13 fell to probable and 13 others rose to proven. The Swedish marriage extracts of 1924 and 1934 name no parents, though our reasons said they did.
 - **Every family record was compared with its picture.** 102 corrections, several of them hard facts we had left out.
 - **John James Trabue (h362) died in late 1775, not 1803,** and wasn't the ensign. His will and his father-in-law's are on the site, from printed copies.

@@ -1,4 +1,4 @@
-# Arnold and Undeutsch family tree: instructions for AI agents
+# Arnold Family Trees: instructions for AI agents
 
 Tim Arnold is researching his own family (Arnold, Undeutsch), his wife Kelly's (Annestrand, Lee) and the family of Elizabeth Hillman (Hillman, Werstler), the mother of his children Simon and Ruth. This folder holds the records, the data and a browsable site built from them.
 
@@ -48,6 +48,7 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 | `data/family.json` | People, sources, grades. The main file |
 | `data/lives_extra.json`, `data/journeys.json`, `data/tree_facts.json` | Map events and voyages |
 | `data/land.json`, `data/oldmaps.json` | Farm plots, mills and houses for the Places map, and where each old atlas page sits on the ground |
+| `data/burials.json` | Where people are buried: cemetery, coordinates, how sure, and the source key |
 | `data/app.json` | Which records belong to which story |
 | `capture/records/` + `records.json` | Record images, with text, marked regions, transcription, translation |
 | `capture/sources/sources.json` | One entry per source, with an image or a card's facts |
@@ -62,6 +63,7 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 ## data/family.json
 
 - `P` Tim's side, `KP` Kelly's (`k`), `HP` Elizabeth's (`h`). A row is `[id, short name, full name, dates, note, 1]`. In `P` the id is a number, in the others a string. **Father is 2n, mother is 2n+1**: Tim 1, father 2, mother 3; Kelly k1, father k2.
+- `CP` the children, Simon `s1` and Ruth `r1`, and `KD` who their parents are. They, Tim `1`, Kelly `k1` and Elizabeth `h1` are the core family: always shown, never graded, and nothing about them beyond what Tim told us.
 - `E` `{id: [level, source keys]}`. Level: 3 documented, 2 partly, 1 tree only. The keys are single characters run together.
 - `Q` `{key: [title, link]}`. Get unused keys from `free_keys()` in `scripts/records.py`.
 - `GR` `{id: [grade, why, what would settle it]}`. 4 proven, 3 probable, 2 possible, 1 unresolved, 0 disproven.
@@ -86,6 +88,8 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 
 Stories: `<article id="story-1903">` in date order. Link records and people through `data/app.json` and `ST`.
 Book: `# Title | years` starts a chapter, `% key | Title | subtitle` a family. `[[32|John]]` links a person, `[^x]` is a footnote, `!record-id|Region|Caption` shows a record or one marked part of it. Figures need a blank line before and after.
+The family switches follow one rule in every view, `Tree.shows(people)`: show a thing if anybody it is about belongs to a family that is on. Hillman and Werstler start off.
+New burial: add the person to `data/burials.json`, with a source key. Never put a pin on a guess: a headstone with no cemetery named is not enough. Use the town, and say so with `precision`, when the cemetery can't be found.
 New map places: add a line to `GZ` in `scripts/build_map.py`. If it's far from every old place, cut the base map again so its streets show: `cd tools/basemap && npm install && node cut.mjs <date>`, with a recent date from the Protomaps builds.
 New land: add a plot to `data/land.json`, as a piece of a survey section. For a new atlas page, add it to `SH` in `scripts/pin_maps.py` and run that; it says how many feet the page is off. A plot that isn't proven ours gets `sure: 0` and a dashed border. A mill or house in `spots` can have an `air` photo and old `maps` too; see `MILL` in the same script. The Satellite switch uses only open photo services, listed in `AIR` in `src/basemap.js`.
 On the map a solid line is a journey from `data/journeys.json`. Dashed lines are worked out from where the records put someone, so check those before trusting them.

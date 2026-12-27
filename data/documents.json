@@ -845,6 +845,28 @@
   "u": ""
  },
  {
+  "id": "c-226f39",
+  "f": "documents/c-226f39.jpg",
+  "t": "documents/c-226f39.jpg",
+  "w": 1260,
+  "h": 784,
+  "d": "",
+  "y": 0,
+  "title": "Told by Tim, December 26, 2026",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [],
+  "place": "",
+  "src": "Told by Tim, December 26, 2026, Tim Arnold, December 26, 2026",
+  "url": "",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
   "id": "c-a81388",
   "f": "documents/c-a81388.jpg",
   "t": "documents/c-a81388.jpg",
@@ -9611,6 +9633,41 @@
   "u": "The 1850 census doesn't state how people are related. The district number could be 6 or 8. The notes that came with this scan read Lemuel as Samuel."
  },
  {
+  "id": "1850-12-13-census-slaton-dekalb",
+  "f": "documents/1850-12-13-census-slaton-dekalb.jpg",
+  "t": "thumbs/1850-12-13-census-slaton-dekalb.webp",
+  "w": 2100,
+  "h": 911,
+  "d": "1850-12-13",
+  "y": 1850,
+  "title": "Benjamin and Jane Slaton, just married",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Benjamin F. Slaton, 40, and Jane, 30, are both marked as married within the year. Susan Slaton, about 61, was living with them. She was born in Georgia, like Benjamin, and couldn't read.",
+  "p": [
+   "k108",
+   "k109",
+   "k217"
+  ],
+  "place": "DeKalb County, Alabama",
+  "src": "1850 U.S. census, DeKalb County, Alabama, dwelling 462",
+  "url": "https://archive.org/details/7thcensus0005unit",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Benjamin, Jane and Susan",
+    "The marks at the right of the first two lines mean married within the year.",
+    0.0,
+    0.7368,
+    0.9889,
+    0.2105
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "The page doesn't say how Susan was related to Benjamin."
+ },
+ {
   "id": "1850-harburg-harbour-map",
   "f": "documents/1850-harburg-harbour-map.jpg",
   "t": "thumbs/1850-harburg-harbour-map.webp",
@@ -10861,6 +10918,42 @@
   "o": "",
   "e": "",
   "u": "Ancestry's index has him as N Con Terman, which is why he was so hard to find."
+ },
+ {
+  "id": "1860-08-03-census-slaton-dekalb",
+  "f": "documents/1860-08-03-census-slaton-dekalb.jpg",
+  "t": "thumbs/1860-08-03-census-slaton-dekalb.webp",
+  "w": 2100,
+  "h": 472,
+  "d": "1860-08-03",
+  "y": 1860,
+  "title": "John Slaton at two",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Ten years on, Benjamin and Jane had four children at home in Valley Head, Alabama. John was the youngest, at 2. Susan, 68, was still with them. Benjamin put his land at $1,000 and everything else he owned at $6,000.",
+  "p": [
+   "k54",
+   "k108",
+   "k109",
+   "k217"
+  ],
+  "place": "Valley Head, DeKalb County, Alabama",
+  "src": "1860 U.S. census, DeKalb County, Alabama, Valley Head, dwelling 130",
+  "url": "https://archive.org/details/populationschedu009unit",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "The Slaton house",
+    "Benjamin, Jane, Susan and four children.",
+    0.023,
+    0.0286,
+    0.977,
+    0.8714
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "$6,000 is a lot beside a farm worth $1,000. It may mean that he enslaved people, who were counted on another list. We haven't read that list. His age could be 51 or 57."
  },
  {
   "id": "1860-08-17-census-lindsey-itawamba",
@@ -19899,6 +19992,40 @@
   "o": "",
   "e": "",
   "u": "Maddison is her father's middle name. The surname Gray, which is on Louisa's certificate, was left off here."
+ },
+ {
+  "id": "1940-census-homer-lee-dade",
+  "f": "documents/1940-census-homer-lee-dade.jpg",
+  "t": "thumbs/1940-census-homer-lee-dade.webp",
+  "w": 2000,
+  "h": 597,
+  "d": "1940",
+  "y": 1940,
+  "title": "Homer Lee, a widower with three girls",
+  "kind": "Census",
+  "g": "Records",
+  "text": "In 1940 Homer Lee was a widower, renting a farm in Dade County with his daughters Audrie, 16, Cathaline, 14, and Inez, 12. Mary Lou had died in December 1936.",
+  "p": [
+   "k24",
+   "k25"
+  ],
+  "place": "Dade County, Georgia",
+  "src": "1940 U.S. census, Dade County, Georgia, militia district 1129, enumeration district 41-9, household 12",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/dade-county/ed/41-9/m-t0627-00662-00826.jpg",
+  "lic": "U.S. census. Public record. Image from the National Archives.",
+  "r": [
+   [
+    "Homer Lee and his daughters",
+    "Wd means widowed.",
+    0.02,
+    0.7363,
+    0.97,
+    0.2308
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": ""
  },
  {
   "id": "1940-04-20-census-dade-powell",

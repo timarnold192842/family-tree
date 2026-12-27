@@ -10445,5 +10445,92 @@
   "original": "",
   "english": "",
   "unsure": "Nearly the same words as the Free Press. They count as one witness."
+ },
+ {
+  "file": "1850-12-13-census-slaton-dekalb.jpg",
+  "date": "1850-12-13",
+  "title": "Benjamin and Jane Slaton, just married",
+  "kind": "Census",
+  "text": "Benjamin F. Slaton, 40, and Jane, 30, are both marked as married within the year. Susan Slaton, about 61, was living with them. She was born in Georgia, like Benjamin, and couldn't read.",
+  "people": [
+   "k108",
+   "k109",
+   "k217"
+  ],
+  "place": "DeKalb County, Alabama",
+  "source": "1850 U.S. census, DeKalb County, Alabama, dwelling 462",
+  "url": "https://archive.org/details/7thcensus0005unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Benjamin, Jane and Susan",
+    "note": "The marks at the right of the first two lines mean married within the year.",
+    "x": 0.0,
+    "y": 0.7368,
+    "w": 0.9889,
+    "h": 0.2105
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The page doesn't say how Susan was related to Benjamin."
+ },
+ {
+  "file": "1860-08-03-census-slaton-dekalb.jpg",
+  "date": "1860-08-03",
+  "title": "John Slaton at two",
+  "kind": "Census",
+  "text": "Ten years on, Benjamin and Jane had four children at home in Valley Head, Alabama. John was the youngest, at 2. Susan, 68, was still with them. Benjamin put his land at $1,000 and everything else he owned at $6,000.",
+  "people": [
+   "k54",
+   "k108",
+   "k109",
+   "k217"
+  ],
+  "place": "Valley Head, DeKalb County, Alabama",
+  "source": "1860 U.S. census, DeKalb County, Alabama, Valley Head, dwelling 130",
+  "url": "https://archive.org/details/populationschedu009unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "The Slaton house",
+    "note": "Benjamin, Jane, Susan and four children.",
+    "x": 0.023,
+    "y": 0.0286,
+    "w": 0.977,
+    "h": 0.8714
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "$6,000 is a lot beside a farm worth $1,000. It may mean that he enslaved people, who were counted on another list. We haven't read that list. His age could be 51 or 57."
+ },
+ {
+  "file": "1940-census-homer-lee-dade.jpg",
+  "date": "1940",
+  "title": "Homer Lee, a widower with three girls",
+  "kind": "Census",
+  "text": "In 1940 Homer Lee was a widower, renting a farm in Dade County with his daughters Audrie, 16, Cathaline, 14, and Inez, 12. Mary Lou had died in December 1936.",
+  "people": [
+   "k24",
+   "k25"
+  ],
+  "place": "Dade County, Georgia",
+  "source": "1940 U.S. census, Dade County, Georgia, militia district 1129, enumeration district 41-9, household 12",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/dade-county/ed/41-9/m-t0627-00662-00826.jpg",
+  "licence": "U.S. census. Public record. Image from the National Archives.",
+  "regions": [
+   {
+    "label": "Homer Lee and his daughters",
+    "note": "Wd means widowed.",
+    "x": 0.02,
+    "y": 0.7363,
+    "w": 0.97,
+    "h": 0.2308
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": ""
  }
 ]
