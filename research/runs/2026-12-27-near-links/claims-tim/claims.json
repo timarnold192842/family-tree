@@ -1,0 +1,738 @@
+[
+ {
+  "where": 4,
+  "kind": "source missing",
+  "now": "served in the Army, and became controller of Dow Pacific in Hong Kong.",
+  "source_says": "The card for Norman's obituary doesn't mention the Army or Dow. The story in src/old/page.html does, and links the obituary.",
+  "source": "src/old/page.html (tributearchive.com link); card 'n' in capture/sources/sources.json",
+  "replace_with": "served in the Army, and became controller of Dow Pacific in Hong Kong. (Keep the words. Add the Army and Dow facts to card 'n'.)"
+ },
+ {
+  "where": 5,
+  "kind": "source missing",
+  "now": "Born in Bay City, the daughter of Arthur and Mabel Arndt.",
+  "source_says": "The parents are in her obituary. Bay City as her birthplace is only in the online tree, and the tree isn't among her sources.",
+  "source": "data/tree_facts.json, person 5; card 'a'",
+  "replace_with": "The daughter of Arthur and Mabel Arndt. The family's online tree says she was born in Bay City."
+ },
+ {
+  "where": 9,
+  "kind": "too sure",
+  "now": "Their daughters' marriage records and Dorothy's obituary all give her maiden name as Draves.",
+  "source_says": "We hold one daughter's marriage license, Doris's of 1944, plus Alma's own marriage index and two censuses.",
+  "source": "capture/records/1944-06-10-marriage-doris-arnold-robert-graebner.jpg; cards m, d, ᑒ, ᑓ",
+  "replace_with": "Her own marriage record, her daughter Doris's marriage license and Dorothy's obituary all give her maiden name as Draves."
+ },
+ {
+  "where": 10,
+  "kind": "source missing",
+  "now": "In 1929 he worked at Schmidt Tire Shop on North Water Street, by a typed copy of the city directory.",
+  "source_says": "True by our notes, but his page has no key for the 1929 directory.",
+  "source": "research/runs/2026-12-26-keystones/photos-america/photos.json (1929-bay-city-schmidt-tire-shop.jpg)",
+  "replace_with": "(Keep the words. Add a source key for the typed 1929 directory.)"
+ },
+ {
+  "where": 11,
+  "kind": "source missing",
+  "now": "she is 5 in the 1910 census, which fits 1905, but 16 in 1920",
+  "source_says": "The 1920 census has Mable, granddaughter, 16, with William and Martha. We hold the page, but nothing on her page cites it.",
+  "source": "research/runs/2026-12-26-keystones/michigan/1920-merritt-grigg-mable.jpg; research/runs/2026-12-26-keystones/michigan/notes.md line 26",
+  "replace_with": "(Keep the words. Add the 1920 census, Merritt, family 132, as a source.)"
+ },
+ {
+  "where": 13,
+  "kind": "source missing",
+  "now": "A passenger list has her sailing from Bremen to New York with her mother in 1923.",
+  "source_says": "This comes from the online tree, which cites a list. We hold no picture of it, and no source key on her page covers it.",
+  "source": "key R (list of records the tree cites) is on her mother's page (27) but not on hers",
+  "replace_with": "By the family's online tree, a 1923 passenger list has her sailing from Bremen to New York with her mother. We haven't seen the list."
+ },
+ {
+  "where": 16,
+  "kind": "source missing",
+  "now": "By 1919 he had 100 acres and a telephone.",
+  "source_says": "True by the 1919 farm directory, which we hold as a period picture. His sources don't include it.",
+  "source": "capture/period/period.json, How to Do Things (Farm Journal, 1919), page 23",
+  "replace_with": "(Keep the words. Add the 1919 farm directory as a source.)"
+ },
+ {
+  "where": 18,
+  "kind": "too sure",
+  "now": "with his brother Henry's land close by.",
+  "source_says": "The atlas has a Henry Drevs with 120 acres close by. It doesn't say they were brothers. That comes from the online tree.",
+  "source": "capture/records/1916-map-beaver-township.jpg",
+  "replace_with": "with a Henry Drevs close by, who was his brother by the family's online tree."
+ },
+ {
+  "where": 18,
+  "kind": "too sure",
+  "now": "The 1900 and 1910 censuses, as indexed by Ancestry, list him there with Matilda and Alma.",
+  "source_says": "Out of date. We have now read both census pages themselves, and the link is graded proven on them.",
+  "source": "capture/records/1900-census-draves-beaver.jpg; capture/records/1910-census-draves-kraft-beaver.jpg",
+  "replace_with": "The 1900 and 1910 censuses list him there with Matilda and Alma."
+ },
+ {
+  "where": 19,
+  "kind": "too sure",
+  "now": "She told each census something different.",
+  "source_says": "The pages give three different years. They don't say who answered the door.",
+  "source": "capture/records/1900-census-draves-beaver.jpg; 1910-census-draves-kraft-beaver.jpg; 1920-census-draves-matilda.jpg",
+  "replace_with": "Each census has something different."
+ },
+ {
+  "where": 20,
+  "kind": "too sure",
+  "now": "Born in Wolfshagen, north of Berlin.",
+  "source_says": "No record we hold says so. The online tree gives three births: Wolfshagen 1850, Alt Ruppin 1852 and Wolfshagen 1856. His death certificate has April 17, 1852, the tree's Alt Ruppin date. The tree may have joined two boys. Even which Wolfshagen isn't settled.",
+  "source": "data/tree_facts.json, person 20; research/runs/2026-12-26-deeper-lines/east/notes.md; research/michigan.json; capture/sources/1925-12-02-death-carl-arndt.jpg",
+  "replace_with": "Born in Germany, probably in Brandenburg. The family's online tree says Wolfshagen in one place and Alt Ruppin in another, and may have joined two boys."
+ },
+ {
+  "where": 20,
+  "kind": "wrong",
+  "now": "Most records say 1852, but Kevin found his baptism record, and it says 1850.",
+  "source_says": "Kevin's tree cites a baptism at Neuruppin on May 25, 1850. We haven't opened it, and it may be another boy's. The death certificate and three censuses fit 1852. His own grade note says all this.",
+  "source": "GR 40 in data/family.json; research/runs/2026-12-26-deeper-lines/east/notes.md",
+  "replace_with": "His death certificate says April 17, 1852. The tree cites a baptism of 1850, which we haven't opened. It may be another boy's."
+ },
+ {
+  "where": 21,
+  "kind": "too sure",
+  "now": "Mother of Arthur.",
+  "source_says": "Graded probable: the 1910 census gives Arthur's relation to Carl only. It has him in the house with Carl and his wife, Augusta, both in a first marriage.",
+  "source": "capture/records/1910-census-arndt-merritt.jpg",
+  "replace_with": "Very probably the mother of Arthur, who was 9 in 1910 and living with Carl and his wife, Augusta."
+ },
+ {
+  "where": 24,
+  "kind": "wrong",
+  "now": "Hermann, a painter in Berlin.",
+  "source_says": "The 1906 marriage says he lived in Lankwitz, and the wedding was at Groß-Lichterfelde. Both were outside Berlin until 1920. The record isn't among Karl's sources either.",
+  "source": "capture/records/1906-07-28-marriage-hermann-undeutsch.jpg (key І)",
+  "replace_with": "Hermann, a painter at Lankwitz, just outside Berlin."
+ },
+ {
+  "where": 27,
+  "kind": "too sure",
+  "now": "The New York passenger list has \"Terezia Boehm\" arriving from Bremen in 1923 with her daughter Zusanna.",
+  "source_says": "We have only the title in the online tree's list of records, not the page.",
+  "source": "card R in capture/sources/sources.json",
+  "replace_with": "By the family's online tree, a New York passenger list has \"Terezia Boehm\" arriving from Bremen in 1923 with her daughter Zusanna. We haven't seen the page."
+ },
+ {
+  "where": 30,
+  "kind": "too sure",
+  "now": "Father of Hermine.",
+  "source_says": "No record we've read names Hermine's parents. The link is graded possible and comes from the online tree. The bio blames the tree only for the death date.",
+  "source": "GR 30 in data/family.json",
+  "replace_with": "The father of Hermine, by the family's online tree."
+ },
+ {
+  "where": 30,
+  "kind": "too sure",
+  "now": "His 1915 photo shows him",
+  "source_says": "The year comes from the file name only.",
+  "source": "data/documents.json, 1915-photo-georg-jacob-marx",
+  "replace_with": "A family photo, marked 1915, shows him"
+ },
+ {
+  "where": 31,
+  "kind": "too sure",
+  "now": "Mother of Hermine.",
+  "source_says": "Same as for Georg: tree only, graded possible.",
+  "source": "GR 31 in data/family.json",
+  "replace_with": "The mother of Hermine, by the family's online tree."
+ },
+ {
+  "where": 34,
+  "kind": "too sure",
+  "now": "His death certificate names his parents as Mike Kolb and Katherine Reussing.",
+  "source_says": "The certificate has Mike Kolb and Katherine, with a maiden name that is hard to read, Reusing or Rensing. Reussing is the tree's spelling.",
+  "source": "capture/records/1915-02-24-death-thomas-kolb.jpg",
+  "replace_with": "His death certificate names his parents as Mike Kolb and Katherine. Her maiden name is hard to read, but it fits the Reussing in the family's online tree."
+ },
+ {
+  "where": 36,
+  "kind": "too sure",
+  "now": "Father of Herman.",
+  "source_says": "Tree only, graded possible. Bertha's certificate leaves her father's first name blank.",
+  "source": "capture/records/1941-03-09-death-bertha-draves-kussro.jpg; GR 36",
+  "replace_with": "The father of Herman, by the family's online tree."
+ },
+ {
+  "where": 36,
+  "kind": "too sure",
+  "now": "but that can't be right: his children were born in Germany from 1867 to 1883.",
+  "source_says": "Bertha's certificate and Herman's census do say Germany. The span to 1883 is the tree's. A man can cross twice, so it doesn't rule the landing out.",
+  "source": "capture/records/1941-03-09-death-bertha-draves-kussro.jpg; 1900-census-draves-beaver.jpg",
+  "replace_with": "but that was probably another man, since his children were born in Germany years later."
+ },
+ {
+  "where": 38,
+  "kind": "wrong",
+  "now": "Father of Matilda.",
+  "source_says": "The same bio ends by saying she was probably not their daughter. A Matilda of 17 was with an August Pomerening in 1880, when ours would have been 12. Graded unresolved.",
+  "source": "capture/records/1880-census-pomerening-ecorse.jpg; GR 38",
+  "replace_with": "The family's online tree makes him Matilda's father, but that is probably wrong."
+ },
+ {
+  "where": 38,
+  "kind": "too sure",
+  "now": "In 1900 he and his wife, called Minnie, lived with their son Edward in Homer Township, Midland County.",
+  "source_says": "The 1900 page is for August and Minnie Pomaranky. The wife's name and age don't match, so they may not be this couple.",
+  "source": "capture/records/1900-census-pomaranky-homer.jpg; GR 38",
+  "replace_with": "In 1900 an August and Minnie Pomaranky, who may be the same couple, lived with their son Edward in Homer Township, Midland County."
+ },
+ {
+  "where": 39,
+  "kind": "wrong",
+  "now": "Mother of Matilda.",
+  "source_says": "As for August: probably not her daughter.",
+  "source": "GR 39 in data/family.json",
+  "replace_with": "The family's online tree makes her Matilda's mother, but that is probably wrong."
+ },
+ {
+  "where": 39,
+  "kind": "too sure",
+  "now": "In 1900 she was called Minnie, and all six of her children were living.",
+  "source_says": "That is Minnie Pomaranky, born in May 1835 by the census. The tree has Wilhelmine born in December 1824.",
+  "source": "capture/records/1900-census-pomaranky-homer.jpg",
+  "replace_with": "She may be the Minnie Pomaranky who had six living children in 1900, but that census has her eleven years younger."
+ },
+ {
+  "where": 42,
+  "kind": "too sure",
+  "now": "Father of Florentine, and also written Zachman.",
+  "source_says": "No record names Florentine's father. Graded possible, from the tree.",
+  "source": "GR 42 in data/family.json",
+  "replace_with": "The father of Florentine, by the family's online tree, and also written Zachman."
+ },
+ {
+  "where": 42,
+  "kind": "too sure",
+  "now": "He landed in New York from Bremen on March 3, 1873, with Andres, 16, probably a son.",
+  "source_says": "The list has a Michael Zoellmann, 47, a laborer. Ours would have been 46. The name, year and place fit, but the list doesn't say it's him.",
+  "source": "capture/records/1873-03-03-bark-marco-polo-michael-zoellmann.jpg",
+  "replace_with": "He was very probably the Michael Zoellmann who landed in New York from Bremen on March 3, 1873, with Andres, 16, probably a son."
+ },
+ {
+  "where": 43,
+  "kind": "too sure",
+  "now": "Mother of Florentine.",
+  "source_says": "No record names Florentine's mother. Graded possible.",
+  "source": "GR 43 in data/family.json",
+  "replace_with": "The mother of Florentine, by the family's online tree."
+ },
+ {
+  "where": 43,
+  "kind": "too sure",
+  "now": "A daughter's death certificate confirms the couple.",
+  "source_says": "Amalie Schmidt's certificate has Michael Zoellman and Susanna, with a maiden name like Machake. It shows the couple existed. It says nothing about Florentine, or that Amalie was her sister.",
+  "source": "capture/sources/1934-02-12-death-amalie-zoellman-schmidt.jpg",
+  "replace_with": "Amalie Schmidt's death certificate names the same couple as her parents. It doesn't mention Florentine."
+ },
+ {
+  "where": 48,
+  "kind": "too sure",
+  "now": "Father of Karl.",
+  "source_says": "No record names Karl's father. His 1883 death record names his wife and parents, not a son. Graded possible.",
+  "source": "data/documents.json, 1883-07-17-death-friedrich-undeutsch-berlin-2243; GR 48",
+  "replace_with": "The father of Karl, by the family's online tree."
+ },
+ {
+  "where": 49,
+  "kind": "too sure",
+  "now": "Friedrich's first wife, and probably Karl's mother.",
+  "source_says": "Tree only. Karl's mother is graded unresolved, which is weaker than probable.",
+  "source": "GR 49 in data/family.json",
+  "replace_with": "By the family's online tree, Friedrich's first wife. She may have been Karl's mother."
+ },
+ {
+  "where": 58,
+  "kind": "source missing",
+  "now": "Oberstoppel belonged to the parish of Kruspis.",
+  "source_says": "True by a place dictionary (LAGIS) our notes quote. No key on his page.",
+  "source": "research/runs/2026-12-26-deeper-lines/hesse/notes.md",
+  "replace_with": "(Keep the words. Add the place dictionary as a source.)"
+ },
+ {
+  "where": 69,
+  "kind": "too sure",
+  "now": "Her son's death certificate gives her maiden name as Reussing, as the tree does.",
+  "source_says": "See Thomas (34): it looks like Reusing or Rensing.",
+  "source": "capture/records/1915-02-24-death-thomas-kolb.jpg",
+  "replace_with": "Her maiden name on Thomas's death certificate is hard to read. It looks like Reusing or Rensing, which fits the tree's Reussing."
+ },
+ {
+  "where": 71,
+  "kind": "wrong",
+  "now": "Two of her children's death certificates confirm the name Roedel.",
+  "source_says": "Only George's says Roedel. Margaretta's, typed, says Reidel.",
+  "source": "capture/records/1912-02-23-death-margaretta-gerhauser-kolb.jpg; capture/sources/1938-12-10-death-george-gerhauser.jpg",
+  "replace_with": "Her son George's death certificate gives her maiden name as Roedel, and her daughter Maria's has Reidel."
+ },
+ {
+  "where": 76,
+  "kind": "too sure",
+  "now": "He married a Miss Lübke, his second wife, in 1805.",
+  "source_says": "The study says two Christian Pommerenings of about the same age lived there, and some entries could be swapped. The tie to our August is the tree's.",
+  "source": "card J in capture/sources/sources.json; GR 76, 152",
+  "replace_with": "A study of the church books has him marrying a Miss Lübke, his second wife, in 1805. Two men of his name lived there, so that could be the other one. By the family's online tree, he was the father of August."
+ },
+ {
+  "where": 77,
+  "kind": "too sure",
+  "now": "Mother of August.",
+  "source_says": "Tree only, graded possible. The study gives only the surname Lübke.",
+  "source": "card J in capture/sources/sources.json; GR 77",
+  "replace_with": "The mother of August, by the family's online tree, which is also where her first names come from."
+ },
+ {
+  "where": 84,
+  "kind": "too sure",
+  "now": "Father of Michael.",
+  "source_says": "Unresolved. The bio's own last sentence doubts it.",
+  "source": "GR 84; capture/sources/1910-01-27-death-michael-zoellman.jpg",
+  "replace_with": "The family's online tree makes him Michael's father."
+ },
+ {
+  "where": 90,
+  "kind": "unsupported",
+  "now": "for about fifty years",
+  "source_says": "The compiled page has him in Caradoc in the 1851 and 1861 censuses and dying there in 1908. Matilda was born there in March 1850. That is 58 years, and nobody has checked the gap.",
+  "source": "research/frontier-michigan.json; capture/sources/1942-08-16-death-matilda-erwin-grigg.jpg; card 7",
+  "replace_with": "from about 1850, by a page compiled from Ontario records,"
+ },
+ {
+  "where": 113,
+  "kind": "source missing",
+  "now": "and was very probably the grandmother who stood as godmother in 1875.",
+  "source_says": "Barbara Therese's baptism of April 1875 names a widow, Barbara Theresia Fischer. True by our notes, not cited on her page.",
+  "source": "research/matricula.json (baptisms, DE-Ful3_JCL 2-06)",
+  "replace_with": "(Keep the words. Add the 1875 baptism as a source.)"
+ },
+ {
+  "where": 124,
+  "kind": "too sure",
+  "now": "and died at home on Gelnhäuser Strasse on March 5, 1875.",
+  "source_says": "The entry says he died at Gelnhäuserstr. 55. It doesn't say that was his home.",
+  "source": "capture/sources/1875-03-05-death-johann-friedrich-krebs-bornheim.jpg",
+  "replace_with": "and died at Gelnhäuser Strasse 55 on March 5, 1875."
+ },
+ {
+  "where": 128,
+  "kind": "source missing",
+  "now": "one of the biggest in the village",
+  "source_says": "True: the third largest farm in 1808, with 41 Morgen, in a book by Rößler. His page cites only Kessler's house history.",
+  "source": "research/runs/2026-12-26-deeper-lines/franconia/notes.md",
+  "replace_with": "the third largest in the village in 1808"
+ },
+ {
+  "where": 129,
+  "kind": "too sure",
+  "now": "Mother of George. The tree gives her birthplace as Ketteldorf, Bavaria.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded possible.",
+  "source": "GR 129 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of George and was born in Ketteldorf, Bavaria."
+ },
+ {
+  "where": 152,
+  "kind": "source missing",
+  "now": "A tax list of 1717 has just one Pommerening farming in the village, Peter.",
+  "source_says": "True by our notes. No key on his page.",
+  "source": "research/runs/2026-12-26-deeper-lines/east/notes.md (1717-hufenklassifikation-rows.txt)",
+  "replace_with": "(Keep the words. Add the 1717 tax list as a source.)"
+ },
+ {
+  "where": 176,
+  "kind": "unsupported",
+  "now": "He died on August 7, 1867.",
+  "source_says": "The parish transcript has his burial on August 10, 1867, aged 81. Nothing we hold gives August 7.",
+  "source": "card C in capture/sources/sources.json; searched research/, docs/, capture/sources/sources.json",
+  "replace_with": "He was buried at St Dennis on August 10, 1867, aged 81."
+ },
+ {
+  "where": 177,
+  "kind": "source missing",
+  "now": "Her headstone in St Dennis says she died on March 26, 1856, aged 67.",
+  "source_says": "Our notes repeat the headstone, but there is no picture of it, and her page doesn't cite it.",
+  "source": "data/burials.json; research/cornwall.json",
+  "replace_with": "(Keep the words. Add the headstone as a source, with its photo or a card.)"
+ },
+ {
+  "where": 178,
+  "kind": "source missing",
+  "now": "He was still living in 1871, when his wife died.",
+  "source_says": "Rests on the Royal Cornwall Gazette notice of January 1871 and the wills index. Neither is on the source card.",
+  "source": "research/runs/2026-12-26-keystones/cornwall-breadth/notes.md, find 5",
+  "replace_with": "(Keep the words. Add the Gazette notice and the wills index as sources.)"
+ },
+ {
+  "where": 179,
+  "kind": "source missing",
+  "now": "A notice in the Royal Cornwall Gazette, by a transcript, says she died",
+  "source_says": "Same notice. No key.",
+  "source": "research/runs/2026-12-26-keystones/cornwall-breadth/notes.md, find 5",
+  "replace_with": "(Keep the words. Add the Gazette notice as a source.)"
+ },
+ {
+  "where": 180,
+  "kind": "source missing",
+  "now": "Father of George Jr. Born in Ireland, by the tree's account, and died in Ontario.",
+  "source_says": "A page compiled by James Cobban also gives George Jr.'s parents as another George Erwin and a Jane, and has them at Caradoc in 1852. It isn't cited on his page or Jane's.",
+  "source": "card 7 in capture/sources/sources.json; research/frontier-michigan.json",
+  "replace_with": "Father of George Jr., by the family's online tree and by a page compiled from Ontario records, which has him farming in Caradoc in 1852. Born in Ireland, by the tree's account, and died in Ontario."
+ },
+ {
+  "where": 181,
+  "kind": "source missing",
+  "now": "Mother of George.",
+  "source_says": "Same as for George Sr.: Cobban's page names a Jane.",
+  "source": "card 7 in capture/sources/sources.json",
+  "replace_with": "Mother of George, by the family's online tree and by a page compiled from Ontario records."
+ },
+ {
+  "where": 256,
+  "kind": "too sure",
+  "now": "He came from Höfstetten, near Heilsbronn in Bavaria.",
+  "source_says": "Tree only. His link to Conrad is unresolved.",
+  "source": "GR 256 in data/family.json",
+  "replace_with": "The tree says he came from Höfstetten, near Heilsbronn in Bavaria."
+ },
+ {
+  "where": 257,
+  "kind": "too sure",
+  "now": "and Johann Conrad was born that November.",
+  "source_says": "The tree says November 1754. A printed house history says Conrad was born in 1747, seven years before this marriage.",
+  "source": "card ᑂ in capture/sources/sources.json; GR 257",
+  "replace_with": "and has Johann Conrad born that November. A house history says he was born in 1747, so she may not be his mother."
+ },
+ {
+  "where": 258,
+  "kind": "too sure",
+  "now": "Father of Anna. The tree gives his birthplace as Ketteldorf, Bavaria.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded possible.",
+  "source": "GR 258 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Anna and was born in Ketteldorf, Bavaria."
+ },
+ {
+  "where": 259,
+  "kind": "too sure",
+  "now": "Mother of Anna. The tree gives her birthplace as Ketteldorf, Bavaria.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded possible.",
+  "source": "GR 259 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Anna and was born in Ketteldorf, Bavaria."
+ },
+ {
+  "where": 306,
+  "kind": "too sure",
+  "now": "Father of Barbara. The tree gives his birthplace as Gramenz, Pomerania.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 306 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Barbara and was born in Gramenz, Pomerania."
+ },
+ {
+  "where": 307,
+  "kind": "too sure",
+  "now": "Mother of Barbara. The tree gives her birthplace as Gramenz, Pomerania.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded possible.",
+  "source": "GR 307 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Barbara and was born in Gramenz, Pomerania."
+ },
+ {
+  "where": 352,
+  "kind": "source missing",
+  "now": "His headstone still stands in the churchyard, with a verse on it by the hymn writer Isaac Watts.",
+  "source_says": "The stone is in a photo in Kevin's tree. We have no picture or card of it on his page. Whether it stands today wasn't checked.",
+  "source": "data/burials.json; research/cornwall.json",
+  "replace_with": "His headstone is in the churchyard, with a verse on it by the hymn writer Isaac Watts. (Add the headstone photo as a source.)"
+ },
+ {
+  "where": 352,
+  "kind": "source missing",
+  "now": "He died four days later.",
+  "source_says": "That date comes from the headstone, not the will.",
+  "source": "capture/records/1819-02-27-will-robert-grigg.jpg",
+  "replace_with": "By his headstone, he died four days later."
+ },
+ {
+  "where": 384,
+  "kind": "wrong",
+  "now": "He was a citizen and carpenter in the town of Pausa",
+  "source_says": "The 1810 marriage says Tischler, a cabinetmaker, and so does the town book of 1763.",
+  "source": "capture/records/1810-05-20-marriage-johann-gottlob-undeutsch.jpg; card ᑆ",
+  "replace_with": "He was a citizen and cabinetmaker in the town of Pausa"
+ },
+ {
+  "where": 384,
+  "kind": "too sure",
+  "now": "In 1763 he bought the mill at Oberreichenau from the brother of the woman he was about to marry.",
+  "source_says": "The town book has Carl Heinrich buying the mill's land from his future brother-in-law. The deed for the mill itself names Carl Friedrich, which may be a clerk's slip or may be a brother.",
+  "source": "cards ᐹ and ᑆ in capture/sources/sources.json",
+  "replace_with": "In 1763 he bought the land of the Oberreichenau mill from the brother of the woman he was about to marry. The deed for the mill itself says Carl Friedrich, probably a clerk's slip. By 1770 the mill was his."
+ },
+ {
+  "where": 385,
+  "kind": "unsupported",
+  "now": "His first wife, Anna Picker, had died in 1765.",
+  "source_says": "We hold nothing for 1765. The court papers put a daughter of 18 in the first marriage, so that wife was living about 1765, and he had remarried by June 1770. The tree calls her Anna Sophia Juliana Picker, and the court book calls her brother Pickert.",
+  "source": "cards ᐶ, ᐷ, ᑆ; data/tree_facts.json, person 384; searched research/",
+  "replace_with": "His first wife was Anna Sophia Pickert. She had died by 1770."
+ },
+ {
+  "where": 385,
+  "kind": "source missing",
+  "now": "His two young children had it after him",
+  "source_says": "From the Strassberg fief book, November 2, 1768. Her page cites only the two Pausa court books.",
+  "source": "research/runs/2026-12-26-keystones/saxony-breadth/notes.md",
+  "replace_with": "(Keep the words. Add the Strassberg fief book as a source.)"
+ },
+ {
+  "where": 462,
+  "kind": "source missing",
+  "now": "Bachrain belonged to the parish of Florenberg.",
+  "source_says": "True: the 1820 marriage says the banns were called there. The transcription leaves that line out.",
+  "source": "research/runs/2026-12-26-deeper-lines/hesse/notes.md",
+  "replace_with": "(Keep the words. Add the banns line to the 1820 marriage transcription.)"
+ },
+ {
+  "where": 512,
+  "kind": "too sure",
+  "now": "Father of Sebastian. The tree gives his birthplace as Höfstetten, Bavaria.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded possible.",
+  "source": "GR 512 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Sebastian and was born in Höfstetten, Bavaria."
+ },
+ {
+  "where": 519,
+  "kind": "too sure",
+  "now": "Mother of Anna. The tree gives her birthplace as Wüstendorf, Bavaria.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 519 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Anna and was born in Wüstendorf, Bavaria."
+ },
+ {
+  "where": 716,
+  "kind": "too sure",
+  "now": "He farmed at Ruthoes, and Thomas later held a lease there.",
+  "source_says": "The burial calls him \"of Ruthoes.\" The farmer our notes name there is William, in 1822. No page we have calls Richard a farmer.",
+  "source": "research/runs/2026-12-26-keystones/cornwall-breadth/notes.md, find 2",
+  "replace_with": "Thomas later held a lease at Ruthoes, and so the two probably belong together."
+ },
+ {
+  "where": 1032,
+  "kind": "too sure",
+  "now": "Father of Johann. The tree gives his birthplace as Ketteldorf, Bavaria.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 1032 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Johann and was born in Ketteldorf, Bavaria."
+ },
+ {
+  "where": 1033,
+  "kind": "too sure",
+  "now": "Mother of Johann. The tree gives her birthplace as Ketteldorf, Bavaria.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 1033 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Johann and was born in Ketteldorf, Bavaria."
+ },
+ {
+  "where": 1410,
+  "kind": "too sure",
+  "now": "Father of Mary.",
+  "source_says": "Unresolved, and probably the wrong father. John Osborne's daughter Mary fits better, and Joseph's Mary seems to have married Richard Martyn in 1754.",
+  "source": "GR 1410; Mary's own bio (705)",
+  "replace_with": "The family's online tree makes him the father of our Mary, but she was more likely John Osborne's daughter."
+ },
+ {
+  "where": 1536,
+  "kind": "source missing",
+  "now": "Caspar rented the town mill at Pausa, then bought",
+  "source_says": "Our notes have him as its tenant from 1688. None of his source cards say so.",
+  "source": "research/undeutsch.json",
+  "replace_with": "(Keep the words. Add the tenancy to the card for Hering's article or the millers' index, whichever has it.)"
+ },
+ {
+  "where": 6145,
+  "kind": "source missing",
+  "now": "In 1653 the work had got too hard for her",
+  "source_says": "True. The page says it: \"Ihre Güterlein zu bestellen zu schwer gefallen.\" I read it on the scan. The card doesn't mention it.",
+  "source": "research/runs/2026-12-26-keystones/saxony/1653-pausa-gall-undeutsch-widow-and-children.jpg; card ᒧ",
+  "replace_with": "(Keep the words. Add the line to the card for the 1653 book.)"
+ },
+ {
+  "where": 6145,
+  "kind": "too sure",
+  "now": "She didn't ask for the money. They were to bring her grain every year on St. Martin's Day instead.",
+  "source_says": "The grain was in place of interest, not in place of the 100 gulden.",
+  "source": "card ᒧ in capture/sources/sources.json",
+  "replace_with": "Instead of interest, they were to bring her grain every year on St. Martin's Day."
+ },
+ {
+  "where": 6147,
+  "kind": "too sure",
+  "now": "Mother of Margaretha. The tree gives her birthplace as Tanna, Thuringia.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 6147 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Margaretha and was born in Tanna, Thuringia."
+ },
+ {
+  "where": 6153,
+  "kind": "too sure",
+  "now": "She was the daughter of Lorenz and Maria Hase.",
+  "source_says": "No page names Lorenz's daughter, or says she was the older Maria's. Her husband's bio says \"very probably.\" Hers doesn't.",
+  "source": "card ᓀ in capture/sources/sources.json; GR 12306, 12307",
+  "replace_with": "She was very probably the daughter of Lorenz and Maria Hase."
+ },
+ {
+  "where": 12288,
+  "kind": "source missing",
+  "now": "and in 1623 his son Gall and son-in-law Peter Lang bought the Pragers' farm.",
+  "source_says": "True, December 3, 1623: 1,400 thalers. His page cites nos. 061 and 064, not 062.",
+  "source": "research/runs/2026-12-27-open-ends/muehltroff-2/notes.md (Mühltroff no. 062, scans 209 and 210)",
+  "replace_with": "(Keep the words. Add Mühltroff court book no. 062 as a source.)"
+ },
+ {
+  "where": 12290,
+  "kind": "too sure",
+  "now": "He had died by the time Anna was a girl, and his widow had married again.",
+  "source_says": "The guardian's accounts we cite are from 1612 and 1613. Our notes also have accounts of 1605. They don't say when he died.",
+  "source": "card ᑇ in capture/sources/sources.json; research/runs/2026-12-26-deeper-lines/saxony2/1605-pausa-anna-daughter-of-michael-hase.jpg",
+  "replace_with": "He had died by 1605, when his daughter Anna had a guardian, and his widow had married again. (Add the 1605 page as a source.)"
+ },
+ {
+  "where": 12291,
+  "kind": "too sure",
+  "now": "Mother of Anna. The family's online tree has her marrying twice",
+  "source_says": "Tree only, no source. The papers show Anna's mother married again but don't name her.",
+  "source": "GR 12291; card ᑇ",
+  "replace_with": "By the family's online tree, she was the mother of Anna. It has her marrying twice"
+ },
+ {
+  "where": 12292,
+  "kind": "too sure",
+  "now": "Father of Simon. The tree gives his birthplace as Pausa, Saxony.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 12292 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Simon and was born in Pausa, Saxony."
+ },
+ {
+  "where": 12293,
+  "kind": "too sure",
+  "now": "Mother of Simon. The tree gives her birthplace as Pausa, Saxony.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 12293 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Simon and was born in Pausa, Saxony."
+ },
+ {
+  "where": 12307,
+  "kind": "too sure",
+  "now": "Mother of Hans Zisch's first wife.",
+  "source_says": "The page doesn't say outright that the daughter was hers as well as Lorenz's. Graded probable.",
+  "source": "GR 12307 in data/family.json",
+  "replace_with": "Very probably the mother of Hans Zisch's first wife."
+ },
+ {
+  "where": 12312,
+  "kind": "too sure",
+  "now": "Father of Wolfgang. The tree gives his birthplace as Greiz, Thuringia.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 12312 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Wolfgang and was born in Greiz, Thuringia."
+ },
+ {
+  "where": 12313,
+  "kind": "too sure",
+  "now": "Mother of Wolfgang. The tree gives her birthplace as Pausa, Saxony.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 12313 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Wolfgang and was born in Pausa, Saxony."
+ },
+ {
+  "where": 12318,
+  "kind": "too sure",
+  "now": "Father of Catharina. The tree gives his birthplace as Zeulenroda, Thuringia.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 12318 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Catharina and was born in Zeulenroda, Thuringia."
+ },
+ {
+  "where": 12319,
+  "kind": "too sure",
+  "now": "Mother of Catharina. The tree gives her birthplace as Zeulenroda, Thuringia.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 12319 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Catharina and was born in Zeulenroda, Thuringia."
+ },
+ {
+  "where": 24577,
+  "kind": "source missing",
+  "now": "In 1541 there were several at Ebersgrün, near Pausa, and one at Unterreichenau.",
+  "source_says": "The Unterreichenau one is Hans Noltell, on a page we hold. The several at Ebersgrün aren't on anything we've saved. No key on her page.",
+  "source": "capture/records/1541-rent-list-unterreichenau.jpg",
+  "replace_with": "In 1541 a Hans Noltell had a farm at Unterreichenau. (Add key ᒍ. Put Ebersgrün back when we have the page.)"
+ },
+ {
+  "where": 24578,
+  "kind": "source missing",
+  "now": "He was said to have promised five thalers to the late pastor's youngest son, and his children disputed it.",
+  "source_says": "The story of 1596 says so from the same court book, but as money left, not promised. The card doesn't mention it.",
+  "source": "src/old/page.html, story 1596; card ᓘ",
+  "replace_with": "He was said to have left five thalers to the late pastor's youngest son, and his children disputed it. (Add it to the card.)"
+ },
+ {
+  "where": 24582,
+  "kind": "too sure",
+  "now": "Both sisters are Tim's ancestors.",
+  "source_says": "Both are unresolved, from the tree with no source.",
+  "source": "GR 12291, 12293",
+  "replace_with": "By that tree, both sisters are Tim's ancestors."
+ },
+ {
+  "where": 24582,
+  "kind": "too sure",
+  "now": "Father of Catharina. By the family's online tree he was also the father of Anna, who married Lucas Mesner.",
+  "source_says": "Both links are the tree's, not just Anna's.",
+  "source": "GR 24582 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Catharina, and of Anna, who married Lucas Mesner."
+ },
+ {
+  "where": 24626,
+  "kind": "too sure",
+  "now": "Father of Eva. The tree gives his birthplace as Pausa, Saxony.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 24626 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Eva and was born in Pausa, Saxony."
+ },
+ {
+  "where": 24627,
+  "kind": "too sure",
+  "now": "Mother of Eva. The tree gives her birthplace as Pausa, Saxony.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 24627 in data/family.json",
+  "replace_with": "By the family's online tree, she was the mother of Eva and was born in Pausa, Saxony."
+ },
+ {
+  "where": 24630,
+  "kind": "too sure",
+  "now": "Father of Margaretha. The tree gives his birthplace as Pausa, Saxony.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 24630 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Margaretha and was born in Pausa, Saxony."
+ },
+ {
+  "where": 49254,
+  "kind": "too sure",
+  "now": "Father of Eva. The tree gives his birthplace as Zeulenroda, Thuringia.",
+  "source_says": "The bio credits the tree with the birthplace only. The parent link is the tree's too, graded unresolved.",
+  "source": "GR 49254 in data/family.json",
+  "replace_with": "By the family's online tree, he was the father of Eva and was born in Zeulenroda, Thuringia."
+ },
+ {
+  "where": 49258,
+  "kind": "source missing",
+  "now": "He was a councilman of Pausa, and in 1574 a warden of the town's common chest.",
+  "source_says": "The card has the chest but not the council. Our notes call him councilman without quoting the line.",
+  "source": "research/runs/2026-12-26-deeper-lines/saxony2/notes.md; card ᓈ",
+  "replace_with": "(Keep the words if the page says councilman, and add it to the card. Otherwise: In 1574 he was a warden of the town's common chest.)"
+ }
+]

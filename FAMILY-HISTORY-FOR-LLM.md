@@ -1969,7 +1969,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: Britta's entry in the 1934 Amnehärad birth book names Nils Ragnvald Hildebrand Olsson as her father. The date and her full first names match her obituary.
   - Exact dates: May 16, 1911 to Mar 13, 1988
   - Sources: Amnehärad birth book, 1934, no. 25 <https://www.ancestry.com/search/collections/2262/records/37951110>; Nysund marriage book, 1934, no. 4 <https://www.ancestry.com/search/collections/61363/records/311226>; 1930 Swedish census, Haga, Amnehärad (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Nils+Ragnvald&Fodelseforsamling=Rudskoga&AvanceradSok=False&page=1&postid=Folk_130705851&tab=post#tab>; Swedish death index on Ancestry (Nils Olsson, 1988) <https://www.ancestry.com/search/collections/2765/records/5901245>
-- **k11. Rut Asta Kristina Byfelt** (Kelly's great-grandmother; born 1910; documented; LINK PROVEN (not yet checked by a person)). Born June 12, 1910, in Mariestad, Sweden. As a baby she lived with her mother and her mother's parents. Her mother later married Karl Johan Byfelt, and Rut took his name. In 1930 she was working as a maid. She married Nils Olsson in 1934.
+- **k11. Rut Asta Kristina Byfelt** (Kelly's great-grandmother; born 1910; documented; LINK PROVEN (not yet checked by a person)). Born June 12, 1910, in Mariestad, Sweden. As a baby she lived with her mother in the home of an older couple who were probably her mother's parents. Her mother later married Karl Johan Byfelt, and Rut took his name. In 1930 she was working as a maid. She married Nils Olsson in 1934.
   - Why that grade: Britta's entry in the 1934 Amnehärad birth book names Rut Asta Kristina Byfelt as her mother. The date and her full first names match her obituary.
   - Exact dates: Jun 12, 1910 to ?
   - Sources: Britta's birth, Nysund, 1934: Swedish birth index on Ancestry <https://www.ancestry.com/search/collections/2262/records/37106709>; Nysund marriage book, 1934, no. 4 <https://www.ancestry.com/search/collections/61363/records/311226>; 1930 Swedish census, Billinge, Nysund (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Rut+Asta+Kristina&AvanceradSok=False&page=3&postid=Folk_132673009&tab=post#tab>; 1910 Swedish census, Mariestad (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Rut+Asta+Kristina&AvanceradSok=False&page=2&postid=Folk_126644636&tab=post#tab>
@@ -1995,10 +1995,10 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 - **k16. Johan Jansson** (Kelly's great-great-grandfather; born 1866; documented; LINK PROVEN (not yet checked by a person)). Born in Garpenberg, Sweden. He and Anna Erika started out in Garpenberg, where their first two boys were born. By 1900 they had a farm at Vibberbo, in Hedemora parish. In 1910 he owned the Lars Ols farm at Örängarna, near Hedemora, where his wife had grown up. He was Johan, so his son Erik August became Johansson. That's the name the family later gave up for Annestrand. Two boys named Johan were born in Garpenberg in 1866 and grew up in the same village, so we can't say yet who his parents were.
   - Why that grade: The 1910 household book page lists Erik August, born 1898 in Garpenberg, as the son of Johan Jansson and his wife Anna Erika Eriksson. The 1900 census index has him with them at 2, and he married from the same farm in 1924.
   - Sources: 1910 Swedish census, Örängarna, Hedemora, page 110 <https://sok.riksarkivet.se/bildvisning/Folk_120018-110>; Husby marriage book, 1924, no. 1 <https://www.ancestry.com/search/collections/61363/records/151868>; 1900 Swedish census, Vibberbo, Hedemora (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Johan&Fodelsear=1866&Fodelseforsamling=Garpenberg&AvanceradSok=False&postid=Folk_113251921&tab=post#tab>; 1880 and 1890 Swedish census, Olshyttan, Garpenberg (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Johan&Fodelsear=1866&Fodelseforsamling=Garpenberg&AvanceradSok=False&postid=Folk_119093411&tab=post#tab>
-- **k17. Anna Erika Eriksson** (Kelly's great-great-grandmother; born 1872; documented; LINK PROVEN (not yet checked by a person)). Born in Hedemora, Sweden. She was living on the Lars Ols farm with her parents in 1890, and she was still there in 1910 with her husband and five children.
+- **k17. Anna Erika Eriksson** (Kelly's great-great-grandmother; born 1872; documented; LINK PROVEN (not yet checked by a person)). Born in Hedemora, Sweden. In 1890 she was living on the Lars Ols farm with her parents. She married Johan and moved away, first to Garpenberg and then to Vibberbo. By 1910 she was back on the farm, with him and five children.
   - Why that grade: The 1910 household book page lists Erik August, born 1898 in Garpenberg, as the son of Johan Jansson and his wife Anna Erika Eriksson. The 1900 census index has him with them at 2, and he married from the same farm in 1924.
   - Sources: 1910 Swedish census, Örängarna, Hedemora, page 110 <https://sok.riksarkivet.se/bildvisning/Folk_120018-110>; Husby marriage book, 1924, no. 1 <https://www.ancestry.com/search/collections/61363/records/151868>; 1890 Swedish census, Örängarna, Hedemora (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Erika&Fodelseforsamling=Hedemora&Hemforsamling=Hedemora&AvanceradSok=False&page=44&postid=Folk_104120277&tab=post#tab>; 1900 Swedish census, Vibberbo, Hedemora (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Johan&Fodelsear=1866&Fodelseforsamling=Garpenberg&AvanceradSok=False&postid=Folk_113251921&tab=post#tab>
-- **k18. Karl Johan Andersson** (Kelly's great-great-grandfather; born 1873; documented; LINK PROBABLE). Born in Husby, Sweden, the son of Anders Jansson and Sofia Jansdotter. In 1880 he was the only child at home. At 17 he was a farmhand at Nordviken. By 1910 he owned the farm at Ytternora, and his parents were living there with him.
+- **k18. Karl Johan Andersson** (Kelly's great-great-grandfather; born 1873; documented; LINK PROBABLE). Born in Husby, Sweden, the son of Anders Jansson and Sofia Jansdotter. In 1880 he was the only child at home. By 1910 he owned the farm at Ytternora, and his parents were living there with him.
   - Why that grade: The 1910 census index has Frida, 8, with Karl Johan Andersson and Anna Maria Karlsdotter at Ytternora, and she married from there in 1924. We have the index, not the page.
   - What would settle it: Frida's birth entry, May 9, 1902, in the Husby church book.
   - Sources: 1910 Swedish census, Ytternora, Husby (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Frida+Linnea&Hemforsamling=Husby&AvanceradSok=False&page=1&postid=Folk_122043878&tab=post#tab>; Husby marriage book, 1924, no. 1 <https://www.ancestry.com/search/collections/61363/records/151868>; 1880 Swedish census, Ytternora, Husby (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anders&Efternamn=Jansson&Fodelsear=1848&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_118593302&tab=post#tab>; 1910 Swedish census, Ytternora, Husby (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Karl+Johan&Fodelsear=1873&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_122043876&tab=post#tab>
@@ -2014,7 +2014,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: The 1930 census index has Nils, 19, as the oldest of six children of Karl Ragnar and Elin Maria Olsson at Haga, and he married from there in 1934. We have the index, not the page.
   - What would settle it: Nils's birth entry, May 16, 1911, in the Rudskoga church book.
   - Sources: 1930 Swedish census, Haga, Amnehärad (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Nils+Ragnvald&Fodelseforsamling=Rudskoga&AvanceradSok=False&page=1&postid=Folk_130705851&tab=post#tab>; Nysund marriage book, 1934, no. 4 <https://www.ancestry.com/search/collections/61363/records/311226>; 1900 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Elin+Maria&Fodelsear=1892&Fodelseforsamling=Visnum&AvanceradSok=False&postid=Folk_108701098&tab=post#tab>; 1910 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Olof+Hildebrand&Fodelsear=1865&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_126653442&tab=post#tab>
-- **k23. Gunhilda Svensson** (Kelly's great-great-grandmother; born 1892; documented; LINK PROBABLE). Born in Mariestad, Sweden. She was 18 or so when Rut was born, and in 1910 the two of them were living with her parents. She later married Karl Johan Byfelt, a tenant farmer. The records we've seen don't say who Rut's father was.
+- **k23. Gunhilda Svensson** (Kelly's great-great-grandmother; born 1892; documented; LINK PROBABLE). Born in Mariestad, Sweden. She was 18 or so when Rut was born, and in 1910 the two of them were living with Nils Johan Svensson and his wife, who were probably her parents. She later married Karl Johan Byfelt, a tenant farmer. The records we've seen don't say who Rut's father was.
   - Why that grade: Two census indexes agree. In 1910 Rut is a baby with her unmarried mother, Gunhilda. In 1930 she is Gunhilda's daughter from before the marriage. We have the indexes, not the pages.
   - What would settle it: Rut's birth entry, June 12, 1910, in the Mariestad church book.
   - Sources: 1910 Swedish census, Mariestad (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Rut+Asta+Kristina&AvanceradSok=False&page=2&postid=Folk_126644636&tab=post#tab>; 1930 Swedish census, Billinge, Nysund (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Rut+Asta+Kristina&AvanceradSok=False&page=3&postid=Folk_132673009&tab=post#tab>; Nysund marriage book, 1934, no. 4 <https://www.ancestry.com/search/collections/61363/records/311226>
@@ -2045,11 +2045,11 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 ### Kelly's side, generation 5
 
 - **k34. Erik Jansson** (Kelly's great-great-great-grandfather; born 1844; documented; LINK PROBABLE). Born in Hedemora, Sweden. He owned the Lars Ols farm at Örängarna in 1890. Twenty years later he and Anna were still living there, and their son-in-law owned it.
-  - Why that grade: They are in one household in 1910 Swedish census, Hedemora country parish, page 110. National Archives of Sweden and 1890 Swedish census index: Anna Erika, Örängarna, Hedemora, with the ages you would expect. No record says Anna was his child.
+  - Why that grade: The index to the 1890 census lists Anna Erika as a daughter in the house of Erik Jansson and Anna Andersdotter at Örängarna. It's a typed index. We haven't seen the page.
   - What would settle it: A birth or baptism entry, or a death record that names the parents.
   - Sources: 1890 Swedish census, Örängarna, Hedemora (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Erika&Fodelseforsamling=Hedemora&Hemforsamling=Hedemora&AvanceradSok=False&page=44&postid=Folk_104120277&tab=post#tab>; 1910 Swedish census, Örängarna, Hedemora, page 110 <https://sok.riksarkivet.se/bildvisning/Folk_120018-110>
 - **k35. Anna Andersdotter** (Kelly's great-great-great-grandmother; born 1847; documented; LINK PROBABLE). Born in Hedemora, Sweden. She lived on the Lars Ols farm with Erik in 1890 and in 1910.
-  - Why that grade: They are in one household in 1910 Swedish census, Hedemora country parish, page 110. National Archives of Sweden and 1890 Swedish census index: Anna Erika, Örängarna, Hedemora, with the ages you would expect. No record says Anna was her child.
+  - Why that grade: The index to the 1890 census lists Anna Erika as a daughter in the house of Erik Jansson and Anna Andersdotter at Örängarna. It's a typed index. We haven't seen the page.
   - What would settle it: A birth or baptism entry, or a death record that names the parents.
   - Sources: 1890 Swedish census, Örängarna, Hedemora (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Erika&Fodelseforsamling=Hedemora&Hemforsamling=Hedemora&AvanceradSok=False&page=44&postid=Folk_104120277&tab=post#tab>; 1910 Swedish census, Örängarna, Hedemora, page 110 <https://sok.riksarkivet.se/bildvisning/Folk_120018-110>
 - **k36. Anders Jansson** (Kelly's great-great-great-grandfather; born 1848; documented; LINK PROBABLE). Born in Husby, Sweden. In 1880 he owned a farm at Ytternora, with his wife, Sofia, and their son Karl Johan, who was seven. By 1910 the farm was Karl Johan's, and Anders, at 62, was a fitter at an engineering works. He was still alive in 1930, at 82, living with his granddaughter Frida at Bergsgärde. That's three years before Stig was born there.
@@ -2060,13 +2060,13 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: They are in one household in 1910 Swedish census index: Karl Johan Andersson, Ytternora, Husby and 1880 Swedish census index: Jans Anders Jansson, Ytternora, Husby, with the ages you would expect. No record says Karl was her child.
   - What would settle it: A birth or baptism entry, or a death record that names the parents.
   - Sources: 1880 Swedish census, Ytternora, Husby (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anders&Efternamn=Jansson&Fodelsear=1848&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_118593302&tab=post#tab>; 1910 Swedish census, Ytternora, Husby (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Karl+Johan&Fodelsear=1873&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_122043876&tab=post#tab>
-- **k38. Karl Gustafsson** (Kelly's great-great-great-grandfather; born 1850; documented; LINK POSSIBLE). Born in Husby, Sweden. In 1890 he owned land at Svinö, and he and Lovisa had seven children at home.
-  - Why that grade: They are in one household in 1890 Swedish census index: Anna Maria, Svinö, Husby, with the ages you would expect. No record says Anna was his child.
-  - What would settle it: Any record that names Anna and Karl together as child and father.
+- **k38. Karl Gustafsson** (Kelly's great-great-great-grandfather; born 1850; documented; LINK PROBABLE). Born in Husby, Sweden. In 1890 he owned land at Svinö, and he and Lovisa had seven children at home.
+  - Why that grade: The index to the 1890 census lists Anna Maria, born 1877, as a daughter in the house of Karl Gustafsson and Lovisa Jansdotter at Svinö. In 1910 the farmhand on her farm fits her youngest brother. It's a typed index. We haven't seen the page.
+  - What would settle it: Anna Maria's birth entry, 1877, Husby.
   - Sources: 1890 Swedish census, Svinö, Husby (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Maria&Fodelsear=1877&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_104109822&tab=post#tab>
-- **k39. Lovisa Jansdotter** (Kelly's great-great-great-grandmother; born 1847; documented; LINK POSSIBLE). Born in Husby, Sweden. In 1890 her seven children ran from 15-year-old Lovisa down to Viktor, who was one. Viktor later worked on his sister Anna Maria's farm.
-  - Why that grade: They are in one household in 1890 Swedish census index: Anna Maria, Svinö, Husby, with the ages you would expect. No record says Anna was her child.
-  - What would settle it: Any record that names Anna and Lovisa together as child and mother.
+- **k39. Lovisa Jansdotter** (Kelly's great-great-great-grandmother; born 1847; documented; LINK PROBABLE). Born in Husby, Sweden. In 1890 her seven children ran from 15-year-old Lovisa down to Viktor, who was one. Viktor later worked on his sister Anna Maria's farm.
+  - Why that grade: The index to the 1890 census lists Anna Maria, born 1877, as a daughter in the house of Karl Gustafsson and Lovisa Jansdotter at Svinö. In 1910 the farmhand on her farm fits her youngest brother. It's a typed index. We haven't seen the page.
+  - What would settle it: Anna Maria's birth entry, 1877, Husby.
   - Sources: 1890 Swedish census, Svinö, Husby (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Maria&Fodelsear=1877&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_104109822&tab=post#tab>
 - **k40. Olof August Svensson** (Kelly's great-great-great-grandfather; born 1854; partly documented; LINK PROBABLE). Born in Södra Råda, Sweden, where he owned a farm in 1900. His son took the name Olsson, from Olof.
   - Why that grade: The index to the 1900 census lists Karl Ragnar as a son in the house of Olof August Svensson and Maria Lovisa Vennerström in Södra Råda. It's a typed index. We haven't seen the page.
@@ -2076,7 +2076,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: The index to the 1900 census lists Karl Ragnar as a son in the house of Olof August Svensson and Maria Lovisa Vennerström in Södra Råda. It's a typed index. We haven't seen the page.
   - What would settle it: Karl Ragnar's birth entry, 1889, Södra Råda.
   - Sources: 1900 Swedish census, Södra Råda (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Karl+Ragnar&Fodelseforsamling=S%C3%B6dra+R%C3%A5da&AvanceradSok=False&page=8&postid=Folk_111980905&tab=post#tab>
-- **k42. Olof Hildebrand Olsson** (Kelly's great-great-great-grandfather; born 1865; documented; LINK PROBABLE). Born in Rudskoga, Sweden. At 15 he was a farmhand at Vålunda, in the next parish. In 1900 he was a tenant farmer at Östra Guttebol, and by 1910 he owned a farm there. Elin's oldest boy was christened Nils Ragnvald Hildebrand, so the name went on.
+- **k42. Olof Hildebrand Olsson** (Kelly's great-great-great-grandfather; born 1865; documented; LINK PROBABLE). Born in Rudskoga, Sweden. In 1900 he was a tenant farmer at Östra Guttebol, and by 1910 he owned a farm there. Elin's oldest boy was christened Nils Ragnvald Hildebrand, so the name went on.
   - Why that grade: The index to the 1900 census lists Elin Maria as a daughter in the house of Olof Hildebrand Olsson and Kristina Albertina Johansson at Östra Guttebol, and in 1910 she's the oldest child there. It's a typed index. We haven't seen the page.
   - What would settle it: Elin Maria's birth entry, 1892, Visnum.
   - Sources: 1900 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Elin+Maria&Fodelsear=1892&Fodelseforsamling=Visnum&AvanceradSok=False&postid=Folk_108701098&tab=post#tab>; 1910 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Olof+Hildebrand&Fodelsear=1865&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_126653442&tab=post#tab>
@@ -2084,7 +2084,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: The index to the 1900 census lists Elin Maria as a daughter in the house of Olof Hildebrand Olsson and Kristina Albertina Johansson at Östra Guttebol, and in 1910 she's the oldest child there. It's a typed index. We haven't seen the page.
   - What would settle it: Elin Maria's birth entry, 1892, Visnum.
   - Sources: 1900 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Elin+Maria&Fodelsear=1892&Fodelseforsamling=Visnum&AvanceradSok=False&postid=Folk_108701098&tab=post#tab>; 1910 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Olof+Hildebrand&Fodelsear=1865&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_126653442&tab=post#tab>; 1880 Swedish census, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Kristina+Albertina&Fodelsear=1870&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_119241805&tab=post#tab>
-- **k46. Nils Johan Svensson** (Kelly's great-great-great-grandfather; born 1844; partly documented; LINK POSSIBLE). Born in Låstad, Sweden. In 1910 he was a shoe worker in Mariestad, at 66, with his daughter and baby granddaughter living in his home.
+- **k46. Nils Johan Svensson** (Kelly's great-great-great-grandfather; born 1844; partly documented; LINK POSSIBLE). Born in Låstad, Sweden. In 1910 he was a shoe worker in Mariestad, at 66, with Gunhilda and her baby, Rut, living in his home. They were probably his daughter and granddaughter.
   - Why that grade: They are in one household in 1910 Swedish census index: Rut Asta Kristina, Mariestad, with the ages you would expect. No record says Gunhilda was his child.
   - What would settle it: Any record that names Gunhilda and Nils together as child and father.
   - Sources: 1910 Swedish census, Mariestad (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Rut+Asta+Kristina&AvanceradSok=False&page=2&postid=Folk_126644636&tab=post#tab>
@@ -2092,7 +2092,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: They are in one household in 1910 Swedish census index: Rut Asta Kristina, Mariestad, with the ages you would expect. No record says Gunhilda was her child.
   - What would settle it: Any record that names Gunhilda and Anna together as child and mother.
   - Sources: 1910 Swedish census, Mariestad (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Rut+Asta+Kristina&AvanceradSok=False&page=2&postid=Folk_126644636&tab=post#tab>
-- **k48. John Lee** (Kelly's great-great-great-grandfather; 1861–1922; documented; LINK PROBABLE). Homer's father, born in Pickens County, South Carolina, on June 22, 1861, two months after the Civil War began. He married Celia Posey on June 29, 1877, when he had just turned 16. In 1900 he rented a farm at Wolf Pen, in the iron-mining hills of Bartow County, Georgia. He couldn't read or write. Celia died the next year. He seems to have married again and worked as a logger. He died at Wolf Pen on July 29, 1922. The day and county of his birth come from a gravestone listing. The records disagree about him. The 1900 census agrees with 1861 and South Carolina, but puts both his parents down as born in Georgia. In 1910 he's 55, and born in Georgia, and his death certificate makes him about 65, born in Georgia. In 1920 he's 68, a widower living with his daughter Etta, and he and both his parents are down as born in South Carolina. His parents haven't been found.
+- **k48. John Lee** (Kelly's great-great-great-grandfather; 1861–1922; documented; LINK PROBABLE). Homer's father, born in Pickens County, South Carolina, on June 22, 1861, two months after the Civil War began. He married Celia Posey on June 29, 1877, a week after he turned 16 if that birthday is right. In 1900 he rented a farm at Wolf Pen, in the iron-mining hills of Bartow County, Georgia. He couldn't read or write. Celia died the next year. He seems to have married again and worked as a logger. He died at Wolf Pen on July 29, 1922. The day and county of his birth come from a gravestone listing. The records disagree about him. The 1900 census agrees with 1861 and South Carolina, but puts both his parents down as born in Georgia. In 1910 he's 55, and born in Georgia, and his death certificate makes him about 65, born in Georgia. In 1920 he's 68, a widower living with his daughter Etta, and he and both his parents are down as born in South Carolina. His parents haven't been found.
   - Buried (probable): Wofford Crossroads Baptist Church Cemetery, White, Georgia, United States. Source: Find a Grave index: John W. Lee
   - Why that grade: The 1900 census lists Homer, 1, as the son of John Lee. We have no second record that names his father.
   - What would settle it: Homer's death certificate from 1985, or his Social Security application.
@@ -2104,7 +2104,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - What would settle it: A birth or baptism entry, or a death record that names the parents.
   - Exact dates: ? to Dec 26, 1901
   - Sources: Marriage license, Cherokee County, Georgia, June 1877: John Lee and Celia Posey <https://www.ancestry.com/search/collections/4766/records/949505>; 1900 U.S. census, Wolf Pen, Bartow County, Georgia <https://www.ancestry.com/search/collections/7602/records/8190946>; 1910 U.S. census, Wolf Pen, Bartow County, Georgia <https://www.ancestry.com/search/collections/7884/records/146385975>; Find a Grave index: Celia Ann Lee <https://www.ancestry.com/search/collections/60525/records/10226516>; 1870 U.S. census, Bartow County, Georgia: John Posey <https://www.ancestry.com/search/collections/7163/records/2599565>; 1860 U.S. census, Cassville, Georgia: John Posey <https://www.ancestry.com/search/collections/7667/records/7374523>; 1870 U.S. census, Bartow County, Georgia: the Poseys, next page <https://www.ancestry.com/imageviewer/collections/7163/images/4263361_00123>
-- **k50. John S. Countryman** (Kelly's great-great-great-grandfather; 1862–1919; documented; LINK PROBABLE). Mary Lou's father, born in Georgia in January 1862. The family called him Dock. His mother, Margaret, was raising four children on her own by the time he was 8. He married Mary Yarbrough at 17, and by June 1880 they were farming in Bartow County. His mother and brothers lived next door. He rented a farm near Cedartown in 1900. By 1910 he owned one at Aragon with no mortgage. He died on January 7, 1919, and is buried at Live Oak in Aragon. His stone says he was born in 1865, but he was already 8 in 1870.
+- **k50. John S. Countryman** (Kelly's great-great-great-grandfather; 1862–1919; documented; LINK PROBABLE). Mary Lou's father, born in Georgia in January 1862. He was probably the "Dock" Countryman whom his son-in-law Homer named as Mary Lou's father in 1936. His mother, Margaret, was raising four children on her own by the time he was 8. He married Mary Yarbrough at 17, and by June 1880 they were farming in Bartow County. His mother and brothers lived next door. He rented a farm near Cedartown in 1900. By 1910 he owned one at Aragon with no mortgage. He died on January 7, 1919, and is buried at Live Oak in Aragon. His stone says he was born in 1865, but he was already 8 in 1870.
   - Buried (probable): Live Oak Cemetery, Aragon, Georgia, United States. Source: Find a Grave index: J. S. Countryman
   - Why that grade: The 1900 and 1910 censuses list Mary Lou as John S. Countryman's daughter. Her 1936 death certificate names her father as Dock Countryman, with Mary Yarbrough as her mother, which was John's wife's name. We haven't seen a record that says Dock was John.
   - What would settle it: A record that calls John S. Countryman Dock, or Mary Lou's marriage record naming her parents.
@@ -2128,10 +2128,10 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: The 1900 census lists Callie, 11, as the daughter of John C. Slaton. We have no second record that names her father. Her 1988 obituary gives her maiden name as Slaton but doesn't name her parents.
   - What would settle it: Callie's death certificate from 1988, naming her parents.
   - Sources: 1900 U.S. census, Dade County, Georgia: the Slatons <https://www.ancestry.com/imageviewer/collections/7602/images/4119714_00130>; 1920 U.S. census, Dade County, Georgia: the Powells <https://www.ancestry.com/search/collections/6061/records/7487645>; 1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362 <https://archive.org/details/10thcensus0142unit>; 1910 U.S. census, Dade County, Georgia, enumeration district 54, sheet 13A, dwellings 218 and 219 <https://archive.org/details/13thcensus1910po181unit>; 1870 U.S. census, DeKalb County, Alabama, township 5 range 9, dwelling 38 <https://archive.org/details/populationschedu0015unit>; 1860 U.S. census, DeKalb County, Alabama, Valley Head, dwelling 130 <https://archive.org/details/populationschedu009unit>; S. W. McCallie, Report on the Fossil Iron Ores of Georgia, Bulletin 17, Geological Survey of Georgia, 1908, p. 66. Internet Archive <https://archive.org/details/reportonfossilir00mccarich>
-- **k55. Laura L. Slaton** (Kelly's great-great-great-grandmother; born 1861; documented; LINK PROBABLE). Callie's mother, born in Georgia in January 1861. She had eight children, and all of them were living in 1900. She was always close to Callie: two doors away in 1920 and 1940, and right next door in 1950, when she was 89. Her grandson Leon Keith helped carry the coffin of Callie's daughter Maude in 1942. Slaton was her married name. An online tree calls her daughter Callie Guinn Slaton, and a Laura Guinn of the right age was in Dade County in 1870. That may be her maiden name, but the birthplaces don't agree.
+- **k55. Laura L. Slaton** (Kelly's great-great-great-grandmother; born 1861; documented; LINK PROBABLE). Callie's mother, born in Georgia in January 1861. She had eight children, and all of them were living in 1900. In every census we have after Callie married, the two lived near each other: next door in 1910, two doors apart in 1920 and 1940, and next door again in 1950, when Laura was 89. Her grandson Leon Keith helped carry the coffin of Callie's daughter Maude in 1942. Slaton was her married name. An online tree calls her daughter Callie Guinn Slaton, and a Laura Guinn of the right age was in Dade County in 1870. That may be her maiden name, but the birthplaces don't agree.
   - Why that grade: Laura was John Slaton's wife in the 1900 census. She had eight living children, and eight were in the house, with Callie, 11, among them.
   - What would settle it: Callie's death certificate from 1988, naming her mother.
-  - Sources: 1900 U.S. census, Dade County, Georgia: the Slatons <https://www.ancestry.com/imageviewer/collections/7602/images/4119714_00130>; 1920 U.S. census, Dade County, Georgia: the Powells <https://www.ancestry.com/search/collections/6061/records/7487645>; 1940 U.S. census, Dade County, Georgia: the Powells <https://www.ancestry.com/search/collections/2442/records/48892791>; 1950 U.S. census, Dade County, Georgia: Callie Powell <https://www.ancestry.com/search/collections/62308/records/127052979>; Dade County Times, 1942: Maude Stalvey's obituary <https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053747/1942-06-18/ed-1/seq-1/>; 1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362 <https://archive.org/details/10thcensus0142unit>; 1910 U.S. census, Dade County, Georgia, enumeration district 54, sheet 13A, dwellings 218 and 219 <https://archive.org/details/13thcensus1910po181unit>
+  - Sources: 1900 U.S. census, Dade County, Georgia: the Slatons <https://www.ancestry.com/imageviewer/collections/7602/images/4119714_00130>; 1920 U.S. census, Dade County, Georgia: the Powells <https://www.ancestry.com/search/collections/6061/records/7487645>; 1940 U.S. census, Dade County, Georgia: the Powells <https://www.ancestry.com/search/collections/2442/records/48892791>; 1950 U.S. census, Dade County, Georgia: Callie Powell <https://www.ancestry.com/search/collections/62308/records/127052979>; Dade County Times, 1942: Maude Stalvey's obituary <https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053747/1942-06-18/ed-1/seq-1/>; 1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362 <https://archive.org/details/10thcensus0142unit>; 1910 U.S. census, Dade County, Georgia, enumeration district 54, sheet 13A, dwellings 218 and 219 <https://archive.org/details/13thcensus1910po181unit>; 1870 census, Dade County, Georgia, dwelling 103: the Guinns <https://archive.org/details/populationschedu0146unit>
 
 ### Kelly's side, generation 6
 
@@ -2143,7 +2143,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: The index to the 1880 census lists Kristina Albertina, born 1870, as a daughter in the house of Johan Gustaf Andersson and Sofia Lovisa Jansdotter. A soldier in the same parish had a daughter of the same name and year. Ours was called Johansson, so her father was a Johan, and the soldier was an Anders. It's a typed index.
   - What would settle it: Kristina Albertina's birth entry, 1870, Rudskoga.
   - Sources: 1880 Swedish census, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Kristina+Albertina&Fodelsear=1870&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_119241805&tab=post#tab>
-- **k98. John T. Posey** (Kelly's 4x great-grandfather; born about 1811; partly documented; LINK PROBABLE). Very likely Celia's father. He was a farmer from North Carolina. In 1860 he had land worth $4,000 at Cassville, the county seat, a few houses from the president of a Baptist college. In 1864 he was on the militia roll, a farmer of 54 with an old shotgun and a horse. Union troops burned the town that November. In 1870 he was farming near Cartersville, and the census shows no property. In 1880 he was back at Cassville, 70 and paralyzed. His name comes from Celia's gravestone listing. We don't know his parents. One guess is Benjamin Posey and Rachel Williamson of Henderson County, North Carolina, who married in 1802 by a local history. In 1850 John had a small Benjamin and a baby Rachel, and a Sarah Williamson lived next door. No page names a son John.
+- **k98. John T. Posey** (Kelly's 4x great-grandfather; born about 1811; partly documented; LINK PROBABLE). Very likely Celia's father. He was a farmer from North Carolina. In 1860 he had land worth $4,000 at Cassville, the county seat, a few houses from the president of a Baptist college. In 1864 he was on the militia roll, a farmer of 54 with a double-barreled shotgun in bad condition and a horse. Union troops burned the town that November. In 1870 he was farming near Cartersville, and the census shows no property. In 1880 he was back at Cassville, 70 and paralyzed. His name comes from Celia's gravestone listing. We don't know his parents. One guess is Benjamin Posey and Rachel Williamson of Henderson County, North Carolina, who married in 1802 by a local history. In 1850 John had a small Benjamin and a baby Rachel, and a Sarah Williamson lived next door. No page names a son John.
   - Why that grade: Celia is in their household in 1860 and 1870 at the right ages. Nothing states the relationship, and we haven't found her birth or marriage record.
   - What would settle it: A marriage record for Celia and John Lee, or a death record naming her parents.
   - Sources: Georgia militia roll, 1864, Bartow County, district 828 <https://vault.georgiaarchives.org/>; Find a Grave index: Celia Ann Lee <https://www.ancestry.com/search/collections/60525/records/10226516>; 1860 U.S. census, Cassville, Georgia: John Posey <https://www.ancestry.com/search/collections/7667/records/7374523>; 1870 U.S. census, Bartow County, Georgia: John Posey <https://www.ancestry.com/search/collections/7163/records/2599565>; 1870 U.S. census, Bartow County, Georgia: the Poseys, next page <https://www.ancestry.com/imageviewer/collections/7163/images/4263361_00123>; 1880 U.S. census, Cassville, Georgia: John Posey <https://www.ancestry.com/search/collections/6742/records/40719595>; John Posey and his neighbors, 1850, and the Poseys of Henderson County, North Carolina <https://archive.org/details/storyofhenderson00patt>
@@ -2193,7 +2193,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 - **k204. Henry Yarbrough** (Kelly's 5x great-grandfather; about 1785 – 1857; documented; LINK PROVEN (not yet checked by a person)). George's father, born in South Carolina. He was probably the Henry Yarbrough in Abbeville District in 1830. In 1850 he was 65, with a farm worth $6,000 in Cass County, Georgia. He made his will in 1852 and had died by November 2, 1857. He left everything to Agnes for her lifetime, and then most of it to his sons, George, John and Henry. He also had three daughters, Melinda, Mary and Stacy. He enslaved 23 people when he died, and the inventory of his estate gives most of their names. The will is written "Yarborough."
   - Why that grade: His 1852 will names "my sons George, John and Henry," and George was one of the two executors who brought it to court in 1857.
   - Sources: 1860 slave schedule, Cass County, Georgia: the Yarbroughs <https://www.ancestry.com/imageviewer/collections/7668/images/gam653_143-0179>; 1850 U.S. census, Cass County, Georgia: the Yarboroughs <https://www.ancestry.com/imageviewer/collections/8054/images/4193087-00225>; 1830 U.S. census, Abbeville District, South Carolina: Henry Yarbrough <https://www.ancestry.com/search/collections/8058/records/625918>; Will of Henry Yarborough, Cass County, Georgia, made May 10, 1852, proved November 2, 1857. Wills, pages 164 to 167 <https://www.familysearch.org/ark:/61903/3:1:3QS7-893R-68C5>; Inventory of the estate of Henry Yarborough, Cass County, Georgia, November 6, 1857. Probate Records A, page 235 <https://www.familysearch.org/ark:/61903/3:1:3QS7-L93R-6W5B>; Letters testamentary, estate of Henry Yarborough, Cass County, Georgia, November 2, 1857. Letters, page 26 <https://www.familysearch.org/ark:/61903/3:1:3QS7-893R-6QK3>; Annual return of George and John Yarborough, executors, Cass County, Georgia, for 1857. Annual Returns I, pages 376 and 377 <https://www.familysearch.org/ark:/61903/3:1:3QS7-L93R-6HZY>; Court of Ordinary minutes, Cass County, Georgia, January and February 1860, pages 172 and 173 <https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-RS3S-W>; Letters of guardianship, Angeline Yarborough, Cass County, Georgia, January 9, 1860. Letters, page 54 <https://www.familysearch.org/ark:/61903/3:1:3QS7-L93R-63YL>; Bartow Superior Court minutes, September term 1872, pages 406 and 407 <https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR1-Y34W-K>
-- **k205. Agnes Yarbrough** (Kelly's 5x great-grandmother; born about 1785; documented; LINK PROBABLE). George's mother, born in South Carolina. She was probably in Abbeville District in 1830. In 1850 she was 65, at home with Henry and their grown sons. When Henry died in 1857, he left her everything for as long as she lived. In 1870 she was living next door to George. She's 89 there, which would make her a few years older than the 1850 census does. The 1850 census says she couldn't read or write.
+- **k205. Agnes Yarbrough** (Kelly's 5x great-grandmother; born about 1785; documented; LINK PROBABLE). Very probably George's mother, born in South Carolina. She was probably in Abbeville District in 1830. In 1850 she was 65, at home with Henry and their grown sons. When Henry died in 1857, he left her everything for as long as she lived. In 1870 she was living next door to George. She's 89 there, which would make her a few years older than the 1850 census does. The 1850 census says she couldn't read or write.
   - Why that grade: The will calls Agnes his wife and names George as a son, but it never says Agnes was George's mother. They were all in one house in 1850, and in 1870 she was living next door to him.
   - What would settle it: George's birth or marriage record naming his mother.
   - Sources: 1850 U.S. census, Cass County, Georgia: the Yarboroughs <https://www.ancestry.com/imageviewer/collections/8054/images/4193087-00225>; 1870 U.S. census, Bartow County, Georgia: George Yarbrough <https://www.ancestry.com/search/collections/7163/records/3596742>; 1860 U.S. census, Cass County, Georgia: the Yarbroughs <https://www.ancestry.com/search/collections/7667/records/7369014>; 1830 U.S. census, Abbeville District, South Carolina: Henry Yarbrough <https://www.ancestry.com/search/collections/8058/records/625918>; Will of Henry Yarborough, Cass County, Georgia, made May 10, 1852, proved November 2, 1857. Wills, pages 164 to 167 <https://www.familysearch.org/ark:/61903/3:1:3QS7-893R-68C5>; Court of Ordinary minutes, Cass County, Georgia, January and February 1860, pages 172 and 173 <https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-RS3S-W>
@@ -2213,7 +2213,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 
 In 1506 a clerk went around the villages near Pausa asking the oldest people what everyone owed. At Unterreichenau he wrote down eleven householders. Hans Hadlach had a whole farm. Twice a year he handed over 17 groschen and some pennies, two hens, two cheeses and some oats, and he took his plow to the lord's fields as well. The last man on the list had half a farm and paid 9 groschen. The clerk didn't bother with his first name. He is just Haße.
 
-Thirty-five years later Jorg Hadlach was paying 17½ groschen in the same village, and Nickel Haß was paying 9. The rents had hardly moved, and neither had the families. An online tree makes Jorg and Nickel our ancestors. If that's right, Hans and the man with no first name are probably ours too, and they'd be the oldest people on the whole tree.
+Thirty-five years later Jorg Hadlach was paying 17½ groschen in the same village, and Nickel Haß was paying 9. The rents had hardly moved, and neither had the families. An online tree makes Jorg and Nickel our ancestors. If that's right, Hans and the man with no first name may be ours too. The rents match, but no record says who was whose son. They'd be the oldest people on the whole tree.
 
 It wasn't always quiet. In 1533 an Urban Hadlach of Pausa killed his brother and got off with a small fine. Two years after that a wandering soldier was caught climbing into houses at Unterreichenau. He was held for nearly six weeks, confessed under torture to setting fires, and was put to death. The accounts even list what the hangman drank.
 
@@ -2514,7 +2514,7 @@ Source: Family book of Fulda cathedral parish, begun in 1854 from older books
 
 Robert Grigg was a carpenter at Trelaver, in St Dennis. He married Mary Varcoe there in May 1835. Three years later a Mary Grigg of Trelaver was buried, aged 28. She was very probably his wife.
 
-On October 6, 1839, Robert married again. The register calls him a widower. He signed his name, and his bride, Mary Ann Meager, a farmer's daughter, made her mark. Their daughter was baptized a year later. By the early 1850s, the tree has them in Ontario.
+On October 6, 1839, Robert married again. The register calls him a widower. He signed his name, and his bride, Mary Ann Meager, a farmer's daughter, made her mark. Their daughter was baptized a year later. They were in Ontario by 1850, when a son was born at Port Stanley, by his death certificate.
 
 Source: Cornwall OPC Database <https://www.cornwall-opc-database.org/>, volunteer transcripts of the parish registers of St Dennis and St Columb Major. See St Dennis on the map
 
@@ -2587,9 +2587,9 @@ Source: History of Bay County (1905), page 681. See the page. 1870 census, Monit
 
 Johann Gottlob Undeutsch was the youngest son of a miller, and his father died when he was two. At 29 he was a journeyman in the mill at Mollschütz, a village above the Saale river. On May 20, 1810, he married Dorothea Henrietta Förster. Her father was the schoolmaster next door in Abtlöbnitz.
 
-The clerk took care to write down where the groom came from. His late father had been a carpenter at Pausa and owned the mill at Oberreichenau. It's the page that ties our family in Berlin back to the old mills on the Weida.
+The clerk took care to write down where the groom came from. His late father had been a cabinetmaker at Pausa and owned the mill at Oberreichenau. It's the page that ties our family in Berlin back to the old mills on the Weida.
 
-By 1816 Johann Gottlob was renting the castle mill at Schkölen. His son Louis was born there on May 31, 1819, at eleven at night. The daughter of the miller at Mollschütz, his old boss, was one of the godparents.
+By 1816 Johann Gottlob was renting the castle mill at Schkölen. His son Louis was born there on May 31, 1819, at eleven at night. The daughter of the miller at Mollschütz, where he used to work, was one of the godparents.
 
 Source: Abtlöbnitz marriage book <https://www.ancestry.com/search/collections/61132/records/1538103>, 1810, no. 3; Schkölen marriage book <https://www.ancestry.com/search/collections/61132/records/3519632>, 1859, no. 21; Schkölen baptism book <https://www.ancestry.com/search/collections/61132/records/3538754>, 1819, no. 21. His birthday and his father's death date are from the family tree.
 
@@ -2639,9 +2639,9 @@ In 1860 John Posey had a farm worth $4,000 at Cassville, Georgia. It was the cou
 
 In 1864 the armies came through on the way to Atlanta. That November Union troops burned the town, and it was never the county seat again. In 1870 the census found John Posey near Cartersville. The columns for his property are empty.
 
-George Yarbrough's $5,000 farm was gone too. He was a farm hand, a widower with four children, and one of them was Mary, 7. A few miles away, Margaret Countryman was raising four children alone. Her son John was two when the armies came. John would marry Mary, and their daughter would marry Celia's son.
+George Yarbrough, who'd had a $5,000 farm in 1860, was down as a farm hand, with no property listed. He had four children and no wife in the house. One of the children was Mary, 7. A few miles away, Margaret Countryman was raising four children alone. Her son John was two when the armies came. John would marry Mary, and their daughter would marry Celia's son.
 
-Source: 1860 <https://www.ancestry.com/search/collections/7667/records/7374523> and 1870 <https://www.ancestry.com/search/collections/7163/records/2599565> censuses for the Poseys, and the 1870 census <https://www.ancestry.com/search/collections/7163/records/13935186> for the Countrymans. The town's story is in the history section. We don't know how the Poseys lost their land, or for certain that Celia was their daughter and Mary was George's. For George, see the 1860 <https://www.ancestry.com/search/collections/7667/records/7369014> census.
+Source: 1860 <https://www.ancestry.com/search/collections/7667/records/7374523> and 1870 <https://www.ancestry.com/search/collections/7163/records/2599565> censuses for the Poseys, and the 1870 census <https://www.ancestry.com/search/collections/7163/records/13935186> for the Countrymans. The town's story is in the history section. We don't know if the Poseys had lost their land or the clerk left it out, or for certain that Celia was their daughter and Mary was George's. For George, see the 1860 <https://www.ancestry.com/search/collections/7667/records/7369014> census.
 
 
 ### 1868: After the baby
@@ -2966,7 +2966,7 @@ Source: William's obituary <https://www.tiddfuneralservice.com/obituaries/willia
 
 ### 1900: Eight children and an iron mine
 
-John Lee and his wife, Celia, rented a farm at Wolf Pen, in the mining hills of Bartow County, Georgia. Neither could read or write. They had married in June 1877, a week after he turned 16, and all eight of their children were living. Sims, who was 16, worked in an iron ore mine. Homer, the baby, was one. He was Bob Lee's grandfather.
+John Lee and his wife, Celia, rented a farm at Wolf Pen, in the mining hills of Bartow County, Georgia. Neither could read or write. They had married in June 1877, and all eight of their children were living. By his gravestone listing John was a week past 16 at the wedding, but later censuses make him older. Sims, who was 16, worked in an iron ore mine. Homer, the baby, was one. He was Bob Lee's grandfather.
 
 In 1910 Homer's brother Will was a foreman at the mine, and on the same census page two of the neighbors' boys, 9 and 7, are listed as rock pickers. Celia had died in December 1901, the day before Homer turned three, and we can't find him in 1910. By 1917 he had moved a county away and married a farmer's daughter.
 
@@ -2995,7 +2995,7 @@ Source: 1890 census <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Erika
 
 ### 1910: A baby in the shoemaker's house
 
-Nils Johan Svensson was 66 in 1910 and still working at shoemaking in Mariestad, a town on Lake Vänern. His daughter Gunhilda, about 18, lived at home with a new baby and no husband. The baby was Rut, Kelly's great-grandmother.
+Nils Johan Svensson was 66 in 1910 and still working at shoemaking in Mariestad, a town on Lake Vänern. Gunhilda, about 18, lived in his home with a new baby and no husband. She was probably his daughter, though the index doesn't say so. The baby was Rut, Kelly's great-grandmother.
 
 Gunhilda later married Karl Johan Byfelt, a tenant farmer, and Rut took his name. The records we've seen don't say who her father was.
 
@@ -3033,7 +3033,7 @@ Source: Amnehärad birth book <https://www.ancestry.com/search/collections/2262/
 
 Barbara Bischoff was born seven weeks before the war began. She was four when the worst of the bombing started and five when it ended. Her family remembers that she told stories about it, but not many of the stories themselves.
 
-She was eight when the Berlin blockade began, and American planes brought in the city's food. One pilot dropped chocolate on little parachutes. We don't know if she ever caught one. Ten years later Bob Lee was stationed at the airfield where they had landed.
+She was eight when the Berlin blockade began, and American planes brought in the city's food. One pilot dropped chocolate on little parachutes. We don't know if she was still in Berlin then, or if she ever caught one. About ten years later Bob Lee was stationed at Tempelhof, the airfield where many of them had landed.
 
 Source: Barbara's obituary <http://www.legacy.com/obituaries/sanantonio/obituary.aspx?n=barbara-lee&pid=159301673>, 2012; Bombing of Berlin in World War II", English Wikipedia <https://en.wikipedia.org/wiki/Bombing_of_Berlin_in_World_War_II> ; Berlin Blockade", English Wikipedia <https://en.wikipedia.org/wiki/Berlin_Blockade>. We don't know where in Berlin she lived
 
@@ -3051,7 +3051,7 @@ Source: Stig's petition <https://www.ancestry.com/search/collections/2530/record
 
 Bob Lee grew up in Dade County, the far northwest corner of Georgia. For its first century you couldn't get there by road from the rest of the state. You had to go around through Tennessee or Alabama. People called it the State of Dade, and liked to say it had left the Union in 1860 and never come back. On July 4, 1945, about 4,000 people came to the courthouse in Trenton and voted to rejoin. Historians say it had never really left. Bob was 8.
 
-By 1950 the Lees lived on the Scenic Highway on top of Lookout Mountain. Robert drove a lumber truck for a sawmill, and he and Mallie had six children at home. Bobby, the oldest, was 13. Five years later he registered for the draft on his 18th birthday, and three years after that he was in the Air Force and on his way to Berlin.
+By 1950 the Lees lived on the Scenic Highway on top of Lookout Mountain. Robert drove a lumber truck for a sawmill, and he and Mallie had six children at home. Bobby, the oldest, was 13. Five years later he registered for the draft on his 18th birthday, and about three years after that he joined the Air Force, which later sent him to Berlin.
 
 Source: 1920, 1930 and 1950 U.S. censuses and Robert's 1940 draft card, from scans saved by Tim. Bob's 1955 draft card is from the index. Dade County on the "State of Dade" <https://dadecounty-ga.gov/181/State-of-Dade> ; New Georgia Encyclopedia <https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/dade-county/>
 
@@ -3082,7 +3082,7 @@ Source: Bob's obituary <https://www.legacy.com/us/obituaries/sanantonio/name/rob
 
 ### 1967: From a Swedish farm to a million volts
 
-Stig Annestrand grew up on a farm in Husby, Sweden, that's still in the family. He earned an engineering degree in Stockholm in 1958 and became a research manager at the General Swedish Electric Company. In June 1967 the Bonneville Power Administration recruited him to Portland, Oregon. He brought Britta and their two boys, Peter and Thomas. In the 1970s he helped design a test site at Lyons, Oregon, for power lines of more than a million volts. In 1977 he became director of Bonneville's laboratories, and in 1989 he was elected to the National Academy of Engineering.
+Stig Annestrand grew up on a farm in Husby, Sweden. His obituary said it was still working. He earned an engineering degree in Stockholm in 1958 and became a research manager at the General Swedish Electric Company. In June 1967 the Bonneville Power Administration recruited him to Portland, Oregon. He brought Britta and their two boys, Peter and Thomas. In the 1970s he helped design a test site at Lyons, Oregon, for power lines of more than a million volts. In 1977 he became director of Bonneville's laboratories, and in 1989 he was elected to the National Academy of Engineering.
 
 He was also a scoutmaster who saw both sons become Eagle Scouts, played tennis every week, and climbed Mount Hood. In 2003 he even wrote an article called "Swedish Roots in Oregon" for a genealogy journal. A neighbor remembered him and Britta walking hand in hand.
 
@@ -3334,9 +3334,9 @@ In 1777 somebody walked through the village of Grünwald, in Pomerania, and wrot
 
 On farm number 24 he found [[152|Erdmann Pommerening]], who worked half a farm for the local lord. There were three children at home: Maria Elisabeth, 15, Christian, 14, and Hans Jürgen, 7. The winter grain was already in the ground.[^list]
 
-A generation later, probably in 1813, another hand wrote [[76|Christian's]] name beside the same farm.[^owners] The boy on the list had become the farmer. He stayed until he died in 1837.
+A generation later, probably in 1813, another hand wrote [[76|Christian's]] name beside the same farm.[^owners] The boy on the list had become the farmer. By a study of the farms he died in 1837, though two men there had the same name.
 
-His son [[38|August]] did not stay. He went to Michigan, and he lived to be 89. His daughter [[19|Matilda]] married [[18|Herman Draves]], whose people came from the same part of Pomerania, by the tree's account. In 1917 their daughter [[9|Alma]] married a farmer's son named [[8|John Arnold]].
+His son [[38|August]] did not stay. He went to Michigan, and he lived to be 89. The family's online tree says his daughter [[19|Matilda]] married [[18|Herman Draves]], and for a while we said so too. But August's Matilda was 17 in 1880 and ours was 12, so she was probably somebody else's daughter. By the tree, Herman's people came from the same part of Pomerania. In 1917 Herman and Matilda's daughter [[9|Alma]] married a farmer's son named [[8|John Arnold]].
 
 !1916-map-beaver-drevs-farms|Herman Drevs, 80 acres|Herman Draves's 80 acres in Beaver Township in 1916. The mapmaker spelled him "Drevs."
 
@@ -3460,7 +3460,7 @@ On May 1, 1890, [[16|John Michael Arnold]] married [[17|Maria Kolb]]. His father
 
 !1896-atlas-arnold-kolb-farms||The farms in 1896: the Arnolds' land beside Thomas Kolb's 60 acres. In Places, you can slide between this map and an aerial photo of the same ground.
 
-His neighbors kept giving John Michael jobs. They elected him township treasurer in 1892, and nobody ran against him the next year. In 1894 his friends got him appointed census taker without telling him. Then came six years as township clerk, until a serious accident in 1899 cost him some of his hearing.[^clerk]
+His neighbors kept giving John Michael jobs. They elected him township treasurer in 1892, and nobody ran against him the next year. In 1894 his friends got him appointed census taker without telling him. He was elected township clerk in 1896 and served six years. A serious accident in 1899 cost him some of his hearing.[^clerk]
 
 !history-of-bay-county-1905-page-681|The wedding|From the 1905 county history, which spread John Michael's life across three pages.
 
@@ -3547,7 +3547,7 @@ Caspar had six more years of fishing. He died in December 1737, and the children
 
 ### The tailor, the butcher and the locksmith | 1810 to 1900
 
-[[384|Karl Heinrich Undeutsch]] was a carpenter in the town of Pausa and owned the mill at Oberreichenau. When he died in 1783, his youngest son, [[192|Johann Gottlob]], was two. By 1810 he was working in somebody else's mill, at Mollschütz in Thuringia, and that May he married [[193|Dorothea Förster]], the schoolmaster's daughter from the next village.[^m1810]
+[[384|Karl Heinrich Undeutsch]] was a cabinetmaker in the town of Pausa and owned the mill at Oberreichenau. When he died in 1783, his youngest son, [[192|Johann Gottlob]], was two. By 1810 he was working in somebody else's mill, at Mollschütz in Thuringia, and that May he married [[193|Dorothea Förster]], the schoolmaster's daughter from the next village.[^m1810]
 
 !1810-05-20-marriage-johann-gottlob-undeutsch|The groom|Johann Gottlob's entry in the marriage book. The word "Pausa" stands out in the middle.
 
@@ -3557,7 +3557,7 @@ By 1816 he had a mill to run, though not to own. He was renting the castle mill 
 
 Five years later the family had five boys and no mill. The church book calls Gottlob a maker of mill gears.[^bap24] The youngest, Adolph, became a miller all the same.[^adolph]
 
-Louis didn't. He went to Berlin and learned to sew.
+Louis didn't. He became a tailor, and by 1848 he was in Berlin. We don't know where he learned the trade.
 
 !1848-03-18-berlin-barricade-friedrichstrasse||Street fighting in Berlin on March 18, 1848. Louis was living a few blocks away when he married that September. We don't know where he was in March.
 
@@ -3571,9 +3571,9 @@ Their son [[48|Friedrich]] became a master butcher in Teltow, a small town outsi
 
 Karl grew up to work with metal. By January 1900 he was a journeyman locksmith in Erfurt, a hundred and fifty miles from Berlin, and on the 15th he walked to the registry office to report that he had a son. The boy had been born at home three days before, at a quarter past one in the afternoon. Then he signed.[^b1900]
 
-!1900-01-15-birth-wilhelm-undeutsch-erfurt-108|Karl's signature|Karl Undeutsch, January 15, 1900. It's the oldest family signature we have.
+!1900-01-15-birth-wilhelm-undeutsch-erfurt-108|Karl's signature|Karl Undeutsch, January 15, 1900. It's the oldest Undeutsch signature we have a picture of.
 
-!1895-erfurt-view-photochrom||Erfurt in the 1890s, about when Karl arrived.
+!1895-erfurt-view-photochrom||Erfurt in the 1890s. We don't know when Karl came. He was there by January 1900.
 
 [^m1810]: [Marriage register](https://www.ancestry.com/search/collections/61132/records/1538103), Abtlöbnitz and Mollschütz, May 20, 1810, no. 3. Karl Heinrich's death date is from the family tree.
 [^bap16]: [Schkölen baptism book](https://www.ancestry.com/search/collections/61132/records/3538474), 1816, no. 14.
@@ -3598,7 +3598,7 @@ The army's casualty list for March 20, 1917, is page after page of tiny print. I
 
 !1917-03-20-verlustliste-jakob-marx-closeup|Jakob Marx|"Marx, Jakob, born August 9, 1876, Frankfurt am Main. Died of illness."
 
-By the family tree's account he had died the December before.[^d1916] Ernestine never needed the list to tell her. She lived until 1965, almost half a century without him.
+By the family tree's account he had died the December before.[^d1916] She lived until 1965, almost half a century without him.
 
 Their daughter [[15|Hermine]] was about 15 when he died. In 1925 she married [[14|Friedrich Fischer]], who worked in a bank. His parents had come to the city from the Fulda area, about 55 miles to the northeast. [[28|Alexander]] was a brakeman and [[29|Barbara]] was a cook.[^m1892] 
 
@@ -3671,7 +3671,7 @@ They settled in Columbus. He spent more than thirty years at Chemical Abstracts 
 
 ### House 661 | 1740 to 1883
 
-One side of the Undeutsch family was Catholic and lived in and around Fulda, where the church kept careful books. They go back further than you might expect for people with nothing to leave.
+One side of the Undeutsch family was Catholic and lived in and around Fulda, where the church kept careful books. They go back further than you might expect for working people.
 
 On a May morning in 1740 a widower named [[906|Johann Adam Barth]] got married in the village of Dammersbach. His bride was [[907|Anna Maria Jul]]. Eleven years later they had a daughter, another [[453|Anna Maria]]. A relative from near Eiterfeld was to be godmother and didn't make it, so a young woman from the village held the baby instead.[^fu1]
 
@@ -3685,7 +3685,7 @@ He had seven more years. When he died in April 1851 their eldest, [[56|Adolph]],
 
 !1854-family-book-fischer-house-661||The page for house 661 in the parish family book
 
-Whoever kept the parish family book went on writing about number 661 after the Fischers were out of it. A clerk bought it, and then a shoemaker. In October 1874 a fire took five houses in a row, and that was one of them. By then Adolph was a grown man with a trade, a dyer. His mother lived to see 1883.
+Whoever kept the parish family book went on writing about number 661 after the Fischers were out of it. A clerk bought it, and then a shoemaker. In October 1874 a fire took five houses in a row, and that was one of them. By then Adolph was a grown man. He'd been a dyer's helper when he married in 1868. His mother lived to see 1883.
 
 [^fu1]: [Marbach marriage book, 1740](https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-01/?pg=131) and [baptism book, December 1751](https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-01/?pg=83). The baptism doesn't give the mother's maiden name. We take it from the marriage, and from the godmother, who was a Jul too.
 [^fu2]: [Marbach marriage book, February 1, 1779](https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-01/?pg=143), and [baptism book, 1783](https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=4). Christoph's own baptism is in the [Margretenhaun book, March 20, 1756](https://data.matricula-online.eu/en/deutschland/fulda/margretenhaun-st-margareta/1-01/?pg=169).
@@ -3724,7 +3724,7 @@ By 1930 they had their own farm at Bergsgärde, and four children: Erik Anders, 
 [^svino]: [1890 Swedish census](https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Maria&Fodelsear=1877&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_104109822&tab=post#tab), Svinö, and [1910 census](https://sok.riksarkivet.se/folkrakningar?Fornamn=Karl+Johan&Fodelsear=1873&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_122043876&tab=post#tab), Ytternora, Husby (index).
 [^frida10]: [1910 Swedish census](https://sok.riksarkivet.se/folkrakningar?Fornamn=Frida+Linnea&Hemforsamling=Husby&AvanceradSok=False&page=1&postid=Folk_122043878&tab=post#tab), Ytternora, Husby (index).
 [^wed24]: [Husby marriage book](https://www.ancestry.com/search/collections/61363/records/151868), 1924, no. 1.
-[^husby]: [Husby birth book](https://www.ancestry.com/search/collections/2262/records/36944482), 1933, no. 58; [1930 census, Bergsgärde](https://sok.riksarkivet.se/folkrakningar?Fornamn=Erik+August&Efternamn=Johansson&Hemforsamling=Husby&AvanceradSok=False&page=1&postid=Folk_132736477&tab=post#tab). We don't know if this is the farm that's still in the family.
+[^husby]: [Husby birth book](https://www.ancestry.com/search/collections/2262/records/36944482), 1933, no. 58; [1930 census, Bergsgärde](https://sok.riksarkivet.se/folkrakningar?Fornamn=Erik+August&Efternamn=Johansson&Hemforsamling=Husby&AvanceradSok=False&page=1&postid=Folk_132736477&tab=post#tab). We don't know if this is the farm that his obituary says is still working.
 [^kloster]: [Iron and Steel in Sweden, page 155: Klosters Aktiebolag, Långshyttan](https://runeberg.org/steelswe/0155.html).
 
 ### The smelter, the shoemaker and the maid | 1844 to 1934
@@ -3735,11 +3735,11 @@ Britta's people lived about 115 miles to the southwest, near the shore of Lake V
 
 !sodrarada-old-church||The old church at Södra Råda, before the fire.
 
-Olof's son [[k20|Karl Ragnar]] took the name Olsson, from Olof. His wife was an Olsson already. [[k21|Elin Maria]] was the oldest child of [[k42|Olof Hildebrand Olsson]], who rented a farm at Östra Guttebol, in Rudskoga, and owned one there ten years later.[^gutte] She was still at home in December 1910, and [[k10|Nils]] was born the next May. The couple moved to Amnehärad, the parish around Gullspång, in 1912, with the baby. It was good timing for a man who needed work. Sweden had just learned to use its rivers to melt metal, and by early 1913 Gullspång had six electric furnaces running.[^ugn] In 1930 the census calls Karl Ragnar a smelter worker, with a small place of his own. Nils was 19, the oldest of six, and worked at a sawmill.[^haga]
+Olof's son [[k20|Karl Ragnar]] took the name Olsson, from Olof. His wife was an Olsson already. [[k21|Elin Maria]] was the oldest child of [[k42|Olof Hildebrand Olsson]], who rented a farm at Östra Guttebol, in Rudskoga, and owned one there ten years later.[^gutte] She was still at home in December 1910, and [[k10|Nils]] was born the next May. The couple moved to Amnehärad, the parish around Gullspång, in 1912, with the baby. We don't know why they moved, but there was new work there. Sweden had just learned to use its rivers to melt metal, and by early 1913 Gullspång had six electric furnaces running.[^ugn] In 1930 the census calls Karl Ragnar a smelter worker, with a small place of his own. Nils was 19, the oldest of six, and worked at a sawmill.[^haga]
 
-The other half of Britta's family begins in a shoemaker's house. In 1910 [[k46|Nils Johan Svensson]] was a shoe worker in the town of Mariestad. He was 66 and still working. His daughter [[k23|Gunhilda]], who was 18 or so, was living at home, and so was her new baby. The baby was [[k11|Rut]].[^mariestad] No record we've seen names the father.
+The other half of Britta's family begins in a shoemaker's house. In 1910 [[k46|Nils Johan Svensson]] was a shoe worker in the town of Mariestad. He was 66 and still working. [[k23|Gunhilda]], who was 18 or so and probably his daughter, was living in the house, and so was her new baby. The baby was [[k11|Rut]].[^mariestad] No record we've seen names the father.
 
-Things came right. Gunhilda married a tenant farmer named Karl Johan Byfelt, and Rut took his name. By 1930 Rut was 20, working as a maid, and back with them at Billinge, in the parish of Nysund.[^billinge] That's where a factory worker named Nils Olsson comes back into the story.
+Gunhilda married a tenant farmer named Karl Johan Byfelt, and Rut took his name. By 1930 Rut was 20, working as a maid, and back with them at Billinge, in the parish of Nysund.[^billinge] That's where a factory worker named Nils Olsson comes back into the story.
 
 [[k5|Britta]] was born on April 5, 1934. Her parents married ten weeks later, on June 16. She was so new, and so in between, that two parishes wrote her down. Amnehärad, where her father came from, put her in its book, then found out she'd been born in Nysund and crossed her out.[^olsson]
 
@@ -3766,7 +3766,7 @@ He wasn't the only one. Since 1901 a Swedish family that wanted a new name of it
 
 Stig finished an engineering degree in Stockholm in 1958. That June 28 he married Britta, and he went to work for ASEA, the Swedish electrical company, at just the right moment.[^britta] An ASEA engineer named Uno Lamm had spent 25 years on the odd idea of sending electricity long distances as direct current. In 1954 it paid off, with a cable about 60 miles long under the Baltic Sea to the island of Gotland. It was the first of its kind in the world, and it came out of Ludvika.[^lamm] Stig and Britta were living in Ludvika when [[k2|Peter]] was born in 1960. Thomas followed in 1965.
 
-Meanwhile ASEA was helping an American agency, the Bonneville Power Administration, plan a giant direct-current line from Oregon to Los Angeles.[^lamm] We haven't seen a paper that connects this to Stig. But it does explain why somebody in Portland was looking for engineers in Ludvika. In 1967 Bonneville hired him.
+Meanwhile ASEA was helping an American agency, the Bonneville Power Administration, plan a giant direct-current line from Oregon to Los Angeles.[^lamm] We haven't seen a paper that connects this to Stig. But it may be why somebody in Portland was looking for engineers in Ludvika. In 1967 Bonneville hired him.
 
 !1967-08-portland-old-houses||Portland in August 1967, two months after the Annestrands arrived.
 
@@ -3805,7 +3805,7 @@ Sharon's side of Kelly's family, from Georgia and Berlin.
 
 ### The State of Dade | 1861 to 1967
 
-This side of the family starts in red clay, and some of it was red with iron. In 1900 [[k48|John Lee]] rented a farm at Wolf Pen, in the mining hills of Bartow County, Georgia. He'd been born in South Carolina two months after the Civil War began. He was a week past 16 when he married [[k49|Celia Posey]] in the next county in June 1877.[^posey] She was probably 21, and very likely the daughter of [[k98|John Posey]], who'd had a good farm at Cassville before the war burned the town.[^cassville] In 1864, at 54, he'd been put on the militia roll, with a shotgun in bad condition and a horse.[^militia] They couldn't read or write, but they had raised eight children without losing one. Their son Sims, 16, already worked in an iron mine. The youngest was [[k24|Homer]], a year old.[^lee1900]
+This side of the family starts in red clay, and some of it was red with iron. In 1900 [[k48|John Lee]] rented a farm at Wolf Pen, in the mining hills of Bartow County, Georgia. By his gravestone listing he'd been born in South Carolina two months after the Civil War began, and was a week past 16 when he married [[k49|Celia Posey]] in the next county in June 1877.[^posey] Later censuses make him older. She was probably 21, and very likely the daughter of [[k98|John Posey]], who'd had a good farm at Cassville before the war burned the town.[^cassville] In 1864, at 54, he'd been put on the militia roll, with a shotgun in bad condition and a horse.[^militia] They couldn't read or write, but they had raised eight children without losing one. Their son Sims, 16, already worked in an iron mine. The youngest was [[k24|Homer]], a year old.[^lee1900]
 
 !1900-06-04-census-wolf-pen-lee|The Lees|John and Celia Lee's household in 1900. Homer is on the last line.
 
@@ -3825,11 +3825,11 @@ Before Georgia there were Countrymans in York County, South Carolina. One named 
 
 !1798-08-06-bond-andrew-countryman|Who signed|Rhoda Countryman's mark on the bond, August 6, 1798.
 
-In 1864 the war came right through this part of the county. By 1870 Margaret was raising four children near Cartersville with no husband in the house. The third was John S., who was 8.[^c1870]
+In 1864 the war came right through this part of the county. John F. seems to have come through it, because their youngest was born about 1866. But by 1870 Margaret was raising four children near Cartersville with no husband in the house, and we don't know what became of him. The third was John S., who was 8.[^c1870]
 
 !1870-08-04-census-bartow-countryman|The Countrymans|Margaret and her children in 1870. The census taker had to squeeze her name in above the line.
 
-He married young. [[k50|John Countryman]] was 17 and [[k51|Mary Yarbrough]] was 16 when they married in Bartow County on New Year's Eve in 1879.[^nye] She was very likely the daughter of [[k102|George Yarbrough]], who'd lost his wife and his farm by the time she was seven.[^yarb]
+He married young. [[k50|John Countryman]] was 17 and [[k51|Mary Yarbrough]] was 16 when they married in Bartow County on New Year's Eve in 1879.[^nye] She was very likely the daughter of [[k102|George Yarbrough]]. In 1860 he had a wife and a farm worth $5,000. When she was seven he was a farm hand, with no wife in the house and no property listed.[^yarb]
 
 The Yarbroughs had come from South Carolina, probably from Abbeville District, with George's parents, [[k204|Henry]] and [[k205|Agnes]].[^y1850] Henry's will names George as his son, and George and his brother John carried it out.[^will57] By 1860 George and two of his brothers farmed side by side, and between them they enslaved 23 people. Six were on George's farm. The youngest there was a boy of seven, and the oldest was a man of 60. The census took down the Yarbroughs' initials. It didn't record a single name for the others.[^slave60]
 
@@ -3855,7 +3855,7 @@ John Countryman died in January 1919.[^js] A year later Mary owned the farm, on 
 
 !1920-01-17-census-aragon-lee-countryman|The household|Mary Countryman's household in 1920. Robert Lee is on the fourth line. The census taker called him a nephew, but he was her grandson.
 
-It was a bad time to grow cotton. The boll weevil had reached Georgia in 1915, and in under ten years the state's cotton land was cut in half.[^weevil] By 1930 Homer was renting a farm at Pine Log, on a dirt road to Tennessee. His wife and 12-year-old Robert are both listed as farm laborers.[^lee30]
+It was a bad time to grow cotton in Georgia. The boll weevil had reached Georgia in 1915, and in under ten years the state's cotton land was cut in half.[^weevil] By 1930 Homer was renting a farm at Pine Log, on a dirt road to Tennessee. His wife and 12-year-old Robert are both listed as farm laborers.[^lee30] We don't know what they grew, or why they had left Aragon.
 
 !1930-04-02-census-pine-log-lee|The Lees|The Lees at Pine Log in 1930. A 12-year-old niece, Ethel Countryman, was living with them too.
 
@@ -3881,7 +3881,7 @@ Two days later the same paper said he had died in a local hospital.[^obit68] The
 
 !1968-01-02-obituary-robert-lee|His son Bob|Robert's obituary, January 2, 1968. It names Bob and says where he was.
 
-Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Edward had grown up in the same county, on the farm of his father, [[k52|Pete]].[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slaton]], 71, who was very probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward, whom people called Balk, died the next April, at 58.[^balk] In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
+Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. At 17 Edward was working in the same county, on the farm of [[k52|Pete Powell]], who was probably his father.[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slaton]], 71, who was very probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward, whom people called Balk, died the next April, at 58.[^balk] In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
 
 !1942-06-18-obituary-maude-powell-stalvey|Her mother and sisters|The county paper in June 1942. "Mrs. Robert Lee" is Mallie, and this is how we know she was a Powell.
 
@@ -3945,13 +3945,13 @@ Mallie lived thirty years after Robert. Her obituary says she worked at the Rebe
 
 [[k7|Barbara Bischoff]] was born on July 13, 1939, seven weeks before the war. The family says she was a Berliner. She had a mother named [[k15|Klara]] and a sister named Ingrid.[^barb] We don't know her father's name, or which part of the city was home.
 
-She was four when the heaviest British raids began, in November 1943. On one night that month about 2,000 people were killed and 175,000 lost their homes.[^raid] She was five when it ended. She told stories about those years for the rest of her life, and as far as we know nobody wrote them down.
+She was four when the heaviest British raids began, in November 1943. On one night that month about 2,000 people were killed and 175,000 lost their homes.[^raid] She was five when it ended. She told her family stories about those years, and as far as we know nobody wrote them down.
 
 She was eight, about to turn nine, when the Soviets cut the roads and railways into West Berlin. For most of a year American and British planes carried in everything the city needed, much of it to an airfield called Tempelhof. If she was still there, she'd have heard them day and night. One pilot started dropping chocolate to the children on handkerchief parachutes.[^lift]
 
 !tempelhof-1948||Berlin children watching a plane come in at Tempelhof in 1948. We don't know any of them, but Barbara was just their age.
 
-Ten years later the U.S. Air Force sent [[k6|Bob Lee]] to that same airfield.
+About ten years later the U.S. Air Force sent [[k6|Bob Lee]] to that same airfield.
 
 !1959-05-15-tempelhof-airport||Tempelhof in May 1959, under the huge curved roof. Bob joined the Air Force around 1958 and was stationed here.
 
@@ -3963,7 +3963,7 @@ Then came Texas. Bob retired in 1985 as a chief master sergeant, after 27 years.
 
 !1991-05-30-divorce-case-barbara-robert-lee|Her full name|The court record that gave us Barbara's full name, Barbara Renate.
 
-Barbara died in San Antonio in 2012, at 73. Bob later married again, and his second wife, Rosa, was still his wife when he died in 2020. She had filed for divorce in 2000, but the case was dropped.[^rosa] He is buried at Fort Sam Houston National Cemetery.
+Bob had married again by 2000. That year his second wife, Rosa, filed for divorce, but the case was dropped, and she was still his wife when he died in 2020. Barbara had died in 2012, at 73.[^rosa] He is buried at Fort Sam Houston National Cemetery.
 
 And somewhere along the way, Barbara and Bob's daughter met Stig and Britta's son. Sharon and Peter's daughter Kelly was born in San Antonio in 1994. A farm in Dalarna, a mountain in Georgia and an airfield in Berlin all lead to her.
 
@@ -4383,6 +4383,8 @@ Some of those answers are in archives. The best ones are probably in a drawer at
 - `documents/c-efa166.jpg` (Archive card, no date; people k104): **1820 census, Hall County, Georgia: Lewis R. Powel**.  Source: 1820 census, Hall County, Georgia: Lewis R. Powel, National Archives, scanned by the Internet Archive, 1820 <https://archive.org/details/populationsc18200006unit/page/n84> 
 - `documents/c-965aeb.jpg` (Archive card, no date; people k202): **The Cherokee Land Lottery, by James F. Smith, 1838**.  Source: The Cherokee Land Lottery, by James F. Smith, 1838, Printed in New York, 1838, 1838 <https://archive.org/details/cherokeelandlott00smit> 
 - `documents/c-520aa5.jpg` (Archive card, no date; people k98): **John Posey and his neighbors, 1850, and the Poseys of Henderson County, North Carolina**.  Source: John Posey and his neighbors, 1850, and the Poseys of Henderson County, North Carolina, 1850 census, Cass County, Georgia; Sadie Smathers Patton, The Story of Henderson County, 1947, pages 38 and 65, 1850 and 1947 <https://archive.org/details/storyofhenderson00patt> 
+- `documents/c-769e92.jpg` (Archive card, no date; people k55): **1870 census, Dade County, Georgia, dwelling 103: the Guinns**.  Source: 1870 census, Dade County, Georgia, dwelling 103: the Guinns, National Archives microfilm M593, reel 146, on the Internet Archive, 1870 <https://archive.org/details/populationschedu0146unit> 
+- `documents/c-61534f.jpg` (Archive card, no date; people k8): **An index entry for Karl Gunnar Annestrand**.  Source: An index entry for Karl Gunnar Annestrand, Found on Ancestry in 2026. We hold only our note of it, 1925 to 1984  
 - `documents/c-905223.jpg` (Archive card, no date; people ): **The Great Revival of 1814, by Bernard Deacon**.  Source: The Great Revival of 1814, by Bernard Deacon, Cornish studies resources (from his book The Real World of Poldark), 2021-05-23 <https://bernarddeacon.com/2021/05/23/the-great-revival-of-1814/> 
 - `documents/c-377446.jpg` (Archive card, no date; people ): **James Polkinghorne**.  Source: James Polkinghorne, Wikipedia, read Dec 2026 <https://en.wikipedia.org/wiki/James_Polkinghorne> 
 - `documents/c-baa082.jpg` (Archive card, no date; people ): **Wrestling Between Devon and Cornwall, 1826**.  Source: Wrestling Between Devon and Cornwall, 1826, Cornish wrestling history site <https://www.cornishwrestling.co.uk/?p=76> 

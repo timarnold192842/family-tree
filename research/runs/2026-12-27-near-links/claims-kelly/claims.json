@@ -1,0 +1,442 @@
+[
+ {
+  "where": "book line 11 (Farm number twenty-four)",
+  "kind": "wrong",
+  "now": "His daughter Matilda married Herman Draves, whose people came from the same part of Pomerania, by the tree's account.",
+  "source_says": "The 1880 census has August and Wilhelmine's Matilda at 17. Ours was 12. Story 1777, story 1890a and book line 158 already say she probably wasn't August's daughter. This chapter still says flatly that she was, and rests on it.",
+  "source": "data/family.json note for 19; story-1890a",
+  "replace_with": "The family's online tree says his daughter Matilda married Herman Draves, and for a while we said so too. But that Matilda was 17 in 1880 and ours was 12, so she was probably somebody else's daughter. By the tree, Herman's people came from the same part of Pomerania."
+ },
+ {
+  "where": "book line 632 (A girl in Berlin)",
+  "kind": "wrong",
+  "now": "Barbara died in San Antonio in 2012, at 73. Bob later married again, and his second wife, Rosa, was still his wife when he died in 2020. She had filed for divorce in 2000, but the case was dropped.",
+  "source_says": "It reads as if Bob remarried after Barbara died. Rosa filed for divorce in March 2000, so they had married by then. Our obituary card doesn't say Barbara died in San Antonio. The paper is from there, and she had addresses there.",
+  "source": "capture/records/2000-03-16-divorce-case-rosario-robert-lee.jpg; source cards ο and П",
+  "replace_with": "Bob had married again by 2000. That year his second wife, Rosa, filed for divorce, but the case was dropped, and she was still his wife when he died in 2020. Barbara had died in 2012, at 73."
+ },
+ {
+  "where": "book line 135 (The farm next door)",
+  "kind": "wrong",
+  "now": "Then came six years as township clerk, until a serious accident in 1899 cost him some of his hearing.",
+  "source_says": "He was first elected clerk in 1896 and served 'in all six years,' so about to 1902. The accident came in the middle. The book doesn't say it ended the job.",
+  "source": "capture/originals/history-of-bay-county-1905-page-682.jpg, top left",
+  "replace_with": "He was elected township clerk in 1896 and served six years. A serious accident in 1899 cost him some of his hearing."
+ },
+ {
+  "where": "book line 494 (The State of Dade)",
+  "kind": "too sure",
+  "now": "In 1864 the war came right through this part of the county. By 1870 Margaret was raising four children near Cartersville with no husband in the house.",
+  "source_says": "Side by side, it sounds as if the war took her husband. Her youngest was born about 1866, after the war, and the 1880 census marks her married, not widowed. No page says what became of him.",
+  "source": "capture/records/1870-08-04-census-bartow-countryman.jpg; capture/records/1880-06-23-census-bartow-countryman.jpg",
+  "replace_with": "In 1864 the war came right through this part of the county. John F. seems to have come through it, because their youngest was born about 1866. But by 1870 Margaret was raising four children near Cartersville with no husband in the house, and we don't know what became of him."
+ },
+ {
+  "where": "book line 498 (The State of Dade)",
+  "kind": "too sure",
+  "now": "She was very likely the daughter of George Yarbrough, who'd lost his wife and his farm by the time she was seven.",
+  "source_says": "In 1870 no wife is in the house and the property columns are blank. Everybody's are blank on that page. That isn't the same as saying he lost his farm, or that his wife had died.",
+  "source": "capture/records/1870-08-05-census-bartow-yarbrough.jpg, lines 31 to 35",
+  "replace_with": "She was very likely the daughter of George Yarbrough. In 1860 he had a wife and a farm worth $5,000. When she was seven he was a farm hand, with no wife in the house and no property listed."
+ },
+ {
+  "where": "story-1864k",
+  "kind": "too sure",
+  "now": "George Yarbrough's $5,000 farm was gone too. He was a farm hand, a widower with four children, and one of them was Mary, 7.",
+  "source_says": "Same page. It says farm hand, lists no property for anyone on the page, and doesn't say widower.",
+  "source": "capture/records/1870-08-05-census-bartow-yarbrough.jpg",
+  "replace_with": "George Yarbrough, who'd had a $5,000 farm in 1860, was down as a farm hand, with no property listed. He had four children and no wife in the house. One of the children was Mary, 7."
+ },
+ {
+  "where": "story-1864k (source note)",
+  "kind": "too sure",
+  "now": "We don't know how the Poseys lost their land",
+  "source_says": "The columns are blank on the whole of that page, not only for Posey. We can't say he lost the land. He is still called a farmer.",
+  "source": "capture/records/1870-07-15-census-bartow-posey.jpg, line 34",
+  "replace_with": "We don't know if the Poseys had lost their land or the clerk left it out"
+ },
+ {
+  "where": "k17",
+  "kind": "wrong",
+  "now": "She was living on the Lars Ols farm with her parents in 1890, and she was still there in 1910 with her husband and five children.",
+  "source_says": "She had been away. In 1900 she was at Vibberbo with Johan, and their first two boys were born in Garpenberg.",
+  "source": "capture/sources/1900-census-index-vibberbo-hedemora-jansson.jpg; note for k16",
+  "replace_with": "In 1890 she was living on the Lars Ols farm with her parents. She married Johan and moved away, first to Garpenberg and then to Vibberbo. By 1910 she was back on the farm, with him and five children."
+ },
+ {
+  "where": "k34, k35 (GR reason)",
+  "kind": "wrong",
+  "now": "No record says Anna was his child.",
+  "source_says": "The 1890 index marks Anna Erika 'd.' (daughter) and 'Barn' (child) in Erik and Anna's family. The same for Anna Andersdotter.",
+  "source": "capture/sources/1890-census-index-orangarna-hedemora-janson.jpg, Familjeställning",
+  "replace_with": "The 1890 census index calls her a daughter in his house. It's a typed index. We haven't seen the page."
+ },
+ {
+  "where": "k38, k39 (GR reason)",
+  "kind": "wrong",
+  "now": "No record says Anna was his child.",
+  "source_says": "The 1890 index marks Anna Maria 'd.' and 'Barn' in Karl and Lovisa's family. That is what made k40 to k43 'probable.' Grade 2 looks too low.",
+  "source": "capture/sources/1890-census-index-svino-husby-gustafsson.jpg, Familjeställning",
+  "replace_with": "The 1890 census index calls Anna Maria, 13, a daughter in his house, and the farmhand on her farm in 1910 fits her youngest brother. It's a typed index. We haven't seen the page. (Consider probable.)"
+ },
+ {
+  "where": "story-1810",
+  "kind": "wrong",
+  "now": "His late father had been a carpenter at Pausa and owned the mill at Oberreichenau.",
+  "source_says": "The word is Tischler, a cabinetmaker. Story 1783 has it right.",
+  "source": "capture/records/1810-05-20-marriage-johann-gottlob-undeutsch.jpg",
+  "replace_with": "His late father had been a cabinetmaker at Pausa and owned the mill at Oberreichenau."
+ },
+ {
+  "where": "book line 220 (The tailor, the butcher and the locksmith)",
+  "kind": "wrong",
+  "now": "Karl Heinrich Undeutsch was a carpenter in the town of Pausa",
+  "source_says": "Tischler, cabinetmaker.",
+  "source": "capture/records/1810-05-20-marriage-johann-gottlob-undeutsch.jpg",
+  "replace_with": "Karl Heinrich Undeutsch was a cabinetmaker in the town of Pausa"
+ },
+ {
+  "where": "book line 230 (The tailor, the butcher and the locksmith)",
+  "kind": "unsupported",
+  "now": "He went to Berlin and learned to sew.",
+  "source_says": "He was a tailor in Berlin by 1848. Nothing says where he learned. One of his godfathers was the son of a tailor in Schkölen, so it may have been before he left.",
+  "source": "capture/records/1819-06-06-baptism-louis-undeutsch.jpg; 1848 Berlin marriage no. 140",
+  "replace_with": "He became a tailor, and by 1848 he was in Berlin. We don't know where he learned the trade."
+ },
+ {
+  "where": "k50",
+  "kind": "too sure",
+  "now": "The family called him Dock.",
+  "source_says": "One person did, once: Homer, his son-in-law, on Mary Lou's 1936 death certificate. In 1923 the same Homer called him J. S. Our own reason for the link says no record shows Dock was John.",
+  "source": "capture/records/1936-12-27-death-mary-lou-lee.jpg, box 10; capture/records/1923-12-26-death-coley-countryman.jpg",
+  "replace_with": "He was probably the \"Dock\" Countryman whom his son-in-law Homer named as Mary Lou's father in 1936."
+ },
+ {
+  "where": "k98",
+  "kind": "wrong",
+  "now": "a farmer of 54 with an old shotgun and a horse",
+  "source_says": "The roll says D.B. shot, condition Bad. It says nothing about age.",
+  "source": "capture/records/1864-militia-roll-cassville-posey.jpg, no. 50",
+  "replace_with": "a farmer of 54 with a double-barreled shotgun in bad condition and a horse"
+ },
+ {
+  "where": "k55",
+  "kind": "too sure",
+  "now": "She was always close to Callie: two doors away in 1920 and 1940, and right next door in 1950, when she was 89.",
+  "source_says": "'Always close' can be read as a feeling. The censuses show only where they lived.",
+  "source": "capture/records/1950-04-11-census-dade-powell.jpg, lines 8 and 15",
+  "replace_with": "Every census we have after Callie married finds them near each other: next door in 1910, two doors apart in 1920 and 1940, and next door again in 1950, when Laura was 89."
+ },
+ {
+  "where": "k48",
+  "kind": "too sure",
+  "now": "He married Celia Posey on June 29, 1877, when he had just turned 16.",
+  "source_says": "The age rests on a gravestone listing, as the note says further down. The 1910 and 1920 censuses would make him about 22 and 25.",
+  "source": "capture/sources/1922-find-a-grave-john-w-lee.png; capture/records/1910-04-27-census-wolf-pen-john-lee.jpg; capture/records/1920-01-census-wolf-pen-john-lee-etta-bailey.jpg",
+  "replace_with": "He married Celia Posey on June 29, 1877, a week after he turned 16 if that birthday is right."
+ },
+ {
+  "where": "story-1900",
+  "kind": "too sure",
+  "now": "They had married in June 1877, a week after he turned 16, and all eight of their children were living.",
+  "source_says": "Same. Two later censuses make him six to nine years older.",
+  "source": "as for k48",
+  "replace_with": "They had married in June 1877, and all eight of their children were living. By his gravestone listing John was a week past 16 at the wedding, but later censuses make him older."
+ },
+ {
+  "where": "book line 474 (The State of Dade)",
+  "kind": "too sure",
+  "now": "He'd been born in South Carolina two months after the Civil War began. He was a week past 16 when he married Celia Posey in the next county in June 1877.",
+  "source_says": "Same. The marriage page gives no ages.",
+  "source": "capture/records/1877-06-29-marriage-lee-posey.jpg; capture/sources/1922-find-a-grave-john-w-lee.png",
+  "replace_with": "By his gravestone listing he'd been born in South Carolina two months after the Civil War began, and was a week past 16 when he married Celia Posey in the next county in June 1877. Later censuses make him older."
+ },
+ {
+  "where": "book line 550 (The State of Dade)",
+  "kind": "too sure",
+  "now": "Edward had grown up in the same county, on the farm of his father, Pete.",
+  "source_says": "We have him in Dade County once, at 17. In 1880, and probably in 1883, the year he was born, Pete was in Walker County.",
+  "source": "capture/records/1900-census-powell-dade-county.jpg; capture/records/1880-06-census-powell-walker-county.jpg",
+  "replace_with": "At 17 Edward was working in the same county, on the farm of Pete Powell, who was probably his father."
+ },
+ {
+  "where": "story-1910r",
+  "kind": "too sure",
+  "now": "His daughter Gunhilda, about 18, lived at home with a new baby and no husband.",
+  "source_says": "The index lists Gunhilda and Rut as a second family in the same household. It doesn't give her relation to Nils Johan, and we grade the link 'possible.'",
+  "source": "capture/sources/1910-census-index-mariestad-svensson.jpg",
+  "replace_with": "Gunhilda, about 18, lived in his home with a new baby and no husband. She was probably his daughter, though the index doesn't say so."
+ },
+ {
+  "where": "book line 408 (The smelter, the shoemaker and the maid)",
+  "kind": "too sure",
+  "now": "His daughter Gunhilda, who was 18 or so, was living at home, and so was her new baby.",
+  "source_says": "Same.",
+  "source": "capture/sources/1910-census-index-mariestad-svensson.jpg",
+  "replace_with": "Gunhilda, who was 18 or so and probably his daughter, was living in the house, and so was her new baby."
+ },
+ {
+  "where": "k46",
+  "kind": "too sure",
+  "now": "with his daughter and baby granddaughter living in his home",
+  "source_says": "Same. The link is graded 2.",
+  "source": "capture/sources/1910-census-index-mariestad-svensson.jpg",
+  "replace_with": "with Gunhilda and her baby, Rut, living in his home. They were probably his daughter and granddaughter"
+ },
+ {
+  "where": "k23",
+  "kind": "too sure",
+  "now": "in 1910 the two of them were living with her parents",
+  "source_says": "Same.",
+  "source": "capture/sources/1910-census-index-mariestad-svensson.jpg",
+  "replace_with": "in 1910 the two of them were living with Nils Johan Svensson and his wife, who were probably her parents"
+ },
+ {
+  "where": "k11",
+  "kind": "too sure",
+  "now": "As a baby she lived with her mother and her mother's parents.",
+  "source_says": "Same.",
+  "source": "capture/sources/1910-census-index-mariestad-svensson.jpg",
+  "replace_with": "As a baby she lived with her mother in the home of an older couple who were probably her mother's parents."
+ },
+ {
+  "where": "book line 410 (The smelter, the shoemaker and the maid)",
+  "kind": "unsupported",
+  "now": "Things came right.",
+  "source_says": "A verdict on her life. The 1930 index shows only the marriage, the name and where they lived.",
+  "source": "capture/sources/1930-census-index-billinge-nysund-byfelt.jpg",
+  "replace_with": "(cut it) Gunhilda later married a tenant farmer named Karl Johan Byfelt, and Rut took his name."
+ },
+ {
+  "where": "book line 406 (The smelter, the shoemaker and the maid)",
+  "kind": "unsupported",
+  "now": "It was good timing for a man who needed work.",
+  "source_says": "Nothing says he needed work, or why they moved. The first record of him at a smelter is 1930.",
+  "source": "capture/sources/1930-census-index-haga-amneharad-olsson.jpg",
+  "replace_with": "We don't know why they moved, but there was new work there."
+ },
+ {
+  "where": "book line 437 (Power under the sea)",
+  "kind": "too sure",
+  "now": "But it does explain why somebody in Portland was looking for engineers in Ludvika.",
+  "source_says": "The sentence before it says we have no paper connecting the two.",
+  "source": "book line 437 itself; source card q",
+  "replace_with": "But it may be why somebody in Portland was looking for engineers in Ludvika."
+ },
+ {
+  "where": "story-1967",
+  "kind": "too sure",
+  "now": "Stig Annestrand grew up on a farm in Husby, Sweden, that's still in the family.",
+  "source_says": "Our card for the obituary says the farm is 'still working.' It doesn't say the family has it.",
+  "source": "source card s (Stig's obituary)",
+  "replace_with": "Stig Annestrand grew up on a farm in Husby, Sweden. His obituary said it was still working. (If the family told us they still own it, say so.)"
+ },
+ {
+  "where": "book line 395, footnote husby",
+  "kind": "too sure",
+  "now": "We don't know if this is the farm that's still in the family.",
+  "source_says": "Same.",
+  "source": "source card s",
+  "replace_with": "We don't know if this is the farm that his obituary says is still working."
+ },
+ {
+  "where": "story-1943",
+  "kind": "too sure",
+  "now": "We don't know if she ever caught one.",
+  "source_says": "The page puts her in Berlin for the blockade of 1948. Our card says only that she was there during the war and grew up in Germany. The book says 'If she was still there.'",
+  "source": "source card ο",
+  "replace_with": "We don't know if she was still in Berlin then, or if she ever caught one."
+ },
+ {
+  "where": "story-1943",
+  "kind": "too sure",
+  "now": "Ten years later Bob Lee was stationed at the airfield where they had landed.",
+  "source_says": "Tempelhof is right. The year isn't known: 1958 is counted back from 27 years of service.",
+  "source": "source card r; note under story-1958",
+  "replace_with": "About ten years later Bob Lee was stationed at Tempelhof, the airfield where many of them had landed."
+ },
+ {
+  "where": "book line 620 (A girl in Berlin)",
+  "kind": "too sure",
+  "now": "Ten years later the U.S. Air Force sent Bob Lee to that same airfield.",
+  "source_says": "Same.",
+  "source": "source card r",
+  "replace_with": "About ten years later the U.S. Air Force sent Bob Lee to that same airfield."
+ },
+ {
+  "where": "story-1945",
+  "kind": "too sure",
+  "now": "three years after that he was in the Air Force and on his way to Berlin",
+  "source_says": "The 1958 date is worked out, and nothing says Berlin was his first post.",
+  "source": "source card r",
+  "replace_with": "about three years after that he joined the Air Force, which later sent him to Berlin"
+ },
+ {
+  "where": "book line 614 (A girl in Berlin)",
+  "kind": "too sure",
+  "now": "She told stories about those years for the rest of her life",
+  "source_says": "The family says she told stories. Nothing says how long.",
+  "source": "source card x; story-1943",
+  "replace_with": "She told her family stories about those years"
+ },
+ {
+  "where": "book line 271 (The man in the shako)",
+  "kind": "unsupported",
+  "now": "Ernestine never needed the list to tell her.",
+  "source_says": "The list came out in March 1917, and the tree has him dead in December. When she heard, and how, isn't recorded.",
+  "source": "capture/originals/1917-03-20-verlustliste-jakob-marx-closeup.jpg",
+  "replace_with": "(cut it) Ernestine lived until 1965, almost half a century without him."
+ },
+ {
+  "where": "book line 344 (House 661)",
+  "kind": "unsupported",
+  "now": "They go back further than you might expect for people with nothing to leave.",
+  "source_says": "They were weavers, masons and carpenters. Franz Wilhelm Fischer had a house, sold in 1853.",
+  "source": "capture/records/1854-family-book-fischer-house-661.jpg",
+  "replace_with": "They go back further than you might expect for working people."
+ },
+ {
+  "where": "book line 358 (House 661)",
+  "kind": "too sure",
+  "now": "By then Adolph was a grown man with a trade, a dyer.",
+  "source_says": "He was a dyer's helper in 1868. By 1883 he was minding machines and stoking boilers. We have nothing for 1874.",
+  "source": "capture/records/1868-09-22-marriage-fischer-reiz.jpg; source cards е and д",
+  "replace_with": "By then Adolph was a grown man. He'd been a dyer's helper when he married in 1868."
+ },
+ {
+  "where": "book line 244, caption (The tailor, the butcher and the locksmith)",
+  "kind": "wrong",
+  "now": "It's the oldest family signature we have.",
+  "source_says": "We show Andrew Countryman's from 1867. We can't be sure he was ours, but Alexander Fischer signed in 1892, by our own note on him.",
+  "source": "capture/records/1867-01-07-bond-andrew-countryman.jpg; note for 28",
+  "replace_with": "It's the oldest Undeutsch signature we have a picture of."
+ },
+ {
+  "where": "book line 246, caption (The tailor, the butcher and the locksmith)",
+  "kind": "unsupported",
+  "now": "Erfurt in the 1890s, about when Karl arrived.",
+  "source_says": "The first record of Karl in Erfurt is January 1900.",
+  "source": "Erfurt birth register, 1900, no. 108; note for 24",
+  "replace_with": "Erfurt in the 1890s. We don't know when Karl came. He was there by January 1900."
+ },
+ {
+  "where": "story-1810",
+  "kind": "too sure",
+  "now": "The daughter of the miller at Mollschütz, his old boss, was one of the godparents.",
+  "source_says": "The 1819 page names Gotthelf Schneider as miller there. Nobody names the miller of 1810.",
+  "source": "capture/records/1819-06-06-baptism-louis-undeutsch.jpg",
+  "replace_with": "The daughter of the miller at Mollschütz, where he used to work, was one of the godparents."
+ },
+ {
+  "where": "story-1506",
+  "kind": "too sure",
+  "now": "If that's right, Hans and the man with no first name are probably ours too, and they'd be the oldest people on the whole tree.",
+  "source_says": "The surname, village and rents match 35 years apart. The book's own footnote says no record shows who was whose son.",
+  "source": "book line 209, footnote rent; capture/records/1506-rent-book-unterreichenau.jpg",
+  "replace_with": "If that's right, Hans and the man with no first name may be ours too. The rents match, but no record says who was whose son. They'd be the oldest people on the whole tree."
+ },
+ {
+  "where": "book line 9 (Farm number twenty-four)",
+  "kind": "too sure",
+  "now": "He stayed until he died in 1837.",
+  "source_says": "The study says two men of that name and about the same age lived there, so some entries could be swapped.",
+  "source": "source card J",
+  "replace_with": "By a study of the farms he died in 1837, though two men there had the same name."
+ },
+ {
+  "where": "story-1839",
+  "kind": "too sure",
+  "now": "By the early 1850s, the tree has them in Ontario.",
+  "source_says": "We have better than the tree: son Robert's 1921 death certificate says he was born at Port Stanley, Ontario, in 1850.",
+  "source": "capture/records/1921-08-26-death-robert-grigg-brother.jpg",
+  "replace_with": "They were in Ontario by 1850, when a son was born at Port Stanley, by his death certificate."
+ },
+ {
+  "where": "k205",
+  "kind": "too sure",
+  "now": "George's mother, born in South Carolina.",
+  "source_says": "Graded 3: the will calls her Henry's wife and George his son, but never calls her George's mother.",
+  "source": "capture/records/1852-05-10-will-henry-yarborough.jpg",
+  "replace_with": "Very probably George's mother, born in South Carolina."
+ },
+ {
+  "where": "book line 524 (The State of Dade)",
+  "kind": "too sure",
+  "now": "It was a bad time to grow cotton.",
+  "source_says": "Set right before Homer renting at Pine Log, it reads as the reason. The census shows a rented farm, not what grew on it or why they left Aragon.",
+  "source": "capture/records/1930-04-02-census-pine-log-lee.jpg",
+  "replace_with": "It was a bad time to grow cotton in Georgia. ... (then add) We don't know what Homer grew, or why they left Aragon."
+ },
+ {
+  "where": "k18",
+  "kind": "source missing",
+  "now": "At 17 he was a farmhand at Nordviken.",
+  "source_says": "I found no card, record or research note for it.",
+  "source": "searched data, capture, research, docs",
+  "replace_with": "Add the 1890 census index entry, or cut the sentence."
+ },
+ {
+  "where": "k42",
+  "kind": "source missing",
+  "now": "At 15 he was a farmhand at Vålunda, in the next parish.",
+  "source_says": "No card or record. A helper flagged it on December 27 too.",
+  "source": "research/runs/2026-12-27-open-ends/stories-3/notes.md, line 18",
+  "replace_with": "Add the 1880 census index entry, or cut the sentence."
+ },
+ {
+  "where": "k55",
+  "kind": "source missing",
+  "now": "a Laura Guinn of the right age was in Dade County in 1870",
+  "source_says": "It's in our research notes, with no source key on her page.",
+  "source": "research/runs/2026-12-26-deeper-lines/south/notes.md, item 4",
+  "replace_with": "Keep the words. Add a card for the 1870 census page and one for the tree."
+ },
+ {
+  "where": "k8",
+  "kind": "source missing",
+  "now": "A Karl Gunnar Annestrand was also born in Husby in 1925",
+  "source_says": "It's only in a research note, marked possible and unconfirmed.",
+  "source": "research/kelly-ancestry-findings-2026-12-22.md, line 23",
+  "replace_with": "Keep the words. Add a card for the index."
+ },
+ {
+  "where": "k6, and book line 626",
+  "kind": "source missing",
+  "now": "and in Vietnam",
+  "source_says": "None of the cards on his page mentions Vietnam. An early research note does. (In January 1968 the brother in Vietnam was James.)",
+  "source": "research/kelly-lee-side-findings-2026-12-22.md, line 26",
+  "replace_with": "Keep it if his obituary says so, and add the fact to card r."
+ },
+ {
+  "where": "k5, story-1967, book line 453",
+  "kind": "source missing",
+  "now": "She also did temporary hospital work in China.",
+  "source_says": "Not on card 3 or any other.",
+  "source": "source card 3",
+  "replace_with": "Keep it if her obituary says so, and add the fact to card 3."
+ },
+ {
+  "where": "story-1958, book line 628",
+  "kind": "source missing",
+  "now": "He loved his garden, bowled a perfect 300 more than once, and loved \"Amazing Grace,\" best of all on the bagpipes.",
+  "source_says": "Not on card r, and we hold no copy of the obituary to check.",
+  "source": "source card r",
+  "replace_with": "Add the facts to card r, in our words."
+ },
+ {
+  "where": "story-1967, book line 451",
+  "kind": "source missing",
+  "now": "played tennis every week, and climbed Mount Hood",
+  "source_says": "The cards have the scoutmaster and Eagle Scouts, not the tennis or the mountain. Same for the neighbor who saw them hand in hand.",
+  "source": "source cards s and T",
+  "replace_with": "Add the facts to card s or T."
+ },
+ {
+  "where": "story-1951, book line 334",
+  "kind": "source missing",
+  "now": "Her family remembered her German cooking, her crochet, the daily Jumble and her love of carnations.",
+  "source_says": "Not on card j.",
+  "source": "source card j",
+  "replace_with": "Add the facts to card j."
+ }
+]

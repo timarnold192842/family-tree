@@ -6,9 +6,9 @@ In 1777 somebody walked through the village of Grünwald, in Pomerania, and wrot
 
 On farm number 24 he found [[152|Erdmann Pommerening]], who worked half a farm for the local lord. There were three children at home: Maria Elisabeth, 15, Christian, 14, and Hans Jürgen, 7. The winter grain was already in the ground.[^list]
 
-A generation later, probably in 1813, another hand wrote [[76|Christian's]] name beside the same farm.[^owners] The boy on the list had become the farmer. He stayed until he died in 1837.
+A generation later, probably in 1813, another hand wrote [[76|Christian's]] name beside the same farm.[^owners] The boy on the list had become the farmer. By a study of the farms he died in 1837, though two men there had the same name.
 
-His son [[38|August]] did not stay. He went to Michigan, and he lived to be 89. His daughter [[19|Matilda]] married [[18|Herman Draves]], whose people came from the same part of Pomerania, by the tree's account. In 1917 their daughter [[9|Alma]] married a farmer's son named [[8|John Arnold]].
+His son [[38|August]] did not stay. He went to Michigan, and he lived to be 89. The family's online tree says his daughter [[19|Matilda]] married [[18|Herman Draves]], and for a while we said so too. But August's Matilda was 17 in 1880 and ours was 12, so she was probably somebody else's daughter. By the tree, Herman's people came from the same part of Pomerania. In 1917 Herman and Matilda's daughter [[9|Alma]] married a farmer's son named [[8|John Arnold]].
 
 !1916-map-beaver-drevs-farms|Herman Drevs, 80 acres|Herman Draves's 80 acres in Beaver Township in 1916. The mapmaker spelled him "Drevs."
 
@@ -132,7 +132,7 @@ On May 1, 1890, [[16|John Michael Arnold]] married [[17|Maria Kolb]]. His father
 
 !1896-atlas-arnold-kolb-farms||The farms in 1896: the Arnolds' land beside Thomas Kolb's 60 acres. In Places, you can slide between this map and an aerial photo of the same ground.
 
-His neighbors kept giving John Michael jobs. They elected him township treasurer in 1892, and nobody ran against him the next year. In 1894 his friends got him appointed census taker without telling him. Then came six years as township clerk, until a serious accident in 1899 cost him some of his hearing.[^clerk]
+His neighbors kept giving John Michael jobs. They elected him township treasurer in 1892, and nobody ran against him the next year. In 1894 his friends got him appointed census taker without telling him. He was elected township clerk in 1896 and served six years. A serious accident in 1899 cost him some of his hearing.[^clerk]
 
 !history-of-bay-county-1905-page-681|The wedding|From the 1905 county history, which spread John Michael's life across three pages.
 
@@ -217,7 +217,7 @@ Caspar had six more years of fishing. He died in December 1737, and the children
 
 # The tailor, the butcher and the locksmith | 1810 to 1900
 
-[[384|Karl Heinrich Undeutsch]] was a carpenter in the town of Pausa and owned the mill at Oberreichenau. When he died in 1783, his youngest son, [[192|Johann Gottlob]], was two. By 1810 he was working in somebody else's mill, at Mollschütz in Thuringia, and that May he married [[193|Dorothea Förster]], the schoolmaster's daughter from the next village.[^m1810]
+[[384|Karl Heinrich Undeutsch]] was a cabinetmaker in the town of Pausa and owned the mill at Oberreichenau. When he died in 1783, his youngest son, [[192|Johann Gottlob]], was two. By 1810 he was working in somebody else's mill, at Mollschütz in Thuringia, and that May he married [[193|Dorothea Förster]], the schoolmaster's daughter from the next village.[^m1810]
 
 !1810-05-20-marriage-johann-gottlob-undeutsch|The groom|Johann Gottlob's entry in the marriage book. The word "Pausa" stands out in the middle.
 
@@ -227,7 +227,7 @@ By 1816 he had a mill to run, though not to own. He was renting the castle mill 
 
 Five years later the family had five boys and no mill. The church book calls Gottlob a maker of mill gears.[^bap24] The youngest, Adolph, became a miller all the same.[^adolph]
 
-Louis didn't. He went to Berlin and learned to sew.
+Louis didn't. He became a tailor, and by 1848 he was in Berlin. We don't know where he learned the trade.
 
 !1848-03-18-berlin-barricade-friedrichstrasse||Street fighting in Berlin on March 18, 1848. Louis was living a few blocks away when he married that September. We don't know where he was in March.
 
@@ -241,9 +241,9 @@ Their son [[48|Friedrich]] became a master butcher in Teltow, a small town outsi
 
 Karl grew up to work with metal. By January 1900 he was a journeyman locksmith in Erfurt, a hundred and fifty miles from Berlin, and on the 15th he walked to the registry office to report that he had a son. The boy had been born at home three days before, at a quarter past one in the afternoon. Then he signed.[^b1900]
 
-!1900-01-15-birth-wilhelm-undeutsch-erfurt-108|Karl's signature|Karl Undeutsch, January 15, 1900. It's the oldest family signature we have.
+!1900-01-15-birth-wilhelm-undeutsch-erfurt-108|Karl's signature|Karl Undeutsch, January 15, 1900. It's the oldest Undeutsch signature we have a picture of.
 
-!1895-erfurt-view-photochrom||Erfurt in the 1890s, about when Karl arrived.
+!1895-erfurt-view-photochrom||Erfurt in the 1890s. We don't know when Karl came. He was there by January 1900.
 
 [^m1810]: [Marriage register](https://www.ancestry.com/search/collections/61132/records/1538103), Abtlöbnitz and Mollschütz, May 20, 1810, no. 3. Karl Heinrich's death date is from the family tree.
 [^bap16]: [Schkölen baptism book](https://www.ancestry.com/search/collections/61132/records/3538474), 1816, no. 14.
@@ -268,7 +268,7 @@ The army's casualty list for March 20, 1917, is page after page of tiny print. I
 
 !1917-03-20-verlustliste-jakob-marx-closeup|Jakob Marx|"Marx, Jakob, born August 9, 1876, Frankfurt am Main. Died of illness."
 
-By the family tree's account he had died the December before.[^d1916] Ernestine never needed the list to tell her. She lived until 1965, almost half a century without him.
+By the family tree's account he had died the December before.[^d1916] She lived until 1965, almost half a century without him.
 
 Their daughter [[15|Hermine]] was about 15 when he died. In 1925 she married [[14|Friedrich Fischer]], who worked in a bank. His parents had come to the city from the Fulda area, about 55 miles to the northeast. [[28|Alexander]] was a brakeman and [[29|Barbara]] was a cook.[^m1892] 
 
@@ -341,7 +341,7 @@ They settled in Columbus. He spent more than thirty years at Chemical Abstracts 
 
 # House 661 | 1740 to 1883
 
-One side of the Undeutsch family was Catholic and lived in and around Fulda, where the church kept careful books. They go back further than you might expect for people with nothing to leave.
+One side of the Undeutsch family was Catholic and lived in and around Fulda, where the church kept careful books. They go back further than you might expect for working people.
 
 On a May morning in 1740 a widower named [[906|Johann Adam Barth]] got married in the village of Dammersbach. His bride was [[907|Anna Maria Jul]]. Eleven years later they had a daughter, another [[453|Anna Maria]]. A relative from near Eiterfeld was to be godmother and didn't make it, so a young woman from the village held the baby instead.[^fu1]
 
@@ -355,7 +355,7 @@ He had seven more years. When he died in April 1851 their eldest, [[56|Adolph]],
 
 !1854-family-book-fischer-house-661||The page for house 661 in the parish family book
 
-Whoever kept the parish family book went on writing about number 661 after the Fischers were out of it. A clerk bought it, and then a shoemaker. In October 1874 a fire took five houses in a row, and that was one of them. By then Adolph was a grown man with a trade, a dyer. His mother lived to see 1883.
+Whoever kept the parish family book went on writing about number 661 after the Fischers were out of it. A clerk bought it, and then a shoemaker. In October 1874 a fire took five houses in a row, and that was one of them. By then Adolph was a grown man. He'd been a dyer's helper when he married in 1868. His mother lived to see 1883.
 
 [^fu1]: [Marbach marriage book, 1740](https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-01/?pg=131) and [baptism book, December 1751](https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-01/?pg=83). The baptism doesn't give the mother's maiden name. We take it from the marriage, and from the godmother, who was a Jul too.
 [^fu2]: [Marbach marriage book, February 1, 1779](https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-01/?pg=143), and [baptism book, 1783](https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=4). Christoph's own baptism is in the [Margretenhaun book, March 20, 1756](https://data.matricula-online.eu/en/deutschland/fulda/margretenhaun-st-margareta/1-01/?pg=169).
@@ -392,7 +392,7 @@ By 1930 they had their own farm at Bergsgärde, and four children: Erik Anders, 
 [^svino]: [1890 Swedish census](https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Maria&Fodelsear=1877&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_104109822&tab=post#tab), Svinö, and [1910 census](https://sok.riksarkivet.se/folkrakningar?Fornamn=Karl+Johan&Fodelsear=1873&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_122043876&tab=post#tab), Ytternora, Husby (index).
 [^frida10]: [1910 Swedish census](https://sok.riksarkivet.se/folkrakningar?Fornamn=Frida+Linnea&Hemforsamling=Husby&AvanceradSok=False&page=1&postid=Folk_122043878&tab=post#tab), Ytternora, Husby (index).
 [^wed24]: [Husby marriage book](https://www.ancestry.com/search/collections/61363/records/151868), 1924, no. 1.
-[^husby]: [Husby birth book](https://www.ancestry.com/search/collections/2262/records/36944482), 1933, no. 58; [1930 census, Bergsgärde](https://sok.riksarkivet.se/folkrakningar?Fornamn=Erik+August&Efternamn=Johansson&Hemforsamling=Husby&AvanceradSok=False&page=1&postid=Folk_132736477&tab=post#tab). We don't know if this is the farm that's still in the family.
+[^husby]: [Husby birth book](https://www.ancestry.com/search/collections/2262/records/36944482), 1933, no. 58; [1930 census, Bergsgärde](https://sok.riksarkivet.se/folkrakningar?Fornamn=Erik+August&Efternamn=Johansson&Hemforsamling=Husby&AvanceradSok=False&page=1&postid=Folk_132736477&tab=post#tab). We don't know if this is the farm that his obituary says is still working.
 [^kloster]: [Iron and Steel in Sweden, page 155: Klosters Aktiebolag, Långshyttan](https://runeberg.org/steelswe/0155.html).
 
 # The smelter, the shoemaker and the maid | 1844 to 1934
@@ -403,11 +403,11 @@ Britta's people lived about 115 miles to the southwest, near the shore of Lake V
 
 !sodrarada-old-church||The old church at Södra Råda, before the fire.
 
-Olof's son [[k20|Karl Ragnar]] took the name Olsson, from Olof. His wife was an Olsson already. [[k21|Elin Maria]] was the oldest child of [[k42|Olof Hildebrand Olsson]], who rented a farm at Östra Guttebol, in Rudskoga, and owned one there ten years later.[^gutte] She was still at home in December 1910, and [[k10|Nils]] was born the next May. The couple moved to Amnehärad, the parish around Gullspång, in 1912, with the baby. It was good timing for a man who needed work. Sweden had just learned to use its rivers to melt metal, and by early 1913 Gullspång had six electric furnaces running.[^ugn] In 1930 the census calls Karl Ragnar a smelter worker, with a small place of his own. Nils was 19, the oldest of six, and worked at a sawmill.[^haga]
+Olof's son [[k20|Karl Ragnar]] took the name Olsson, from Olof. His wife was an Olsson already. [[k21|Elin Maria]] was the oldest child of [[k42|Olof Hildebrand Olsson]], who rented a farm at Östra Guttebol, in Rudskoga, and owned one there ten years later.[^gutte] She was still at home in December 1910, and [[k10|Nils]] was born the next May. The couple moved to Amnehärad, the parish around Gullspång, in 1912, with the baby. We don't know why they moved, but there was new work there. Sweden had just learned to use its rivers to melt metal, and by early 1913 Gullspång had six electric furnaces running.[^ugn] In 1930 the census calls Karl Ragnar a smelter worker, with a small place of his own. Nils was 19, the oldest of six, and worked at a sawmill.[^haga]
 
-The other half of Britta's family begins in a shoemaker's house. In 1910 [[k46|Nils Johan Svensson]] was a shoe worker in the town of Mariestad. He was 66 and still working. His daughter [[k23|Gunhilda]], who was 18 or so, was living at home, and so was her new baby. The baby was [[k11|Rut]].[^mariestad] No record we've seen names the father.
+The other half of Britta's family begins in a shoemaker's house. In 1910 [[k46|Nils Johan Svensson]] was a shoe worker in the town of Mariestad. He was 66 and still working. [[k23|Gunhilda]], who was 18 or so and probably his daughter, was living in the house, and so was her new baby. The baby was [[k11|Rut]].[^mariestad] No record we've seen names the father.
 
-Things came right. Gunhilda married a tenant farmer named Karl Johan Byfelt, and Rut took his name. By 1930 Rut was 20, working as a maid, and back with them at Billinge, in the parish of Nysund.[^billinge] That's where a factory worker named Nils Olsson comes back into the story.
+Gunhilda married a tenant farmer named Karl Johan Byfelt, and Rut took his name. By 1930 Rut was 20, working as a maid, and back with them at Billinge, in the parish of Nysund.[^billinge] That's where a factory worker named Nils Olsson comes back into the story.
 
 [[k5|Britta]] was born on April 5, 1934. Her parents married ten weeks later, on June 16. She was so new, and so in between, that two parishes wrote her down. Amnehärad, where her father came from, put her in its book, then found out she'd been born in Nysund and crossed her out.[^olsson]
 
@@ -434,7 +434,7 @@ He wasn't the only one. Since 1901 a Swedish family that wanted a new name of it
 
 Stig finished an engineering degree in Stockholm in 1958. That June 28 he married Britta, and he went to work for ASEA, the Swedish electrical company, at just the right moment.[^britta] An ASEA engineer named Uno Lamm had spent 25 years on the odd idea of sending electricity long distances as direct current. In 1954 it paid off, with a cable about 60 miles long under the Baltic Sea to the island of Gotland. It was the first of its kind in the world, and it came out of Ludvika.[^lamm] Stig and Britta were living in Ludvika when [[k2|Peter]] was born in 1960. Thomas followed in 1965.
 
-Meanwhile ASEA was helping an American agency, the Bonneville Power Administration, plan a giant direct-current line from Oregon to Los Angeles.[^lamm] We haven't seen a paper that connects this to Stig. But it does explain why somebody in Portland was looking for engineers in Ludvika. In 1967 Bonneville hired him.
+Meanwhile ASEA was helping an American agency, the Bonneville Power Administration, plan a giant direct-current line from Oregon to Los Angeles.[^lamm] We haven't seen a paper that connects this to Stig. But it may be why somebody in Portland was looking for engineers in Ludvika. In 1967 Bonneville hired him.
 
 !1967-08-portland-old-houses||Portland in August 1967, two months after the Annestrands arrived.
 
@@ -471,7 +471,7 @@ Britta died in 2015 and Stig in 2018. A neighbor remembered the two of them walk
 
 # The State of Dade | 1861 to 1967
 
-This side of the family starts in red clay, and some of it was red with iron. In 1900 [[k48|John Lee]] rented a farm at Wolf Pen, in the mining hills of Bartow County, Georgia. He'd been born in South Carolina two months after the Civil War began. He was a week past 16 when he married [[k49|Celia Posey]] in the next county in June 1877.[^posey] She was probably 21, and very likely the daughter of [[k98|John Posey]], who'd had a good farm at Cassville before the war burned the town.[^cassville] In 1864, at 54, he'd been put on the militia roll, with a shotgun in bad condition and a horse.[^militia] They couldn't read or write, but they had raised eight children without losing one. Their son Sims, 16, already worked in an iron mine. The youngest was [[k24|Homer]], a year old.[^lee1900]
+This side of the family starts in red clay, and some of it was red with iron. In 1900 [[k48|John Lee]] rented a farm at Wolf Pen, in the mining hills of Bartow County, Georgia. By his gravestone listing he'd been born in South Carolina two months after the Civil War began, and was a week past 16 when he married [[k49|Celia Posey]] in the next county in June 1877.[^posey] Later censuses make him older. She was probably 21, and very likely the daughter of [[k98|John Posey]], who'd had a good farm at Cassville before the war burned the town.[^cassville] In 1864, at 54, he'd been put on the militia roll, with a shotgun in bad condition and a horse.[^militia] They couldn't read or write, but they had raised eight children without losing one. Their son Sims, 16, already worked in an iron mine. The youngest was [[k24|Homer]], a year old.[^lee1900]
 
 !1900-06-04-census-wolf-pen-lee|The Lees|John and Celia Lee's household in 1900. Homer is on the last line.
 
@@ -491,11 +491,11 @@ Before Georgia there were Countrymans in York County, South Carolina. One named 
 
 !1798-08-06-bond-andrew-countryman|Who signed|Rhoda Countryman's mark on the bond, August 6, 1798.
 
-In 1864 the war came right through this part of the county. By 1870 Margaret was raising four children near Cartersville with no husband in the house. The third was John S., who was 8.[^c1870]
+In 1864 the war came right through this part of the county. John F. seems to have come through it, because their youngest was born about 1866. But by 1870 Margaret was raising four children near Cartersville with no husband in the house, and we don't know what became of him. The third was John S., who was 8.[^c1870]
 
 !1870-08-04-census-bartow-countryman|The Countrymans|Margaret and her children in 1870. The census taker had to squeeze her name in above the line.
 
-He married young. [[k50|John Countryman]] was 17 and [[k51|Mary Yarbrough]] was 16 when they married in Bartow County on New Year's Eve in 1879.[^nye] She was very likely the daughter of [[k102|George Yarbrough]], who'd lost his wife and his farm by the time she was seven.[^yarb]
+He married young. [[k50|John Countryman]] was 17 and [[k51|Mary Yarbrough]] was 16 when they married in Bartow County on New Year's Eve in 1879.[^nye] She was very likely the daughter of [[k102|George Yarbrough]]. In 1860 he had a wife and a farm worth $5,000. When she was seven he was a farm hand, with no wife in the house and no property listed.[^yarb]
 
 The Yarbroughs had come from South Carolina, probably from Abbeville District, with George's parents, [[k204|Henry]] and [[k205|Agnes]].[^y1850] Henry's will names George as his son, and George and his brother John carried it out.[^will57] By 1860 George and two of his brothers farmed side by side, and between them they enslaved 23 people. Six were on George's farm. The youngest there was a boy of seven, and the oldest was a man of 60. The census took down the Yarbroughs' initials. It didn't record a single name for the others.[^slave60]
 
@@ -521,7 +521,7 @@ John Countryman died in January 1919.[^js] A year later Mary owned the farm, on 
 
 !1920-01-17-census-aragon-lee-countryman|The household|Mary Countryman's household in 1920. Robert Lee is on the fourth line. The census taker called him a nephew, but he was her grandson.
 
-It was a bad time to grow cotton. The boll weevil had reached Georgia in 1915, and in under ten years the state's cotton land was cut in half.[^weevil] By 1930 Homer was renting a farm at Pine Log, on a dirt road to Tennessee. His wife and 12-year-old Robert are both listed as farm laborers.[^lee30]
+It was a bad time to grow cotton in Georgia. The boll weevil had reached Georgia in 1915, and in under ten years the state's cotton land was cut in half.[^weevil] By 1930 Homer was renting a farm at Pine Log, on a dirt road to Tennessee. His wife and 12-year-old Robert are both listed as farm laborers.[^lee30] We don't know what they grew, or why they had left Aragon.
 
 !1930-04-02-census-pine-log-lee|The Lees|The Lees at Pine Log in 1930. A 12-year-old niece, Ethel Countryman, was living with them too.
 
@@ -547,7 +547,7 @@ Two days later the same paper said he had died in a local hospital.[^obit68] The
 
 !1968-01-02-obituary-robert-lee|His son Bob|Robert's obituary, January 2, 1968. It names Bob and says where he was.
 
-Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Edward had grown up in the same county, on the farm of his father, [[k52|Pete]].[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slaton]], 71, who was very probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward, whom people called Balk, died the next April, at 58.[^balk] In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
+Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. At 17 Edward was working in the same county, on the farm of [[k52|Pete Powell]], who was probably his father.[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slaton]], 71, who was very probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward, whom people called Balk, died the next April, at 58.[^balk] In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
 
 !1942-06-18-obituary-maude-powell-stalvey|Her mother and sisters|The county paper in June 1942. "Mrs. Robert Lee" is Mallie, and this is how we know she was a Powell.
 
@@ -611,13 +611,13 @@ Mallie lived thirty years after Robert. Her obituary says she worked at the Rebe
 
 [[k7|Barbara Bischoff]] was born on July 13, 1939, seven weeks before the war. The family says she was a Berliner. She had a mother named [[k15|Klara]] and a sister named Ingrid.[^barb] We don't know her father's name, or which part of the city was home.
 
-She was four when the heaviest British raids began, in November 1943. On one night that month about 2,000 people were killed and 175,000 lost their homes.[^raid] She was five when it ended. She told stories about those years for the rest of her life, and as far as we know nobody wrote them down.
+She was four when the heaviest British raids began, in November 1943. On one night that month about 2,000 people were killed and 175,000 lost their homes.[^raid] She was five when it ended. She told her family stories about those years, and as far as we know nobody wrote them down.
 
 She was eight, about to turn nine, when the Soviets cut the roads and railways into West Berlin. For most of a year American and British planes carried in everything the city needed, much of it to an airfield called Tempelhof. If she was still there, she'd have heard them day and night. One pilot started dropping chocolate to the children on handkerchief parachutes.[^lift]
 
 !tempelhof-1948||Berlin children watching a plane come in at Tempelhof in 1948. We don't know any of them, but Barbara was just their age.
 
-Ten years later the U.S. Air Force sent [[k6|Bob Lee]] to that same airfield.
+About ten years later the U.S. Air Force sent [[k6|Bob Lee]] to that same airfield.
 
 !1959-05-15-tempelhof-airport||Tempelhof in May 1959, under the huge curved roof. Bob joined the Air Force around 1958 and was stationed here.
 
@@ -629,7 +629,7 @@ Then came Texas. Bob retired in 1985 as a chief master sergeant, after 27 years.
 
 !1991-05-30-divorce-case-barbara-robert-lee|Her full name|The court record that gave us Barbara's full name, Barbara Renate.
 
-Barbara died in San Antonio in 2012, at 73. Bob later married again, and his second wife, Rosa, was still his wife when he died in 2020. She had filed for divorce in 2000, but the case was dropped.[^rosa] He is buried at Fort Sam Houston National Cemetery.
+Bob had married again by 2000. That year his second wife, Rosa, filed for divorce, but the case was dropped, and she was still his wife when he died in 2020. Barbara had died in 2012, at 73.[^rosa] He is buried at Fort Sam Houston National Cemetery.
 
 And somewhere along the way, Barbara and Bob's daughter met Stig and Britta's son. Sharon and Peter's daughter Kelly was born in San Antonio in 1994. A farm in Dalarna, a mountain in Georgia and an airfield in Berlin all lead to her.
 

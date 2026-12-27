@@ -2166,7 +2166,8 @@
    "After the war she had a job with the U.S. Army. She came to America in 1951 and spent some time on Wall Street.",
    "She and William Undeutsch married in Brooklyn on October 30, 1954, and settled in Columbus.",
    "They had four children: William, Barbara, Susanna and Mary. Barbara married Kevin Arnold.",
-   "She died in Columbus on January 22, 2020, at 91, and is at Resurrection Cemetery."
+   "She died in Columbus on January 22, 2020, at 91, and is at Resurrection Cemetery.",
+   "Her family remembered her German cooking, her crochet, the daily Jumble, and carnations, her favorite flower."
   ],
   "people": [
    "2",
@@ -2520,7 +2521,7 @@
    "k5"
   ],
   "url": "https://www.legacy.com/us/obituaries/oregon/name/stig-annestrand-obituary?id=14836652",
-  "note": "It says 62 years of marriage. Britta's obituary dates the wedding to 1958, which makes it 57.",
+  "note": "It says 62 years of marriage. Britta's obituary dates the wedding to 1958, which makes it 57. The page wouldn't open for us when we went back on December 27. The weekly tennis, Mount Hood and the neighbor's memory came from this or from the Academy's tribute, but we hold no copy to check.",
   "covers": [
    "footer:15",
    "book:stig"
@@ -2542,7 +2543,8 @@
    "Their sons were born in Sweden, Peter in 1960 and Thomas in 1965.",
    "In 1967 they moved to Lake Oswego, Oregon.",
    "She nursed in a Swedish emergency room, then spent 15 years with a hand surgeon in Portland.",
-   "She died in Tualatin on July 17, 2015, at 81."
+   "She died in Tualatin on July 17, 2015, at 81.",
+   "She also did some temporary work in a hospital in China, during their years of travel."
   ],
   "people": [
    "k5"
@@ -2577,7 +2579,7 @@
    "k6"
   ],
   "url": "https://www.legacy.com/us/obituaries/sanantonio/name/robert-lee-jr-obituary?id=8293441",
-  "note": "",
+  "note": "The page wouldn't open for us when we went back on December 27. Our first notes call him a Vietnam veteran. The garden, the bowling and \"Amazing Grace\" came from it too, but we hold no copy to check.",
   "covers": [
    "footer:20",
    "book:bob"
@@ -11553,6 +11555,49 @@
    "k98"
   ],
   "url": "https://archive.org/details/storyofhenderson00patt",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓨ",
+  "name": "1870 census, Dade County, Georgia, dwelling 103: the Guinns",
+  "kind": "source",
+  "publisher": "National Archives microfilm M593, reel 146, on the Internet Archive",
+  "date": "1870",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Covington C. Guinn, 59, a farmer born in Tennessee, with Evaline, 45, and ten children. One is \"Lorrah,\" 9, born in Georgia.",
+   "Laura Slaton was born in January 1861, so the age fits. Laura's parents are down as born in Georgia, though, not Tennessee.",
+   "No page we've read calls Laura Slaton a Guinn. The name comes from an online tree, where her daughter is Callie Guinn Slaton."
+  ],
+  "people": [
+   "k55"
+  ],
+  "url": "https://archive.org/details/populationschedu0146unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓩ",
+  "name": "An index entry for Karl Gunnar Annestrand",
+  "kind": "source",
+  "publisher": "Found on Ancestry in 2026. We hold only our note of it",
+  "date": "1925 to 1984",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Karl Gunnar Annestrand, born in Husby on November 20, 1925, died on November 4, 1984.",
+   "Nothing we've read says how he was related to Stig."
+  ],
+  "people": [
+   "k8"
+  ],
+  "url": "",
   "note": "",
   "covers": []
  }
