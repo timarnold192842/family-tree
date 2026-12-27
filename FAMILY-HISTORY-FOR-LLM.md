@@ -2139,6 +2139,19 @@ Petter may not be our ancestor. But another old surname in our tree, Frotzscher,
 Source: Surname discussion, Ahnenforschung.net <https://forum.ahnenforschung.net/forum/thread/154526-fn-undeutsch/>, citing the Duden dictionary of family names
 
 
+### 1612: Anna Hase and her money
+
+Anna Hase lost her father, Michael, when she was young. Guardians looked after what he left her, and their accounts survive in Pausa's town book. In 1605 she boarded with her stepfather and had 171 old schock out at interest.
+
+In 1612 the guardian paid for black and yellow cloth for her. He gave ten schock to "her bridegroom, Gall Undeutsch," for the wedding, and paid for a barrel of beer.
+
+Gall was a miller. He died in the Thirty Years' War and left her with children and heavy debts. In 1643 she told a court they could neither work the land nor pay.
+
+She got through it. In 1653 she sold her land to her children. She lent her son Gall 50 gulden to build a house, and in 1658 he had paid back half. In 1665 she came to the town hall to say she wanted something extra to go to three grandchildren. Their late father, her son-in-law, had been good to her.
+
+Source: Pausa town books nos. 002 to 005, and the Mühltroff court book of 1643 (in German), Saxon State Archive
+
+
 ### 1619: Half a mill each
 
 When the miller Gall Undeutsch died at Wallengrün early in 1619, he left no will and two sons. The elder, also named Gall, already ran a mill nearby at Unterreichenau. The younger, Thomas, couldn't hear or speak, and talked with his hands. He had married and was raising a family.
@@ -2161,6 +2174,19 @@ The purple line is the border between two German states, Saxony and Thuringia. T
 - Place: Wallengrün. The mill that Gall and Thomas split in 1619. Open in Google Maps <https://www.google.com/maps/search/?api=1&query=50.5984,11.9843>
 - Place: Bernsgrün. The younger Simon married here in 1688, about 3 miles from the mill. Open in Google Maps <https://www.google.com/maps/search/?api=1&query=50.5686,12.0447>
 Source: Index of millers <https://www.muelsengrund.de/genealogie/Mueller%20und%20Muellerssoehne/u.htm>, nos. 5685–5687, from church books; Kai Hering in the Erdachsenkurier <https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf>, March 2025 (in German); Günter Steiniger, Mühlen im Weidatal <https://www.verlag-rockstuhl.de/Muehlen-im-Weidatal>, page 38 (known to us from the publisher's description)
+
+
+### 1698: Hay for one goat
+
+Johann Frotzscher, a town councilman in Pausa, died in 1698. Eleven weeks later his widow, Catharina, and their five grown children sat down to divide what he left. It came to 1,226 gulden.
+
+A third was hers. She said 350 gulden would do, and gave the other 58 back to the children. They accepted it "with due thanks," and the clerk wrote down what their dear mother would get for it, every year, for life.
+
+Each child would bring her half a bushel measure of good grain, starting at Martinmas. They'd take turns sowing her a patch of flax and planting her a patch of cabbage. Each would bring a wheelbarrow of hay, "for the keeping of a goat." And each would bring carp: four pounds from the big pond and two from the small one.
+
+One of the five was Anna Catharina, a widow herself. She's our ancestor. By the tree's dates, her mother lived 13 more years.
+
+Source: Pausa town book no. 009 (in German), Saxon State Archive
 
 
 ### 1731: Two new shirts a year
@@ -2199,6 +2225,19 @@ Later, probably in 1813, someone wrote Christian's name beside the farm. The boy
 Source: The 1777 list <https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf>, page 9, and a study of the farm owners <https://www.pommerscher-greif.de/wp-content/uploads/2023/08/Hofbesitzer_Gruenewald_1813.pdf>, both from the Pomeranian genealogy society (in German)
 
 
+### 1783: Rosina keeps the mill
+
+Karl Heinrich Undeutsch, miller and cabinetmaker, died at Oberreichenau on July 4, 1783. He left no will, a daughter of 18 from his first marriage, and four sons with his second wife, Rosina: 12, nine, five and two. Rosina had already been widowed once before she married him.
+
+The court listed what he owned, down to his planes and his glue pot. Leasing out the mill was talked about and turned down. Rosina was allowed to run it herself, under the guardians' eyes. She had to pay the taxes and make no new debts.
+
+The property was split so that each child was owed the same: 61 taler, 7 groschen and 4 pfennigs. The boys would get interest on theirs from the age of 14. Until then Rosina promised to raise them for nothing, with food, drink, clothes and washing, and to have them taught their religion.
+
+The two-year-old was Johann Gottlob. He became a miller too, and all the later Undeutsches in this family come from him.
+
+Source: Pausa court book no. 046 (in German), Saxon State Archive
+
+
 ### 1819: A gravestone with something to say
 
 Robert Grigg died on March 31, 1819, aged 58. His headstone still stands in the churchyard at St Dennis, Cornwall. A visitor photographed it in 2019 and copied out the verse:
@@ -2214,6 +2253,34 @@ Robert's grandson, another Robert, left St Dennis for Canada. His great-grandson
 Source: Headstone photo and transcription, May 2019, in Kevin Arnold's Ancestry tree. We added the line breaks. Watts's hymn <https://ccel.org/ccel/watts/psalmshymns.II.102.html>
 
 
+### 1819: Five shillings for Joseph
+
+Robert Grigg of St Dennis, in Cornwall, made his will on February 27, 1819. He had four sons. Robert and Isaac were to share two leased farms. Robert and Jacob were to share what was left. Joseph was "now in America," and he got five shillings, to be paid when he came back to England.
+
+A month later Robert was dying. On March 27 he put his name to a second paper from his bed. In this one Joseph gets £50, at £10 a year for five years. His brother Robert was to pay £40 of it, and Jacob £10. Coming home isn't mentioned any more.
+
+Something had changed, but the papers don't say what. Robert died four days later.
+
+We don't know where in America Joseph was, or whether he ever saw the money. Our line comes from the brother who had to pay the £40. About 30 years later, that Robert's own son left for Canada.
+
+Source: A typed copy of the will of Robert Grigg, 1819
+
+
+### 1831: Franz Ulmicher's year
+
+Franz Ulmicher was a carpenter in Fulda. In January 1831 he had a wife, Margaretha, a daughter of nine and a baby of one and a half, at least one more child, and a father still living.
+
+Margaretha died on February 26. The baby, Elisabeth, died on April 12. His father, Johann Adam, died on June 12. On July 5 Franz married again.
+
+The parish family book sets it all out on one page in a small, even hand. It gives no causes. His new wife was Maria Barbara Schad. They had three children, and the first came the next June.
+
+It may look quick. Franz had a trade to work at and children at home, and nobody left to mind them that we know of.
+
+The nine-year-old was Maria Anna. Fifteen years later, when she married a day laborer named Simon Reiz, Franz stood beside her as a witness. He died in August 1860.
+
+Source: Family book of Fulda cathedral parish, begun in 1854 from older books
+
+
 ### 1839: The carpenter of Trelaver
 
 Robert Grigg was a carpenter at Trelaver, in St Dennis. He married Mary Varcoe there in May 1835. Three years later a Mary Grigg of Trelaver was buried, aged 28. She was very probably his wife.
@@ -2221,6 +2288,34 @@ Robert Grigg was a carpenter at Trelaver, in St Dennis. He married Mary Varcoe t
 On October 6, 1839, Robert married again. The register calls him a widower. He signed his name, and his bride, Mary Ann Meager, a farmer's daughter, made her mark. Their daughter was baptized a year later. By the early 1850s, the tree has them in Ontario.
 
 Source: Cornwall OPC Database <https://www.cornwall-opc-database.org/>, volunteer transcripts of the parish registers of St Dennis and St Columb Major. See St Dennis on the map
+
+
+### 1840: House 28
+
+John G. Arnold was very probably born in another man's house. House 28 in Neuendettelsau had been Conrad Maurer's, and then his widow's. Her name was Kunigunda, and the tree gives her four Maurer children.
+
+On May 9, 1827, Georg Leonhard Arnold took over the holding. Seven weeks later he married the widow. He was 46. John was born the next summer. Another boy came in January 1832 and lived less than a week.
+
+In 1834 people still called it the Maurer farm.
+
+Kunigunda died in April 1840, and Georg Leonhard in July. John was 11. By February the house had a new owner, Georg Michael Schwab. So within a year the boy had lost his mother, his father and his home. We don't know who raised him. A list of emigrants calls a Georg Arnold, very likely John, a farm servant.
+
+Schwab left for America in 1852. John went the year after.
+
+Source: Manfred Kessler's house history of Neuendettelsau, 1998 (in German), and the church book of 1827
+
+
+### 1850: Mary, who couldn't hear
+
+Mary Countryman was deaf and didn't speak. Almost all we know of her comes from census takers, who had a column for it.
+
+In 1830 Andrew Countryman was living in the hills of Habersham County, Georgia. An index to that census says someone aged 14 to 24 in his house was deaf. By 1840 he had moved more than 70 miles, to Cass County, and a woman in her twenties was with him.
+
+In 1850 she has a name: Mary, 35, born in South Carolina, living with Andrew and Polly, who were in their sixties. The clerk wrote "Deaf & Dumb" at the edge of the page. In 1860 Polly is gone. Andrew, 74, was still farming, and a deaf woman of 47 was still with him.
+
+She was very likely their daughter. In 1850 a boy of 17 lived there as well. That was John F. Countryman, an ancestor of Kelly's. Mary was his aunt or his sister.
+
+Source: Censuses of 1830 to 1860. For 1830 we have only an index
 
 
 ### 1853: Nine weeks at sea
@@ -2288,6 +2383,21 @@ George Yarbrough's $5,000 farm was gone too. He was a farm hand, a widower with 
 Source: 1860 <https://www.ancestry.com/search/collections/7667/records/7374523> and 1870 <https://www.ancestry.com/search/collections/7163/records/2599565> censuses for the Poseys, and the 1870 census <https://www.ancestry.com/search/collections/7163/records/13935186> for the Countrymans. The town's story is in the history section. We don't know how the Poseys lost their land, or for certain that Celia was their daughter and Mary was George's. For George, see the 1860 <https://www.ancestry.com/search/collections/7667/records/7369014> census.
 
 
+### 1868: After the baby
+
+Three couples in a row on one side of Jossy's family, all in Fulda, had a child before they had a wedding.
+
+Franz Ulmicher, a carpenter, and Margaretha Händler had a son, Valentin, in September 1819. They married in January.
+
+Their daughter, Maria Anna, had a son in the early 1840s. She married Simon Reiz, a day laborer, in September 1846, and a note in the margin says the marriage made the boy legitimate. Her father was a witness.
+
+Their daughter, another Maria Anna, had a son on September 2, 1868. She married Adolph Fischer, a dyer's helper, on September 22. The boy was Alexander. The priest had written that he was his mother's second child and his father's first. So there had been an earlier baby, and a different father. We don't know what became of that child.
+
+None of the records we've read scolds anyone. None says why they waited, either.
+
+Source: Baptism, marriage and family books of Fulda cathedral parish
+
+
 ### 1874: House 661
 
 The mason Franz Wilhelm Fischer lived at number 661 on Eichsfeld street in Fulda. He and his first wife, Barbara Krah, had five children there. Philipp lived a day. Johann Adam lived nine. Then came twins, and one of them was gone by spring.
@@ -2299,6 +2409,19 @@ The house was sold in a bankruptcy sale in 1853. A clerk had it, then a shoemake
 Source: Fulda cathedral parish, family book A, volume I, page 167 <https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/6-05/?pg=88>
 
 
+### 1880: Two houses from George
+
+In November 1857 four neighbors put prices on the people Henry Yarborough had enslaved. The second line says "Jerry, a boy," $800. The ninth says "Boy Oliver," $1,000.
+
+In June 1880 a census taker came to the farm of Henry's son George. Two houses on he found Oliver Yarborough, a Black laborer of 33, born in South Carolina. One person lived with him, his son. The boy was nine, and his name was Jerry.
+
+We think this is the Oliver on the list, 23 years later and free. If so, he may have named his son for the Jerry on the second line. Was that Jerry his father, his brother or a friend? No page we've seen says.
+
+George was 66 that summer and still farming. Oliver had the family's surname and lived close by. We haven't looked for his family after that, and we should. Someone alive today may be looking for him.
+
+Source: The 1857 inventory of Henry Yarborough's estate and the 1880 census of Bartow County. We haven't looked for Oliver in 1870 yet
+
+
 ### 1883: The butcher of Teltow
 
 Friedrich Undeutsch was a master butcher in Teltow, just outside Berlin. His father, Louis, had been a master tailor in the city. By 1883 Louis had died, and Friedrich's mother, Charlotte, had married again. She was living in Berlin as Mrs. Hennig. Friedrich died in Berlin's royal hospital, the Charité, at a quarter to two in the morning on July 17, 1883. He was 34. He left his wife, Rosa, and his son Karl was not quite eight. Karl grew up to be a metalworker, and Karl's son would leave for America.
@@ -2308,6 +2431,19 @@ House numbers may have changed since 1883. Teltow, where Friedrich lived, is abo
 - Place: The Charité. Friedrich died in this hospital, which is still one of Berlin's largest. Open in Google Maps <https://www.google.com/maps/search/?api=1&query=52.5237,13.3785>
 - Place: Bülowstraße 38. His mother, Charlotte, lived at this address in 1883. Open in Google Maps <https://www.google.com/maps/search/?api=1&query=52.4964,13.36538>
 Source: Berlin death record, 1883, no. 2243. See the record
+
+
+### 1883: Sixteen weeks in Fulda
+
+At the end of 1883 Adolph and Maria Anna Fischer rented rooms at number 928 in Fulda. He minded machines and stoked boilers. On November 30 they had a baby, Anna Maria Theresia.
+
+Maria Anna died on December 18, of meningitis. She was 36, and the baby was not three weeks old. On March 5, at two in the afternoon, Adolph died of tuberculosis. He was 38. On April 7, at four in the morning, the baby died after convulsions.
+
+All three are in the same parish book, with the same house number each time. It had taken sixteen weeks.
+
+Their son Alexander was 15. He'd had a sister named Lioba, who would have been ten. We don't know who took the children in. Their grandmother on the Fischer side had died that May. Eight years later Alexander was an assistant brakeman in Frankfurt, and he signed his name in the marriage book. He was Jossy's grandfather.
+
+Source: Deaths in Fulda cathedral parish, 1883 and 1884, and the marriage of 1892
 
 
 ### 1890: A farm for a wedding present
@@ -2324,6 +2460,19 @@ The 1896 county atlas has a page of portraits headed "Representative Citizens of
 William was 54 that year. He was born in Cornwall and brought up in Ontario, and he was the father of Ernest, who lived past 100. It's probably him, but we'd love a family photo to compare.
 
 Source: The County of Bay, Michigan (1896), portrait page <https://archive.org/details/2911273.0001.001.umich.edu/page/n102/mode/1up> and Merritt map <https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up>. See the portrait
+
+
+### 1910: Mabel at the farm
+
+Emma Grigg died in Bay City in April 1908, after six months of tuberculosis. She was 26 and left three children. Her husband, Ernest, gave the details for the certificate. One of the three was very probably Mabel, who was three or four.
+
+Two years later Ernest was back on his parents' farm in Merritt Township. He was 34, a widower, and worked for his father. His son Harold, seven, and Mabel, five, were there with him, and both were in school. The third child wasn't in the house. We don't know where that one was.
+
+By the tree, Ernest married again in 1912. But in 1920 Mabel was still with her grandparents, William and Martha. They were in their seventies, and she was the only other person in the house. She was down as 16, and out of school.
+
+She married Arthur Arndt in 1930. Janet was their daughter, and Ernest, who lived to 103, outlived Mabel by seven years.
+
+Source: Emma's death certificate, the 1910 and 1920 censuses, and two obituaries
 
 
 ### 1916: A soldier from Frankfurt
@@ -2361,6 +2510,34 @@ That may be why it was Hamilton. At least 28 people from little Deutschkreutz ar
 - Place: Göhlitzsch. Wilhelm's last home in Germany. It's now part of the town of Leuna. Open in Google Maps <https://www.google.com/maps/search/?api=1&query=51.3223,12.0341>
 - Place: The Leuna works. The whole gray area is still a chemical site. Open in Google Maps <https://www.google.com/maps/search/?api=1&query=51.3186,12.0082>
 Source: Erfurt birth register, 1900, no. 108, and the ship's passenger list. See both records. Burials: Burgenland Bunch <https://the-burgenland-bunch.org/BH&R/homelinks/data/oh-names.htm>. The marriage date comes from the family's online tree.
+
+
+### 1929: What the son didn't know
+
+William Grigg died at 308 Fraser Street, Bay City, on January 21, 1929, at 87. It was influenza, then pneumonia. His son Will gave the details. Father's first name: he left it blank. Mother's name: unknown. Birthplace: Canada.
+
+But four censuses in a row say England, and it was very probably Cornwall. Will was 54, and he had farmed beside his father for years. It looks as if nobody had told him, or he'd forgotten.
+
+Nine months later Will went through the same form for his mother, Martha, who died at the same address. This time he knew both names, George Erwin and Jane McIntyre.
+
+There may be a reason. Martha's sister Matilda had married Robert Grigg, very probably William's brother, and the two couples farmed near each other. So Will had heard about the Erwins from two houses. Of the Griggs across the water, all that got through to him was "England," as the place his grandfather came from.
+
+Source: William and Martha's death certificates, and the censuses of 1880 to 1920
+
+
+### 1936: The last week of December
+
+Homer Lee was born on December 27, 1898. His mother, Celia, died on December 26, 1901, the day before he turned three.
+
+On December 26, 1923, his wife's brother, Coley Countryman, died at 40 of kidney disease after a cold. Homer gave the details for the death certificate.
+
+On December 27, 1936, at half past ten in the morning, his wife, Mary Lou, died at Rising Fawn, Georgia. She was about 38. The doctor had been seeing her for two weeks, but he left the space for the cause empty. Homer gave the details again. It was his 38th birthday.
+
+He never seems to have married again. On December 30, 1967, his son Robert, 50, died by suicide in the Chattanooga jail. Homer was 69, and the paper listed him among the people Robert left.
+
+He lived to 86, and died in January.
+
+Source: Death certificates of 1923, 1936 and 1967, a draft card, a gravestone listing for Celia, and Homer's obituary
 
 
 ### 1940s: Hamilton, the Pacific, and a PhD
@@ -2600,6 +2777,19 @@ He ran the agricultural economics department there from 1961 to 1990 and advised
 Source: Jimmye's obituary <https://www.legacy.com/us/obituaries/tucson/name/jimmye-hillman-obituary?id=8974067>, 2015; Helen's obituary <https://www.legacy.com/us/obituaries/tucson/name/helen-hillman-obituary?id=53988289>, 2024; Center for the Art of Translation <https://www.catranslation.org/person/helen-hillman/>
 
 
+### 1988: A hundred years, to the day
+
+Callie Slaton was born at Rising Fawn, Georgia, on November 26, 1888. She died on November 26, 1988, a Saturday. The paper said it in one line: "died Saturday on her 100th birthday."
+
+For much of that time her mother was close by. In 1910, just married, Callie and Edward Powell lived next door to her parents. In 1920 and 1940 they were two doors apart. In 1950 Callie was a widow of 61, and her mother, Laura, was next door again, at 89.
+
+It wasn't an easy hundred years. Edward died in April 1941. Her oldest daughter, Maude, died in June 1942, at 32, and left three children. When Callie died, two of her six children had gone before her.
+
+She left 23 grandchildren, 57 great-grandchildren and 26 great-great-grandchildren. That's 106 people. One of her daughters was Lucille Lee of Chattanooga. We know her as Mallie, Bob Lee's mother.
+
+Source: Callie's obituary, and the censuses of 1900 to 1950
+
+
 ## What was going on around them
 
 History of the places and years. The "may have" lines are guesses about our people, not facts.
@@ -2728,7 +2918,7 @@ On October 6, 1839, Robert went to the church at St Columb Major and married aga
 
 !1910-st-austell-china-clay-works||Clay works near St Austell in about 1910. White clay was dug across this whole district, and the Griggs lived on the edge of it.
 
-Around 1850 they left for Ontario. We haven't found the ship. Their son [[44|William]] grew up in Canada, married [[45|Martha Erwin]], and by 1874 had crossed into Michigan. In 1896 he had 40 acres in Merritt Township, not far from Bay City. The county atlas that year printed a page of leading citizens, and one of them, a man with a great beard, is captioned "W. Griggs, Merritt." It's probably him.[^grigg]
+Some time in the later 1840s they left for Ontario. We haven't found the ship. Their son [[44|William]] grew up in Canada, married [[45|Martha Erwin]], and by 1874 had crossed into Michigan. In 1896 he had 40 acres in Merritt Township, not far from Bay City. The county atlas that year printed a page of leading citizens, and one of them, a man with a great beard, is captioned "W. Griggs, Merritt." It's probably him.[^grigg]
 
 !1896-atlas-portrait-w-griggs-merritt||"W. Griggs, Merritt," from the 1896 county atlas. If you have a photograph of William, we could settle it.
 
@@ -2885,7 +3075,7 @@ On April 13, 1731, when he was nearly 70, Caspar sold it to his youngest son. Th
 
 That youngest son, [[768|Simon]], married a shoemaker's daughter from Pausa, [[769|Anna Dorothea Zisch]]. Her people can be followed through the town's court books for three more generations. The one we get to hear is her mother's grandfather, [[6156|Wolfgang Hase]]. In 1678 he wrote that his wife, [[6157|Rebecca]], had begged him in her last illness not to forsake their two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price, and the girl 20 gulden, in memory of her mother.[^wolf]
 
-He had six more years of fishing. He died in December 1737, and the children took each other to court over the money.
+Caspar had six more years of fishing. He died in December 1737, and the children took each other to court over the money.
 
 [^name]: [Surname discussion at Ahnenforschung.net](https://forum.ahnenforschung.net/forum/thread/154526-fn-undeutsch/), citing the Duden dictionary of family names.
 [^wall]: [Kai Hering in the Erdachsenkurier](https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0), 2025, from court records in Dresden (in German). No record we've read calls Jobst the father of Gallus and Jacob.
@@ -4265,7 +4455,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
   - Not sure: Nothing we've seen says that August and Frederick were brothers.
 - `documents/1900-06-04-census-wolf-pen-lee.jpg` (Census, 1900-06-04; people k48, k49, k24): **Homer Lee, one year old**. Homer was the baby of the family in June 1900. His parents were John Lee, a farmer born in South Carolina, and Celia. Neither could read or write. They'd been married 22 years and had eight children, all living. Sims, 16, was working in an iron ore mine. Source: 1900 U.S. census, Wolf Pen district, Bartow County, Georgia, enumeration district 13, sheet 3B, lines 66 to 76. National Archives <https://www.ancestry.com/search/collections/7602/records/8190946> U.S. federal record, public domain. Scan saved from Ancestry by Tim.
   - Not sure: The page says Homer was born in June 1898. His gravestone listing says December 27, 1898. Either would make him one year old here.
-- `documents/1900-06-07-census-dade-slaton.jpg` (Census, 1900-06-07; people k27, k54, k55): **Callie Slaton at 11**. This proves who Callie Powell's parents were. In 1900 she was 11, born in November 1888, and at school. She's listed as a daughter of John C. and Laura L. Slaton, farmers in Dade County. They'd been married 21 years and had eight children, all living. Lyda and Annie are the sisters who lived with Laura in 1940. Source: 1900 U.S. census, militia district 1129, Dade County, Georgia, sheet 3A, lines 11 to 20. National Archives <https://www.ancestry.com/imageviewer/collections/7602/images/4119714_00130> U.S. federal record, public domain. Scan saved from Ancestry by Tim.
+- `documents/1900-06-07-census-dade-slaton.jpg` (Census, 1900-06-07; people k27, k54, k55): **Callie Slaton at 11**. This is our best record of who Callie Powell's parents were. In 1900 she was 11, born in November 1888, and at school. She's listed as a daughter of John C. and Laura L. Slaton, farmers in Dade County. They'd been married 21 years and had eight children, all living. Lyda and Annie are the sisters who lived with Laura in 1940. Source: 1900 U.S. census, militia district 1129, Dade County, Georgia, sheet 3A, lines 11 to 20. National Archives <https://www.ancestry.com/imageviewer/collections/7602/images/4119714_00130> U.S. federal record, public domain. Scan saved from Ancestry by Tim.
   - Not sure: The oldest son's name looks like Purdie. In 1920 Callie said her father was born in Georgia, but he always said Alabama.
 - `documents/1900-06-14-census-cedartown-countryman.jpg` (Census, 1900-06-14; people k50, k51, k25): **The Countrymans, and the neighbors**. John S. Countryman, 38, rented a farm near Cedartown with his wife, Mary, and three children. Mary had had four children, so one had died. The youngest was Mary L., two years old. She's the Mary Lou who married Homer Lee. Source: 1900 U.S. census, Cedartown district, Polk County, Georgia, enumeration district 85, sheet 10A, lines 9 to 13. National Archives <https://www.ancestry.com/search/collections/7602/records/77363072> U.S. federal record, public domain. Scan saved from Ancestry by Tim.
   - Not sure: Mary L.'s birth year looks like 1892, but she's down as two years old, which fits 1898. For Janie Yarbrough the number of children still living has been written over, and could be 1 or 2.
@@ -4371,7 +4561,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
   - Not sure: The date is Commons' estimate.
 - `documents/1912-02-23-death-margaretta-gerhauser-kolb.jpg` (Death certificate, 1912-02-23; people 35, 70, 71, 34): **Margaretta Kolb**. Her husband, Thomas, gave the details. She'd had 11 children, and eight were living. The certificate says she was born in Germany in October 1852, the year before the family sailed. The cause of death was chronic bronchitis. Source: Michigan death certificate, Archives of Michigan (Michiganology) <https://michigan.access.preservica.com/uncategorized/IO_071e5878-6365-45b6-b95a-5079438b7e44/> Michigan state record. Digital image from the Archives of Michigan.
 - `documents/1912-06-14-naturalization-card-anton-werstler.jpg` (Naturalization card, 1912-06-14; people h24): **A birthday**. Anton Werstler of 1818 West 99th Street became a citizen in the Superior Court of Cook County on June 14, 1912. Born November 20, 1872, in Austria. Arrived May 1902. The date of birth is what let us find him in the church books of Galicia. Source: Naturalization index card, Superior Court of Cook County, Illinois, certificate P-5959, June 14, 1912  Public record. Digital image supplied by the family.
-- `documents/1914-03-27-death-caroline-rezek-draves.jpg` (Death certificate, 1914-03-27; people 37, 74, 18): **Caroline, written down as Kraft**. The certificate calls her Caroline Kraft and says she was married, not widowed. The tree says August Draves died in 1895, so she may have married again, to a man named Kraft. Or the clerk may have misheard Draves. We don't know yet. Herman Draves, her son by our tree, gave the details, and named her father as Carl Rezek. She died of pneumonia, and no doctor had been treating her. Source: Michigan death certificate, Archives of Michigan (Michiganology) <https://michigan.access.preservica.com/uncategorized/IO_6d4d6460-e6eb-4b00-8ba6-5a144bb0d42e/> Michigan state record. Digital image from the Archives of Michigan.
+- `documents/1914-03-27-death-caroline-rezek-draves.jpg` (Death certificate, 1914-03-27; people 37, 74, 18): **Caroline, written down as Kraft**. The certificate calls her Caroline Kraft and says she was married, not widowed. The tree says August Draves died in 1895, and the 1900 and 1910 censuses show that she had married again, to Edward Kraft. Herman Draves, her son by our tree, gave the details, and named her father as Carl Rezek. She died of pneumonia, and no doctor had been treating her. Source: Michigan death certificate, Archives of Michigan (Michiganology) <https://michigan.access.preservica.com/uncategorized/IO_6d4d6460-e6eb-4b00-8ba6-5a144bb0d42e/> Michigan state record. Digital image from the Archives of Michigan.
 - `documents/1914-05-10-death-fredrick-kleinert.jpg` (Death certificate, 1914-05-10; people 46): **Fredrick Kleinert, farmer**. Fredrick, a farmer and widower, died in Merritt Township on May 10, 1914. He was born in Germany on November 15, 1837. His son William gave the details and didn't know his grandparents' names. He died of hardened arteries and a failing heart. Source: Michigan death certificate: Fredrick Kleinert, 1914, Archives of Michigan (Michiganology), 1914-05-10 <https://michigan.access.preservica.com/uncategorized/IO_1440509f-c8ad-4c41-9979-cb192f76c7ec/> 
 - `documents/1914-prussian-shako-examples.jpg` (Museum photograph, c. 1914; picture of a place, not a relative): **Prussian army caps like Georg's**. Georg Marx wears this kind of cap, called a shako, in his 1915 photo. These are museum examples and neither one was his. The left one has an eagle plate and belonged to a rifle battalion. The right one has the Landwehr cross, which isn't on Georg's cap. Source: Thomas Quine, photographed in Berlin in 2013 (Flickr, via Wikimedia Commons) <https://commons.wikimedia.org/wiki/File:1914_Tschako_(14870705011).jpg> CC BY 2.0, Thomas Quine (as stated on Wikimedia Commons)
   - Original: Tschako Modell 1895/1915, Jäger Btl. Nr. 10 Goslar Tschako 1914 - 1918, Landwehr Preußen, Wachstuch

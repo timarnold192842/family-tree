@@ -286,6 +286,95 @@
     "1895-05-06-baptism-theresia-boehm",
     "1917-09-16-marriage-maria-boehm-stefan-artner"
    ]
+  },
+  "1936": {
+   "docs": [
+    "1918-09-12-draft-card-homer-lee",
+    "1923-12-26-death-coley-countryman",
+    "1936-12-27-death-mary-lou-lee",
+    "1967-12-30-death-robert-owen-lee"
+   ]
+  },
+  "1880a": {
+   "docs": [
+    "1857-11-06-inventory-henry-yarborough",
+    "1880-06-22-census-bartow-yarbrough",
+    "1860-06-11-slave-schedule-cass-yarbrough"
+   ]
+  },
+  "1883a": {
+   "docs": [
+    "1868-09-02-baptism-alexander-fischer",
+    "1892-08-05-marriage-fischer-daube",
+    "1854-family-book-fischer-house-661"
+   ]
+  },
+  "1831": {
+   "docs": [
+    "1854-family-book-ulmicher-fulda",
+    "1820-01-22-marriage-ulmicher-haendler",
+    "1846-09-08-marriage-reiz-ulmicher"
+   ]
+  },
+  "1612": {
+   "docs": []
+  },
+  "1698": {
+   "docs": []
+  },
+  "1783": {
+   "docs": []
+  },
+  "1840": {
+   "docs": [
+    "1827-07-01-marriage-arnold-church-book",
+    "1827-07-01-marriage-card-arnold-maurer",
+    "1828-08-21-birth-card-john-george-arnold"
+   ]
+  },
+  "1868": {
+   "docs": [
+    "1854-family-book-ulmicher-fulda",
+    "1846-09-08-marriage-reiz-ulmicher",
+    "1868-09-02-baptism-alexander-fischer",
+    "1868-09-22-marriage-fischer-reiz"
+   ]
+  },
+  "1850": {
+   "docs": [
+    "1830-census-habersham-countryman",
+    "1840-census-cass-andrew-countryman",
+    "1850-08-13-census-cass-countryman",
+    "1860-07-23-census-cass-andrew-countryman"
+   ]
+  },
+  "1910": {
+   "docs": [
+    "1908-04-15-death-emma-kleinert-grigg",
+    "1972-05-09-obituary-mabel-arndt",
+    "1979-08-04-obituary-ernest-grigg"
+   ]
+  },
+  "1929": {
+   "docs": [
+    "1929-01-21-death-william-m-grigg",
+    "1929-10-14-death-martha-erwin-grigg",
+    "1921-08-26-death-robert-grigg-brother",
+    "1880-06-17-census-grigg-family"
+   ]
+  },
+  "1819a": {
+   "docs": [
+    "1819-02-27-will-robert-grigg"
+   ]
+  },
+  "1988": {
+   "docs": [
+    "1988-11-28-obituary-callie-powell",
+    "1900-06-07-census-dade-slaton",
+    "1910-04-29-census-powell-slaton-dade-county",
+    "1920-02-06-census-dade-powell"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

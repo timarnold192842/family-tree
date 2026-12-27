@@ -41,7 +41,7 @@ On October 6, 1839, Robert went to the church at St Columb Major and married aga
 
 !1910-st-austell-china-clay-works||Clay works near St Austell in about 1910. White clay was dug across this whole district, and the Griggs lived on the edge of it.
 
-Around 1850 they left for Ontario. We haven't found the ship. Their son [[44|William]] grew up in Canada, married [[45|Martha Erwin]], and by 1874 had crossed into Michigan. In 1896 he had 40 acres in Merritt Township, not far from Bay City. The county atlas that year printed a page of leading citizens, and one of them, a man with a great beard, is captioned "W. Griggs, Merritt." It's probably him.[^grigg]
+Some time in the later 1840s they left for Ontario. We haven't found the ship. Their son [[44|William]] grew up in Canada, married [[45|Martha Erwin]], and by 1874 had crossed into Michigan. In 1896 he had 40 acres in Merritt Township, not far from Bay City. The county atlas that year printed a page of leading citizens, and one of them, a man with a great beard, is captioned "W. Griggs, Merritt." It's probably him.[^grigg]
 
 !1896-atlas-portrait-w-griggs-merritt||"W. Griggs, Merritt," from the 1896 county atlas. If you have a photograph of William, we could settle it.
 
@@ -196,7 +196,7 @@ On April 13, 1731, when he was nearly 70, Caspar sold it to his youngest son. Th
 
 That youngest son, [[768|Simon]], married a shoemaker's daughter from Pausa, [[769|Anna Dorothea Zisch]]. Her people can be followed through the town's court books for three more generations. The one we get to hear is her mother's grandfather, [[6156|Wolfgang Hase]]. In 1678 he wrote that his wife, [[6157|Rebecca]], had begged him in her last illness not to forsake their two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price, and the girl 20 gulden, in memory of her mother.[^wolf]
 
-He had six more years of fishing. He died in December 1737, and the children took each other to court over the money.
+Caspar had six more years of fishing. He died in December 1737, and the children took each other to court over the money.
 
 [^name]: [Surname discussion at Ahnenforschung.net](https://forum.ahnenforschung.net/forum/thread/154526-fn-undeutsch/), citing the Duden dictionary of family names.
 [^wall]: [Kai Hering in the Erdachsenkurier](https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0), 2025, from court records in Dresden (in German). No record we've read calls Jobst the father of Gallus and Jacob.

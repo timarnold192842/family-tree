@@ -28,3 +28,4 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 11:15 Pausa round four back: 1653 page 'Gallus ... sein Sohn Simon'; 1651 meadow of Wolfgang Hase's late father-in-law. Needs blind reading.
 - 11:35 Pausa: 6144 to 3072 proven, 12314 to 6157 possible. Three breadth helpers out: Vogtland, Cornwall, Bay County.
 - 12:05 a.m. Eleven homes and addresses on the map, with Street View links. SLIP: ran 19 lookups on OpenStreetMap's Nominatim in the same step as reading its robots.txt, which closes /search to robots. Not used again. US addresses came from the Census Bureau's address service.
+- 12:25 a.m. Fourteen stories added (61 now). 'Head of the house' (Caroline Kraft, 1900) held for a second reading. Corrections: Caroline's certificate, Callie's caption, numbers of children, when the Griggs left. Graves helper back with 46.
