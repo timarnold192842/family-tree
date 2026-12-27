@@ -375,6 +375,26 @@
     "1910-04-29-census-powell-slaton-dade-county",
     "1920-02-06-census-dade-powell"
    ]
+  },
+  "1870": {
+   "docs": [
+    "1871-12-16-klan-hearing-severe-powell",
+    "1871-12-17-klan-hearing-severe-powell",
+    "1850-census-severe-powell-walker"
+   ]
+  },
+  "1860s": {
+   "docs": [
+    "1860-slave-schedule-benjamin-slayton",
+    "1850-slave-schedule-benjamin-slaton"
+   ]
+  },
+  "1900d": {
+   "docs": [
+    "1900-census-kraft-caroline-beaver",
+    "1910-census-draves-kraft-beaver",
+    "1914-03-27-death-caroline-rezek-draves"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

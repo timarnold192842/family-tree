@@ -37,3 +37,4 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 11:53 p.m. Bay County: all pages read twice, second time blind. New: Andreas Gerhäuser (140), possible. 38 and 39 leaning against. 69 maybe a stepmother. Caroline Kraft story added. Pausa pages read blind too: every relation agrees.
 - 11:54 p.m. Pausa finds added: 6152 proven, 12316 new and proven, 6153, 12306 and 12307 new and probable. Story of the field behind the well. Report and list for Tim written.
 - 12:43 a.m. Saxony helper back. Blind second reading of eleven pages agrees on every relation. Naglers and Seusels joined to the tree (12314, 24628, 49256, 49258, 98516). 3078 proven. The mill's name on the 1660 page is not sure, so 3072 to 1536 stays probable.
+- 1:02 AM Southern census helper back. k104 Lewis R. Powell added as possible: the blind reader could not confirm the 1860 name. Klan testimony of 1871 and two slave schedules added, with two stories.

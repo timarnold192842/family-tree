@@ -17,7 +17,7 @@ Goal: settle the question marks that the most people rest on, then widen. Hillma
 
 ## New, not proven
 - Probable: Maria Hase as Johann Zisch's mother (6153), with Lorenz and Maria Hase (12306, 12307). Susan Slaton (k217).
-- Possible: Andreas Gerhäuser (140), father of Georg Andreas. Rebecca Nagler (12317), as the mother of Johann Frotzscher.
+- Possible: Andreas Gerhäuser (140), father of Georg Andreas. Rebecca Nagler (12317), as the mother of Johann Frotzscher. Lewis R. Powell (k104), as Pete Powell's father.
 
 ## Weaker than we thought
 - **August and Wilhelmine Pomerening (38, 39)** were probably not Matilda's parents. They came in 1874. She gave 1887, 1891 and 1893.
@@ -28,9 +28,15 @@ Goal: settle the question marks that the most people rest on, then widen. Hillma
 ## Photos, homes, stories and graves
 - Photos of Norman, Janet and William from yearbooks, and Callie Powell from her obituary. 72 pictures and maps of places.
 - Twelve homes and addresses on the map. Each opens Google's map, and Street View where we know the spot.
-- 16 new stories. 69 burials. No photo of a stone was found that we're allowed to copy.
+- 18 new stories. 69 burials. No photo of a stone was found that we're allowed to copy.
+
+## Hard things
+- The Klan whipped a Severe Powell, probably Pete S. Powell (k52), in Dade County in September 1870. He testified against them.
+- Benjamin Slaton (k108) enslaved one woman in 1850 and six people in 1860. No names were written down.
+- A postcard of a lynching, about 1905, is marked Dade County. Nothing ties it to the family. The link is in `photos-south/notes.md`.
 
 ## Not done
+- **John Lee (k48) as a boy in 1870.** Bartow and Cherokee Counties are read. He wasn't seen.
 - **The Bischoff line.** A safety filter stopped the helper, and I didn't do its work another way. Nothing was learned about Klara or Barbara's father.
 - **Sweden.** The archive's image server was down when last tried.
 

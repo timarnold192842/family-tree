@@ -10906,5 +10906,95 @@
   "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓉ",
+  "name": "1850 U.S. census, Walker County, Georgia, dwelling 1698",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1850-10-25",
+  "viewed": "December 27, 2026",
+  "doc": "1850-census-severe-powell-walker",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k52"
+  ],
+  "url": "https://archive.org/details/7thcensus0066unix/page/n621",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓊ",
+  "name": "The Atlanta Constitution, December 16, 1871, page 3",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1871-12-16",
+  "viewed": "December 27, 2026",
+  "doc": "1871-12-16-klan-hearing-severe-powell",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k52"
+  ],
+  "url": "https://archive.org/details/per_atlanta-constitution_1871-12-16_4_159/page/n2",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓋ",
+  "name": "The Atlanta Constitution, December 17, 1871, page 3",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1871-12-17",
+  "viewed": "December 27, 2026",
+  "doc": "1871-12-17-klan-hearing-severe-powell",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k52"
+  ],
+  "url": "https://archive.org/details/per_atlanta-constitution_1871-12-17_4_160/page/n2",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓌ",
+  "name": "1850 U.S. census, slave schedule, DeKalb County, Alabama, line 27",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1850",
+  "viewed": "December 27, 2026",
+  "doc": "1850-slave-schedule-benjamin-slaton",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k108"
+  ],
+  "url": "https://archive.org/details/7thcensus0019unit/page/n5",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓍ",
+  "name": "1860 U.S. census, slave schedule, DeKalb County, Alabama, lines 21 to 26",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1860",
+  "viewed": "December 27, 2026",
+  "doc": "1860-slave-schedule-benjamin-slayton",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k108"
+  ],
+  "url": "https://archive.org/details/populationschedu029unit/page/n352",
+  "note": "",
+  "covers": []
  }
 ]

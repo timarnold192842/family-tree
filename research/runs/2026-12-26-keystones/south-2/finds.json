@@ -1,0 +1,88 @@
+[
+ {
+  "child": "k52 Pete S. (Sevier) Powell",
+  "parent": "Lewis R. Powell",
+  "role": "father",
+  "dates": "born about 1792 to 1798",
+  "place": "Virginia or Georgia; Walker County, Georgia",
+  "source": "1850 U.S. census, Walker County, Georgia, October 25, 1850, dwelling 1698 (written 98), lines 13 to 18. National Archives film, Internet Archive 7thcensus0066unix, PDF page 622",
+  "url": "https://archive.org/details/7thcensus0066unix/page/n621",
+  "image": "research/runs/2026-12-26-keystones/south-2/1850-walker-ga-census-lewis-r-powell-severe.jpg",
+  "crop": "research/runs/2026-12-26-keystones/south-2/1850-walker-ga-census-lewis-r-powell-severe-crop.jpg",
+  "words": "Lewis R Powell 58 m 150 Va / Elizabeth 23 f SC / Severe 11 m Geo / Leander 6 m / Keziah P 13 f / Mourning 1 f",
+  "translation": "",
+  "matches": [
+   "rare first name, as in 1870, 1871, 1880 and 1908",
+   "11 in 1850 fits September 1838",
+   "born in Georgia",
+   "same county, and in 1860 the same Cedar Grove, as in 1880"
+  ],
+  "rival": "Grandfather or uncle rather than father. Pete's parents are said to be born in Georgia in 1880 and Alabama in 1900.",
+  "grade_suggested": "probable",
+  "why": "Low end of probable. A rare name in one household in 1850, and probably again in 1860. Neither census states the relationship. Elizabeth, 23, is too young to be his mother."
+ },
+ {
+  "child": "k52 Pete S. (Sevier) Powell",
+  "parent": "Lewis R. Powell",
+  "role": "father",
+  "dates": "",
+  "place": "Cedar Grove, Walker County, Georgia",
+  "source": "1860 U.S. census, Walker County, Georgia, post office Cedar Grove, August 1860, dwelling 1418, family 1362, lines 29 to 35. National Archives film, Internet Archive populationschedu139unit, PDF page 337",
+  "url": "https://archive.org/details/populationschedu139unit/page/n336",
+  "image": "research/runs/2026-12-26-keystones/south-2/1860-walker-ga-census-lewis-powell-sr.jpg",
+  "crop": "research/runs/2026-12-26-keystones/south-2/1860-walker-ga-census-lewis-powell-sr-crop.jpg",
+  "words": "Lewis Powell Sen 62 m Farmer 1300 2700 Ga / Elizabeth 32 F SC / Sevier 20 F Tenn / Mourning 11 F Ga / ... 7 F / ... 5 m / ... 3 m",
+  "translation": "",
+  "matches": [
+   "Elizabeth and Mourning match 1850",
+   "Sevier's age is about right",
+   "Cedar Grove is where Sever Powell lived in 1880"
+  ],
+  "rival": "The clerk marked Sevier as female and born in Tennessee. It could be a different person.",
+  "grade_suggested": "possible",
+  "why": "Supports the 1850 page. Weak alone because of the clerk's marks."
+ },
+ {
+  "child": "k108 Benjamin F. Slaton",
+  "parent": "Elisha Slayton",
+  "role": "father",
+  "dates": "born about 1780 to 1790",
+  "place": "Jackson County, Alabama, 1830; perhaps Wilkes County, Georgia, before that",
+  "source": "1830 U.S. census, Jackson County, Alabama, East of the 4th Range Line, Elisha Slayton. National Archives film, Internet Archive populationsc18300001unit, PDF pages 166 and 167",
+  "url": "https://archive.org/details/populationsc18300001unit/page/n165",
+  "image": "research/runs/2026-12-26-keystones/south-2/1830-jackson-al-census-elisha-slayton.jpg",
+  "crop": "research/runs/2026-12-26-keystones/south-2/1830-jackson-al-census-elisha-slayton-crop.jpg",
+  "words": "Elisha Slayton: males 2 under 5, 2 of 5 to 10, 2 of 10 to 15, 2 of 15 to 20, 1 of 20 to 30, 1 of 40 to 50; females 2 of 5 to 10, 1 of 30 to 40; total 13",
+  "translation": "",
+  "matches": [
+   "a man of 20 to 30 fits Benjamin, about 21",
+   "a woman of 30 to 40 fits Susan, k217",
+   "other sons fit the Slatons of DeKalb in 1860",
+   "next county"
+  ],
+  "rival": "Benjamin could be a son of another Slaton. No other was seen in Jackson in 1830.",
+  "grade_suggested": "possible",
+  "why": "Only the head is named in 1830. An article without sources names Elisha and Susannah Evans as parents of a Thomas Jefferson Slaton born 1829 in the same area. No record names Benjamin's father."
+ },
+ {
+  "child": "Susannah Slaton, perhaps k217 Susan Slaton",
+  "parent": "Susannah Evans, widow of William Evans",
+  "role": "mother",
+  "dates": "mother died before January 25, 1814",
+  "place": "Wilkes County, Georgia",
+  "source": "Grace Gillam Davidson, Early Records of Georgia, volume 2, Wilkes County, 1933, pages 165 and 220 (printed abstracts). Text read, no page image saved",
+  "url": "https://archive.org/details/earlyrecordsofge00davi",
+  "image": "",
+  "crop": "",
+  "words": "To daus Susannah and Sarah Slaton a slave Rachel ... Elisha Slaton, Samuel Slaton and Wm. Robinson, gdn of the orphs of Philip J. Stark, dec'd. drew certain slaves each",
+  "translation": "",
+  "matches": [
+   "name",
+   "Georgia",
+   "husband Elisha, by inference"
+  ],
+  "rival": "Nothing ties this Susannah to DeKalb County. Ours would have been about 14 to 17 at the marriage.",
+  "grade_suggested": "possible",
+  "why": "Not for the tree yet. It shows Elisha of Wilkes County very likely married Susannah Evans the daughter. That he is the Elisha of Alabama is a guess."
+ }
+]

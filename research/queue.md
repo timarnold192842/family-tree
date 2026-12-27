@@ -16,7 +16,7 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 - [ ] **Q12. Sweden, when the images are back.** Test https://lbiiif.riksarkivet.se/arkis!F0007974_00065/full/max/0/default.jpg. Then follow `research/runs/2026-12-26-deeper-lines/sweden/notes.md`, Rudskoga first.
 - [x] **Q13. (Done: the estate is in no. 007, folios 106 to 112.) Pausa town book no. 008 (1692 to 1694),** page by page, for Wolfgang Hase's estate. Then no. 005, folios 100 and 104. Saxon State Archive, slowly.
 - [ ] **Q14. Mühltroff books nos. 058 and 059,** page by page, for the father of Gall and Jacob Undeutsch.
-- [ ] **Q15. Census film on the Internet Archive:** John Lee, about 9, in 1870; Pete Powell as a boy, 1850 and 1860, Walker County; Benjamin Slaton, 1850 and 1860, DeKalb County, Alabama.
+- [x] **Q15. (Done: Pete Powell's possible father found. John Lee not found in Bartow or Cherokee.) Census film on the Internet Archive:** John Lee, about 9, in 1870; Pete Powell as a boy, 1850 and 1860, Walker County; Benjamin Slaton, 1850 and 1860, DeKalb County, Alabama.
 - [x] **Q16. (Done December 26. 6152 is proven, by an agreement of 1696.) Hans Zisch's will of 1687** (Pausa no. 006, folio 383) needs a blind second reading. It could prove 6152.
 
 ## Leads found along the way
@@ -34,3 +34,4 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 - [ ] **Q18. Kochville, 1880 census:** Andreas Gerhäuser's house, which states how people were related.
 - [ ] **Q19. Löhe's Kirchliche Mittheilungen, 1851 to 1853,** page images on the Internet Archive, for the home villages of the Frankenlust settlers.
 - [ ] **Q20. Oelsnitz book no. 397 (Raschau, 1683 to 1732)** for an Abraham Eisenschmidt at the Steinmühle. Saxon State Archive, slowly.
+- [ ] **Q21. The Klan case, United States against Tatum, 1872:** how did it end? The Atlanta Constitution on the Internet Archive.

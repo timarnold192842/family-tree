@@ -11,3 +11,6 @@
 9. **The letter for two Frankfurt births:** `research/frankfurt-births-1901-1902.md`.
 10. **Graves:** `graves/graves-for-tim.md`. Save what you find in `research/inbox/`.
 11. **Photos to check with family:** are the yearbook pictures of Norman, Janet and William right? Is there a better one of Mallie?
+12. **Ancestry or FamilySearch, estate of Lewis R. Powell, Walker County, Georgia, after 1860.** Does it name Severe, Sevier or P. S.?
+13. **Ancestry, 1870 census, all of Georgia: John Lee, 8 to 10, born in South Carolina.**
+14. **Fold3 or Ancestry: Union service or pension file for Severe, Sevier or Pete Powell,** Captain Lumpkin's company, Walker County, Georgia.

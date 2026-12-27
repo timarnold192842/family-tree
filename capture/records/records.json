@@ -10827,5 +10827,95 @@
   "original": "",
   "english": "",
   "unsure": "The page is very dark. The husband's first name and the daughter's can't be read for sure."
+ },
+ {
+  "file": "1850-census-severe-powell-walker.jpg",
+  "date": "1850-10-25",
+  "title": "Severe Powell, 11, in the house of Lewis R. Powell",
+  "kind": "Census",
+  "text": "Lewis R. Powell, 58, born in Virginia, has land worth $150. With him are Elizabeth, 23, a boy of 11 whose name looks like Severe, Leander, 6, Keziah, 13, and Mourning, 1. Next door is a younger Lewis R. Powell, 20.",
+  "people": [
+   "k52"
+  ],
+  "place": "Walker County, Georgia",
+  "source": "1850 U.S. census, Walker County, Georgia, dwelling 1698",
+  "url": "https://archive.org/details/7thcensus0066unix/page/n621",
+  "licence": "U.S. government record, public domain.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "The name could also be read Serere or Sevier. This census does not say how people were related."
+ },
+ {
+  "file": "1871-12-16-klan-hearing-severe-powell.jpg",
+  "date": "1871-12-16",
+  "title": "\"The So-Called Ku-Klux Case\"",
+  "kind": "Newspaper",
+  "text": "Severe Powell told the hearing that in September 1870 five men in disguise came to his house around midnight and said they were lost. They led him about 200 yards away and whipped him, \"four or five licks.\" They ordered him to leave within 30 days. T. W. Sharrock admitted he was there, and said the order came from J. P. McKaig, the Klan's \"Grand Cyclops.\"",
+  "people": [
+   "k52"
+  ],
+  "place": "Atlanta, Georgia",
+  "source": "The Atlanta Constitution, December 16, 1871, page 3",
+  "url": "https://archive.org/details/per_atlanta-constitution_1871-12-16_4_159/page/n2",
+  "licence": "Newspaper of 1871, public domain in the United States.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "Probably our Pete S. Powell. The paper gives no age and names no wife."
+ },
+ {
+  "file": "1871-12-17-klan-hearing-severe-powell.jpg",
+  "date": "1871-12-17",
+  "title": "Two men held for whipping Severe Powell",
+  "kind": "Newspaper",
+  "text": "The second day. Sharrock named the five men: W. P. H. Tatum, G. W. M. Tatum, F. McKaig, a Mr. Gwinn and himself. McKaig said he gave the order himself, and called Powell a thief who had been in the Home Guards, tied to the Federal army. Powell said the men told him it was over a woman, and that McKaig, one of the men who whipped him, had been at her house too. The two Tatums were bound over on $2,500 each.",
+  "people": [
+   "k52"
+  ],
+  "place": "Atlanta, Georgia",
+  "source": "The Atlanta Constitution, December 17, 1871, page 3",
+  "url": "https://archive.org/details/per_atlanta-constitution_1871-12-17_4_160/page/n2",
+  "licence": "Newspaper of 1871, public domain in the United States.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "Probably our Pete S. Powell. The paper gives no age and names no wife."
+ },
+ {
+  "file": "1850-slave-schedule-benjamin-slaton.jpg",
+  "date": "1850",
+  "title": "A woman enslaved by Benjamin F. Slaton",
+  "kind": "Census",
+  "text": "The slave schedule has Benj. F. Slaton as the owner of one person: a Black woman of 27. Her name isn't written down.",
+  "people": [
+   "k108"
+  ],
+  "place": "DeKalb County, Alabama",
+  "source": "1850 U.S. census, slave schedule, DeKalb County, Alabama, line 27",
+  "url": "https://archive.org/details/7thcensus0019unit/page/n5",
+  "licence": "U.S. government record, public domain.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1860-slave-schedule-benjamin-slayton.jpg",
+  "date": "1860",
+  "title": "Six people enslaved by Benjamin F. Slayton",
+  "kind": "Census",
+  "text": "The slave schedule has Benjamin F. Slayton as the owner of six Black people: a man of 60, a woman of 35, a boy of 9, a girl of 7, a boy of 5 and a boy of 3. None of their names are written down.",
+  "people": [
+   "k108"
+  ],
+  "place": "DeKalb County, Alabama",
+  "source": "1860 U.S. census, slave schedule, DeKalb County, Alabama, lines 21 to 26",
+  "url": "https://archive.org/details/populationschedu029unit/page/n352",
+  "licence": "U.S. government record, public domain.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": ""
  }
 ]

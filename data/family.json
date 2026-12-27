@@ -2367,7 +2367,7 @@
    "Powell",
    "Pete S. Powell",
    "born 1838",
-   "Edward's father. He was born in Georgia in September 1838. In 1900 he owned a farm in Dade County, Georgia, with no debt on it, and had seven children at home. His wife was Florida. They were together in 1880 too, and probably in 1870. But by 1900 she had borne only two children, who were very likely Nancy and Cricket. The younger six, Edward among them, were probably Mary's. Our guess is that Pete and Florida parted for some years and then married again. In 1908 a Sevier Powell owned the lot beside John Slaton's near Rising Fawn. That may be him, since we don't know what the S stood for.",
+   "Edward's father. He was born in Georgia in September 1838. In 1900 he owned a farm in Dade County, Georgia, with no debt on it, and had seven children at home. His wife was Florida. They were together in 1880 too, and probably in 1870. But by 1900 she had borne only two children, who were very likely Nancy and Cricket. The younger six, Edward among them, were probably Mary's. Our guess is that Pete and Florida parted for some years and then married again. In 1908 a Sevier Powell owned the lot beside John Slaton's near Rising Fawn. That's probably him. He seems to have been called Sever, Severe or Sevier, and the S probably stood for that. In September 1870 five men of the Ku Klux Klan took a Severe Powell from his house in Dade County at midnight and whipped him. He testified against them in 1871. He was probably Pete.",
    1
   ],
   [
@@ -2459,11 +2459,19 @@
    1
   ],
   [
+   "k104",
+   "",
+   "Lewis R. Powell",
+   "born about 1792 to 1798",
+   "Perhaps Pete's father. He was a farmer in Walker County, Georgia. In 1850 he said he was born in Virginia, and in 1860 in Georgia. In 1850 he had a boy of 11 in the house whose name looks like Severe. His wife then, Elizabeth, was 23, too young to be the boy's mother. The younger Lewis R. Powell next door was probably a son.",
+   1
+  ],
+  [
    "k108",
    "Slaton",
    "Benjamin F. Slaton",
    "born about 1809",
-   "Very probably John's father. He was born in Georgia, and so were both his parents. In 1870 he had a farm at Valley Head, Alabama, worth $400, with Jane, John, 12, and Mary J., 8. By 1880, at 71, he was farming in Dade County, Georgia, right next door to John and Laura. That census spelled the name Slayton. He and Jane had married about 1850.",
+   "Very probably John's father. He was born in Georgia, and so were both his parents. In 1870 he had a farm at Valley Head, Alabama, worth $400, with Jane, John, 12, and Mary J., 8. By 1880, at 71, he was farming in Dade County, Georgia, right next door to John and Laura. That census spelled the name Slayton. He and Jane had married about 1850. He enslaved people: a woman of 27 in 1850, and in 1860 six people, three of them boys and one a girl, all under 10. The census didn't write down their names.",
    1
   ],
   [
@@ -2511,7 +2519,7 @@
    "Slaton",
    "Susan Slaton",
    "born about 1790",
-   "Probably Benjamin's mother. She was born in Georgia. She was living in his house in DeKalb County, Alabama, in 1850 and still there in 1860, at 68. The census says she couldn't read or write. Slaton was her married name.",
+   "Probably Benjamin's mother. She was born in Georgia. She was living in his house in DeKalb County, Alabama, in 1850 and still there in 1860, at 68. The census says she couldn't read or write. Slaton was her married name. Her husband may have been Elisha Slayton, who was in Jackson County, Alabama, in 1830 with a household that fits by age. That's only a lead.",
    1
   ]
  ],
@@ -4407,6 +4415,26 @@
   "ᓈ": [
    "Pausa town book no. 001: Mayor Hans Seusel and his son Caspar, 1574",
    "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat"
+  ],
+  "ᓉ": [
+   "1850 U.S. census, Walker County, Georgia, dwelling 1698",
+   "https://archive.org/details/7thcensus0066unix/page/n621"
+  ],
+  "ᓊ": [
+   "The Atlanta Constitution, December 16, 1871, page 3",
+   "https://archive.org/details/per_atlanta-constitution_1871-12-16_4_159/page/n2"
+  ],
+  "ᓋ": [
+   "The Atlanta Constitution, December 17, 1871, page 3",
+   "https://archive.org/details/per_atlanta-constitution_1871-12-17_4_160/page/n2"
+  ],
+  "ᓌ": [
+   "1850 U.S. census, slave schedule, DeKalb County, Alabama, line 27",
+   "https://archive.org/details/7thcensus0019unit/page/n5"
+  ],
+  "ᓍ": [
+   "1860 U.S. census, slave schedule, DeKalb County, Alabama, lines 21 to 26",
+   "https://archive.org/details/populationschedu029unit/page/n352"
   ]
  },
  "REC": {
@@ -9121,11 +9149,11 @@
   ],
   "k52": [
    3,
-   "ᐳᑄᒵ"
+   "ᐳᑄᒵᓉᓊᓋ"
   ],
   "k108": [
    2,
-   "ᐴᑃᒤᒥ"
+   "ᐴᑃᒤᒥᓌᓍ"
   ],
   "k109": [
    2,
@@ -9306,6 +9334,10 @@
   "12317": [
    2,
    "ᓅ"
+  ],
+  "k104": [
+   2,
+   "ᓉ"
   ]
  },
  "FD": {
@@ -10502,6 +10534,12 @@
   ],
   "12307": [
    1654
+  ],
+  "k52": [
+   1870
+  ],
+  "k108": [
+   "1860s"
   ]
  },
  "DC": {
@@ -13084,6 +13122,10 @@
   },
   "12317": {
    "b": "Germany"
+  },
+  "k104": {
+   "b": "United States",
+   "w": "Farming"
   }
  },
  "GR": {
@@ -15135,6 +15177,11 @@
    2,
    "Johann was from Matthes Frotzscher's first marriage, and was born about 1620 by the tree. In 1615 a Matthes Frotzscher was married to Rebecca Nagler. Nothing says he was the same Matthes, or that she was still living in 1620.",
    "Hans Frotzscher's baptism at Pausa, October 20, 1620, naming his mother."
+  ],
+  "k104": [
+   2,
+   "In 1850 a boy of 11 whose name looks like Severe was in his house. Pete was born in September 1838, and he's called Sever or Sevier in other records. But that census doesn't say how they were related. Pete said later that his parents were born in Georgia or Alabama, and Lewis said Virginia in 1850. In 1860 the household has a 20-year-old whose name could be Sevier, but the clerk marked that person as a woman born in Tennessee.",
+   "Lewis Powell's estate papers, Walker County, Georgia, after 1860, naming his children."
   ]
  },
  "CK": [

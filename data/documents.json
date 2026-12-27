@@ -10181,6 +10181,30 @@
   "u": "The index gives no names and no dates, only the book and page. Deed book O is not online: it is at the Georgia Archives, behind the state's paid portal, or at the courthouse in Cartersville."
  },
  {
+  "id": "1850-slave-schedule-benjamin-slaton",
+  "f": "documents/1850-slave-schedule-benjamin-slaton.jpg",
+  "t": "thumbs/1850-slave-schedule-benjamin-slaton.webp",
+  "w": 1500,
+  "h": 361,
+  "d": "1850",
+  "y": 1850,
+  "title": "A woman enslaved by Benjamin F. Slaton",
+  "kind": "Census",
+  "g": "Records",
+  "text": "The slave schedule has Benj. F. Slaton as the owner of one person: a Black woman of 27. Her name isn't written down.",
+  "p": [
+   "k108"
+  ],
+  "place": "DeKalb County, Alabama",
+  "src": "1850 U.S. census, slave schedule, DeKalb County, Alabama, line 27",
+  "url": "https://archive.org/details/7thcensus0019unit/page/n5",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
   "id": "1850-emigrant-ship-roll-call",
   "f": "documents/1850-emigrant-ship-roll-call.jpg",
   "t": "thumbs/1850-emigrant-ship-roll-call.webp",
@@ -10375,6 +10399,30 @@
   "o": "",
   "e": "",
   "u": "The last digits of Nancy's and Margaret's ages could be read as 6. There was another Margaret Crow in the county, Margaret A., 15, with a farmer named William Crow, but she was born in South Carolina."
+ },
+ {
+  "id": "1850-census-severe-powell-walker",
+  "f": "documents/1850-census-severe-powell-walker.jpg",
+  "t": "thumbs/1850-census-severe-powell-walker.webp",
+  "w": 2000,
+  "h": 565,
+  "d": "1850-10-25",
+  "y": 1850,
+  "title": "Severe Powell, 11, in the house of Lewis R. Powell",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Lewis R. Powell, 58, born in Virginia, has land worth $150. With him are Elizabeth, 23, a boy of 11 whose name looks like Severe, Leander, 6, Keziah, 13, and Mourning, 1. Next door is a younger Lewis R. Powell, 20.",
+  "p": [
+   "k52"
+  ],
+  "place": "Walker County, Georgia",
+  "src": "1850 U.S. census, Walker County, Georgia, dwelling 1698",
+  "url": "https://archive.org/details/7thcensus0066unix/page/n621",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": "The name could also be read Serere or Sevier. This census does not say how people were related."
  },
  {
   "id": "1850-11-01-census-lindsey-itawamba",
@@ -11468,6 +11516,30 @@
   "o": "",
   "e": "",
   "u": "We think this is our family, but the name is written Curbe, and Michael's wife was usually Katherine or Kate."
+ },
+ {
+  "id": "1860-slave-schedule-benjamin-slayton",
+  "f": "documents/1860-slave-schedule-benjamin-slayton.jpg",
+  "t": "thumbs/1860-slave-schedule-benjamin-slayton.webp",
+  "w": 1500,
+  "h": 717,
+  "d": "1860",
+  "y": 1860,
+  "title": "Six people enslaved by Benjamin F. Slayton",
+  "kind": "Census",
+  "g": "Records",
+  "text": "The slave schedule has Benjamin F. Slayton as the owner of six Black people: a man of 60, a woman of 35, a boy of 9, a girl of 7, a boy of 5 and a boy of 3. None of their names are written down.",
+  "p": [
+   "k108"
+  ],
+  "place": "DeKalb County, Alabama",
+  "src": "1860 U.S. census, slave schedule, DeKalb County, Alabama, lines 21 to 26",
+  "url": "https://archive.org/details/populationschedu029unit/page/n352",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
  },
  {
   "id": "1860-01-09-guardian-angeline-yarborough",
@@ -13040,6 +13112,54 @@
   "o": "",
   "e": "",
   "u": "Our Stefan's mother was Susanna Schöller, and his ages put his birth between January and September 1870. That page still has to be found."
+ },
+ {
+  "id": "1871-12-16-klan-hearing-severe-powell",
+  "f": "documents/1871-12-16-klan-hearing-severe-powell.jpg",
+  "t": "thumbs/1871-12-16-klan-hearing-severe-powell.webp",
+  "w": 406,
+  "h": 2200,
+  "d": "1871-12-16",
+  "y": 1871,
+  "title": "\"The So-Called Ku-Klux Case\"",
+  "kind": "Newspaper",
+  "g": "Records",
+  "text": "Severe Powell told the hearing that in September 1870 five men in disguise came to his house around midnight and said they were lost. They led him about 200 yards away and whipped him, \"four or five licks.\" They ordered him to leave within 30 days. T. W. Sharrock admitted he was there, and said the order came from J. P. McKaig, the Klan's \"Grand Cyclops.\"",
+  "p": [
+   "k52"
+  ],
+  "place": "Atlanta, Georgia",
+  "src": "The Atlanta Constitution, December 16, 1871, page 3",
+  "url": "https://archive.org/details/per_atlanta-constitution_1871-12-16_4_159/page/n2",
+  "lic": "Newspaper of 1871, public domain in the United States.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": "Probably our Pete S. Powell. The paper gives no age and names no wife."
+ },
+ {
+  "id": "1871-12-17-klan-hearing-severe-powell",
+  "f": "documents/1871-12-17-klan-hearing-severe-powell.jpg",
+  "t": "thumbs/1871-12-17-klan-hearing-severe-powell.webp",
+  "w": 458,
+  "h": 2200,
+  "d": "1871-12-17",
+  "y": 1871,
+  "title": "Two men held for whipping Severe Powell",
+  "kind": "Newspaper",
+  "g": "Records",
+  "text": "The second day. Sharrock named the five men: W. P. H. Tatum, G. W. M. Tatum, F. McKaig, a Mr. Gwinn and himself. McKaig said he gave the order himself, and called Powell a thief who had been in the Home Guards, tied to the Federal army. Powell said the men told him it was over a woman, and that McKaig, one of the men who whipped him, had been at her house too. The two Tatums were bound over on $2,500 each.",
+  "p": [
+   "k52"
+  ],
+  "place": "Atlanta, Georgia",
+  "src": "The Atlanta Constitution, December 17, 1871, page 3",
+  "url": "https://archive.org/details/per_atlanta-constitution_1871-12-17_4_160/page/n2",
+  "lic": "Newspaper of 1871, public domain in the United States.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": "Probably our Pete S. Powell. The paper gives no age and names no wife."
  },
  {
   "id": "1872-09-02-parrott-v-yarbrough",
