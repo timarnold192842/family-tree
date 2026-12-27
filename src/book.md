@@ -188,6 +188,8 @@ By 1683 three Undeutsch men each had a mill along the first few miles of the Wei
 
 On April 13, 1731, when he was nearly 70, Caspar sold it to his youngest son. The price was 780 gulden, but only 80 changed hands. The rest was inheritance, and money left in the mill for the other children. Then the old man named his terms. Every year his son would owe him two new shirts. And he could fish in the millrace as much as he liked, whenever he liked.[^hering]
 
+That youngest son, [[768|Simon]], married a shoemaker's daughter from Pausa, [[769|Anna Dorothea Zisch]]. Her people can be followed through the town's court books for three more generations. The one we get to hear is her mother's grandfather, [[6156|Wolfgang Hase]]. In 1678 he wrote that his wife, [[6157|Rebecca]], had begged him in her last illness not to forsake their two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price, and the girl 20 gulden, in memory of her mother.[^wolf]
+
 He had six more years of fishing. He died in December 1737, and the children took each other to court over the money.
 
 [^name]: [Surname discussion at Ahnenforschung.net](https://forum.ahnenforschung.net/forum/thread/154526-fn-undeutsch/), citing the Duden dictionary of family names.
@@ -196,6 +198,7 @@ He had six more years of fishing. He died in December 1737, and the children too
 [^hans]: The same book, [page 83](https://zs.thulb.uni-jena.de/rsc/viewer/jportal_derivate_00210893/Beilage_Mitteilungen_Plauen_1903_16_0088.tif).
 [^index]: [Index of millers in the Ore Mountains and Vogtland](https://www.muelsengrund.de/genealogie/Mueller%20und%20Muellerssoehne/u.htm), nos. 5685 to 5687, from church books.
 [^veit]: [Pausa court book no. 055](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat), folios 251, 252 and 259 (in German), Saxon State Archive.
+[^wolf]: [Pausa town book no. 006](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat), folios 243 to 245 and 331 (in German), Saxon State Archive.
 [^anna13]: [Pausa town book no. 003](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat), folios 19 to 23 (in German), Saxon State Archive.
 [^gall43]: [Pausa court book no. 066](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=cb6d7bf7-3336-416c-88b1-4c3321b87740#digitalisat), folios 15 and 16 (in German), Saxon State Archive.
 [^hering]: [Kai Hering in the Erdachsenkurier](https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf), March 2025 (in German). The Ancestry tree gives a different brother, Simon, as our ancestor. The sale records point to Caspar.

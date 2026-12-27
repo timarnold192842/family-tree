@@ -942,10 +942,11 @@ Generated December 26, 2026 from the project files by scripts/export_llm.py. Giv
   - Tree entries (unchecked): BIRT 2 MAY 1707 Pausa-Unterreichenau, Vogtlandkreis, Sachsen, Deutschland; DEAT 4 MAY 1782 Pausa, Vogtland, Sachsen; BURI 18 Mai Sachsen, Deutschland
   - Sources: Kai Hering on the mills of Pausa, Erdachsenkurier, 2025 (in German) <https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf>; Pausa court book no. 044: Caspar Undeutsch sells the mill, and his heirs, 1731 and 1738 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=711d8770-f378-420b-b469-0ab2fd3fa9fd#digitalisat>; Pausa court book no. 045: Simon's eldest son buys the Oberreichenau mill, 1763 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9034882a-0521-408f-b6c4-5963b766a2eb#digitalisat>; Pausa town book no. 015: Simon Undeutsch and his children, 1762, and the mill land, 1763 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=0139f9bd-c163-4055-a2ca-da6dfc98471e#digitalisat>
   - Records cited on Ancestry: Germany, Lutheran Baptisms, Marriages, and Burials, 1518-1921
-- **769. Anna D. Zisch** (Tim's 7x great-grandmother; 1712–1762; tree only; LINK UNRESOLVED). 
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Karl's mother.
+- **769. Anna Dorothea Zisch** (Tim's 7x great-grandmother; died 1762; documented; LINK PROVEN (not yet checked by a person)). Mother of Karl Heinrich, and a shoemaker's daughter from Pausa. She was married to Simon Undeutsch by 1736. She died not long before August 1762 and left her children six pieces of land outside the town. Some of it had come from her mother and some from her father.
+  - Why that grade: She was Simon's wife in 1736 and 1747, and Karl was born about 1740. In 1762 Simon's late wife left her children land, and three of the pieces are the ones Anna Dorothea was given in 1747.
+  - What would settle it: 
   - Tree entries (unchecked): BIRT 18 MAR 1712 Pausa, Sachsen; DEAT 15 JUN 1762 Pausa, Vogtland, Sachsen
+  - Sources: Pausa town books nos. 012 and 014: the Zisch family and Simon Undeutsch, 1736 and 1747 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1607c264-d7bd-41d1-b5f6-a8802c44476d#digitalisat>; Pausa town book no. 015: Simon Undeutsch and his children, 1762, and the mill land, 1763 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=0139f9bd-c163-4055-a2ca-da6dfc98471e#digitalisat>
 - **770. George Christoph Eisenschmidt** (Tim's 7x great-grandfather; living 1770; documented; LINK PROVEN (not yet checked by a person)). Rosina's father. He was a master miller and rented the Stein mill. In June 1770 he went to court with Rosina and her second husband, Karl Heinrich Undeutsch, who was a miller too.
   - Why that grade: The Pausa court book of June 1, 1770 names Rosina, born Eisenschmidt, "with her father," George Christoph Eisenschmidt.
   - What would settle it: 
@@ -1044,14 +1045,16 @@ Generated December 26, 2026 from the project files by scripts/export_llm.py. Giv
   - Exact dates: Mar 8, 1662 to Dec 1737
   - Tree entries (unchecked): BIRT 14.08.1664 Pausa, Vogtland, Sachsen; DEAT 07.12.1737
   - Sources: Kai Hering on the mills of Pausa, Erdachsenkurier, 2025 (in German) <https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf>; Index of Vogtland millers, no. 5687 (from Volkmar Weiss, 1996) <https://www.muelsengrund.de/genealogie/Mueller%20und%20Muellerssoehne/u.htm>; Pausa court book no. 044: Caspar Undeutsch sells the mill, and his heirs, 1731 and 1738 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=711d8770-f378-420b-b469-0ab2fd3fa9fd#digitalisat>; Pausa court book no. 043: Caspar Undeutsch buys the mill from his brother <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=42d7c320-e404-4049-bfd9-879e59dfc7aa#digitalisat>
-- **1538. Hanss G. Zisch** (Tim's 8x great-grandfather; 1670–1747; tree only; LINK UNRESOLVED). 
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Anna's father.
+- **1538. Johann Georg Zisch** (Tim's 8x great-grandfather; 1670–1747; documented; LINK PROVEN (not yet checked by a person)). Father of Anna Dorothea. A shoemaker in Pausa. In 1736 he told the court he was too old to manage, and gave his children their late mother's land. He had died by November 1747.
+  - Why that grade: In 1736 he handed land to "his three children," and Anna Dorothea, wife of Simon Undeutsch, is one of them.
+  - What would settle it: 
   - Tree entries (unchecked): BIRT 2 DEC 1670 Pausa, Zeulenroda, Reuss-Aeltere-Linie, Thuringen; DEAT 5 SEP 1747
-- **1539. Anna M. Hase** (Tim's 8x great-grandmother; died 1725; tree only; LINK UNRESOLVED). 
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Anna's mother.
+  - Sources: Pausa town books nos. 012 and 014: the Zisch family and Simon Undeutsch, 1736 and 1747 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1607c264-d7bd-41d1-b5f6-a8802c44476d#digitalisat>; Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>
+- **1539. Anna Margaretha Hase** (Tim's 8x great-grandmother; died before December 1736; documented; LINK PROVEN (not yet checked by a person)). Mother of Anna Dorothea. She was born a Hase. Her mother left her a share in the family's land in 1721. She had died by December 1736.
+  - Why that grade: The 1736 court book calls her Johann Georg Zisch's late wife, born Hase, and passes her land to his three children, Anna Dorothea among them.
+  - What would settle it: 
   - Tree entries (unchecked): BIRT 23.12.1677 Pausa, Vogtland, Sachsen; DEAT 12.10.1725 Pausa, Vogtland, Sachsen
+  - Sources: Pausa town books nos. 012 and 014: the Zisch family and Simon Undeutsch, 1736 and 1747 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1607c264-d7bd-41d1-b5f6-a8802c44476d#digitalisat>; Pausa town books nos. 006 and 011: Hans Georg Hase's widow and heirs, 1684 and 1721 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>
 - **1812. Melchior Barth** (Tim's 8x great-grandfather; living 1729; tree only; LINK POSSIBLE). Possibly the father of Johann Adam. He lived in Dammersbach. If the entries all belong together he had a son in 1697, and the priest first wrote down the wrong name for the baby.
   - Why that grade: In 1729 a Johann Adam Barth, son of Melchior of Dammersbach, married Anna Maria Vogt. The Johann Adam who married again in 1740 was a widower in the same village. The parish had other men of that name.
   - What would settle it: The burial of Anna Maria Vogt, wife of Johann Adam Barth, between 1729 and 1740.
@@ -1088,14 +1091,20 @@ Generated December 26, 2026 from the project files by scripts/export_llm.py. Giv
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Caspar's mother.
   - Tree entries (unchecked): BIRT 11.03.1631 Pausa, Vogtland, Sachsen; DEAT 20.10.1691
-- **3078. Hans G. H. W. Hase** (Tim's 9x great-grandfather; dates not recorded; tree only; LINK UNRESOLVED). 
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Anna's father.
+- **3076. Johann Zisch** (Tim's 9x great-grandfather; living 1715; documented; LINK PROVEN (not yet checked by a person)). Father of Johann Georg. A shoemaker in Pausa. In February 1715 he divided his land among his three children.
+  - Why that grade: The Pausa court book of 1715 names Hans Georg Zisch, shoemaker, as one of Johann Zisch's three children.
+  - What would settle it: 
+  - Sources: Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>
+- **3078. Hans Georg Hase** (Tim's 9x great-grandfather; died 1684; documented; LINK PROBABLE). Probably the father of Anna Margaretha. He died before December 5, 1684, and left a widow and five children. His father was still living.
+  - Why that grade: In 1684 his widow, Catharina, had five children. In 1721 the late Anna Catharina Hase had five heirs, and Anna Margaretha was one. No page names father and daughter together.
+  - What would settle it: The children's names in the 1684 inventory.
   - Tree entries (unchecked): BIRT 22.06.1648 Pausa, Vogtland, Sachsen; DEAT 15.09.1684 Pausa, Vogtland, Sachsen
-- **3079. Catherina Frotzscher** (Tim's 9x great-grandmother; died 1721; tree only; LINK UNRESOLVED). 
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Anna's mother.
+  - Sources: Pausa town books nos. 006 and 011: Hans Georg Hase's widow and heirs, 1684 and 1721 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>; Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
+- **3079. Anna Catharina Frotzscher** (Tim's 9x great-grandmother; died by 1721; documented; LINK PROVEN (not yet checked by a person)). Mother of Anna Margaretha. She was widowed in 1684 with five children. In 1698 she had a share of her father's land.
+  - Why that grade: The division of 1721 says Anna Margaretha, wife of Hans Georg Zisch, and the others were sharing what "their late mother" left. The heading names her as Anna Catharina Hase.
+  - What would settle it: 
   - Tree entries (unchecked): BIRT 28.02.1650 Pausa, Vogtland, Sachsen; DEAT 12.01.1721 Pausa, Vogtland, Sachsen
+  - Sources: Pausa town books nos. 006 and 011: Hans Georg Hase's widow and heirs, 1684 and 1721 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>; Pausa town book no. 009: Johann Frotzscher's estate, 1698 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>
 
 ### Tim's side, generation 12
 
@@ -1117,22 +1126,30 @@ Generated December 26, 2026 from the project files by scripts/export_llm.py. Giv
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Margaretha's mother.
   - Tree entries (unchecked): BIRT 1600 Tanna, Schleiz, Thüringen; DEAT 30.04.1664
-- **6156. Wolfgang Hase** (Tim's 10x great-grandfather; 1616–1691; tree only; LINK UNRESOLVED). Father of Hans. The tree gives his birthplace as Pausa, Saxony.
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Hans's father.
+- **6152. Hans Zisch** (Tim's 10x great-grandfather; living 1674; documented; LINK PROBABLE). Probably the father of Johann. By 1674 his first wife had died and he had married again. He promised half a field to his little grandson, Hans Georg.
+  - Why that grade: In 1674 Hans Zisch settled with his son and left land to a grandson, Hans Georg. The son isn't named on that page, but Johann had a son Hans Georg of about the right age.
+  - What would settle it: Hans Zisch's will of January 10, 1687, in Pausa town book no. 006, with a second reading.
+  - Sources: Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>
+- **6156. Wolfgang Hase** (Tim's 10x great-grandfather; 1616–1691; documented; LINK PROVEN (not yet checked by a person)). Father of Hans Georg. He was probably mayor of Pausa for a time. In 1678 he wrote down what he wanted for his children. His late wife had begged him in her illness not to forsake the two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price and the girl 20 gulden, in memory of her mother. He had eight children in all.
+  - Why that grade: In 1685 Heinrich and Anna Maria Hase, children of Wolff Hase, call Hans Georg Hase their brother. His will of 1678 names the two of them.
+  - What would settle it: 
   - Tree entries (unchecked): BIRT 06.11.1616 Pausa, Vogtland, Sachsen; DEAT 07.03.1691 Pausa, Vogtland, Sachsen
-- **6157. Rebecca Nagler** (Tim's 10x great-grandmother; 1621–1673; tree only; LINK UNRESOLVED). Mother of Hans. The tree gives her birthplace as Pausa, Saxony.
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Hans's mother.
+  - Sources: Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
+- **6157. Rebecca Hase** (Tim's 10x great-grandmother; 1621–1673; documented; LINK PROBABLE). Probably the mother of Hans Georg, and the wife of Wolfgang Hase. On her sickbed she begged him to look after their two youngest. She had died by March 1678. The family tree says she was born a Nagler. We looked for that in the court books and haven't found it.
+  - Why that grade: In 1685 her children Heinrich and Anna Maria call Hans Georg their brother. He could be a half brother, but their father wrote that the older children had more from their mother, which sounds like the same woman.
+  - What would settle it: A page that calls Rebecca Hans Georg's mother.
   - Tree entries (unchecked): BIRT 25.08.1621 Pausa, Vogtland, Sachsen; DEAT 24.03.1673 Pausa, Vogtland, Sachsen
-- **6158. Hans Frotzscher** (Tim's 10x great-grandfather; 1620–1698; tree only; LINK UNRESOLVED). Father of Catherina. The tree gives his birthplace as Pausa, Saxony.
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Catherina's father.
+  - Sources: Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
+- **6158. Johann Frotzscher** (Tim's 10x great-grandfather; died 1698; documented; LINK PROVEN (not yet checked by a person)). Father of Anna Catharina. He was a town councilman in Pausa. He left a widow and five children.
+  - Why that grade: The division of his estate in 1698 lists the widow Catharina Hase as one of his five children.
+  - What would settle it: 
   - Tree entries (unchecked): BIRT 20 OCT 1620 Pausa, Saxony, Prussia; DEAT 19 JUN 1698 Pausa, Saxony, Prussia
-- **6159. Catharina Steinmüller** (Tim's 10x great-grandmother; 1625–1711; tree only; LINK UNRESOLVED). Mother of Catherina. The tree gives her birthplace as Zeulenroda, Thuringia.
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Catherina's mother.
+  - Sources: Pausa town book no. 009: Johann Frotzscher's estate, 1698 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>
+- **6159. Catharina Frotzscher** (Tim's 10x great-grandmother; 1625–1711; documented; LINK PROVEN (not yet checked by a person)). Mother of Anna Catharina. When her husband died in 1698 she gave the children some of her share. Each of them promised her half a measure of grain a year for life. The family tree gives her maiden name as Steinmüller, but no page we've read does.
+  - Why that grade: The 1698 division calls the widow "their dear mother," and Catharina Hase was one of the five children. This proves her first name only.
+  - What would settle it: 
   - Tree entries (unchecked): BIRT 1625 Zeulenroda; DEAT 02 OCT 1711 Pausa
+  - Sources: Pausa town book no. 009: Johann Frotzscher's estate, 1698 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>
 
 ### Tim's side, generation 13
 
@@ -1171,8 +1188,8 @@ Generated December 26, 2026 from the project files by scripts/export_llm.py. Giv
   - What would settle it: A record that names Wolfgang's mother.
   - Tree entries (unchecked): BIRT 1589 Pausa, Vogtland, Sachsen; DEAT 1641 Pausa, Vogtland, Sachsen
 - **12314. Simon Nagler** (Tim's 11x great-grandfather; 1588–1633; tree only; LINK UNRESOLVED). Father of Rebecca. The tree gives his birthplace as Pausa, Saxony.
-  - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
-  - What would settle it: A record that names Rebecca's father.
+  - Why that grade: The online tree says Rebecca was a Nagler and gives no source. We looked in the Pausa court books and found no page that gives her maiden name. The book that would have held Simon Nagler's estate, 1625 to 1649, isn't there.
+  - What would settle it: Rebecca's marriage, about 1640, or her burial in 1673, in the Pausa church books.
   - Tree entries (unchecked): BIRT 20.10.1588 Pausa, Vogtland, Sachsen; DEAT 00.09.1633 Pausa, Vogtland, Sachsen
 - **12315. Margaretha Hartmann** (Tim's 11x great-grandmother; 1600–1633; tree only; LINK UNRESOLVED). 
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
@@ -2801,6 +2818,8 @@ By 1683 three Undeutsch men each had a mill along the first few miles of the Wei
 
 On April 13, 1731, when he was nearly 70, Caspar sold it to his youngest son. The price was 780 gulden, but only 80 changed hands. The rest was inheritance, and money left in the mill for the other children. Then the old man named his terms. Every year his son would owe him two new shirts. And he could fish in the millrace as much as he liked, whenever he liked.[^hering]
 
+That youngest son, [[768|Simon]], married a shoemaker's daughter from Pausa, [[769|Anna Dorothea Zisch]]. Her people can be followed through the town's court books for three more generations. The one we get to hear is her mother's grandfather, [[6156|Wolfgang Hase]]. In 1678 he wrote that his wife, [[6157|Rebecca]], had begged him in her last illness not to forsake their two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price, and the girl 20 gulden, in memory of her mother.[^wolf]
+
 He had six more years of fishing. He died in December 1737, and the children took each other to court over the money.
 
 [^name]: [Surname discussion at Ahnenforschung.net](https://forum.ahnenforschung.net/forum/thread/154526-fn-undeutsch/), citing the Duden dictionary of family names.
@@ -2809,6 +2828,7 @@ He had six more years of fishing. He died in December 1737, and the children too
 [^hans]: The same book, [page 83](https://zs.thulb.uni-jena.de/rsc/viewer/jportal_derivate_00210893/Beilage_Mitteilungen_Plauen_1903_16_0088.tif).
 [^index]: [Index of millers in the Ore Mountains and Vogtland](https://www.muelsengrund.de/genealogie/Mueller%20und%20Muellerssoehne/u.htm), nos. 5685 to 5687, from church books.
 [^veit]: [Pausa court book no. 055](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat), folios 251, 252 and 259 (in German), Saxon State Archive.
+[^wolf]: [Pausa town book no. 006](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat), folios 243 to 245 and 331 (in German), Saxon State Archive.
 [^anna13]: [Pausa town book no. 003](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat), folios 19 to 23 (in German), Saxon State Archive.
 [^gall43]: [Pausa court book no. 066](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=cb6d7bf7-3336-416c-88b1-4c3321b87740#digitalisat), folios 15 and 16 (in German), Saxon State Archive.
 [^hering]: [Kai Hering in the Erdachsenkurier](https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf), March 2025 (in German). The Ancestry tree gives a different brother, Simon, as our ancestor. The sale records point to Caspar.
@@ -3603,6 +3623,11 @@ Some of those answers are in archives. The best ones are probably in a drawer at
 - `documents/c-a1b0ad.jpg` (Archive card, no date; people 384, 768): **Pausa town book no. 015: Simon Undeutsch and his children, 1762, and the mill land, 1763**.  Source: Pausa town book no. 015: Simon Undeutsch and his children, 1762, and the mill land, 1763, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 015, August 6, 1762 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=0139f9bd-c163-4055-a2ca-da6dfc98471e#digitalisat> 
 - `documents/c-b638ca.jpg` (Archive card, no date; people 6144, 6145, 12290): **Pausa town book no. 003: accounts of Anna Hase's guardian, 1612 and 1613**.  Source: Pausa town book no. 003: accounts of Anna Hase's guardian, 1612 and 1613, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, February 1613 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat> 
 - `documents/c-9e9ae7.jpg` (Archive card, no date; people 12288, 24576): **Pausa town book no. 001: the brothers Gall and Jacob Undeutsch, 1593**.  Source: Pausa town book no. 001: the brothers Gall and Jacob Undeutsch, 1593, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, March 1593 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat> 
+- `documents/c-690eea.jpg` (Archive card, no date; people 769, 1538, 1539): **Pausa town books nos. 012 and 014: the Zisch family and Simon Undeutsch, 1736 and 1747**.  Source: Pausa town books nos. 012 and 014: the Zisch family and Simon Undeutsch, 1736 and 1747, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 012 and 014, 1736 to 1747 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1607c264-d7bd-41d1-b5f6-a8802c44476d#digitalisat> 
+- `documents/c-c0604e.jpg` (Archive card, no date; people 1538, 3076, 6152): **Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715**.  Source: Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 005 and 011, 1674 to 1715 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat> 
+- `documents/c-3768c9.jpg` (Archive card, no date; people 1539, 3078, 3079): **Pausa town books nos. 006 and 011: Hans Georg Hase's widow and heirs, 1684 and 1721**.  Source: Pausa town books nos. 006 and 011: Hans Georg Hase's widow and heirs, 1684 and 1721, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006 and 011, 1684 to 1721 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat> 
+- `documents/c-d342d7.jpg` (Archive card, no date; people 3079, 6158, 6159): **Pausa town book no. 009: Johann Frotzscher's estate, 1698**.  Source: Pausa town book no. 009: Johann Frotzscher's estate, 1698, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 009, 1698 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat> 
+- `documents/c-dbed27.jpg` (Archive card, no date; people 3078, 6156, 6157): **Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685**.  Source: Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006, 1678 to 1685 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat> 
 - `documents/c-905223.jpg` (Archive card, no date; people ): **The Great Revival of 1814, by Bernard Deacon**.  Source: The Great Revival of 1814, by Bernard Deacon, Cornish studies resources (from his book The Real World of Poldark), 2021-05-23 <https://bernarddeacon.com/2021/05/23/the-great-revival-of-1814/> 
 - `documents/c-377446.jpg` (Archive card, no date; people ): **James Polkinghorne**.  Source: James Polkinghorne, Wikipedia, read Dec 2026 <https://en.wikipedia.org/wiki/James_Polkinghorne> 
 - `documents/c-baa082.jpg` (Archive card, no date; people ): **Wrestling Between Devon and Cornwall, 1826**.  Source: Wrestling Between Devon and Cornwall, 1826, Cornish wrestling history site <https://www.cornishwrestling.co.uk/?p=76> 
@@ -4800,7 +4825,7 @@ These are research notes. The People and Stories sections above hold the version
 - 24 Karl Gustav Alexander Undeutsch, 48 Friedrich Ludwig Alexander Undeutsch, 49 Pauline Auguste Schenke: The site calls Rosa Pilssarz Karl's probable mother. The tree has Friedrich marrying Pauline Auguste Schenke on 5 July 1874 at Neukünkendorf, 13 months before Karl's birth on 10 Aug 1875. Evidence: tree_facts.json, person 48, compared with the 1883 death record naming Rosa as wife. Rosa could be a later wife. The marriage record was not seen here. Fix: Call Pauline Auguste Schenke the more likely mother and Rosa the wife in 1883, until Karl's 1875 Teltow birth record is seen.
 - 24576 Jobst Undeutsch, 24577 Ursula Nottling, 12288 Gallus Undeutsch: The tree's father for the elder Gallus, Jacob (1524-1580), is doubtful. Evidence: The 1583 tax register names Gallus and Jacob as brothers. Jobst, miller at Wallengrün from 1542, died about 1583. https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0 Fix: Mark the parent as uncertain, perhaps Jobst Undeutsch.
 - 3072 Simon Undeutsch: Death year 1682 is probably 1683. Evidence: Same day and month, 29 March 1683, in Steiniger as cited by Hering. https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf Fix: Use 29 March 1683.
-- 6158 Hans Frotzscher, 6159 Catharina Steinmüller: Impossible dates: married 13 Feb 1624, but born 1620 and 1625. Evidence: tree_facts.json Fix: Drop the marriage date. It may belong to an earlier couple.
+- 6158 Johann Frotzscher, 6159 Catharina Frotzscher: Impossible dates: married 13 Feb 1624, but born 1620 and 1625. Evidence: tree_facts.json Fix: Drop the marriage date. It may belong to an earlier couple.
 
 ## Where to look next
 

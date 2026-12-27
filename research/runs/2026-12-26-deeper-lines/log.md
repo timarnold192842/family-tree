@@ -17,3 +17,7 @@ Started December 26, 2026, 6:35 p.m. Time limit 3 hours. Branch `run/2026-12-26-
 - 7:45 Saxony round two back: 384 to 768 on a page, Anna Hase's father Michael, Nagler and Seusel lines. Needs blind reading.
 - 8:05 South round two back: Florida was with Pete ('Sever') in 1870 and 1880, so not a late wife. 1870 Slaton household, 1910 Ed Powell with mother May.
 - Blind reading of 3 census pages: agrees, except Pete's 1880 first name (Levis or Sever). Name not used.
+- 8:50 Saxony round three back: Zisch, Hase, Frotzscher on pages. Nagler and Hartmann still not tied. Needs blind reading. Places branch tested: 138 ok, safe to merge.
+- 8:55 main moved to b6655ef with the Places map, at Tim's request.
+- 9:00 Third batch applied: Zisch, Hase, Frotzscher. 31 finds, all pass the check. Built, 420 people, 138 tests ok.
+- Done. What's left is in research/queue.md, Q12 to Q16.
