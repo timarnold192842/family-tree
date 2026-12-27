@@ -1,6 +1,6 @@
 # Deeper lines: report
 
-December 26, 2026, 6:35 to about 9:10 p.m. Tim's and Kelly's sides only. Eleven searches by helpers, seven blind second readings.
+December 26, 2026, 6:35 to about 9:10 p.m. Tim's and Kelly's sides only. Ten searches by helpers, six rounds of blind second readings.
 
 **In short:** the longest line did not get past 1506. But most of the Undeutsch line now stands on original court books, and one branch of it is newly traced to a man who was probably mayor of Pausa. There are nine new people. Kelly's Powell and Slaton lines each go back one more generation. Six links turned out weaker than we thought.
 
