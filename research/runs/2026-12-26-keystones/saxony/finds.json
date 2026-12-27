@@ -1,0 +1,167 @@
+[
+ {
+  "child": "1536 Caspar Undeutsch",
+  "parent": "Simon Undeutsch (3072)",
+  "role": "father",
+  "dates": "September 11, 1697; with 1655, 1678 and 1705",
+  "place": "Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 040, folio 23, scan 24; with Nr. 043, folio 47, scan 52; Nr. 006, folio 17, scans 45 and 46; Nr. 043, folios 86b to 88, scans 91 to 93",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=74b9526c-ffd3-432f-be93-6756045adab3#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1697-unterreichenau-caspar-undeutsch-fief-letter-zobs-mill.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1697-unterreichenau-caspar-undeutsch-fief-letter-zobs-mill-crop-brother.jpg",
+  "words": "Meister Caspar Undeuzsch, Tischer und Pachts innhaber der Herrschaffts Mühl alhier ... die Zobs Mühle zu Unterreichenau Erblich an sich gebracht ... sein Bruder und Verkauffer, Simon Undeuzsch, iezo Müller zu Rößniz",
+  "translation": "Master Caspar Undeutsch, cabinetmaker and tenant of the lordship's mill here, has bought the Zobs mill at Unterreichenau outright ... his brother and the seller, Simon Undeutsch, now miller at Rößnitz",
+  "matches": [
+   "The sale of the same day says the seller \"und sein Vater vor ihm\" owned the mill. It does not name the father",
+   "In 1678 a Simon Undeutsch lived at Unterreichenau, beside the other miller there, Caspar the elder",
+   "Tax lists of 1681 and 1683 give a Simon as owner (Kai Hering, not seen)"
+  ],
+  "rival": "Caspar Undeutsch, miller of the OTHER Unterreichenau mill, dead by 1678. Now ruled out: his estate names only Caspar, Paul and Maria as children. His son Caspar \"der ältere\" sold that other mill to a son Adam in 1705",
+  "grade_suggested": "probable",
+  "why": "The only rival father is gone, so this is stronger than before. But no page we have read names Caspar's father. Not proven."
+ },
+ {
+  "child": "3072 Simon Undeutsch",
+  "parent": "Gall Undeutsch (6144)",
+  "role": "father",
+  "dates": "August 31, 1653",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folios 86b to 88, scans 119 to 121",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1653-pausa-gall-undeutsch-widow-and-children.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1653-pausa-gall-undeutsch-son-simon-crop-simon.jpg",
+  "words": "Gallus Undeutzsch ... sein Sohn Simon Undeutzsch und seiner Tochter Catharina seel. Georg Scharffens Eheweibes hinterlaßener Sohn (words before and between are blotted)",
+  "translation": "Gallus Undeutsch ... his son Simon Undeutsch, and the son left by his late daughter Catharina, wife of Georg Scharff",
+  "matches": [
+   "Next page: Gall's widow sells land to her children Caspar, Hans, Simon, Gall and Margaretha, wife of Hans Hadlich",
+   "The 1643 settlement lists Hans, Simon, Margaretha, Gall and Paul",
+   "1655: Caspar buys from \"seinem Bruder Simon\", who owed rent on the Pausa town mill",
+   "1660: Hans gets the written deed for a strip of field he bought about eight years before from \"Simon Undeutzsch seinem Bruder\""
+  ],
+  "rival": "None among the children named",
+  "grade_suggested": "proven",
+  "why": "Father and son are named together, and four other pages agree. That this Simon later owned the Zobs mill is not stated. That doubt belongs to the link from 1536 to 3072."
+ },
+ {
+  "child": "3072 Simon Undeutsch",
+  "parent": "Anna Hase (6145)",
+  "role": "mother",
+  "dates": "August 31, 1653 and November 10, 1658",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 87, scan 119; and Nr. 005, folio 75, scan 88",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1653-pausa-gall-undeutsch-widow-and-children.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1653-pausa-gall-undeutsch-widow-and-children-crop-names.jpg",
+  "words": "Galli Undeutzschen Witbe verkaufft ihren Kindern ihre Gütere ... Caspar, Hansen, Simon und Galle Undeutzschen, wie auch der Tochter Margrethen, Hansen Hadlichs Eheweibe. 1658: Gallus Undeutzsch und seine Mutter Anna ... Demnach die Witbe Ihren Kindern ingesambt ihre Güterlein den 31 Augusti Ao 1653",
+  "translation": "Gall Undeutsch's widow sells her property to her children ... Caspar, Hans, Simon and Gall Undeutsch, and the daughter Margaretha, wife of Hans Hadlich. 1658: Gall Undeutsch and his mother Anna ... since the widow on August 31, 1653 [sold] her children together her property",
+  "matches": [
+   "Gall married Anna Hase about late 1612 (guardian's account, 1613)",
+   "Widow Anna in 1643 and again in her will of August 12, 1665",
+   "Her curator each time was Wolfgang Hase"
+  ],
+  "rival": "A second wife also named Anna: nothing suggests one",
+  "grade_suggested": "proven",
+  "why": "Two pages together: 1653 names the widow's children, 1658 names her and points back to that sale. Her maiden name comes from the 1613 account."
+ },
+ {
+  "child": "6157 Rebecca",
+  "parent": "Simon Nagler (12314)",
+  "role": "father",
+  "dates": "April 13, 1651; September 30 and November 21, 1652; 1615",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 32, scan 45; folio 73b, scan 99; with Nr. 003, folio 168, scan 300",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1651-pausa-wolfgang-hase-meadows-of-late-father-in-law.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1651-pausa-wolfgang-hase-meadows-of-late-father-in-law-crop-father-in-law.jpg",
+  "words": "1651: neben H. Kauffers wiesen, welche von seinem H. Schwer seel. herkommen ... neben der wiesen, welche H. Kauffers schwer seel. gewesen. 1652: ein stück Wiesen in der untern Weyda neben H. Burgermeister Simon Naglers seel. Erben und Heinrich Hasen gelegen",
+  "translation": "1651: beside the buyer's meadow, which came from his late father-in-law ... beside the meadow that belonged to the buyer's late father-in-law. 1652: a piece of meadow in the lower Weida beside the heirs of the late mayor Simon Nagler and Heinrich Hase",
+  "matches": [
+   "The 1651 meadow was also in the Weida, and was sold by Andreas Eckner. The 1652 one was sold by his son Nicol",
+   "In 1615 Simon Nagler took over a meadow \"in der Weida\" from his father's estate, together with his brother-in-law",
+   "Simon Nagler had a sister named Rebecca",
+   "The clerk writes \"Herr\" for the father-in-law, which fits a mayor",
+   "May 31, 1652: Wolfgang buys a garden strip beside \"Simon Naglers Erben\""
+  ],
+  "rival": "Any other well-off man of Pausa dead by 1651 with a meadow in the Weida. The father-in-law is not named, and in 1652 the clerk names Nagler's heirs without saying the buyer is one",
+  "grade_suggested": "possible",
+  "why": "First evidence for this link: the land fits, the first name fits, the rank fits. No page says it."
+ },
+ {
+  "child": "12290 Michael Hase",
+  "parent": "father living June 9, 1589, not named",
+  "role": "father",
+  "dates": "November 25, 1588 and June 9, 1589",
+  "place": "Pausa and Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folios 302 and 302b, scans 691 and 692; and folio 319, scan 724",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1589-pausa-simon-hase-and-his-father.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1589-pausa-simon-hase-and-his-father-crop-father.jpg",
+  "words": "1588: Simen Haesen unnd Georg Haeßen gebrudere ... Michael Haeßen sein bruder. 1589: Simon Haesen, unnd sein Vatter erschienen",
+  "translation": "1588: Simon Hase and Georg Hase, brothers ... Michael Hase, his brother. 1589: Simon Hase and his father appeared",
+  "matches": [
+   "Simon of Unterreichenau, Georg and Michael as brothers, as in 1594"
+  ],
+  "rival": "24580 Nickel Hase, on a list of 1541: not named here",
+  "grade_suggested": "unresolved",
+  "why": "Shows the father was alive in 1589, and that is all. No page gives his name, so 24580 stays as it is."
+ },
+ {
+  "child": "6156 Wolfgang Hase",
+  "parent": "father not found",
+  "role": "father",
+  "dates": "November 4, 1661 (month doubtful)",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 242 (number doubtful), scan 302",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1661-pausa-wolfgang-hase-buys-from-brother-hans.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1661-pausa-wolfgang-hase-buys-from-brother-hans-crop-brother.jpg",
+  "words": "Herrn Burgm: Wolffgang Haßens über etliche stücklein Wiesewachs von seinem bruder Hanßen Haßen und deßen Eheweib",
+  "translation": "Mayor Wolfgang Hase's purchase of some small meadows from his brother Hans Hase and Hans's wife",
+  "matches": [
+   "Mayor of Pausa",
+   "Hans's wife was Margaretha",
+   "Hans signed the page himself"
+  ],
+  "rival": "12312 Wolf Hase (tree only): not named on any page read",
+  "grade_suggested": "unresolved",
+  "why": "A brother, new to us. No father."
+ },
+ {
+  "child": "12288 Gall Undeutsch",
+  "parent": "Jobst Undeutsch (24576)",
+  "role": "father",
+  "dates": "1555 to 1607",
+  "place": "Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055, scans 212 to 226; Nr. 056, scans 174 to 193; Nr. 057, scans 183 to 191; Nr. 058, whole book; Nr. 059, scans 285 to 315",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=4b8d4e00-3f92-4ddb-a968-288f6477037f#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1605-wallengruen-gall-undeutsch-court-juror.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1605-wallengruen-gall-undeutsch-court-juror-crop-names.jpg",
+  "words": "Gerichtsgeschwornen Gallus Undeützschen vnd Hans Naglers zu Wallengrün ... den 3. Maÿ Ao. 1605",
+  "translation": "the sworn men of the court, Gallus Undeutsch and Hans Nagler of Wallengrün ... May 3, 1605",
+  "matches": [
+   "Same village and mill, following Jobst"
+  ],
+  "rival": "Paul Undeutsch, who had land at Wallengrün by 1592, and Caspar or Simon Undeutsch there in the 1550s could each be Gall's father as far as the pages go",
+  "grade_suggested": "probable",
+  "why": "No change. No page names the father of Gall and Jacob."
+ },
+ {
+  "child": "24576 Jobst Undeutsch",
+  "parent": "Veit Undeutsch",
+  "role": "father",
+  "dates": "1556 and January 14, 1558",
+  "place": "Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055, folios 251 and 252, scans 213 and 214; folio 259, scan 222; folio 153, scan 129",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1558-wallengruen-jobst-schweger-of-caspar.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony/1558-wallengruen-jobst-schweger-of-caspar-crop-schweger.jpg",
+  "words": "hatt Jobst Vnteutzsch, seinem [struck out: schweger] verkauffer Casparn vnteutzschenn die letzte friest an der ... kauffsumma",
+  "translation": "Jobst Undeutsch has [paid] his [struck out: brother-in-law] seller, Caspar Undeutsch, the last installment of the purchase price",
+  "matches": [
+   "Caspar and Melchior are named as Veit's sons in 1556. Jobst is not"
+  ],
+  "rival": "Any other Undeutsch",
+  "grade_suggested": "unresolved",
+  "why": "The struck word reads \"schweger\", an in-law. A clerk would hardly write that of a brother. It leans against Veit, but Veit had five children and only three are named."
+ }
+]

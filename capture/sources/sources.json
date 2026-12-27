@@ -10175,5 +10175,56 @@
   "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/dade-county/ed/41-9/m-t0627-00662-00826.jpg",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᒧ",
+  "name": "Pausa town books nos. 004 and 005: Gall Undeutsch's children and widow, 1653 and 1658",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004 and 005",
+  "date": "1653 to 1658",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "On August 31, 1653 Simon Undeutsch bought out a nephew's share of a small field. He is called the son of Gallus Undeutsch. The ink is badly blotted, but two readers saw \"sein Sohn Simon.\"",
+   "In 1658 Anna Undeutsch, a widow, came to court with her son Gallus. He had borrowed 50 gulden from her to build a house, and had paid back half.",
+   "Wolfgang Hase stood beside her as her guardian in court.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "3072",
+   "6144",
+   "6145",
+   "6156"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒨ",
+  "name": "Pausa town book no. 004: Wolfgang Hase's meadows, 1651",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 32",
+  "date": "April 13, 1651",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Wolfgang Hase bought two small meadows. They lay beside meadows of his own that had come from \"his late father-in-law.\"",
+   "The father-in-law isn't named.",
+   "In 1652 the heirs of Simon Nagler also had land in the same place, by one reading.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens one of the books."
+  ],
+  "people": [
+   "6156",
+   "6157",
+   "12314"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "note": "",
+  "covers": []
  }
 ]

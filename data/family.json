@@ -1645,7 +1645,7 @@
    "",
    "Simon Undeutsch",
    "1623–1683",
-   "A miller at Unterreichenau, named as the mill's owner in 1681 and 1683. A local historian gives his death as March 29, 1683. He was probably the boy Simon, son of the late Gall, who still had a guardian in 1643.",
+   "A miller at Unterreichenau, named as the mill's owner in 1681 and 1683. A local historian gives his death as March 29, 1683. As a boy he had a guardian, after his father, Gall, died in the war. In 1653 he bought out his nephew's share of a small family field.",
    0
   ],
   [
@@ -1733,7 +1733,7 @@
    "Hase",
    "Rebecca Hase",
    "1621–1673",
-   "Probably the mother of Hans Georg, and the wife of Wolfgang Hase. On her sickbed she begged him to look after their two youngest. She had died by March 1678. The family tree says she was born a Nagler. We looked for that in the court books and haven't found it.",
+   "Probably the mother of Hans Georg, and the wife of Wolfgang Hase. On her sickbed she begged him to look after their two youngest. She had died by March 1678. The family tree says she was born a Nagler. The court books don't say so, but her husband had meadows from his late father-in-law, and the Naglers had land beside them.",
    0
   ],
   [
@@ -4199,6 +4199,14 @@
   "ᒦ": [
    "1940 U.S. census, Dade County, Georgia, militia district 1129, enumeration district 41-9, household 12",
    "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ga/dade-county/ed/41-9/m-t0627-00662-00826.jpg"
+  ],
+  "ᒧ": [
+   "Pausa town books nos. 004 and 005: Gall Undeutsch's children and widow, 1653 and 1658",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat"
+  ],
+  "ᒨ": [
+   "Pausa town book no. 004: Wolfgang Hase's meadows, 1651",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat"
   ]
  },
  "REC": {
@@ -7905,11 +7913,11 @@
   ],
   "3072": [
    2,
-   "YItᐺᐻ"
+   "YItᐺᐻᒧ"
   ],
   "6144": [
    2,
-   "Xtᐻᐼᑇ"
+   "Xtᐻᐼᑇᒧ"
   ],
   "12288": [
    2,
@@ -8937,7 +8945,7 @@
   ],
   "6145": [
    2,
-   "ᐻᑇ"
+   "ᐻᑇᒧ"
   ],
   "252": [
    1,
@@ -9025,11 +9033,11 @@
   ],
   "6156": [
    3,
-   "ᑑ"
+   "ᑑᒧᒨ"
   ],
   "6157": [
    3,
-   "ᑑ"
+   "ᑑᒨ"
   ],
   "19": [
    2,
@@ -9050,6 +9058,10 @@
   "k217": [
    2,
    "ᒤᒥ"
+  ],
+  "12314": [
+   2,
+   "ᒨ"
   ]
  },
  "FD": {
@@ -13573,8 +13585,8 @@
   ],
   "3072": [
    3,
-   "Caspar's deed says he bought the mill from his brother Simon, and that their father had owned it before. It doesn't give the father's first name. Tax records name a Simon as owner in 1681 and 1683.",
-   "A record that names Caspar's father."
+   "Caspar's deed says he bought the mill from his brother Simon, and that their father had owned it before. It doesn't give the father's first name. Tax records name a Simon as owner in 1681 and 1683, and he was very likely Gall's son. The only other Undeutsch miller there, a Caspar, had died by 1678 and had no son Simon.",
+   "Caspar's baptism at Pausa, March 8, 1662, naming both parents."
   ],
   "3073": [
    1,
@@ -13592,13 +13604,13 @@
    ""
   ],
   "6144": [
-   3,
-   "The 1643 court book names Simon as a son of the late Gall, still with a guardian, which fits a birth in 1623. The guardian came from Reichenau, where Simon later had the mill. That the boy and the miller are one man is our reading.",
-   "A record that calls Simon, the miller at Unterreichenau, the son of Gall."
+   4,
+   "The 1643 court book lists \"the son Simon\" among the children of the late Gall Undeutsch. In 1653 the Pausa book has Gallus Undeutsch and \"his son Simon.\" The second page is blotted, but the first is clear.",
+   ""
   ],
   "6145": [
    3,
-   "Anna Hase was married to Gall from about 1612, and his widow in 1643 was called Anna. Simon still had a guardian then, so he was born well after the wedding. No page calls her his mother.",
+   "Anna Hase was married to Gall from about 1612, and his widow in 1643 was called Anna. In 1658 a younger Gallus calls the widow Anna his mother. Simon still had a guardian in 1643, so he was born well after the wedding. No page we've read twice calls her Simon's mother.",
    "A record that names Simon's mother."
   ],
   "6146": [
@@ -13672,9 +13684,9 @@
    "A record that names Wolfgang's mother."
   ],
   "12314": [
-   1,
-   "The online tree says Rebecca was a Nagler and gives no source. We looked in the Pausa court books and found no page that gives her maiden name. The book that would have held Simon Nagler's estate, 1625 to 1649, isn't there.",
-   "Rebecca's marriage, about 1640, or her burial in 1673, in the Pausa church books."
+   2,
+   "The online tree says Rebecca was a Nagler. In 1651 her husband had meadows from his late father-in-law, who isn't named. Simon Nagler's heirs had land in the same place. It fits, but it isn't proof.",
+   "Rebecca's burial, about 1673 to 1678, or her marriage, about 1640, in the Pausa church books."
   ],
   "12315": [
    1,

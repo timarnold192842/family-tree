@@ -25,3 +25,5 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 10:35 Michigan back: Alma, Arthur and Ernest each a 'son' or 'daughter' on census pages. Mabel a granddaughter in 1910 with Ernest in the house. Doubt on 38 and 39 to 19.
 - 10:20 p.m. MY MISTAKE: I reset data, capture and src and removed new images without checking whose they were. That wiped another session's uncommitted newspaper records (family-tree-bd). They have the script to redo it. Census finds applied and committed separately.
 - 10:55 Merged main (new site) and the newspaper commit. Slaton and Lee censuses added. 22 to 11 now proven. 425 people, 210 tests ok.
+- 11:15 Pausa round four back: 1653 page 'Gallus ... sein Sohn Simon'; 1651 meadow of Wolfgang Hase's late father-in-law. Needs blind reading.
+- 11:35 Pausa: 6144 to 3072 proven, 12314 to 6157 possible. Three breadth helpers out: Vogtland, Cornwall, Bay County.
