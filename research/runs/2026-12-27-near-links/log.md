@@ -16,3 +16,6 @@ Branch run/2026-12-27-near-links, from run/2026-12-27-open-ends at a618ae7. Tim 
 - 18:20 lee-1910 done: all of Bartow read, no Homer. Laura Slaton probably a Guinn: k110, k111 to be added as possible (apply6).
 - 18:24 Guinns checked and published as possible (apply6).
 - 18:24 Tim: a picture for every story. 24 have none, 47 only documents. Four helpers, story-pics/.
+- 18:36 Tim asked for another try at Barbara Bischoff (k7). Helper sent: records the family can order, Berlin address books, letters.
+- 18:43 Tim asked for parishes in Places, and faith as a circle color. Plan in docs/plan-parishes.md. Two helpers: data, and the view in its own worktree.
+- 18:46 Wikimedia's image server answered 429 to three picture helpers. One sent seven more requests before stopping. Closed for the rest of the run.
