@@ -11112,5 +11112,30 @@
   "url": "https://archive.org/details/per_juniata-sentinel-and-republican_juniata-sentinel-and-republican_1883-10-24_1/page/n1",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓓ",
+  "name": "Bay City directories, 1948 and 1952",
+  "kind": "source",
+  "publisher": "R. L. Polk and Company, on the Internet Archive",
+  "date": "1948 and 1952",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "1948, page 28: Arthur W. Arndt and Mable, 247 North Grant. He was a carpet layer at the A. G. Marion Carpet Cleaning Works.",
+   "1952, page 8: Arthur W. and Mabel R. Arndt, 226 North Farragut. He was a mechanic at the same company.",
+   "1952, the same page: Janet M. Arndt, 226 North Farragut, office secretary at the County Probation Department.",
+   "The pages list other people who may be living, so we don't show them."
+  ],
+  "people": [
+   "10",
+   "11",
+   "5"
+  ],
+  "url": "https://archive.org/details/bay-city-directory-1952/page/n27/mode/1up",
+  "note": "",
+  "covers": []
  }
 ]

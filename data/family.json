@@ -37,7 +37,7 @@
    "Janet",
    "Janet Milne Arndt",
    "1933–2011",
-   "Born in Bay City, the daughter of Arthur and Mabel Arndt. She was at Bay City Junior College in 1951 and 1952, where she helped run the Women's League. Married Norman in June 1953. She traveled the world with him and taught science at her church preschool.",
+   "Born in Bay City, the daughter of Arthur and Mabel Arndt. She was at Bay City Junior College in 1951 and 1952, where she helped run the Women's League. Married Norman in June 1953. She traveled the world with him and taught science at her church preschool. In 1952 she was an office secretary at the county probation department.",
    1
   ],
   [
@@ -77,7 +77,7 @@
    "Arthur",
    "Arthur Walter Arndt",
    "1901–1979",
-   "Father of Janet, named in her obituary and in his wife's. The 1950 census finds him in Bay City with his wife Mabel and three daughters, Janet among them. His middle name and dates come from the tree. In 1929 he worked at Schmidt Tire Shop on North Water Street, by a typed copy of the city directory.",
+   "Father of Janet, named in her obituary and in his wife's. The 1950 census finds him in Bay City with his wife Mabel and three daughters, Janet among them. His middle name and dates come from the tree. In 1929 he worked at Schmidt Tire Shop on North Water Street, by a typed copy of the city directory. By 1948 he was laying carpet for a carpet cleaning company, and in 1952 he was its mechanic.",
    1
   ],
   [
@@ -125,7 +125,7 @@
    "Arnold",
    "John Michael Arnold",
    "1868–1955",
-   "Born June 27, 1868, in Salzburg, Michigan. Farmer, township treasurer and township clerk. The 1896 atlas shows his 70 acres beside his father-in-law's farm. It also has a portrait captioned \"John Arnold, Monitor,\" which may be him at 28. In 1916 he still had the same two pieces of land. His death year comes from the tree.",
+   "Born June 27, 1868, in Salzburg, Michigan. Farmer, township treasurer and township clerk. The 1896 atlas shows his 70 acres beside his father-in-law's farm. It also has a portrait captioned \"John Arnold, Monitor,\" which may be him at 28. In 1916 he still had the same two pieces of land. His death year comes from the tree. By 1919 he had 100 acres and a telephone.",
    1
   ],
   [
@@ -2423,7 +2423,7 @@
    "John T.",
    "John T. Posey",
    "born about 1811",
-   "Very likely Celia's father. He was a farmer from North Carolina. In 1860 he had land worth $4,000 at Cassville, the county seat, a few houses from the president of a Baptist college. In 1864 he was on the militia roll, a farmer of 54 with an old shotgun and a horse. Union troops burned the town that November. In 1870 he was farming near Cartersville, and the census shows no property. In 1880 he was back at Cassville, 70 and paralyzed. His name comes from Celia's gravestone listing.",
+   "Very likely Celia's father. He was a farmer from North Carolina. In 1860 he had land worth $4,000 at Cassville, the county seat, a few houses from the president of a Baptist college. In 1864 he was on the militia roll, a farmer of 54 with an old shotgun and a horse. Union troops burned the town that November. In 1870 he was farming near Cartersville, and the census shows no property. In 1880 he was back at Cassville, 70 and paralyzed. His name comes from Celia's gravestone listing. We don't know his parents. One guess is Benjamin Posey and Rachel Williamson of Henderson County, North Carolina, who married in 1802 by a local history. In 1850 John had a small Benjamin and a baby Rachel, and a Sarah Williamson lived next door. No page names a son John.",
    1
   ],
   [
@@ -2495,7 +2495,7 @@
    "Crow",
    "Peter Crow",
    "born 1800 to 1810",
-   "Possibly Margaret's father. He was in Rabun County, Georgia, in 1840, and Margaret was born in that county. A Peter Crow married a Nancy Countryman in Habersham County, next door, on December 9, 1830. By 1850 Nancy Crow was the head of her own house.",
+   "Possibly Margaret's father. He was in Rabun County, Georgia, in 1840, and Margaret was born in that county. A Peter Crow married a Nancy Countryman in Habersham County, next door, on December 9, 1830. By 1850 Nancy Crow was the head of her own house. A Peter Y. Crow of Rabun County drew a lot in the Cherokee land lottery of the early 1830s. He may be the same man.",
    1
   ],
   [
@@ -4463,6 +4463,10 @@
   "ᓒ": [
    "Juniata Sentinel and Republican, Mifflintown, Pennsylvania, October 24, 1883, page 2, copied from the Chattanooga Times",
    "https://archive.org/details/per_juniata-sentinel-and-republican_juniata-sentinel-and-republican_1883-10-24_1/page/n1"
+  ],
+  "ᓓ": [
+   "Bay City directories, 1948 and 1952",
+   "https://archive.org/details/bay-city-directory-1952/page/n27/mode/1up"
   ]
  },
  "REC": {
@@ -7853,7 +7857,7 @@
   ],
   "5": [
    3,
-   "anᒜᒴ"
+   "anᒜᒴᓓ"
   ],
   "6": [
    3,
@@ -7873,11 +7877,11 @@
   ],
   "10": [
    2,
-   "aytᑔᑢᒜ"
+   "aytᑔᑢᒜᓓ"
   ],
   "11": [
    2,
-   "aytᑤᒜᒝ"
+   "aytᑤᒜᒝᓓ"
   ],
   "12": [
    3,

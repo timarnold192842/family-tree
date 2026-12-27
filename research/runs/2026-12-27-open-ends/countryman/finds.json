@@ -1,0 +1,42 @@
+[
+ {
+  "child": "k98",
+  "parent": "Benjamin Posey",
+  "role": "father",
+  "dates": "married 1802; probably dead by 1840",
+  "place": "Mills River, Henderson County, North Carolina",
+  "source": "Sadie Smathers Patton, The Story of Henderson County (Asheville, 1947), pp. 38 and 65; with the 1850 U.S. census, Cass County, Georgia, dwellings 1129 and 1130, and the 1840 U.S. census, Henderson County, North Carolina, reel 362, frame 312",
+  "url": "https://archive.org/details/storyofhenderson00patt",
+  "image": "1947-book-henderson-county-p65.jpg",
+  "crop": "1947-book-henderson-county-p65-crop.jpg",
+  "words": "Benjamin, one of his three sons, married Rachel, the second daughter of Elijah Williamson, in 1802, and they settled in the Mills River Valley, where their ten children formed the Posey family of Henderson County.",
+  "translation": "",
+  "matches": [
+   "John Posey was born in North Carolina about 1809 to 1811",
+   "His children in 1850 include Benjamin, 2, and Rachel, 6 months",
+   "Sarah Williamson, 47, born North Carolina, lived next door in 1850"
+  ],
+  "rival": "Any other North Carolina Posey, including Benjamin's brothers Humphrey and one not named in the book. No John Posey seen in Henderson, Buncombe, Macon or Cherokee County in 1840.",
+  "grade_suggested": "unresolved",
+  "why": "No page names John as a son. Common first names and one neighbor. A lead to an estate search, not for the tree."
+ },
+ {
+  "child": "k98",
+  "parent": "Rachel Williamson",
+  "role": "mother",
+  "dates": "born about 1780 to 1790",
+  "place": "Mills River, Henderson County, North Carolina",
+  "source": "1840 U.S. census, Henderson County, North Carolina, reel 362, frame 312; Patton (1947), pp. 38 and 65",
+  "url": "https://archive.org/details/populationsc18400362unit/page/n311",
+  "image": "1840-henderson-nc-census-poseys.jpg",
+  "crop": "1840-henderson-nc-census-poseys-crop.jpg",
+  "words": "[Rac]hel(?) Posey: 2 males 15 to 20, 2 females 20 to 30, 1 female 50 to 60",
+  "translation": "",
+  "matches": [
+   "Same reasons as for Benjamin Posey"
+  ],
+  "rival": "See Benjamin Posey",
+  "grade_suggested": "unresolved",
+  "why": "First name read from its last three letters, in very faint ink. The census gives no relationship and no John."
+ }
+]

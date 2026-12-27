@@ -17,3 +17,6 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 09:47 pausa done: 6158 to 12317 may be proven (1624), Fabian Düntzsch new (1618). Blind reading and muehltroff started.
 - 09:52 12317 Rebecca Nagler proven after a blind reading, Fabian Düntzsch (24614) added as probable, story 1624 (apply6).
 - 10:04 klan done: McKaigs were Powell's neighbors in 1870; 1883 clipping on Sevier Powell's daughter. Outcome of the case not found. Built (apply7). Erwin started.
+- 10:13 countryman done: nothing for the tree, a Posey lead. Started cornwall (Q30).
+- 10:15 places done: 21 pictures and two Arndt homes added (apply8).
+- 10:16 undeutsch-print done: Anna Seusel named by her son in 1614; Anna, wife of Hans Nagler, new (possible); Luther 1522.
