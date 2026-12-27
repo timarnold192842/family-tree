@@ -4543,6 +4543,10 @@
   "ᓞ": [
    "1830 U.S. census, Hall County, Georgia, sheet 72, line 3. Internet Archive",
    "https://archive.org/details/populationsc18300018unit/page/n143"
+  ],
+  "ᓟ": [
+   "1900 U.S. census, Merritt Township, Bay County, Michigan, families 281 and 282, lines 72 to 75. Internet Archive",
+   "https://archive.org/details/12thcensusofpopu701unit/page/n875/mode/1up"
   ]
  },
  "REC": {
@@ -8565,11 +8569,11 @@
   ],
   "42": [
    3,
-   "ъщᓗ"
+   "ъщᓗᓟ"
   ],
   "43": [
    3,
-   "щ"
+   "щᓟ"
   ],
   "94": [
    3,
@@ -10220,7 +10224,8 @@
   "k6": [
    1945,
    1958,
-   1988
+   1988,
+   1981
   ],
   "k7": [
    1958,
@@ -10277,11 +10282,13 @@
   "k12": [
    1945,
    1920,
-   1936
+   1936,
+   1981
   ],
   "k13": [
    1945,
-   1988
+   1988,
+   1981
   ],
   "k24": [
    1900,
@@ -10340,13 +10347,16 @@
    1924
   ],
   "k10": [
-   1934
+   1934,
+   "1880c"
   ],
   "k20": [
-   1934
+   1934,
+   "1880c"
   ],
   "k21": [
-   1934
+   1934,
+   "1880c"
   ],
   "k15": [
    1943
@@ -10399,7 +10409,8 @@
   "k102": [
    "1864k",
    "1857k",
-   "1880a"
+   "1880a",
+   1860
   ],
   "k26": [
    1945,
@@ -10424,10 +10435,12 @@
   ],
   "k204": [
    "1857k",
-   "1880a"
+   "1880a",
+   1860
   ],
   "k205": [
-   "1857k"
+   "1857k",
+   1860
   ],
   "h22": [
    "1881b"
@@ -10538,11 +10551,13 @@
    "1784h"
   ],
   "112": [
-   "1874"
+   "1874",
+   1751
   ],
   "113": [
    "1874",
-   "1883a"
+   "1883a",
+   1751
   ],
   "98328": [
    "1506"
@@ -10589,15 +10604,18 @@
   ],
   "56": [
    "1883a",
-   1868
+   1868,
+   1751
   ],
   "57": [
    "1883a",
-   1868
+   1868,
+   1751
   ],
   "28": [
    "1883a",
-   1868
+   1868,
+   1751
   ],
   "230": [
    1831,
@@ -10652,7 +10670,8 @@
    1910
   ],
   "10": [
-   1910
+   1910,
+   1873
   ],
   "90": [
    1929
@@ -10673,7 +10692,8 @@
    "1900d"
   ],
   "18": [
-   "1900d"
+   "1900d",
+   "1890a"
   ],
   "6152": [
    1654,
@@ -10740,6 +10760,66 @@
   ],
   "24578": [
    1596
+  ],
+  "453": [
+   1751
+  ],
+  "452": [
+   1751
+  ],
+  "226": [
+   1751
+  ],
+  "227": [
+   1751
+  ],
+  "454": [
+   1751
+  ],
+  "906": [
+   1751
+  ],
+  "907": [
+   1751
+  ],
+  "42": [
+   1873
+  ],
+  "43": [
+   1873
+  ],
+  "21": [
+   1873
+  ],
+  "20": [
+   1873
+  ],
+  "k43": [
+   "1880c"
+  ],
+  "k42": [
+   "1880c"
+  ],
+  "k86": [
+   "1880c"
+  ],
+  "k87": [
+   "1880c"
+  ],
+  "k40": [
+   "1880c"
+  ],
+  "k41": [
+   "1880c"
+  ],
+  "19": [
+   "1890a"
+  ],
+  "38": [
+   "1890a"
+  ],
+  "39": [
+   "1890a"
   ]
  },
  "DC": {
@@ -14563,24 +14643,24 @@
    "Any record that names Anna and Lovisa together as child and mother."
   ],
   "k40": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Karl and Olof together as child and father."
+   3,
+   "The index to the 1900 census lists Karl Ragnar as a son in the house of Olof August Svensson and Maria Lovisa Vennerström in Södra Råda. It's a typed index. We haven't seen the page.",
+   "Karl Ragnar's birth entry, 1889, Södra Råda."
   ],
   "k41": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Karl and Maria together as child and mother."
+   3,
+   "The index to the 1900 census lists Karl Ragnar as a son in the house of Olof August Svensson and Maria Lovisa Vennerström in Södra Råda. It's a typed index. We haven't seen the page.",
+   "Karl Ragnar's birth entry, 1889, Södra Råda."
   ],
   "k42": [
    3,
-   "They are in one household in 1910 Swedish census index: Olof Hildebrand Olsson, Östra Guttebol, Rudskoga and 1900 Swedish census index: Elin Maria, Östra Guttebol, Rudskoga, with the ages you would expect. No record says Elin was his child.",
-   "A birth or baptism entry, or a death record that names the parents."
+   "The index to the 1900 census lists Elin Maria as a daughter in the house of Olof Hildebrand Olsson and Kristina Albertina Johansson at Östra Guttebol, and in 1910 she's the oldest child there. It's a typed index. We haven't seen the page.",
+   "Elin Maria's birth entry, 1892, Visnum."
   ],
   "k43": [
    3,
-   "They are in one household in 1910 Swedish census index: Olof Hildebrand Olsson, Östra Guttebol, Rudskoga and 1900 Swedish census index: Elin Maria, Östra Guttebol, Rudskoga, with the ages you would expect. No record says Elin was her child.",
-   "A birth or baptism entry, or a death record that names the parents."
+   "The index to the 1900 census lists Elin Maria as a daughter in the house of Olof Hildebrand Olsson and Kristina Albertina Johansson at Östra Guttebol, and in 1910 she's the oldest child there. It's a typed index. We haven't seen the page.",
+   "Elin Maria's birth entry, 1892, Visnum."
   ],
   "k46": [
    2,
@@ -14628,14 +14708,14 @@
    "Callie's death certificate from 1988, naming her mother."
   ],
   "k86": [
-   2,
-   "They are in one household in 1880 Swedish census index: two girls named Kristina Albertina, Rudskoga, with the ages you would expect. No record says Kristina was his child.",
-   "Any record that names Kristina and Johan together as child and father."
+   3,
+   "The index to the 1880 census lists Kristina Albertina, born 1870, as a daughter in the house of Johan Gustaf Andersson and Sofia Lovisa Jansdotter. A soldier in the same parish had a daughter of the same name and year. Ours was called Johansson, so her father was a Johan, and the soldier was an Anders. It's a typed index.",
+   "Kristina Albertina's birth entry, 1870, Rudskoga."
   ],
   "k87": [
-   2,
-   "They are in one household in 1880 Swedish census index: two girls named Kristina Albertina, Rudskoga, with the ages you would expect. No record says Kristina was her child.",
-   "Any record that names Kristina and Sofia together as child and mother."
+   3,
+   "The index to the 1880 census lists Kristina Albertina, born 1870, as a daughter in the house of Johan Gustaf Andersson and Sofia Lovisa Jansdotter. A soldier in the same parish had a daughter of the same name and year. Ours was called Johansson, so her father was a Johan, and the soldier was an Anders. It's a typed index.",
+   "Kristina Albertina's birth entry, 1870, Rudskoga."
   ],
   "k98": [
    3,

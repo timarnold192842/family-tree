@@ -47,6 +47,6 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - [x] **Q26. (Done: not on the Internet Archive. Links on Tim's list. Two Nagler mothers found.) Undeutsch in old print.** Raab's Regesten, volume 2, and "Das Amt Plauen" (1506), if a free copy is open to us: Veit, Hans of Dröswein, Jobst.
 - [x] **Q27. (Done: no new proof.) The Erwins and McIntyres (180 to 183),** and Robert Grigg in Ontario: printed county histories and directories on the Internet Archive.
 - [x] **Q28. (Done: 21 pictures, two homes.) More pictures of places.** The Cartersville mines (U.S. Geological Survey, Professional Paper 224), the 1940 census maps of Bartow and Chattanooga, Bay City directories page by page for addresses.
-- [ ] **Q29. Stories, third batch.** What the settlers found at Frankenlust (from the 1852 and 1853 newsletters), how the Klan case ended, Mallie's 34 years at the Rebel Drive-In (22), the granddaughters go to law (23).
+- [x] **Q29. (Done: eight stories.) Stories, third batch.** What the settlers found at Frankenlust (from the 1852 and 1853 newsletters), how the Klan case ended, Mallie's 34 years at the Rebel Drive-In (22), the granddaughters go to law (23).
 - [x] **Q30. (Done: no earlier generation.) The Griggs before St Dennis.** St Austell registers in print, and the Osborne and Law marriage licence of July 27, 1721.
 - Every hour: Q12, Sweden. If the images come back, it goes to the front.

@@ -11363,5 +11363,24 @@
   "url": "https://archive.org/details/populationsc18300018unit/page/n143",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓟ",
+  "name": "1900 U.S. census, Merritt Township, Bay County, Michigan, families 281 and 282, lines 72 to 75. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1900",
+  "viewed": "December 27, 2026",
+  "doc": "1900-census-zoellman-as-selwin-merritt",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   42,
+   43
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n875/mode/1up",
+  "note": "",
+  "covers": []
  }
 ]

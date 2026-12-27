@@ -459,6 +459,54 @@
   },
   "1596": {
    "docs": []
+  },
+  "1751": {
+   "docs": [
+    "1751-12-05-baptism-anna-maria-barth",
+    "1756-03-20-baptism-christoph-kircher",
+    "1783-02-baptism-valentin-kircher",
+    "1785-03-12-baptism-josepha-dimmerling"
+   ]
+  },
+  "1860": {
+   "docs": [
+    "1860-02-06-caveat-yarborough-will",
+    "1860-01-09-guardian-angeline-yarborough",
+    "1852-05-10-will-henry-yarborough",
+    "1857-11-06-inventory-henry-yarborough"
+   ]
+  },
+  "1873": {
+   "docs": [
+    "1873-03-03-bark-marco-polo-michael-zoellmann",
+    "1900-census-zoellman-as-selwin-merritt",
+    "1910-census-arndt-merritt",
+    "1920-census-arndt-merritt"
+   ]
+  },
+  "1880c": {
+   "docs": [
+    "1880-census-index-vaglosa-rudskoga-andersson",
+    "1900-census-index-guttebol-rudskoga-olsson",
+    "1900-census-index-sodra-rada-svensson",
+    "1930-census-index-haga-amneharad-olsson"
+   ]
+  },
+  "1890a": {
+   "docs": [
+    "1890-06-20-ship-rhein-mathilde-ferdinand",
+    "1900-census-draves-beaver",
+    "1910-census-draves-kraft-beaver",
+    "1920-census-draves-matilda"
+   ]
+  },
+  "1981": {
+   "docs": [
+    "1997-12-24-obituary-mollie-lee",
+    "1997-12-24-death-notice-mollie-lee",
+    "1950-03-31-census-dade-lee",
+    "1968-01-02-obituary-robert-lee"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

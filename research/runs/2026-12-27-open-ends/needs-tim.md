@@ -40,3 +40,6 @@ The list from last night still stands: `../2026-12-26-keystones/needs-tim.md`. N
 
 - **Newton Powell's death certificate, Texas, October 10, 1910, Texarkana, Bowie County.** FamilySearch, "Texas Deaths, 1890-1976", or Ancestry. Who was his father? If it says Lewis Powell, that helps show who Pete's father was (k52 to k104).
 - **Slaton estates and marriages, Alabama:** DeKalb and Jackson Counties, 1830 to 1845, Elisha or Susan Slaton or Slayton, with the heirs named. And DeKalb County, June 1849 to June 1850: Benjamin F. Slaton and Jane.
+
+- **Kelly's family, a question:** which Rebel Drive-In was it, what did Mallie do there, and when did she start? Her obituary says she retired in 1981 after 34 years, but in 1950 the census has her with no job.
+- **Bartow County courthouse or Georgia Archives:** the Superior Court case of 1860, Yarborough against Jones, over Henry Yarborough's will. Why did the granddaughters sue, and who won?

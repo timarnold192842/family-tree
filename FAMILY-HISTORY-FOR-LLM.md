@@ -315,14 +315,14 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - What would settle it: Any record that names Florentine and Michael together as child and father.
   - Exact dates: Apr 14, 1826 to Jan 27, 1910
   - Tree entries (unchecked): BIRT 14 Apr 1826 Gross Leistenau, West Prussia; RESI 1894 Bay, Michigan, USA; DEAT 27 Jan 1910 Saginaw County, MI, USA; BURI no date Reese, Tuscola County, Michigan, United States of America
-  - Sources: Michigan death certificate: Michael Zoellman, 1910 <https://michigan.access.preservica.com/uncategorized/IO_ee546843-02cd-421f-a7fd-bac89476ea3c/>; Michigan death certificate: Amalie Schmidt, 1934 <https://michigan.access.preservica.com/uncategorized/IO_6d2898d9-ecd5-4248-b31d-83884d1db68e/>; Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157, numbers 178 and 179. National Archives microfilm M237, reel 372. Internet Archive <https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up>
+  - Sources: Michigan death certificate: Michael Zoellman, 1910 <https://michigan.access.preservica.com/uncategorized/IO_ee546843-02cd-421f-a7fd-bac89476ea3c/>; Michigan death certificate: Amalie Schmidt, 1934 <https://michigan.access.preservica.com/uncategorized/IO_6d2898d9-ecd5-4248-b31d-83884d1db68e/>; Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157, numbers 178 and 179. National Archives microfilm M237, reel 372. Internet Archive <https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up>; 1900 U.S. census, Merritt Township, Bay County, Michigan, families 281 and 282, lines 72 to 75. Internet Archive <https://archive.org/details/12thcensusofpopu701unit/page/n875/mode/1up>
   - Records cited on Ancestry: Find a Grave index; Germany, Select Births and Baptisms, 1558-1898; Michigan, Death Records, 1867-1950; Michigan, Death Records, 1897-1920; Michigan, State Census, 1894; New York Passenger Lists, 1820-1957
 - **43. Susanna Maschke** (Tim's great-great-great-grandmother; 1828–1910; documented; LINK POSSIBLE). Mother of Florentine. The tree says she and Michael married in Gollub, West Prussia, in 1851, and died within a week of each other in January 1910. A daughter's death certificate confirms the couple.
   - Why that grade: Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.
   - What would settle it: Any record that names Florentine and Susanna together as child and mother.
   - Exact dates: Oct 9, 1828 to Jan 22, 1910
   - Tree entries (unchecked): BIRT 9  oct 1828 Germany; DEAT 22  jan 1910 Merritt Township, Bay, MI, USA
-  - Sources: Michigan death certificate: Amalie Schmidt, 1934 <https://michigan.access.preservica.com/uncategorized/IO_6d2898d9-ecd5-4248-b31d-83884d1db68e/>
+  - Sources: Michigan death certificate: Amalie Schmidt, 1934 <https://michigan.access.preservica.com/uncategorized/IO_6d2898d9-ecd5-4248-b31d-83884d1db68e/>; 1900 U.S. census, Merritt Township, Bay County, Michigan, families 281 and 282, lines 72 to 75. Internet Archive <https://archive.org/details/12thcensusofpopu701unit/page/n875/mode/1up>
   - Records cited on Ancestry: Germany, Select Births and Baptisms, 1558-1898; Michigan, Death Records, 1867-1950; Michigan, Death Records, 1897-1920
 - **44. William M. Grigg** (Tim's great-great-great-grandfather; 1841–1929; documented; LINK PROVEN (not yet checked by a person)). Father of Ernest. His death certificate gives his birthday as September 30, 1841, and the tree says he was born in St Dennis, Cornwall. We ordered the only St Dennis birth we could find for a William Grigg that year, and it's a different boy, the son of Richard Grigg and Grace Roach, born in April. No record of our William's own birth has turned up. The 1880 census has him farming in Merritt Township at 39. His older children were born in Canada and the younger ones in Michigan, so the family moved around 1871 to 1874. The 1896 atlas shows his 40 acres in Merritt Township, and probably his portrait. His gravestone is in Pine Ridge Cemetery. His own death certificate says he was born in Canada and doesn't name his mother. The son who gave the details didn't know his grandfather's first name either. He died at 87 of influenza that turned into pneumonia.
   - Buried (proven): Pine Ridge Cemetery, Bay City, Michigan, United States. Source: Michigan death certificate: William Grigg, 1929
@@ -2068,21 +2068,21 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: They are in one household in 1890 Swedish census index: Anna Maria, Svinö, Husby, with the ages you would expect. No record says Anna was her child.
   - What would settle it: Any record that names Anna and Lovisa together as child and mother.
   - Sources: 1890 Swedish census, Svinö, Husby (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Anna+Maria&Fodelsear=1877&Fodelseforsamling=Husby&Hemforsamling=Husby&AvanceradSok=False&postid=Folk_104109822&tab=post#tab>
-- **k40. Olof August Svensson** (Kelly's great-great-great-grandfather; born 1854; partly documented; LINK POSSIBLE). Born in Södra Råda, Sweden, where he owned a farm in 1900. His son took the name Olsson, from Olof.
-  - Why that grade: Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.
-  - What would settle it: Any record that names Karl and Olof together as child and father.
+- **k40. Olof August Svensson** (Kelly's great-great-great-grandfather; born 1854; partly documented; LINK PROBABLE). Born in Södra Råda, Sweden, where he owned a farm in 1900. His son took the name Olsson, from Olof.
+  - Why that grade: The index to the 1900 census lists Karl Ragnar as a son in the house of Olof August Svensson and Maria Lovisa Vennerström in Södra Råda. It's a typed index. We haven't seen the page.
+  - What would settle it: Karl Ragnar's birth entry, 1889, Södra Råda.
   - Sources: 1900 Swedish census, Södra Råda (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Karl+Ragnar&Fodelseforsamling=S%C3%B6dra+R%C3%A5da&AvanceradSok=False&page=8&postid=Folk_111980905&tab=post#tab>
-- **k41. Maria Lovisa Vennerström** (Kelly's great-great-great-grandmother; born 1852; partly documented; LINK POSSIBLE). Born in Varnum, Sweden. In 1900 she and Olof had six children at home in Södra Råda.
-  - Why that grade: Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.
-  - What would settle it: Any record that names Karl and Maria together as child and mother.
+- **k41. Maria Lovisa Vennerström** (Kelly's great-great-great-grandmother; born 1852; partly documented; LINK PROBABLE). Born in Varnum, Sweden. In 1900 she and Olof had six children at home in Södra Råda.
+  - Why that grade: The index to the 1900 census lists Karl Ragnar as a son in the house of Olof August Svensson and Maria Lovisa Vennerström in Södra Råda. It's a typed index. We haven't seen the page.
+  - What would settle it: Karl Ragnar's birth entry, 1889, Södra Råda.
   - Sources: 1900 Swedish census, Södra Råda (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Karl+Ragnar&Fodelseforsamling=S%C3%B6dra+R%C3%A5da&AvanceradSok=False&page=8&postid=Folk_111980905&tab=post#tab>
 - **k42. Olof Hildebrand Olsson** (Kelly's great-great-great-grandfather; born 1865; documented; LINK PROBABLE). Born in Rudskoga, Sweden. At 15 he was a farmhand at Vålunda, in the next parish. In 1900 he was a tenant farmer at Östra Guttebol, and by 1910 he owned a farm there. Elin's oldest boy was christened Nils Ragnvald Hildebrand, so the name went on.
-  - Why that grade: They are in one household in 1910 Swedish census index: Olof Hildebrand Olsson, Östra Guttebol, Rudskoga and 1900 Swedish census index: Elin Maria, Östra Guttebol, Rudskoga, with the ages you would expect. No record says Elin was his child.
-  - What would settle it: A birth or baptism entry, or a death record that names the parents.
+  - Why that grade: The index to the 1900 census lists Elin Maria as a daughter in the house of Olof Hildebrand Olsson and Kristina Albertina Johansson at Östra Guttebol, and in 1910 she's the oldest child there. It's a typed index. We haven't seen the page.
+  - What would settle it: Elin Maria's birth entry, 1892, Visnum.
   - Sources: 1900 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Elin+Maria&Fodelsear=1892&Fodelseforsamling=Visnum&AvanceradSok=False&postid=Folk_108701098&tab=post#tab>; 1910 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Olof+Hildebrand&Fodelsear=1865&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_126653442&tab=post#tab>
 - **k43. Kristina Albertina Johansson** (Kelly's great-great-great-grandmother; born 1870; documented; LINK PROBABLE). Born in Rudskoga, Sweden. In 1880 she was 10 and living at Väglösa with her parents. In 1910 she and Olof had six children at home, from Elin, 18, to Torsten, two.
-  - Why that grade: They are in one household in 1910 Swedish census index: Olof Hildebrand Olsson, Östra Guttebol, Rudskoga and 1900 Swedish census index: Elin Maria, Östra Guttebol, Rudskoga, with the ages you would expect. No record says Elin was her child.
-  - What would settle it: A birth or baptism entry, or a death record that names the parents.
+  - Why that grade: The index to the 1900 census lists Elin Maria as a daughter in the house of Olof Hildebrand Olsson and Kristina Albertina Johansson at Östra Guttebol, and in 1910 she's the oldest child there. It's a typed index. We haven't seen the page.
+  - What would settle it: Elin Maria's birth entry, 1892, Visnum.
   - Sources: 1900 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Elin+Maria&Fodelsear=1892&Fodelseforsamling=Visnum&AvanceradSok=False&postid=Folk_108701098&tab=post#tab>; 1910 Swedish census, Östra Guttebol, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Olof+Hildebrand&Fodelsear=1865&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_126653442&tab=post#tab>; 1880 Swedish census, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Kristina+Albertina&Fodelsear=1870&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_119241805&tab=post#tab>
 - **k46. Nils Johan Svensson** (Kelly's great-great-great-grandfather; born 1844; partly documented; LINK POSSIBLE). Born in Låstad, Sweden. In 1910 he was a shoe worker in Mariestad, at 66, with his daughter and baby granddaughter living in his home.
   - Why that grade: They are in one household in 1910 Swedish census index: Rut Asta Kristina, Mariestad, with the ages you would expect. No record says Gunhilda was his child.
@@ -2135,13 +2135,13 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 
 ### Kelly's side, generation 6
 
-- **k86. Johan Gustaf Andersson** (Kelly's 4x great-grandfather; born 1835; partly documented; LINK POSSIBLE). Born in Rudskoga, Sweden. In 1880 he owned a farm at Väglösa.
-  - Why that grade: They are in one household in 1880 Swedish census index: two girls named Kristina Albertina, Rudskoga, with the ages you would expect. No record says Kristina was his child.
-  - What would settle it: Any record that names Kristina and Johan together as child and father.
+- **k86. Johan Gustaf Andersson** (Kelly's 4x great-grandfather; born 1835; partly documented; LINK PROBABLE). Born in Rudskoga, Sweden. In 1880 he owned a farm at Väglösa.
+  - Why that grade: The index to the 1880 census lists Kristina Albertina, born 1870, as a daughter in the house of Johan Gustaf Andersson and Sofia Lovisa Jansdotter. A soldier in the same parish had a daughter of the same name and year. Ours was called Johansson, so her father was a Johan, and the soldier was an Anders. It's a typed index.
+  - What would settle it: Kristina Albertina's birth entry, 1870, Rudskoga.
   - Sources: 1880 Swedish census, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Kristina+Albertina&Fodelsear=1870&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_119241805&tab=post#tab>
-- **k87. Sofia Lovisa Jansdotter** (Kelly's 4x great-grandmother; born 1833; partly documented; LINK POSSIBLE). Born in Rudskoga, Sweden. In 1880 she and Johan Gustaf had three children at home: Johan Emil, 20, Kristina, 10, and Carl Gustaf, seven.
-  - Why that grade: They are in one household in 1880 Swedish census index: two girls named Kristina Albertina, Rudskoga, with the ages you would expect. No record says Kristina was her child.
-  - What would settle it: Any record that names Kristina and Sofia together as child and mother.
+- **k87. Sofia Lovisa Jansdotter** (Kelly's 4x great-grandmother; born 1833; partly documented; LINK PROBABLE). Born in Rudskoga, Sweden. In 1880 she and Johan Gustaf had three children at home: Johan Emil, 20, Kristina, 10, and Carl Gustaf, seven.
+  - Why that grade: The index to the 1880 census lists Kristina Albertina, born 1870, as a daughter in the house of Johan Gustaf Andersson and Sofia Lovisa Jansdotter. A soldier in the same parish had a daughter of the same name and year. Ours was called Johansson, so her father was a Johan, and the soldier was an Anders. It's a typed index.
+  - What would settle it: Kristina Albertina's birth entry, 1870, Rudskoga.
   - Sources: 1880 Swedish census, Rudskoga (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Kristina+Albertina&Fodelsear=1870&Fodelseforsamling=Rudskoga&AvanceradSok=False&postid=Folk_119241805&tab=post#tab>
 - **k98. John T. Posey** (Kelly's 4x great-grandfather; born about 1811; partly documented; LINK PROBABLE). Very likely Celia's father. He was a farmer from North Carolina. In 1860 he had land worth $4,000 at Cassville, the county seat, a few houses from the president of a Baptist college. In 1864 he was on the militia roll, a farmer of 54 with an old shotgun and a horse. Union troops burned the town that November. In 1870 he was farming near Cartersville, and the census shows no property. In 1880 he was back at Cassville, 70 and paralyzed. His name comes from Celia's gravestone listing. We don't know his parents. One guess is Benjamin Posey and Rachel Williamson of Henderson County, North Carolina, who married in 1802 by a local history. In 1850 John had a small Benjamin and a baby Rachel, and a Sarah Williamson lived next door. No page names a son John.
   - Why that grade: Celia is in their household in 1860 and 1870 at the right ages. Nothing states the relationship, and we haven't found her birth or marriage record.
@@ -2393,6 +2393,25 @@ He died in December 1737. The children fell out over the money, and a court had 
 Source: Kai Hering in the Erdachsenkurier <https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf>, March 2025 (in German). Our Simon was born in 1707. The article doesn't give the buyer's birth year, so the match is very likely but not proven.
 
 
+### 1751: Ask who held the baby
+
+In December 1751 a girl was baptized at Dammersbach, a village near Fulda. Her godmother, Anna Maria Jul, had married and lived some way off, near Eiterfeld. She wasn't there, so a young woman of the village, Dorothea Schelhammer, held the baby for her. The baby still got the godmother's name: Anna Maria.
+
+It wasn't a one-off. We have twelve baptisms from this part of the family, over 124 years. Every one of the twelve children has the godparent's name.
+
+Christoph Kircher, in 1756, had Christoph Streng. Christoph's son Johann Valentin, in 1783, had another Johann Valentin Kircher, a single man, perhaps an uncle. A blacksmith's daughter in Horas in 1785 was Maria Josepha, after Maria Josepha Götz. She married Valentin.
+
+In 1784 a mason's boy in Fulda was named Franz Wilhelm for Franz Wilhelm Arnd, a joiner. He became a mason too. A sister four years older was Anna Catharina, like her godmother. His son was Adolph, and the godfather was Adolph König. Adolph's wife was Maria Anna Reiz, and hers was Maria Anna Halbleib.
+
+They had Alexander Wilhelm in 1868, after the mother's brother. Johann Paul came in 1872 and lived a month, Lioba in 1873, and Barbara Therese in 1875. Barbara Therese's godmother was a widow, Barbara Theresia Fischer. That was very probably her grandmother.
+
+So we look for the godparents now. If a child in these books has a name we don't expect, there was probably somebody standing at the font who had it first.
+
+It wasn't only this family. On the page with Barbara Therese, in 1875, every child who had a godparent shares at least one name with them. One boy had two godfathers, a Nikolaus and a Johann Adam. He was baptized Johann Adam Nikolaus.
+
+Source: Baptism books of Marbach, Margretenhaun, Fulda town and Fulda cathedral, 1751 to 1875, on Matricula (in Latin and German)
+
+
 ### 1754: The Arnolds before Michigan
 
 Kevin's tree follows the Arnolds back to Höfstetten, a small village in Bavaria. It has a church record, dated 1754, of Sebastian Arnold marrying Eva Kraft. Their son Johann Conrad was later in Neuendettelsau, a few miles south, and his grandson John G. was born there in 1828.
@@ -2413,7 +2432,7 @@ Source: Kevin Arnold's Ancestry tree; report on the Höfstetten farmhouse <https
 
 In 1777 someone wrote down every household in Grünwald, a village in Pomerania that's now in Poland. On farm number 24 was Erdmann Pommerening, who worked half a farm for the local lord. He had three children at home: Christian, 14, Hans Jürgen, 7, and Maria Elisabeth, 15. Even his grain was counted, with the winter crop already in the ground.
 
-Later, probably in 1813, someone wrote Christian's name beside the farm. The boy on the list had become the farmer. His son August emigrated to Michigan, where he died at 89, and August's daughter Matilda married Herman Draves.
+Later, probably in 1813, someone wrote Christian's name beside the farm. The boy on the list had become the farmer. His son August emigrated to Michigan, where he died at 89. The family's online tree makes our Matilda Draves his daughter, and for a while so did we. She probably wasn't (see 1890), so farm number 24 may belong to another family's story.
 
 Source: The 1777 list <https://www.pommerscher-greif.de/wp-content/uploads/2023/08/glasenapp1777.pdf>, page 9, and a study of the farm owners <https://www.pommerscher-greif.de/wp-content/uploads/2023/08/Hofbesitzer_Gruenewald_1813.pdf>, both from the Pomeranian genealogy society (in German)
 
@@ -2580,6 +2599,23 @@ Ten years later the war was over and so was slavery. George was a farm hand with
 Source: Henry's will <https://www.familysearch.org/ark:/61903/3:1:3QS7-893R-68C5> and inventory <https://www.familysearch.org/ark:/61903/3:1:3QS7-L93R-6W5B>, the court minutes <https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-RS3S-W> and the 1870 census <https://www.ancestry.com/search/collections/7163/records/3596742>. Some of the names are hard to read. For the lawyers, see the New Georgia Encyclopedia on Wofford <https://www.georgiaencyclopedia.org/articles/history-archaeology/w-t-wofford-1824-1884> and the Etowah Valley Historical Society on Akin <https://evhsonline.org/?p=3455>. Nothing says outright that Lewis and Robert Yarber were the men on the list.
 
 
+### 1860: The granddaughters go to law
+
+This was a fight over an estate, and most of what we know was in that estate was people. When Henry Yarborough died in Cass County, Georgia, in 1857, he was holding 23 people in slavery: Caroline and her child, Jerry, Hannah, Lewis, Louisa, Julia, Lucinda, Eliza, Oliver, Frank, Hulda, Wesley, Sarah and her child, Harvey, Mary, Burrell, Sam, Harriet and her child, Nace and Bob. The will he'd made in 1852 also names Amanda. She isn't on the list, and we don't know why.
+
+The will gave everything to his wife, Agnes, for her life. After that, most of it went to his three sons. His daughter Mary was dead, and her husband was to get nothing more. Her two girls, Angeline and Elizabeth, were to have $700 between them, and it was to be raised by selling property. Seven hundred dollars was the price the neighbors had put on Julia.
+
+In November 1857 the will went through court without an objection. In January 1860 Andrew J. Jones came to court. He had just been made Angeline's guardian, and his wife was probably Elizabeth. He made the brothers, George and John, prove the will all over again.
+
+Their lawyers were James Milner, whom Henry had named in the will as an executor, and Warren Akin, who had just run for governor. The other side had W. T. Wofford, later a Confederate general. On February 6 everyone agreed to send the case up to the Superior Court.
+
+There the trail stops. Agnes was still living in 1870, when she was 89. Slavery had ended by then, and nobody could be sold to pay the girls. Nothing we've read asks what Hannah or Julia or any of the others knew about the case.
+
+A will could be proved quickly, on the word of one or two witnesses, or 'in solemn form,' with the family called in and the witnesses questioned. The girls' side asked for the second kind. The court had the will itself unpinned from one witness's written answers so it could be sent to another, Jonathan D. Phillips.
+
+Source: Henry Yarborough's will of 1852, the inventory of 1857, and the Court of Ordinary minutes for January and February 1860, Cass County, Georgia; 1870 census, Bartow County
+
+
 ### 1864: Before and after the war
 
 In 1860 John Posey had a farm worth $4,000 at Cassville, Georgia. It was the county seat, with two colleges, and the president of one of them lived a few houses away. John's daughter Celia, we think, was five.
@@ -2653,6 +2689,23 @@ The Union army came through this part of Georgia in 1864, on the way to Atlanta,
 Source: 1870 and 1880 censuses, Bartow County, Georgia; 1853 marriage license; James M. Countryman's 1932 death certificate
 
 
+### 1873: First the father and the boy
+
+Michael Zoellmann got to New York from Bremen on March 3, 1873, on the bark Marco Polo. He was a laborer, almost 47, in steerage. The next name on the list is Andres, 16, with the same surname. There is no wife with them, and no daughters.
+
+They seem to have come later that year. By the family tree Florentine, who was 14, left Hamburg at the end of August. The census says Susanna, who was probably her mother, came in 1873 too. We haven't seen the list with their names.
+
+A young man named Carl Arndt had come from Brandenburg the year before. The tree says he and Florentine married in October 1875, when she was 16. They had 12 children on their farm in Merritt Township, Michigan, and in 1910 nine were living. The youngest, Arthur, was 9. He was Janet Arndt's father.
+
+The old couple lived close by. In 1900 a census taker wrote them down as Michel and Jozanna Selwin, married 49 years, with a Henry Zallman next door. That's three spellings of what is probably one name, on two lines and a ship's list. Henry was born in August 1856, so he'd have been 16 in March 1873. He may be the boy from the ship.
+
+Michael died on January 27, 1910, at 83. The certificate says widowed. By the tree Susanna had died only five days before him.
+
+The 1900 census asked immigrants what year they came and couples how long they had been married. That is how the 'Selwins' were found: the name is wrong, but April 1826 and 1873 are right.
+
+Source: Passenger list, New York, March 3, 1873; 1900 and 1910 censuses, Merritt Township, Michigan; Michael's 1910 death certificate. Florentine's sailing, the wedding and Susanna's death are from the family tree
+
+
 ### 1874: House 661
 
 The mason Franz Wilhelm Fischer lived at number 661 on Eichsfeld street in Fulda. He and his first wife, Barbara Krah, had five children there. Philipp lived a day. Johann Adam lived nine. Then came twins, and one of them was gone by spring.
@@ -2690,6 +2743,23 @@ He had land in both places, so either house could have answered the door. We can
 Source: 1880 census, West Bay City and Monitor Township, Bay County, Michigan; History of Bay County (1905), page 681
 
 
+### 1880: Two girls called Kristina Albertina
+
+In 1880 two girls of about ten in the parish of Rudskoga, in Sweden, had the same name, Kristina Albertina. One lived at Väglösa, on a farm her father owned. He was Johan Gustaf Andersson. The other was the daughter of a soldier, Anders Gustaf Refsten.
+
+Twenty years later one of them was the wife of Olof Hildebrand Olsson, a tenant farmer at Östra Guttebol. Which one? Her last name says. She was a Johansson, so her father was a Johan. The soldier's girl would have been an Andersson.
+
+By 1910 Olof owned a farm at Guttebol, and there were six children. Elin, the oldest, was 18 and single. The next May she had a son. He was christened Nils Ragnvald Hildebrand, with a name from her father.
+
+We haven't found when Elin married. Her husband, Karl Ragnar, was the son of a farm owner at Finntorp, in Södra Råda, called Olof August Svensson. A Svensson's son didn't have to be a Svensson. His father was an Olof, so he was an Olsson. Elin was an Olsson too, from a different Olof.
+
+They moved to Amnehärad in 1912, with the baby. In 1930 they had six children at home. This time nobody switched. When Nils married in 1934 he was still an Olsson. He was Britta's father.
+
+In these Swedish pages the older people have a last name made from the father's first name. Kelly's family has the change on both sides: the Olssons kept Olsson, and the Johanssons in Husby became Annestrand (stories 1910 and 1924).
+
+Source: Swedish censuses of 1880, 1900, 1910 and 1930, from the National Archives' typed index. We haven't seen the handwritten pages
+
+
 ### 1883: The butcher of Teltow
 
 Friedrich Undeutsch was a master butcher in Teltow, just outside Berlin. His father, Louis, had been a master tailor in the city. By 1883 Louis had died, and Friedrich's mother, Charlotte, had married again. She was living in Berlin as Mrs. Hennig. Friedrich died in Berlin's royal hospital, the Charité, at a quarter to two in the morning on July 17, 1883. He was 34. He left his wife, Rosa, and his son Karl was not quite eight. Karl grew up to be a metalworker, and Karl's son would leave for America.
@@ -2709,7 +2779,7 @@ Maria Anna died on December 18, of meningitis. She was 36, and the baby was not 
 
 All three are in the same parish book, with the same house number each time. It had taken sixteen weeks.
 
-Their son Alexander was 15. He'd had a sister named Lioba, who would have been ten. We don't know who took the children in. Their grandmother on the Fischer side had died the May before, in 1883. Eight years later Alexander was an assistant brakeman in Frankfurt, and he signed his name in the marriage book. He was Jossy's grandfather.
+Their son Alexander was 15. He had a sister named Lioba, who was ten. A note beside her baptism says she lived until 1906. We don't know who took the children in. Their grandmother on the Fischer side had died the May before, in 1883. Eight years later Alexander was an assistant brakeman in Frankfurt, and he signed his name in the marriage book. He was Jossy's grandfather.
 
 Source: Deaths in Fulda cathedral parish, 1883 and 1884, and the marriage of 1892
 
@@ -2732,6 +2802,25 @@ Source: The New York Times, September 19, 1883, page 2; Juniata Sentinel and Rep
 John Michael Arnold married Maria Kolb, Thomas's daughter, on May 1, 1890. By 1896 the couple's land sat right beside her father's farm. His father gave the couple 30 acres, which became part of a 70-acre farm in Monitor Township. Neighbors elected John township treasurer in 1892, and nobody ran against him the next year. In 1894 his friends got him appointed census taker without telling him. He then served six years as township clerk. A serious accident in 1899 cost him some of his hearing.
 
 Source: History of Bay County (1905), page 681, and the 1896 county atlas. See the farms, then and now
+
+
+### 1890: Which year did you come?
+
+Every ten years a census taker came to the Draves farm in Beaver Township, Michigan, and asked Matilda when she had come to America. In 1900 the answer was 1891. In 1910 it was 1893. In 1920 it was 1887.
+
+A ship may know better. The Rhein reached Baltimore from Bremen on June 20, 1890. Number 317 on the list is Mathilde "Pommranning," 22, a servant. Matilda's maiden name is Pomerening, by the family tree, and she was born in November 1867. So she was 22 that June.
+
+Number 318 is Ferdinand, 50, a laborer, with the same surname. He could be her father, or an uncle. She was in second saloon and he was in steerage, but that may not mean much, since at least two other servant women were in second saloon too. The list has both Pommrannings going to Baltimore. On another sheet is a Hermann Pomerening, 25. He was going to Michigan.
+
+There was a Herman Pommering in Bay City, the right age. He told one census he came in 1887 and another 1891.
+
+The tree had given her other parents, August and Wilhelmine. But their Matilda was 17 in 1880, and ours was 12. So we've lost a line that went back to a farm list of 1777, and we have a man of 50 on a ship instead.
+
+Matilda married Herman Draves about 1895. If that record names Ferdinand, we'll know.
+
+A year of arrival in the census is somebody's memory, and the form doesn't say whose. It could be her husband's answer, or a child's. A ship's list was made at the time, but it doesn't say who was related to whom.
+
+Source: Passenger list of the Rhein, Baltimore, June 20, 1890; 1880, 1900, 1910 and 1920 censuses. Her maiden name is only in the family tree. We don't know that the girl on the ship is Matilda
 
 
 ### 1896: A face for William Grigg?
@@ -3086,6 +3175,23 @@ Helen Frances Smith came to Texas during the war and took a degree in botany at 
 He ran the agricultural economics department there from 1961 to 1990 and advised governments on both sides of the Atlantic. She taught Portuguese for the Peace Corps, and at ninety-four published a translation of a Brazilian poet made with her daughter. He died in 2015, she in 2023, at ninety-nine.
 
 Source: Jimmye's obituary <https://www.legacy.com/us/obituaries/tucson/name/jimmye-hillman-obituary?id=8974067>, 2015; Helen's obituary <https://www.legacy.com/us/obituaries/tucson/name/helen-hillman-obituary?id=53988289>, 2024; Center for the Art of Translation <https://www.catranslation.org/person/helen-hillman/>
+
+
+### 1981: Thirty-four years at the Rebel Drive-In
+
+When Mallie Lee died in December 1997, the Chattanooga papers gave her job a line of its own. She had retired from the Rebel Drive-In in 1981, after 34 years.
+
+Count back and she started about 1947. But the census has something else to say. In the spring of 1950 the Lees lived on top of Lookout Mountain, in Georgia. Mallie was 33 and had six children at home, from 13 down to 1. The form says she was keeping house. Did she do any other work last week? No. Was she looking for work? No. Did she have a job? No.
+
+So maybe the 34 years weren't all in a row, or she started later and the family counted generously. Or she had a few hours at the drive-in and nobody told the census taker.
+
+Two more children came, eight in all. On December 30, 1967, her husband, Robert, died by suicide in the county jail in Chattanooga. She was 51. Two of their sons were overseas: Bob with the Air Force in Germany, and James with the Army in Vietnam. If the paper is right about 1981, she kept working for 13 more years, until she was 64.
+
+She lived to 81. James had died before her. She left seven children, 22 grandchildren and 25 great-grandchildren. The papers call her Mollie. Her stone says Mallie, the name we use.
+
+The 1950 census asked everyone 14 and over what they had done most of the week before. Keeping house was one of the answers. A woman who said it was then asked three more questions about work. Those are the three times Mallie's line says no.
+
+Source: Chattanooga Free Press and Chattanooga Times, December 24, 1997; 1950 census, Dade County, Georgia; Chattanooga News-Free Press, January 2, 1968, and Robert's death certificate. We don't know which Rebel Drive-In it was
 
 
 ### 1985: The brother in the obituary
@@ -4766,7 +4872,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
   - Not sure: The page gives no ages. The 1880 census has J. S. and Mary Countryman in the same county six months later, at the right ages.
 - `documents/1880-census-slayton-dade-county.jpg` (Census, 1880; people k54, k55, k108, k109): **John and Laura, next door to Benjamin**. John Slayton, 24, was farming in Dade County, Georgia, with his wife Laura, 19, and a baby called Puddie. Next door were Benjamin Slayton, 71, and his wife Jane, 67. Benjamin was born in Georgia and Jane in Tennessee, just where John said his parents were born. Source: 1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362 <https://archive.org/details/10thcensus0142unit> U.S. census. Public record. Film of the National Archives, on the Internet Archive.
   - Not sure: The page doesn't say how the two houses were related. In 1900 and 1920 John's mother is put down as born in Alabama, not Tennessee.
-- `documents/1880-census-pomerening-ecorse.jpg` (Census, 1880; people 19, 38, 39): **A Matilda Pomerening who may not be ours**. August Pomerening, 55, was farming at Ecorse, near Detroit, in 1880. He had a daughter Matilda, 17. Our Matilda was born in November 1867, so she would have been 12, and she said she came to America in the 1890s. Source: 1880 U.S. census, Ecorse, Wayne County, Michigan, family 331 <https://archive.org/details/10thcensus0609unit> U.S. census. Public record. Film of the National Archives, on the Internet Archive.
+- `documents/1880-census-pomerening-ecorse.jpg` (Census, 1880; people 19, 38, 39): **A Matilda Pomerening who may not be ours**. August Pomerening, 55, was farming at Ecorse, near Detroit, in 1880. He had a daughter Matilda, 17. Our Matilda was born in November 1867, so she would have been 12, and she told three censuses that she came to America in 1887, 1891 or 1893. Source: 1880 U.S. census, Ecorse, Wayne County, Michigan, family 331 <https://archive.org/details/10thcensus0609unit> U.S. census. Public record. Film of the National Archives, on the Internet Archive.
   - Not sure: The wife's name looks like Phillomen, not Wilhelmine.
 - `documents/1880-01-14-settlement-andrew-w-countryman.jpg` (Estate settlement, 1880-01-14; people k100): **The heirs in Arkansas**. Andrew W. Countryman moved from Georgia to Arkansas and died there by 1867. This settles his estate and names his children: Mary Coverston, Henry J. Countryman and Martha D. Bullard. John F. isn't one of them, and neither are his children. So Andrew W. wasn't John F.'s father. It also says that Andrew Countryman, who had been in charge of the estate, "is now deceased." Source: Final settlement, estate of Andrew W. Countryman, Bartow County, Georgia, January 14, 1880. Returns 1879 to 1883, pages 120 to 122 <https://www.familysearch.org/ark:/61903/3:1:3QSQ-G93R-84VT> Public record. Scan saved from FamilySearch by Tim.
 - `documents/1880-06-census-powell-walker-county.jpg` (Census, 1880-06; people k52): **Pete and Florida Powell before Edward was born**. In June 1880 a Powell, 41, was farming in Walker County, Georgia, with his wife Florida, 31, a daughter Nancy, 13, and a son of 2 whose name looks like Crick. In 1900 Pete and Florida had a son Cricket, born in March 1878. So this is very likely the same couple. Source: 1880 U.S. census, Walker County, Georgia, enumeration district 183, page 35, dwelling 316 <https://archive.org/details/10thcensus0169unit> U.S. census. Public record. Film of the National Archives, on the Internet Archive.
@@ -4894,6 +5000,9 @@ Some of those answers are in archives. The best ones are probably in a drawer at
 - `documents/1900-census-pomaranky-homer.jpg` (Census, 1900; people 38, 39): **August and Minnie Pomaranky with their son**. August, born in 1825, and his wife Minnie, born in May 1835, live with their son Edward. All three came to America in 1874. August and Minnie had been married 50 years, and all six of her children were living. Source: 1900 U.S. census, Homer Township, Midland County, Michigan (T623, roll 732) <https://archive.org/details/12thcensusofpopu732unit/page/n94/mode/1up> U.S. government record, public domain.
 - `documents/1900-census-kraft-caroline-beaver.jpg` (Census, 1900; people 37): **Caroline Kraft, first head, then wife**. Caroline Kraft, 56, comes first in the house, and "Farmer" is written for her work and then crossed out. Under the correction in the next box, "Head" seems to have been changed to "Wife." Below her is her husband of two years, and a daughter whose surname looks like Draves. Caroline had borne eight children, and four were living. Source: 1900 U.S. census, Beaver Township, Bay County, Michigan, family 152 (T623) <https://archive.org/details/12thcensusofpopu701unit/page/n620/mode/1up> U.S. government record, public domain.
   - Not sure: The page is very dark. The husband's first name and the daughter's can't be read for sure.
+- `documents/1900-census-zoellman-as-selwin-merritt.jpg` (Census, 1900; people 42, 43): **The Zoellmans, written down as Selwin**. In 1900 a census taker in Merritt Township wrote "Selwin" for a farmer called Michel and his wife, Jozanna. They were very likely Michael and Susanna Zoellman. He was born in April 1826 and came in 1873, and both fit. Jozanna said she had borne six children, and three were living. Next door was Henry Zallman, born in August 1856. Source: 1900 U.S. census, Merritt Township, Bay County, Michigan, families 281 and 282, lines 72 to 75. Internet Archive <https://archive.org/details/12thcensusofpopu701unit/page/n875/mode/1up> U.S. census. Public record. Film of the National Archives, on the Internet Archive.
+  - Original: 72 Selwin Michel, head, Apr 1826, 74, married 49 years, Germany, 1873, farmer 73 Jozanna, wife, Oct 1829, 70, 6 children, 3 living, 1873 74 Zallman Henry, head, Aug 1856, 43, Germany, 1873, farmer 75 Henrietta, wife, Apr 1862, 38, 1881
+  - Not sure: Selwin isn't Zoellman, so this rests on the first names, his birth month and year, the year they came and the place. The Arndts were five houses on.
 - `documents/1900-01-15-birth-wilhelm-undeutsch-erfurt-108.jpg` (Birth record, 1900-01-15; people 12, 24, 25): **Wilhelm Undeutsch is born in Erfurt**. Karl Undeutsch, a journeyman locksmith, went to the registry office to report the birth of his son. The boy was born at home three days earlier. Karl signed at the bottom. Source: Erfurt birth register (Geburtsregister), main register A, 1900, no. 108, recorded January 15, 1900. Image supplied by the family.  Supplied by the family; reuse terms not recorded
   - Original: Haupt-Register. Nr. 108. Erfurt am 15. Januar 1900. Vor dem unterzeichneten Standesbeamten erschien heute, der Persönlichkeit nach auf Grund der Eheschließungs-Bescheinigung anerkannt, der Schlossergeselle Karl Gustav Alexander Undeutsch, wohnhaft in Erfurt, Thalstraße 4, evangelischer Religion, und zeigte an, daß von der Dorothea Marie Undeutsch geborenen Lätsch, seiner Ehefrau, evangelischer Religion, wohnhaft bei ihm, zu Erfurt in seiner Wohnung am zwölften Januar des Jahres tausend neunhundert Nachmittags um ein ein viertel Uhr ein Knabe geboren worden sei und daß das Kind die Vornamen „Karl Wilhelm“ erhalten habe. Vorgelesen, genehmigt und unterschrieben. Karl Undeutsch Der Standesbeamte. In Vertretung: Przygode.
   - English: Main register. No. 108. Erfurt, January 15, 1900. Before the undersigned registrar there appeared today the journeyman locksmith Karl Gustav Alexander Undeutsch, his identity accepted on the basis of his marriage certificate, living in Erfurt at Thalstraße 4, of the Protestant religion. He reported that Dorothea Marie Undeutsch, born Lätsch, his wife, of the Protestant religion, living with him, gave birth to a boy in Erfurt, in his home, on January 12, 1900, at a quarter past one in the afternoon, and that the child was given the first names "Karl Wilhelm." Read aloud, approved and signed. Karl Undeutsch The registrar. Deputy: Przygode.
@@ -5247,7 +5356,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
 - `documents/1950-bay-city-fillmore-farragut-grant-crop.jpg` (Map, 1950; picture of a place, not a relative): **The East Side: Fillmore, Farragut and Grant**. Ernest Grigg lived on Fillmore Place, right of center. Arthur and Mabel Arndt were at 247 North Grant in 1948 and 226 North Farragut in 1952. No house numbers are shown. Source: City of Bay City map, marked for the 1950 census. National Archives <https://nara-1950-census.s3.us-east-2.amazonaws.com/census-maps-highres/Michigan/Bay/15-a2-005-02752.jpg> Public domain: made for the U.S. government. The storage folder has no licence line of its own
 - `documents/1950-bay-city-central-high-pine-ridge-crop.jpg` (Map, 1950; picture of a place, not a relative): **Central High School and Pine Ridge Cemetery**. Central High School is on Columbus Avenue. A few blocks east is Pine Ridge Cemetery, where William and Martha Grigg are buried. Source: City of Bay City map, marked for the 1950 census. National Archives <https://nara-1950-census.s3.us-east-2.amazonaws.com/census-maps-highres/Michigan/Bay/15-a2-005-02752.jpg> Public domain: made for the U.S. government. The storage folder has no licence line of its own
   - Not sure: We have no record yet that Norman or Janet went to Central High.
-- `documents/1950-03-31-census-dade-lee.jpg` (Census, 1950-03-31; people k6, k12, k13): **Bobby Lee, 13, on Lookout Mountain**. Bob Lee at 13, the oldest of six, on the Scenic Highway on top of Lookout Mountain. His father drove a lumber truck for a sawmill, 48 hours that week. Source: 1950 U.S. census, New Salem, Dade County, Georgia, enumeration district 41-10, sheet 1, lines 9 to 16. National Archives <https://www.ancestry.com/search/collections/62308/records/126405850> U.S. federal record, public domain. Scan saved from Ancestry by Tim.
+- `documents/1950-03-31-census-dade-lee.jpg` (Census, 1950-03-31; people k6, k12, k13): **Bobby Lee, 13, on Lookout Mountain**. Bob Lee at 13, the oldest of six, on the Scenic Highway on top of Lookout Mountain. His father drove a lumber truck for a sawmill, 48 hours that week. Mallie, 33, was keeping house. The form says she did no other work that week and had no job, though her obituary has her starting at a drive-in about 1947. Source: 1950 U.S. census, New Salem, Dade County, Georgia, enumeration district 41-10, sheet 1, lines 9 to 16. National Archives <https://www.ancestry.com/search/collections/62308/records/126405850> U.S. federal record, public domain. Scan saved from Ancestry by Tim.
 - `documents/1950-04-11-census-dade-powell.jpg` (Census, 1950-04-11; people k27, k55): **Callie Powell and her neighbors**. Callie Powell, 61 and widowed, lived on Cane Springs Road with her son Carol and his family. This page calls her Callie S. Next door was Laura Slaton, 89, with her daughter and grandson. Laura was Callie's mother. Robert and Mallie Lee were on another page of the same county. Source: 1950 U.S. census, Dade County, Georgia, enumeration district 41-9, sheet 11, lines 2 to 15. National Archives <https://www.ancestry.com/search/collections/62308/records/127052979> U.S. federal record, public domain. Scan saved from Ancestry by Tim.
 - `documents/1950-04-13-census-werstler-champaign.jpg` (Census, 1950-04-13; people h12, h13, h6): **Back from Arizona**. William J. Werstler is a florist in Champaign again, and his son James W., 23 and single, works with him, 88 hours a week each. John, 16, and Edna are at home too. John was picked for extra questions, and one answer is that he lived in Pima County, Arizona, a year ago. That is Tucson. Source: 1950 census, Champaign, Champaign County, Illinois, district 10-19, sheet 16, dwelling 181. National Archives  Public record. Digital image supplied by the family.
   - Not sure: Several answers are wrong. William was born in Kolomea, not Ohio, and John's obituary says he was born in Rochester, New York, not Minnesota. The notes that came with this scan missed that John and Edna belong to this household, and read James as married.

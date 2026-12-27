@@ -2916,7 +2916,7 @@
   "date": "1950-03-31",
   "title": "Bobby Lee, 13, on Lookout Mountain",
   "kind": "Census",
-  "text": "Bob Lee at 13, the oldest of six, on the Scenic Highway on top of Lookout Mountain. His father drove a lumber truck for a sawmill, 48 hours that week.",
+  "text": "Bob Lee at 13, the oldest of six, on the Scenic Highway on top of Lookout Mountain. His father drove a lumber truck for a sawmill, 48 hours that week. Mallie, 33, was keeping house. The form says she did no other work that week and had no job, though her obituary has her starting at a drive-in about 1947.",
   "people": [
    "k6",
    "k12",
@@ -9751,7 +9751,7 @@
   "date": "1880",
   "title": "A Matilda Pomerening who may not be ours",
   "kind": "Census",
-  "text": "August Pomerening, 55, was farming at Ecorse, near Detroit, in 1880. He had a daughter Matilda, 17. Our Matilda was born in November 1867, so she would have been 12, and she said she came to America in the 1890s.",
+  "text": "August Pomerening, 55, was farming at Ecorse, near Detroit, in 1880. He had a daughter Matilda, 17. Our Matilda was born in November 1867, so she would have been 12, and she told three censuses that she came to America in 1887, 1891 or 1893.",
   "people": [
    "19",
    "38",
@@ -11289,5 +11289,41 @@
   "original": "Lewis R Powell: males, 3 under 5, 1 of 5 to 10, 1 of 20 to 30. Females, 1 of 10 to 15, 1 of 20 to 30",
   "english": "",
   "unsure": "His ages don't agree. This page makes him born after 1800, and the 1850 census about 1792."
+ },
+ {
+  "file": "1900-census-zoellman-as-selwin-merritt.jpg",
+  "date": "1900",
+  "title": "The Zoellmans, written down as Selwin",
+  "kind": "Census",
+  "text": "In 1900 a census taker in Merritt Township wrote \"Selwin\" for a farmer called Michel and his wife, Jozanna. They were very likely Michael and Susanna Zoellman. He was born in April 1826 and came in 1873, and both fit. Jozanna said she had borne six children, and three were living. Next door was Henry Zallman, born in August 1856.",
+  "people": [
+   42,
+   43
+  ],
+  "place": "Merritt Township, Bay County, Michigan",
+  "source": "1900 U.S. census, Merritt Township, Bay County, Michigan, families 281 and 282, lines 72 to 75. Internet Archive",
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n875/mode/1up",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Michel and Jozanna",
+    "note": "Married 49 years. Both came in 1873.",
+    "x": 0.155,
+    "y": 0.0,
+    "w": 0.795,
+    "h": 0.36
+   },
+   {
+    "label": "Henry Zallman",
+    "note": "Next door.",
+    "x": 0.155,
+    "y": 0.36,
+    "w": 0.795,
+    "h": 0.24
+   }
+  ],
+  "original": "72 Selwin Michel, head, Apr 1826, 74, married 49 years, Germany, 1873, farmer\n73 Jozanna, wife, Oct 1829, 70, 6 children, 3 living, 1873\n74 Zallman Henry, head, Aug 1856, 43, Germany, 1873, farmer\n75 Henrietta, wife, Apr 1862, 38, 1881",
+  "english": "",
+  "unsure": "Selwin isn't Zoellman, so this rests on the first names, his birth month and year, the year they came and the place. The Arndts were five houses on."
  }
 ]
