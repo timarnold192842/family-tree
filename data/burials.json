@@ -87,12 +87,12 @@
  "k27": {
   "cemetery": "Miller Cemetery",
   "place": "Rising Fawn, Georgia, United States",
-  "lat": 34.7581,
-  "lon": -85.5327,
-  "precision": "town",
+  "lat": 34.73215,
+  "lon": -85.51159,
+  "precision": "cemetery",
   "sure": "probable",
   "source": "ᒠ",
-  "note": "From her obituary. The pin is on the town, not the cemetery."
+  "note": "From her obituary."
  },
  "44": {
   "cemetery": "Pine Ridge Cemetery",
