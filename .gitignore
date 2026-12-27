@@ -22,3 +22,7 @@ research/runs/2026-12-26-keystones/saxony*/*.jpg
 research/runs/2026-12-26-keystones/saxony*/*.png
 research/runs/2026-12-26-keystones/*/private/
 research/runs/2026-12-26-keystones/south/1940-book-*.jpg
+# whole yearbook pages (classmates who may be living), a photo we can't show, and very large map sheets
+research/runs/2026-12-26-keystones/photos-america/pages/
+research/runs/2026-12-26-keystones/photos-europe/2022-pausa-museum-board-five-mills.jpg
+research/runs/2026-12-26-keystones/photos-south/*-whole.jpg

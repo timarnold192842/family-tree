@@ -10340,5 +10340,187 @@
   "url": "https://www.txgenwebcounties.org/clay/cemeteries/Bellevue.html",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᒮ",
+  "name": "The Beacon, 1950, page 98. Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "fall 1949",
+  "viewed": "December 26, 2026",
+  "doc": "1949-valparaiso-norman-arnold-freshman-team",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   4
+  ],
+  "url": "https://archive.org/details/beacon1950valp/page/n101/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒯ",
+  "name": "The Beacon, 1951, page 131. Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "fall 1950",
+  "viewed": "December 26, 2026",
+  "doc": "1950-valparaiso-norman-arnold-halfback",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   4
+  ],
+  "url": "https://archive.org/details/beacon1951valp/page/n134/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒰ",
+  "name": "The Beacon, 1951, page 165. Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1950-51 school year",
+  "viewed": "December 26, 2026",
+  "doc": "1951-valparaiso-norman-arnold-portrait",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   4
+  ],
+  "url": "https://archive.org/details/beacon1951valp/page/n168/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒱ",
+  "name": "The Beacon, 1953, page 142. Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "spring 1953",
+  "viewed": "December 26, 2026",
+  "doc": "1953-valparaiso-norman-arnold-baseball",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   4
+  ],
+  "url": "https://archive.org/details/beacon1953valp/page/n145/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒲ",
+  "name": "The Beacon, 1953, page 148. Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1953",
+  "viewed": "December 26, 2026",
+  "doc": "1953-valparaiso-norman-arnold-senior",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   4
+  ],
+  "url": "https://archive.org/details/beacon1953valp/page/n151/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒳ",
+  "name": "The Cincinnatian, 1948, page 277. Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1948",
+  "viewed": "December 26, 2026",
+  "doc": "1948-cincinnati-william-undeutsch-graduate",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   6
+  ],
+  "url": "https://archive.org/details/cincinnatian1948univ/page/n280/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒴ",
+  "name": "Crucible, 1952, Bay City Junior College. Uploaded by Delta College Archives, Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1951-52 school year",
+  "viewed": "December 26, 2026",
+  "doc": "1952-bay-city-janet-arndt-womens-league",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   5
+  ],
+  "url": "https://archive.org/details/1952crucible/page/n32/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒵ",
+  "name": "S. W. McCallie, Report on the Fossil Iron Ores of Georgia, Bulletin 17, Geological Survey of Georgia, 1908, p. 66. Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1908",
+  "viewed": "December 26, 2026",
+  "doc": "1908-rising-fawn-slaton-powell-land-page-66-crop",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k54",
+   "k52"
+  ],
+  "url": "https://archive.org/details/reportonfossilir00mccarich",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒶ",
+  "name": "Bay City Directory, 1929, page 69. Public Libraries of Saginaw, Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1929",
+  "viewed": "December 26, 2026",
+  "doc": "1929-directory-john-and-alma-arnold",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   8,
+   9
+  ],
+  "url": "https://archive.org/details/bay-city-city-directory-1929",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒷ",
+  "name": "Bay City Directory, 1929, page 171. Public Libraries of Saginaw, Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1929",
+  "viewed": "December 26, 2026",
+  "doc": "1929-directory-ernest-grigg",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   22
+  ],
+  "url": "https://archive.org/details/bay-city-city-directory-1929",
+  "note": "",
+  "covers": []
  }
 ]

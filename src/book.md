@@ -149,9 +149,15 @@ His father's old place is partly houses now. A street loops through the south ha
 
 [[4|Norman Arnold]] was a farmer's great-grandson who could play football. It got him a scholarship to Valparaiso University, in Indiana, and in 1950 his team went through the regular season without losing a game. They earned a trip to the Cigar Bowl in Tampa on New Year's Day. They lost it, 47 to 14. The whole team is in the university's Hall of Fame anyway.[^valpo]
 
+!1950-valparaiso-norman-arnold-halfback||Norman in the fall of 1950, the unbeaten season, from the college yearbook.
+
 !1960-valparaiso-university-postcard||The campus at Valparaiso on an old postcard.
 
-He graduated in 1953, and that June he married a Bay City girl, [[5|Janet Arndt]]. She was Ernest Grigg's granddaughter. Between them they had the Arnolds of Bavaria, the Pommerenings of farm number 24, and the Griggs of St Dennis.
+!1953-valparaiso-norman-arnold-senior||His senior picture, 1953.
+
+He graduated in 1953, and that June he married a Bay City girl, [[5|Janet Arndt]]. She was Ernest Grigg's granddaughter. Between them they had the Arnolds of Bavaria, the Griggs of St Dennis, and maybe the Pommerenings of farm number 24.
+
+!1952-bay-city-janet-arndt-womens-league||Janet at about 18, at Bay City Junior College.
 
 After two years in the Army, one of them in Korea, Norman joined Dow Chemical. The work took the family to Ohio and Texas, and then to Hong Kong for six years.[^norm] Hong Kong is a long way from twenty acres of wild land.
 
@@ -316,6 +322,8 @@ Theresia very probably grew up in house 395, the daughter of [[54|Michael Pultz]
 In 1923 mother and daughter sailed from Bremen to New York. They were probably following family. Susanna's older sister Mária had married a carpenter named Stefan Artner in 1917, and a couple with those names lies in St. Stephen's churchyard in Hamilton, Ohio. So do at least 26 more people from that one little town. The earliest on the list died in 1913.[^bb] There was a whole Deutschkreutz in Ohio, waiting.
 
 We don't know how Wilhelm came to hear of it. But he and Susanna married there in September 1924, by the tree's account, and their son [[6|William]] was born in October 1925.
+
+!1948-cincinnati-william-undeutsch-graduate||William at 22, graduating from the University of Cincinnati in 1948.
 
 !1915-hamilton-champion-paper-mill||The Champion paper mill in Hamilton, around 1915. It was a factory town, and there was work.
 
