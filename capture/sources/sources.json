@@ -11811,5 +11811,45 @@
   "url": "",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓴ",
+  "name": "1900 U.S. census, Portsmouth Township, Bay County, Michigan, enumeration district 57, sheet 8A, line 39. National Archives film T623, reel 702. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1900",
+  "viewed": "December 27, 2026",
+  "doc": "1900-census-emma-kleinert-portsmouth",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   23
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu702unit/page/n67/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓵ",
+  "name": "1920 U.S. census, Merritt Township, Bay County, Michigan: William and August Kleinert",
+  "kind": "source",
+  "publisher": "National Archives film T625, reel 754, on the Internet Archive",
+  "date": "1920",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "William Kleinert, 48, came in 1877, born in Berlin, father born in Berlin.",
+   "August Kleinert, 44, a widower, came in 1877, born in Berlin, father born in Berlin.",
+   "Neither page names the father."
+  ],
+  "people": [
+   "46"
+  ],
+  "url": "",
+  "note": "",
+  "covers": []
  }
 ]

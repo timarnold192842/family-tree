@@ -1,0 +1,82 @@
+[
+ {
+  "where": "46, new sentence (research/runs/2026-12-27-near-links/apply5.py)",
+  "kind": "too sure",
+  "now": "In 1920 two of his sons were down as born in Berlin, and Frederick too.",
+  "source_says": "Both 1920 pages say Berlin for the man and for his father. William is proven to be Frederick's son by his 1925 death certificate. Nothing names August's father: he is 44 in 1920, while Frederick's son August was 6 in 1880, which makes him about 46. A 1900 page has an August born July 1876. So he is probably, not certainly, the son.",
+  "source": "research/runs/2026-12-27-near-links/michigan-index/1920-merritt-kleinert-william-father-born-berlin-crop.jpg; research/runs/2026-12-27-near-links/michigan-index/1920-merritt-kleinert-august-father-born-berlin-crop.jpg; research/runs/2026-12-27-near-links/michigan-index/1900-merritt-kleinert-august-brother-fredrick-crop.jpg; capture/records/1925-03-02-death-william-kleinert.jpg; capture/records/1880-06-24-census-kleinert-family.jpg",
+  "replace_with": "In 1920 his son William, and an August who is probably another son, were both down as born in Berlin, with fathers born there too."
+ },
+ {
+  "where": "46, new sentence (research/runs/2026-12-27-near-links/apply5.py)",
+  "kind": "source missing",
+  "now": "In 1920 two of his sons were down as born in Berlin, and Frederick too.",
+  "source_says": "The pages say Berlin, but the script adds no 1920 record and no key to E['46'], so a reader can't open them.",
+  "source": "research/runs/2026-12-27-near-links/michigan-index/1920-merritt-kleinert-william-father-born-berlin.jpg; research/runs/2026-12-27-near-links/michigan-index/1920-merritt-kleinert-august-father-born-berlin.jpg",
+  "replace_with": "Keep the sentence as corrected above. Add both 1920 pages as records and put their keys on 46."
+ },
+ {
+  "where": "record 1900-census-emma-kleinert-portsmouth, caption",
+  "kind": "wrong",
+  "now": "Herman Ruterbusch, a farmer in Portsmouth Township, and his family of seven",
+  "source_says": "Lines 31 to 38 are eight people: Herman, his wife Rosa, five children and his father Carl. Seven is right only if Herman isn't counted, and it reads as if he is.",
+  "source": "research/runs/2026-12-27-near-links/michigan-index/1900-portsmouth-kleinert-emma-house-maid-crop.jpg",
+  "replace_with": "Herman Ruterbusch, a farmer in Portsmouth Township, whose family in the house came to eight"
+ },
+ {
+  "where": "record 1900-census-emma-kleinert-portsmouth, caption",
+  "kind": "source missing",
+  "now": "The age and month fit our Emma, who died in April 1908 at 26.",
+  "source_says": "True, but the match is stronger. Her death certificate gives her birth as April 3, 1882, in Michigan, with both parents born in Germany. The sentence gives only when she died, so a reader can't see what month fits.",
+  "source": "capture/records/1908-04-15-death-emma-kleinert-grigg.jpg",
+  "replace_with": "That fits our Emma: her death certificate says she was born in Michigan on April 3, 1882, to parents born in Germany."
+ },
+ {
+  "where": "record 1900-census-emma-kleinert-portsmouth, unsure",
+  "kind": "too sure",
+  "now": "Another Emma Kleinert, a year older, was at home with her widowed mother in the same township, so that isn't her.",
+  "source_says": "The other Emma was born in March 1881 to a mother born in Michigan. That shows they are two people. \"So that isn't her\" can be read as denying the maid is ours.",
+  "source": "research/runs/2026-12-27-near-links/michigan-index/1900-portsmouth-rival-emma-with-mary-b-kleinert-crop.jpg",
+  "replace_with": "Another Emma Kleinert, a year older, was at home with her widowed mother in the same township, so she and the maid are two people."
+ },
+ {
+  "where": "23, new sentence (research/runs/2026-12-27-near-links/apply5.py)",
+  "kind": "too sure",
+  "now": "In 1900, at 18, she was a live-in maid on a farm in Portsmouth Township.",
+  "source_says": "The page doesn't name the maid's parents, and the caption only says she fits. Name, birth month and year, and parents' birthplace all match, and the other Emma is ruled out, so it is very likely her.",
+  "source": "research/runs/2026-12-27-near-links/michigan-index/1900-portsmouth-kleinert-emma-house-maid-crop.jpg; capture/records/1908-04-15-death-emma-kleinert-grigg.jpg",
+  "replace_with": "In 1900 she was very probably the Emma Kleinert, 18, who was a live-in maid on a farm in Portsmouth Township."
+ },
+ {
+  "where": "23, older sentence",
+  "kind": "too sure",
+  "now": "By the tree, they married on Christmas Eve 1901, and in 1912 Ernest married again.",
+  "source_says": "The tree does say so. But the death certificate, with Ernest as informant, says she was 18 when she married. On December 24, 1901 she would have been 19. The page doesn't mention the clash.",
+  "source": "capture/records/1908-04-15-death-emma-kleinert-grigg.jpg; data/tree_facts.json",
+  "replace_with": "By the tree, they married on Christmas Eve 1901, when she was 19, but her death certificate says she married at 18. The tree has Ernest marrying again in 1912."
+ },
+ {
+  "where": "46, older sentence",
+  "kind": "too sure",
+  "now": "The 1896 atlas shows his 40 acres, with a house.",
+  "source_says": "The map has 40 acres for Frederick Kleinert, with a black square at the edge that our own record calls a building, and another 40 for \"Frederich Kleinhart\". Both were William Kleinert's in 1916, and the Places map (data/land.json) counts both as Frederick's.",
+  "source": "capture/records/1896-map-merritt-kleinert-section-17.jpg; capture/records/1916-map-merritt-kleinert-section-17.jpg",
+  "replace_with": "The 1896 atlas shows his 40 acres, with a building, and 40 more nearby that were probably his too, under \"Kleinhart.\""
+ },
+ {
+  "where": "46, older sentence",
+  "kind": "source missing",
+  "now": "His son William, who took over the farm, died by suicide in 1925.",
+  "source_says": "The suicide is on William's death certificate, which 46 cites. Taking over the farm rests on the 1916 atlas, where both parcels are William Kleinert's. No key for it is on 46.",
+  "source": "capture/records/1916-map-merritt-kleinert-section-17.jpg",
+  "replace_with": "Keep the sentence. Add the 1916 atlas key, O, to E['46']."
+ },
+ {
+  "where": "46 and 47, GR (the reason for the grade)",
+  "kind": "wrong",
+  "now": "item 005363545_00543 names him / item 005363545_00543 names her",
+  "source_says": "Item 005363545_00543 is the 1925 death certificate of William, their son. It doesn't mention Emma. The record that ties Emma to them is her own 1908 certificate: Fred Kleinert and Rosa Showers.",
+  "source": "research/michigan-deaths.json; capture/records/1908-04-15-death-emma-kleinert-grigg.jpg",
+  "replace_with": "Emma's 1908 death certificate names him, but it was written down long after she was born. (For 47: names her.)"
+ }
+]

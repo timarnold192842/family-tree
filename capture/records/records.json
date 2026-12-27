@@ -11564,5 +11564,40 @@
   "original": "15 Arnold, Alma, head, 43, widowed, Michigan\n18 Norman, son, 8, single, Michigan, third grade",
   "english": "",
   "unsure": "Only the family's own lines are shown. Other people on the page may be living. The red line marks the cut. The page gives no house number."
+ },
+ {
+  "file": "1900-census-emma-kleinert-portsmouth.jpg",
+  "date": "1900",
+  "title": "Emma Kleinert, house maid, 18",
+  "kind": "Census",
+  "text": "In 1900 Emma Kleinert, 18, was a live-in maid for Herman Ruterbusch, a farmer in Portsmouth Township, whose family in the house came to eight. She was born in Michigan in April 1882, to parents born in Germany. That fits our Emma: her death certificate says she was born in Michigan on April 3, 1882, to parents born in Germany.",
+  "people": [
+   23
+  ],
+  "place": "Portsmouth Township, Bay County, Michigan",
+  "source": "1900 U.S. census, Portsmouth Township, Bay County, Michigan, enumeration district 57, sheet 8A, line 39. National Archives film T623, reel 702. Internet Archive",
+  "url": "https://archive.org/details/12thcensusofpopu702unit/page/n67/mode/1up",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Emma Kleinert, servant",
+    "note": "House maid, 18, born in April 1882.",
+    "x": 0.1,
+    "y": 0.925,
+    "w": 0.86,
+    "h": 0.065
+   },
+   {
+    "label": "The Ruterbusch family",
+    "note": "She worked for them and lived with them.",
+    "x": 0.05,
+    "y": 0.26,
+    "w": 0.91,
+    "h": 0.66
+   }
+  ],
+  "original": "31 Ruterbusch, Herman, head, 47, farmer\n39 Kleinert Emma, servant, Apr 1882, 18, single, Michigan; parents born in Germany; house maid",
+  "english": "",
+  "unsure": "The page doesn't name her parents. Another Emma Kleinert, a year older, was at home with her widowed mother in the same township, so she and the maid are two people."
  }
 ]

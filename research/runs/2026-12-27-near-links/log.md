@@ -10,3 +10,6 @@ Branch run/2026-12-27-near-links, from run/2026-12-27-open-ends at a618ae7. Tim 
 - 17:32 The session had ended early. Four helpers resumed, server and Sweden check restarted. Tim's-side fixes (apply3) were built but not tested; testing again.
 - 17:37 12 to 6 and 9 to 4 proven by the 1930 to 1950 censuses, read blind. The claim checker kept 8 and 13 at probable. Waiting for the tests on apply3 before applying.
 - 17:39 grigg-kin done: William's parents not proved. Anna De Graw was probably the Elizabeth Ann Griggs of an 1867 marriage. Eliza McIntosh a possible sister. Two lookups for Tim.
+- 17:59 michigan-index done: no new parent. Emma Kleinert found as a maid in 1900 (apply5 written, not run). Waiting for saxony and lee-1910.
+- 18:07 Tim: links in living memory (4 to 8 and 9, 5 to 10 and 11, 6 to 12 and 13, 7 to 14 and 15) are secure. Grades stay; no more searches. Written into AGENTS.md.
+- 18:14 Emma Kleinert checked and published (apply5).

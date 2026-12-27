@@ -77,6 +77,7 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 - **Possible:** one weak source, or a good fit that could be someone else.
 - An index or transcript is probable at best until we see the page.
 - Don't say "proven" anywhere unless `GR` says 4.
+- **In living memory: don't search for these.** Tim and the family knew these people, so the links are secure: Jossy (7) to Friedrich and Hermine (14, 15), William (6) to Wilhelm and Susanna (12, 13), Janet (5) to Arthur and Mabel (10, 11), Norman (4) to John and Alma (8, 9). Keep their grades and colors as the records have them, and don't raise a grade on this. Tim will add papers in time. Put research time and lookups for Tim on the lines behind them instead.
 
 ## Adding a find
 

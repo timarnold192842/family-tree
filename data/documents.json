@@ -5203,6 +5203,30 @@
   "u": ""
  },
  {
+  "id": "c-40d7c8",
+  "f": "documents/c-40d7c8.jpg",
+  "t": "documents/c-40d7c8.jpg",
+  "w": 1260,
+  "h": 784,
+  "d": "",
+  "y": 0,
+  "title": "1920 U.S. census, Merritt Township, Bay County, Michigan: William and August Kleinert",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "46"
+  ],
+  "place": "",
+  "src": "1920 U.S. census, Merritt Township, Bay County, Michigan: William and August Kleinert, National Archives film T625, reel 754, on the Internet Archive, 1920",
+  "url": "",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
   "id": "c-905223",
   "f": "documents/c-905223.jpg",
   "t": "documents/c-905223.jpg",
@@ -17225,6 +17249,47 @@
   "o": "72 Selwin Michel, head, Apr 1826, 74, married 49 years, Germany, 1873, farmer\n73 Jozanna, wife, Oct 1829, 70, 6 children, 3 living, 1873\n74 Zallman Henry, head, Aug 1856, 43, Germany, 1873, farmer\n75 Henrietta, wife, Apr 1862, 38, 1881",
   "e": "",
   "u": "Selwin isn't Zoellman, so this rests on the first names, his birth month and year, the year they came and the place. The Arndts were five houses on."
+ },
+ {
+  "id": "1900-census-emma-kleinert-portsmouth",
+  "f": "documents/1900-census-emma-kleinert-portsmouth.jpg",
+  "t": "thumbs/1900-census-emma-kleinert-portsmouth.webp",
+  "w": 2200,
+  "h": 389,
+  "d": "1900",
+  "y": 1900,
+  "title": "Emma Kleinert, house maid, 18",
+  "kind": "Census",
+  "g": "Records",
+  "text": "In 1900 Emma Kleinert, 18, was a live-in maid for Herman Ruterbusch, a farmer in Portsmouth Township, whose family in the house came to eight. She was born in Michigan in April 1882, to parents born in Germany. That fits our Emma: her death certificate says she was born in Michigan on April 3, 1882, to parents born in Germany.",
+  "p": [
+   "23"
+  ],
+  "place": "Portsmouth Township, Bay County, Michigan",
+  "src": "1900 U.S. census, Portsmouth Township, Bay County, Michigan, enumeration district 57, sheet 8A, line 39. National Archives film T623, reel 702. Internet Archive",
+  "url": "https://archive.org/details/12thcensusofpopu702unit/page/n67/mode/1up",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Emma Kleinert, servant",
+    "House maid, 18, born in April 1882.",
+    0.1,
+    0.925,
+    0.86,
+    0.065
+   ],
+   [
+    "The Ruterbusch family",
+    "She worked for them and lived with them.",
+    0.05,
+    0.26,
+    0.91,
+    0.66
+   ]
+  ],
+  "o": "31 Ruterbusch, Herman, head, 47, farmer\n39 Kleinert Emma, servant, Apr 1882, 18, single, Michigan; parents born in Germany; house maid",
+  "e": "",
+  "u": "The page doesn't name her parents. Another Emma Kleinert, a year older, was at home with her widowed mother in the same township, so she and the maid are two people."
  },
  {
   "id": "1900-01-15-birth-wilhelm-undeutsch-erfurt-108",

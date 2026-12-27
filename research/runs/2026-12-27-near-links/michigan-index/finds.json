@@ -1,0 +1,46 @@
+[
+ {
+  "child": "23",
+  "parent": "Frederick Kleinert and Rosa Schauer (46, 47)",
+  "role": "father",
+  "dates": "June 1900",
+  "place": "Portsmouth Township, Bay County, Michigan",
+  "source": "1900 U.S. census, Portsmouth Township, ED 57, sheet 8A, line 39 (T623 reel 702)",
+  "url": "https://archive.org/details/12thcensusofpopu702unit/page/n67/mode/1up",
+  "image": "research/runs/2026-12-27-near-links/michigan-index/1900-portsmouth-kleinert-emma-house-maid.jpg",
+  "crop": "research/runs/2026-12-27-near-links/michigan-index/1900-portsmouth-kleinert-emma-house-maid-crop.jpg",
+  "card": "research/runs/2026-12-27-near-links/michigan-index/1900-index-card-kleinert-emma.jpg",
+  "words": "Kleinert Emma, Servant, W F, Apr 1882, 18, S, Michigan, Germany, Germany, House Maid",
+  "translation": "",
+  "matches": [
+   "born April 1882, as on her death certificate",
+   "single, before the marriage of December 1901",
+   "parents born in Germany",
+   "next township to her parents"
+  ],
+  "rival": "Emma, March 1881, at home with her mother Mary B. Kleinert, Portsmouth (reel 702, n74)",
+  "grade_suggested": "probable",
+  "why": "No change to the link. The page places her in 1900 but names no parent. The grade still rests on her death certificate."
+ },
+ {
+  "child": "Fredrick C. Kleinert (Dec 1880)",
+  "parent": "Frederick Kleinert (46)",
+  "role": "father",
+  "dates": "June 1900",
+  "place": "Merritt Township",
+  "source": "1900 U.S. census, Merritt Township, ED 54, sheet 2A, family 20, lines 8-10 (T623 reel 701)",
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n848/mode/1up",
+  "image": "research/runs/2026-12-27-near-links/michigan-index/1900-merritt-kleinert-august-brother-fredrick.jpg",
+  "crop": "research/runs/2026-12-27-near-links/michigan-index/1900-merritt-kleinert-august-brother-fredrick-crop.jpg",
+  "card": "research/runs/2026-12-27-near-links/michigan-index/1900-index-card-kleinert-august-brother-fredrick.jpg",
+  "words": "Kleinert August, Head, July 1876, 23 / Fredrick C., Brother, Dec 1880, 19, Michigan",
+  "translation": "",
+  "matches": [
+   "August, 6, is a son of Frederick and Rosa in Merritt in 1880",
+   "born in Germany, came about 1877 to 1879"
+  ],
+  "rival": "August, son of August and Mary of Portsmouth, 6 months in 1880, born in Michigan: wrong birthplace and age",
+  "grade_suggested": "probable",
+  "why": "A sideline, not an ancestor. The page states brother, not father."
+ }
+]

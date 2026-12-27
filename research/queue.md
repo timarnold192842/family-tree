@@ -56,7 +56,7 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 
 ## Round three, December 27, afternoon (run `2026-12-27-near-links`), most ancestors first
 
-- [x] **Q34. (Done: 12 to 6 and 9 to 4 proven, 8 and 13 still probable.) Wilhelm Undeutsch and Susanna Boehm to William (12, 13 to 6),** and John and Alma Arnold to Norman (8, 9 to 4): 1930, 1940 and 1950 censuses. The National Archives' own open storage has 1940 and 1950.
+- [x] **Q34. (Done: 12 to 6 and 9 to 4 proven. 8 and 13 stay probable; Tim knows them, so don't search further.) Wilhelm Undeutsch and Susanna Boehm to William (12, 13 to 6),** and John and Alma Arnold to Norman (8, 9 to 4): 1930, 1940 and 1950 censuses. The National Archives' own open storage has 1940 and 1950.
 - [x] **Q35. (Done: not proved.) William Grigg to his parents (88, 89 to 44):** the Michigan name indexes.
-- [ ] **Q36. Draves, Pomerening, Arndt, Zoellman and Kleinert** in the Michigan name indexes.
+- [x] **Q36. (Done: no new parent.) Draves, Pomerening, Arndt, Zoellman and Kleinert** in the Michigan name indexes.
 - [ ] **Q37. Borna's court books,** with Q31.
