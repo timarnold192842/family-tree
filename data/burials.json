@@ -5,9 +5,9 @@
   "lat": 29.47306,
   "lon": -98.41788,
   "precision": "cemetery",
-  "sure": "probable",
-  "source": "К",
-  "note": "Section C3, row W2, site D134."
+  "sure": "proven",
+  "source": "ᒬ",
+  "note": "Section COL-3, row W2, site D134."
  },
  "k12": {
   "cemetery": "Sulphur Springs Cemetery",
@@ -36,7 +36,8 @@
   "lon": -85.57001,
   "precision": "cemetery",
   "sure": "probable",
-  "source": "Л"
+  "source": "ᒞ",
+  "note": "Two Chattanooga papers say he was buried here in January 1985."
  },
  "k25": {
   "cemetery": "Sulphur Springs Cemetery",
@@ -44,8 +45,9 @@
   "lat": 34.69845,
   "lon": -85.57001,
   "precision": "cemetery",
-  "sure": "probable",
-  "source": "М"
+  "sure": "proven",
+  "source": "Φ",
+  "note": "Her death certificate says Sulphur Springs, Alabama. The date on it, January 1937, may be January 13. She died on December 27."
  },
  "k50": {
   "cemetery": "Live Oak Cemetery",
@@ -68,9 +70,9 @@
  "k48": {
   "cemetery": "Wofford Crossroads Baptist Church Cemetery",
   "place": "White, Georgia, United States",
-  "lat": 34.28287,
-  "lon": -84.74521,
-  "precision": "town",
+  "lat": 34.27231,
+  "lon": -84.75553,
+  "precision": "cemetery",
   "sure": "probable",
   "source": "Ђ",
   "note": "His death certificate says Cross Roads Cemetery, July 30, 1922."
@@ -78,11 +80,12 @@
  "k49": {
   "cemetery": "Wofford Crossroads Baptist Church Cemetery",
   "place": "White, Georgia, United States",
-  "lat": 34.28287,
-  "lon": -84.74521,
-  "precision": "town",
+  "lat": 34.27231,
+  "lon": -84.75553,
+  "precision": "cemetery",
   "sure": "probable",
-  "source": "Љ"
+  "source": "Љ",
+  "note": "The pin is now on the cemetery."
  },
  "k27": {
   "cemetery": "Miller Cemetery",
@@ -100,9 +103,9 @@
   "lat": 43.58882,
   "lon": -83.86371,
   "precision": "cemetery",
-  "sure": "probable",
-  "source": "l",
-  "note": "Their stones say Father and Mother."
+  "sure": "proven",
+  "source": "В",
+  "note": "Buried on January 24, 1929. His stone says Father."
  },
  "45": {
   "cemetery": "Pine Ridge Cemetery",
@@ -110,18 +113,19 @@
   "lat": 43.58882,
   "lon": -83.86371,
   "precision": "cemetery",
-  "sure": "probable",
-  "source": "l",
-  "note": "Their stones say Father and Mother."
+  "sure": "proven",
+  "source": "Г",
+  "note": "Buried on October 16, 1929. Her stone says Mother."
  },
  "90": {
   "cemetery": "Oakland Cemetery",
   "place": "Delaware, Ontario, Canada",
-  "lat": 42.913,
-  "lon": -81.415,
-  "precision": "town",
+  "lat": 42.91433,
+  "lon": -81.4215,
+  "precision": "cemetery",
   "sure": "probable",
-  "source": "7"
+  "source": "7",
+  "note": "In plot 9-1, by a list of the stones."
  },
  "27": {
   "cemetery": "St. Stephen's Cemetery",
@@ -166,9 +170,9 @@
  "716": {
   "cemetery": "St Columb Major churchyard",
   "place": "St Columb Major, Cornwall, England",
-  "lat": 50.432,
-  "lon": -4.942,
-  "precision": "town",
+  "lat": 50.43569,
+  "lon": -4.94031,
+  "precision": "cemetery",
   "sure": "possible",
   "source": "C",
   "note": "A Richard Hawken of Ruthoes was buried here on September 6, 1820, aged 84. He may be ours."
@@ -335,11 +339,12 @@
  "h36": {
   "cemetery": "Popes Chapel Cemetery",
   "place": "Tignall, Georgia, United States",
-  "lat": 33.86774,
-  "lon": -82.74084,
-  "precision": "town",
+  "lat": 33.9443,
+  "lon": -82.70662,
+  "precision": "cemetery",
   "sure": "probable",
-  "source": "ᑞ"
+  "source": "ᑞ",
+  "note": "The pin is now on the cemetery."
  },
  "h38": {
   "cemetery": "Standard family cemetery",
@@ -378,5 +383,295 @@
   "sure": "possible",
   "source": "ᑦ",
   "note": "The paper prints Metler. It may be a slip for Miller, where his wife and daughter are. The pin is on the town."
+ },
+ "4": {
+  "cemetery": "Eternal Shepherd Lutheran Church columbarium",
+  "place": "Seneca, South Carolina, United States",
+  "lat": 34.69721,
+  "lon": -82.92503,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "n",
+  "note": "His obituary says he would be entombed in the church columbarium after the service on November 28, 2014."
+ },
+ "5": {
+  "cemetery": "Eternal Shepherd Lutheran Church columbarium",
+  "place": "Seneca, South Carolina, United States",
+  "lat": 34.69721,
+  "lon": -82.92503,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "a",
+  "note": "Her obituary says she would be entombed in the church columbarium after the funeral on October 27, 2011."
+ },
+ "7": {
+  "cemetery": "Resurrection Cemetery",
+  "place": "Lewis Center, Ohio, United States",
+  "lat": 40.1984,
+  "lon": -83.01018,
+  "precision": "town",
+  "sure": "probable",
+  "source": "j",
+  "note": "Her obituary says she would be entombed here after the service on January 27, 2020."
+ },
+ "8": {
+  "cemetery": "Oak Ridge Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.61946,
+  "lon": -83.89719,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "э",
+  "note": "Buried on August 12, 1937."
+ },
+ "17": {
+  "cemetery": "Oak Ridge Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.61946,
+  "lon": -83.89719,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "k",
+  "note": "Her obituary says she would be buried here. Her son John was here already."
+ },
+ "23": {
+  "cemetery": "Seaman's Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.58944,
+  "lon": -83.8625,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "ц",
+  "note": "Buried on April 17, 1908. The clerk wrote Seamon."
+ },
+ "47": {
+  "cemetery": "Seaman's Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.58944,
+  "lon": -83.8625,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "х",
+  "note": "Buried on May 15, 1903. The certificate says Simon Cemetery, very probably this one, where her daughter Emma is."
+ },
+ "46": {
+  "cemetery": "Green Ridge Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.58828,
+  "lon": -83.86491,
+  "precision": "cemetery",
+  "sure": "possible",
+  "source": "ч",
+  "note": "Buried on May 13, 1914. The certificate says Eykemeyer Cemetery. We think that was an old name for Green Ridge, but we haven't checked it."
+ },
+ "33": {
+  "cemetery": "Fremont Cemetery",
+  "place": "Monitor Township, Michigan, United States",
+  "lat": 43.56726,
+  "lon": -83.98421,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "ы",
+  "note": "Buried on August 13, 1915. A cemetery list has her husband and her parents here too."
+ },
+ "32": {
+  "cemetery": "Fremont Cemetery",
+  "place": "Monitor Township, Michigan, United States",
+  "lat": 43.56726,
+  "lon": -83.98421,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᒩ",
+  "note": "A cemetery list has him here: August 24, 1828, to July 30, 1900."
+ },
+ "66": {
+  "cemetery": "Fremont Cemetery",
+  "place": "Monitor Township, Michigan, United States",
+  "lat": 43.56726,
+  "lon": -83.98421,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᒩ",
+  "note": "A cemetery list has George Frederick Zill here, died October 15, 1887."
+ },
+ "67": {
+  "cemetery": "Fremont Cemetery",
+  "place": "Monitor Township, Michigan, United States",
+  "lat": 43.56726,
+  "lon": -83.98421,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᒩ",
+  "note": "A cemetery list has Anna Barbara Zill here, born August 10, 1805. It says she died in November 1885. We have 1888."
+ },
+ "34": {
+  "cemetery": "A cemetery in Monitor Township",
+  "place": "Monitor Township, Michigan, United States",
+  "lat": 43.56726,
+  "lon": -83.98421,
+  "precision": "town",
+  "sure": "probable",
+  "source": "т",
+  "note": "Buried in late February 1915. The certificate says only Monitor Township, not which cemetery."
+ },
+ "35": {
+  "cemetery": "A cemetery in West Bay City",
+  "place": "West Bay City, Michigan, United States",
+  "lat": 43.61946,
+  "lon": -83.89719,
+  "precision": "town",
+  "sure": "probable",
+  "source": "у",
+  "note": "Buried on February 26, 1912. The certificate says only West Bay City. The city cemetery there was Oak Ridge, where her daughter Maria is."
+ },
+ "37": {
+  "cemetery": "A cemetery in Beaver Township",
+  "place": "Beaver Township, Michigan, United States",
+  "lat": 43.68446,
+  "lon": -84.1122,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ш",
+  "note": "Buried on March 31, 1914. The certificate says only Beaver. Beaver Township and Zion cemeteries are side by side."
+ },
+ "20": {
+  "cemetery": "Trinity Lutheran Cemetery",
+  "place": "Reese, Michigan, United States",
+  "lat": 43.4484,
+  "lon": -83.70249,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "ю",
+  "note": "Buried on December 6, 1925. The certificate says Trinity Cemetery at Reese."
+ },
+ "42": {
+  "cemetery": "Trinity Lutheran Cemetery",
+  "place": "Reese, Michigan, United States",
+  "lat": 43.4484,
+  "lon": -83.70249,
+  "precision": "cemetery",
+  "sure": "possible",
+  "source": "ъ",
+  "note": "Buried on January 30, 1910. The certificate says only Blumfield. This cemetery is in Blumfield Township, and his son-in-law Carl Arndt is here."
+ },
+ "88": {
+  "cemetery": "Christ Church Anglican Cemetery",
+  "place": "Delaware, Ontario, Canada",
+  "lat": 42.90996,
+  "lon": -81.42161,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᒪ",
+  "note": "A list of the stones has him here, plot 14-2."
+ },
+ "89": {
+  "cemetery": "Christ Church Anglican Cemetery",
+  "place": "Delaware, Ontario, Canada",
+  "lat": 42.90996,
+  "lon": -81.42161,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᒪ",
+  "note": "A list of the stones has her here, plot 14-2."
+ },
+ "91": {
+  "cemetery": "Oakland Cemetery",
+  "place": "Delaware, Ontario, Canada",
+  "lat": 42.91433,
+  "lon": -81.4215,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "7",
+  "note": "In plot 9-1, by a list of the stones."
+ },
+ "180": {
+  "cemetery": "Tiffany Cemetery",
+  "place": "Delaware, Ontario, Canada",
+  "lat": 42.913,
+  "lon": -81.415,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᒫ",
+  "note": "They are side by side, plots 4-2 and 4-3, by a list of the stones."
+ },
+ "181": {
+  "cemetery": "Tiffany Cemetery",
+  "place": "Delaware, Ontario, Canada",
+  "lat": 42.913,
+  "lon": -81.415,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᒫ",
+  "note": "They are side by side, plots 4-2 and 4-3, by a list of the stones."
+ },
+ "176": {
+  "cemetery": "St Dennis churchyard",
+  "place": "St Dennis, Cornwall, England",
+  "lat": 50.38883,
+  "lon": -4.88434,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "C",
+  "note": "Buried on August 10, 1867, aged 81."
+ },
+ "705": {
+  "cemetery": "St Dennis churchyard",
+  "place": "St Dennis, Cornwall, England",
+  "lat": 50.38883,
+  "lon": -4.88434,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "C",
+  "note": "Mary Grigg was buried here on August 6, 1818, aged 88."
+ },
+ "1408": {
+  "cemetery": "St Dennis churchyard",
+  "place": "St Dennis, Cornwall, England",
+  "lat": 50.38883,
+  "lon": -4.88434,
+  "precision": "cemetery",
+  "sure": "possible",
+  "source": "C",
+  "note": "A Robert Grigg was buried here in 1755, the year of his will."
+ },
+ "354": {
+  "cemetery": "St Stephen-in-Brannel churchyard",
+  "place": "St Stephen-in-Brannel, Cornwall, England",
+  "lat": 50.344,
+  "lon": -4.891,
+  "precision": "town",
+  "sure": "probable",
+  "source": "C",
+  "note": "Buried on January 5, 1802, three days after his will."
+ },
+ "1418": {
+  "cemetery": "St Stephen-in-Brannel churchyard",
+  "place": "St Stephen-in-Brannel, Cornwall, England",
+  "lat": 50.344,
+  "lon": -4.891,
+  "precision": "town",
+  "sure": "possible",
+  "source": "C",
+  "note": "A Francis Bullan was buried here on February 8, 1765."
+ },
+ "h84": {
+  "cemetery": "Bellevue Cemetery",
+  "place": "Bellevue, Texas, United States",
+  "lat": 33.63419,
+  "lon": -98.02405,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᒭ",
+  "note": "A list of the stones has J. M. Lindsey here, November 23, 1826, to December 21, 1915."
+ },
+ "h5": {
+  "cemetery": "A cemetery in Tucson",
+  "place": "Tucson, Arizona, United States",
+  "lat": 32.2226,
+  "lon": -110.9747,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ტ",
+  "note": "Her obituary says she would be laid beside Jimmye in Tucson. It does not name the cemetery."
  }
 }

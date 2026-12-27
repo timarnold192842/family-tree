@@ -29,3 +29,4 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 11:35 Pausa: 6144 to 3072 proven, 12314 to 6157 possible. Three breadth helpers out: Vogtland, Cornwall, Bay County.
 - 12:05 a.m. Eleven homes and addresses on the map, with Street View links. SLIP: ran 19 lookups on OpenStreetMap's Nominatim in the same step as reading its robots.txt, which closes /search to robots. Not used again. US addresses came from the Census Bureau's address service.
 - 12:25 a.m. Fourteen stories added (61 now). 'Head of the house' (Caroline Kraft, 1900) held for a second reading. Corrections: Caroline's certificate, Callie's caption, numbers of children, when the Griggs left. Graves helper back with 46.
+- 12:50 a.m. 29 new burials and 10 better (69 now), from our own death certificates and open lists. Left out: 6, h12, h18, h19, h35, h37, h144. A click list for Tim is graves/graves-for-tim.md. No stone photo with a usable licence was found.

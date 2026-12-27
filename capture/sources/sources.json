@@ -10226,5 +10226,119 @@
   "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᒩ",
+  "name": "Rose Anderson burial index, Bay County, Michigan: Fremont Cemetery",
+  "kind": "source",
+  "publisher": "Bay County MIGenWeb",
+  "date": "No date",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "A typed list of graves made by a volunteer.",
+   "John G. Arnold, August 24, 1828, to July 30, 1900, with his wife, Anna Barbara.",
+   "George Frederick Zill, died October 15, 1887.",
+   "Anna Barbara Zill, born August 10, 1805. The list says she died in November 1885. Our tree says 1888."
+  ],
+  "people": [
+   "32",
+   "33",
+   "66",
+   "67"
+  ],
+  "url": "https://bay.migenweb.org/rosebkIII_25.html",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒪ",
+  "name": "Grigg family page: burials at Christ Church, Delaware, Ontario",
+  "kind": "source",
+  "publisher": "Compiled by James Cobban",
+  "date": "No date",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Robert Grigg and Mary Ann are in plot 14-2 at Christ Church Anglican Cemetery.",
+   "He took it from a list of the stones made by the Ontario Genealogical Society.",
+   "We have not seen the list or the stones."
+  ],
+  "people": [
+   "88",
+   "89"
+  ],
+  "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=4571&lang=en-US",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒫ",
+  "name": "Erwin family page: burials at Tiffany Cemetery, Delaware, Ontario",
+  "kind": "source",
+  "publisher": "Compiled by James Cobban",
+  "date": "No date",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "George Erwin Sr. and Jane are side by side at Tiffany Cemetery, in plots 4-2 and 4-3.",
+   "He took it from a list of the stones.",
+   "We have not seen the list or the stones."
+  ],
+  "people": [
+   "180",
+   "181"
+  ],
+  "url": "https://www.jamescobban.net/FamilyTree/Person.php?idir=8670&lang=en-US",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒬ",
+  "name": "Nationwide Gravesite Locator: Robert Owen Lee",
+  "kind": "source",
+  "publisher": "U.S. Department of Veterans Affairs",
+  "date": "2020",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Robert Owen Lee is at Fort Sam Houston National Cemetery, section COL-3, row W2, site D134.",
+   "Born February 15, 1937. Died August 31, 2020."
+  ],
+  "people": [
+   "k6"
+  ],
+  "url": "https://gravelocator.cem.va.gov/",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒭ",
+  "name": "Bellevue Cemetery, Clay County, Texas: list of stones",
+  "kind": "source",
+  "publisher": "TXGenWeb",
+  "date": "No date",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "J. M. Lindsey, November 23, 1826, to December 21, 1915.",
+   "The initials and years fit James Monroe Lindsey. The list gives no first name."
+  ],
+  "people": [
+   "h84"
+  ],
+  "url": "https://www.txgenwebcounties.org/clay/cemeteries/Bellevue.html",
+  "note": "",
+  "covers": []
  }
 ]
