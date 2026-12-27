@@ -180,6 +180,8 @@ The first of them we can really meet is an old man's two sons. When [[12288|Gall
 
 Gall offered to buy the family mill. Thomas claimed it as the youngest son. The local lord doubted that Thomas could manage it alone. So they split it down the middle, half a mill each, and Thomas also got 200 gulden, two cows and a young ox.[^wall] Our line runs through Gall.
 
+He had married [[6145|Anna Hase]] about 1612. Her father, [[12290|Michael]], had died when she was young, and a guardian looked after her money. His accounts are still there. He paid ten schock to "her bridegroom, Gall Undeutsch," for the wedding, and her stepfather gave seven.[^anna13]
+
 Then the Thirty Years' War reached them. When the younger Gall died, he left half a mill, half a farm and a pile of debts. In 1643 his widow, [[6145|Anna]], told the court that in the "hard run of war" they could neither work the land nor pay. Earlier hearings had been called off because of the unrest. Four of the children had guardians. One was a boy named Simon, very likely [[3072|the Simon]] who later had the mill at Unterreichenau.[^gall43]
 
 By 1683 three Undeutsch men each had a mill along the first few miles of the Weida.[^index] One of them, [[1536|Caspar]], rented the town mill in Pausa and then bought the family's own mill from his brother for 600 gulden.[^hering]
@@ -194,6 +196,7 @@ He had six more years of fishing. He died in December 1737, and the children too
 [^hans]: The same book, [page 83](https://zs.thulb.uni-jena.de/rsc/viewer/jportal_derivate_00210893/Beilage_Mitteilungen_Plauen_1903_16_0088.tif).
 [^index]: [Index of millers in the Ore Mountains and Vogtland](https://www.muelsengrund.de/genealogie/Mueller%20und%20Muellerssoehne/u.htm), nos. 5685 to 5687, from church books.
 [^veit]: [Pausa court book no. 055](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat), folios 251, 252 and 259 (in German), Saxon State Archive.
+[^anna13]: [Pausa town book no. 003](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat), folios 19 to 23 (in German), Saxon State Archive.
 [^gall43]: [Pausa court book no. 066](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=cb6d7bf7-3336-416c-88b1-4c3321b87740#digitalisat), folios 15 and 16 (in German), Saxon State Archive.
 [^hering]: [Kai Hering in the Erdachsenkurier](https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf), March 2025 (in German). The Ancestry tree gives a different brother, Simon, as our ancestor. The sale records point to Caspar.
 
@@ -527,7 +530,7 @@ Two days later the same paper said he had died in a local hospital. We don't kno
 
 !1968-01-02-obituary-robert-lee|His son Bob|Robert's obituary, January 2, 1968. It names Bob and says where he was.
 
-Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Edward had grown up in the same county, on the farm of his father, [[k52|Pete]].[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slayton]], 71, who was probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward died the next April. In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
+Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Edward had grown up in the same county, on the farm of his father, [[k52|Pete]].[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slaton]], 71, who was very probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward died the next April. In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
 
 !1942-06-18-obituary-maude-powell-stalvey|Her mother and sisters|The county paper in June 1942. "Mrs. Robert Lee" is Mallie, and this is how we know she was a Powell.
 

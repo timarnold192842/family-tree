@@ -9411,7 +9411,7 @@
   "date": "1900",
   "title": "Edward Powell at 17, in his father's house",
   "kind": "Census",
-  "text": "Pete S. Powell, born in September 1838, owned his farm in Dade County, Georgia, with no debt on it. His son Edward, 17, worked on it as a farm laborer. Bertha, 6, is the sister who was living with Edward in 1920. Pete's wife was Florida, 49. They had been married 5 years, so she wasn't Edward's mother.",
+  "text": "Pete S. Powell, born in September 1838, owned his farm in Dade County, Georgia, with no debt on it. His son Edward, 17, worked on it as a farm laborer. Bertha, 6, is the sister who was living with Edward in 1920. Pete's wife, Florida, had borne only two children, though seven were at home. So she probably wasn't Edward's mother.",
   "people": [
    "k26",
    "k52"
@@ -9440,7 +9440,7 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "In 1920 Edward's mother is Mary, 65, a widow. She may have been an earlier wife of Pete's. We haven't found them together."
+  "unsure": "The clerk wrote that Pete and Florida had been married 35 years, then changed it to 5. They were already together in 1880. They may have parted and married again, but that's a guess. In 1910 and 1920 Edward's mother is May or Mary, a widow."
  },
  {
   "file": "1880-census-slayton-dade-county.jpg",
@@ -9528,5 +9528,100 @@
   "original": "",
   "english": "",
   "unsure": "A printed copy of the register. We haven't seen the register itself."
+ },
+ {
+  "file": "1870-06-30-census-slaton-dekalb-county.jpg",
+  "date": "1870-06-30",
+  "title": "John Slaton at 12, in Alabama",
+  "kind": "Census",
+  "text": "B. F. Slaton, 60, had a farm at Valley Head, Alabama. In the house were Jane, 48, John, 12, and Mary J., 8. He was born in Georgia and she in Tennessee, the same as Benjamin and Jane, who lived next door to John ten years later.",
+  "people": [
+   "k54",
+   "k108",
+   "k109"
+  ],
+  "place": "Valley Head, DeKalb County, Alabama",
+  "source": "1870 U.S. census, DeKalb County, Alabama, township 5 range 9, dwelling 38",
+  "url": "https://archive.org/details/populationschedu0015unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "B. F., Jane, John and Mary J.",
+    "note": "Ages 60, 48, 12 and 8.",
+    "x": 0.0213,
+    "y": 0.0375,
+    "w": 0.7021,
+    "h": 0.6875
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The 1870 census doesn't say how the people in a house were related. Jane is 48 here and 67 in 1880, so one of the ages is wrong."
+ },
+ {
+  "file": "1880-06-census-powell-walker-county.jpg",
+  "date": "1880-06",
+  "title": "Pete and Florida Powell before Edward was born",
+  "kind": "Census",
+  "text": "In June 1880 a Powell, 41, was farming in Walker County, Georgia, with his wife Florida, 31, a daughter Nancy, 13, and a son of 2 whose name looks like Crick. In 1900 Pete and Florida had a son Cricket, born in March 1878. So this is very likely the same couple.",
+  "people": [
+   "k52"
+  ],
+  "place": "Walker County, Georgia",
+  "source": "1880 U.S. census, Walker County, Georgia, enumeration district 183, page 35, dwelling 316",
+  "url": "https://archive.org/details/10thcensus0169unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "The Powell house",
+    "note": "Florida, Nancy and the little boy.",
+    "x": 0.0111,
+    "y": 0.1346,
+    "w": 0.9556,
+    "h": 0.6154
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "We can't read the father's first name. One reader saw Sever and another Levis."
+ },
+ {
+  "file": "1910-04-29-census-powell-slaton-dade-county.jpg",
+  "date": "1910-04-29",
+  "title": "Two families side by side: Powell and Slaton",
+  "kind": "Census",
+  "text": "Edward and Callie Powell had been married a year and had a baby, Maude. His mother was living with them: May, 57, a widow. She had had nine children, and seven were living. Next door were John C. and Laura Slaton, Callie's parents, married 31 years with all eight children living.",
+  "people": [
+   "k26",
+   "k27",
+   "k53",
+   "k54",
+   "k55"
+  ],
+  "place": "Dade County, Georgia",
+  "source": "1910 U.S. census, Dade County, Georgia, enumeration district 54, sheet 13A, dwellings 218 and 219",
+  "url": "https://archive.org/details/13thcensus1910po181unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "John and Laura Slaton",
+    "note": "Dwelling 218. The name is spelled Slatin.",
+    "x": -0.0222,
+    "y": 0.0353,
+    "w": 1.0,
+    "h": 0.3412
+   },
+   {
+    "label": "Edward, Callie, Maude and May",
+    "note": "Dwelling 219. May is his mother.",
+    "x": -0.0222,
+    "y": 0.4941,
+    "w": 1.0,
+    "h": 0.4824
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "Edward is put down as 23, but he was 17 in 1900 and 37 in 1920."
  }
 ]

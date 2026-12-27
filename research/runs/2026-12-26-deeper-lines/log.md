@@ -14,3 +14,6 @@ Started December 26, 2026, 6:35 p.m. Time limit 3 hours. Branch `run/2026-12-26-
 - Blind reading 1 back: agrees on Dach (Filia), Powell, Slayton, Crow counts, Bullan. New: Pete Powell's years married may be 5, not 35.
 - Blind reading 2 back: ten Saxon pages, agrees on all names and family words. No father named for Jobst.
 - Applied 19 links, built, tested 112 ok. Research brief corrected. Restricted page images kept out of git (they stay in the run folder on this computer).
+- 7:45 Saxony round two back: 384 to 768 on a page, Anna Hase's father Michael, Nagler and Seusel lines. Needs blind reading.
+- 8:05 South round two back: Florida was with Pete ('Sever') in 1870 and 1880, so not a late wife. 1870 Slaton household, 1910 Ed Powell with mother May.
+- Blind reading of 3 census pages: agrees, except Pete's 1880 first name (Levis or Sever). Name not used.

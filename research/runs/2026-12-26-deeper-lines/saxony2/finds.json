@@ -1,0 +1,226 @@
+[
+ {
+  "child": "384 Karl Heinrich Undeutsch",
+  "parent": "Simon Undeutsch (768)",
+  "role": "father",
+  "dates": "August 6, 1762 (day doubtful)",
+  "place": "Pausa and Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 015, folios 295 to 296, scans 325 and 326; with folios 376b to 378, scans 409 and 410 (October 1763)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=0139f9bd-c163-4055-a2ca-da6dfc98471e#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1762-pausa-simon-undeutsch-and-his-children.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1762-pausa-simon-undeutsch-and-his-children-crop-children.jpg",
+  "words": "Mstr: Simon Unteutzsch, Bürger und Zotz-Müller zu Unterreichenau in Vormundschafft und väterlicher Gewalt seiner Kinder 1.) Christianen Dorotheen verehel. Rothin gebh. Unteutzschin 2.) Carl Heinrich 3.) Simon 4.) Juliana Sophia und 5.) Anna Magdalena, Geschwistere derer Unteutzsche ... wie seine seel. Frau ohnlängst verstorben",
+  "translation": "Master Simon Undeutsch, citizen and Zotz miller at Unterreichenau, as guardian and father of his children: 1. Christiana Dorothea, married Roth, born Undeutsch; 2. Carl Heinrich; 3. Simon; 4. Juliana Sophia; 5. Anna Magdalena, all Undeutsch brothers and sisters ... that his late wife died not long ago",
+  "matches": [
+   "October 1763: Johann Gottlob Pickert, miller at Oberreichenau, sells the mill's town land to \"Mstr Carl Heinrich Undeutschen, Bürger und Tischlern allhier\", his future brother-in-law, who is marrying his sister Anna Sophia",
+   "cabinetmaker, Pausa, Oberreichenau mill and first wife Picker all match 384",
+   "October 17, 1763: the buyer of that mill, from the same seller, is \"Simon's eldest son\" (Nr. 045, scan 193)",
+   "the younger Simon matches the 1777 sale"
+  ],
+  "rival": "Another Carl Heinrich Undeutsch: none seen in the registers of Nr. 015 and 016",
+  "grade_suggested": "proven",
+  "why": "A page that lists him as Simon's child, joined to a deed of the next year that gives his trade and mill."
+ },
+ {
+  "child": "6145 Anna Hase",
+  "parent": "Michael Hase (12290)",
+  "role": "father",
+  "dates": "February 1613 (day unclear); also 1605, 1607, 1608, 1617",
+  "place": "Pausa and Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folios 19b to 23, scans 57 to 62; folio 177, scan 312; and Nr. 002, folio 27, scan 52",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1613-pausa-anna-hase-wife-of-gall-undeutsch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1613-pausa-anna-hase-wife-of-gall-undeutsch-crop-husband.jpg",
+  "words": "Paul Erhart, In Vormundschafft Michael Hasens nachgelaßener tochter Anna, hat Alda in beysein ihrer undt ihres ehelichen Mannes Gallen Undeutzschens Müllers unter Underreichenau, Auch in kegenwartt des Stiefvaters ... Rechnung gethan",
+  "translation": "Paul Erhart, guardian of Anna, the daughter Michael Hase left behind, gave his account here in the presence of her and her lawful husband, Gall Undeutsch, miller below Unterreichenau, and also of the stepfather",
+  "matches": [
+   "husband by name, trade and place",
+   "money \"to her bridegroom Gall Undeutsch\" for the wedding, 1612 (scan 59)",
+   "1605 account calls her \"Michael Hasen seligen nachgelaßenen kindes Anna\"",
+   "the tree's stepfather, Michael Hartmann, is named on scans 53, 55 and 62"
+  ],
+  "rival": "None: father, daughter, husband and stepfather are all in one set of accounts",
+  "grade_suggested": "proven",
+  "why": "Also proves the marriage of 6144 and 6145, about late 1612, and her maiden name."
+ },
+ {
+  "child": "3072 Simon Undeutsch",
+  "parent": "Anna Hase (6145)",
+  "role": "mother",
+  "dates": "married about 1612, widow 1643",
+  "place": "Unterreichenau and Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folios 19b to 23, scans 57 to 62, read with Nr. 066, scan 36 (first helper)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1612-pausa-anna-hase-wedding-costs.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1612-pausa-anna-hase-wedding-costs-crop-bridegroom.jpg",
+  "words": "Ihrem Breutigam Gallen Undeutzschen ... zur hochzeit zugestalt",
+  "translation": "given to her bridegroom, Gall Undeutsch, for the wedding",
+  "matches": [
+   "Gall's wife was Anna from about 1612 and his widow was Anna in 1643",
+   "Simon still had a guardian in 1643, so he was born well after 1612",
+   "the widow's court guardian in 1643 was a Haas"
+  ],
+  "rival": "A second wife also called Anna: nothing suggests one",
+  "grade_suggested": "probable",
+  "why": "Up from possible. No page calls her Simon's mother in words. The link 3072 to 6144 is itself probable."
+ },
+ {
+  "child": "6145 Anna Hase",
+  "parent": "Catharina Hadlich (12291)",
+  "role": "mother",
+  "dates": "",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 002, folios 27 to 30, scans 52 to 55",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1605-pausa-anna-daughter-of-michael-hase.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1605-pausa-anna-daughter-of-michael-hase-crop-anna.jpg",
+  "words": "dem Stiefvatter Michael Hartman in Kost zu halten",
+  "translation": "boarded with the stepfather, Michael Hartmann",
+  "matches": [
+   "the mother was alive and married to Michael Hartmann, just as the tree says of Catharina"
+  ],
+  "rival": "Any other widow of Michael Hase",
+  "grade_suggested": "possible",
+  "why": "Up from unresolved. The mother is mentioned but never named on the pages read. \"Hadlich\" is tree only."
+ },
+ {
+  "child": "12314 Simon Nagler",
+  "parent": "Lorenz Nagler (24628)",
+  "role": "father",
+  "dates": "April 17, 1615",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folios 164 to 171, scans 296 to 303",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1615-pausa-lorenz-nagler-heirs.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1615-pausa-lorenz-nagler-heirs-crop-heirs.jpg",
+  "words": "Erbteilung und vergleichung Lorentzen Naglers Erben belangende ... Herr Johan Nagler ... Simon Nagler für sich ... Undt Rebecca Mattesen Fratzschers haußwirtin [surname of the husband doubtful]",
+  "translation": "Division among Lorenz Nagler's heirs ... Master Johann Nagler ... Simon Nagler for himself ... and Rebecca, wife of Mattes Fratzscher",
+  "matches": [
+   "Pausa",
+   "tree has Lorenz dying in 1615",
+   "a sister Rebecca, the name the tree gives Simon's daughter",
+   "a second deed (scan 302) has \"seines lieben vatern Lorentzen Naglers seligen\" and \"seinen Bruder Simon Naglern\""
+  ],
+  "rival": "No second Simon Nagler seen",
+  "grade_suggested": "proven",
+  "why": "Two deeds. The children were Johann, a court chaplain, Simon and Rebecca. The mother was dead and isn't named. That this Simon is the father of Rebecca (6157) is still tree only."
+ },
+ {
+  "child": "24628 Lorenz Nagler",
+  "parent": "Hans Nagler, mayor of Pausa (new, 49256)",
+  "role": "father",
+  "dates": "dead by 1608",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 002, folios 157b to 159, scans 225 and 226",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1608-pausa-hans-nagler-heirs.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1608-pausa-hans-nagler-heirs-crop-heirs.jpg",
+  "words": "Hanß Nagler weilandt Burgermeister ... So haben seine nach sich gelaßene Erben, ... Herr Johan Nagler itziger pfarher Alhier, Herr Georg Nagler pfarher zu Grünbach in Meißen [place doubtful], Lorentz Nagler für sich, Barthel Frantz wegen seines weibes Margreta, undt Hanß Liebolt wegen seines weibes Katharina, Auch ihres lieben vaters undt schwehrs verlaßen behausung",
+  "translation": "Hans Nagler, late mayor ... his heirs: Johann Nagler, now pastor here, Georg Nagler, pastor at Grünbach, Lorenz Nagler for himself, Barthel Frantz for his wife Margaretha, and Hans Liebolt for his wife Catharina ... the house left by their dear father and father-in-law",
+  "matches": [
+   "the same Johann the pastor, Barthel Frantz and Hans Liebolt attend the division of Lorenz's estate in 1615",
+   "one share in 1615 includes a piece that was \"the grandfather's\""
+  ],
+  "rival": "An older Hans Nagler, \"der Elter\", father of Thomas Hartmann's first wife (1592). He may be this man or his father. Not settled",
+  "grade_suggested": "proven",
+  "why": "The heirs call him father. The 1615 witnesses tie the two Lorenzes together."
+ },
+ {
+  "child": "24629 Anna Seusel",
+  "parent": "Caspar Seusel, councilman of Pausa (new, 49258)",
+  "role": "father",
+  "dates": "1585 and 1588",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 293, scans 672 and 673",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1588-pausa-lorenz-nagler-son-in-law-of-caspar-seusel.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1588-pausa-lorenz-nagler-son-in-law-of-caspar-seusel-crop-names.jpg",
+  "words": "Nach deme Caspar Seus verschienen osterdinstag, des 85 Jhars, seine behausung ... Lorentz Naglern seinem Aiden umb und vor fünff undt sechtzig gulden ... verkaufft",
+  "translation": "Caspar Seusel sold his house on Easter Tuesday 1585 to Lorenz Nagler, his son-in-law, for 65 gulden",
+  "matches": [
+   "surname and husband match the tree"
+  ],
+  "rival": "Lorenz could have had two wives. The wife isn't named",
+  "grade_suggested": "probable",
+  "why": "Proves that Lorenz married a daughter of Caspar. That she was called Anna, and was the mother of Simon, is tree only."
+ },
+ {
+  "child": "Caspar Seusel (new, 49258)",
+  "parent": "Hans Seusel, mayor of Pausa (new, 98516)",
+  "role": "father",
+  "dates": "September 1574; dead by 1587",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 10, scans 49 and 50; folio 285b, scan 658",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1574-pausa-hans-seusel-and-son-caspar.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1574-pausa-hans-seusel-and-son-caspar-crop-names.jpg",
+  "words": "Burgermeistern Hannsen Seuseln und seinen son Casparn belangende ... Hanß Seusell Burgermeister und Caspar Seusel sein son",
+  "translation": "Concerning Mayor Hans Seusel and his son Caspar ... Hans Seusel, mayor, and Caspar Seusel, his son",
+  "matches": [
+   "1587: Caspar pays the widow Katharina, his stepmother and Hans's second wife, the 31 gulden her husband had left her",
+   "Caspar is a leading citizen in 1574 and a councilman in the 1580s"
+  ],
+  "rival": "A Caspar Seusel at Unterreichenau, 1612: a different place and generation",
+  "grade_suggested": "proven",
+  "why": "Two records. Caspar's own mother was the first wife, not named. Second reader should confirm that all the Caspars are one man."
+ },
+ {
+  "child": "24630 Michael Hartmann",
+  "parent": "Thomas Hartmann the elder (new, 49260)",
+  "role": "father",
+  "dates": "died 1593",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 002, folio 24, scan 49; folio 77b, scan 105",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1606-pausa-thomas-hartmann-children-by-marriage.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1606-pausa-thomas-hartmann-children-by-marriage-crop-children.jpg",
+  "words": "Michael Hartman, Als ein Bruder undt mit Erben ... geschwisterte Ander ehe, Als Michael, Nicol, Balthasar undt Georg",
+  "translation": "Michael Hartmann, as a brother and fellow heir ... the brothers and sisters of the second marriage, namely Michael, Nicol, Balthasar and Georg",
+  "matches": [
+   "Pausa",
+   "stepfather of Anna Hase, as in the tree"
+  ],
+  "rival": "No second Michael Hartmann seen",
+  "grade_suggested": "proven",
+  "why": "Thomas is named as father, and Michael as a child of his second marriage. That Margaretha (12315) was Michael's daughter is still tree only."
+ },
+ {
+  "child": "24630 Michael Hartmann",
+  "parent": "Gertraud, daughter of Paul Neuper (new, 49261; surname doubtful)",
+  "role": "mother",
+  "dates": "living 1592, died 1598",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folios 380 and 381, scans 850 and 851",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1592-pausa-thomas-hartmann-and-sons-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1592-pausa-thomas-hartmann-and-sons-2-crop-second-wife.jpg",
+  "words": "sich mit Gertraud Paul Neupers tochter zu Klein Wolfersdorff wieder umb verehelicht, Auch in dieser stehender Ander ehe Kinder mit ihr erzeuget [surname and village doubtful]",
+  "translation": "married again, to Gertraud, daughter of Paul Neuper of Klein Wolfersdorf, and had children by her in this second marriage",
+  "matches": [
+   "the 1606 page puts Michael in the second marriage",
+   "the 1605 page says the mother of the second family died in 1598"
+  ],
+  "rival": "Osanna Nagler, the first wife: ruled out, her sons were Adam and Johannes",
+  "grade_suggested": "probable",
+  "why": "Two pages joined. Michael isn't named on the page that names her."
+ },
+ {
+  "child": "12288 Gall Undeutsch the elder",
+  "parent": "Jobst Undeutsch (24576)",
+  "role": "father",
+  "dates": "1593",
+  "place": "Wallengrün and Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folios 387b and 388, scans 863 and 864",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1593-pausa-gall-and-jacob-undeutsch-brothers.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony2/1593-pausa-gall-and-jacob-undeutsch-brothers-crop-names.jpg",
+  "words": "Gally undt Jacob Undeutzsch gebrudere, die Mülle zu Wallengrün undt der selben zugehorung mit ein Ander zu gleich Innen gehabt",
+  "translation": "Gall and Jacob Undeutsch, brothers, held the mill at Wallengrün and what belongs to it together",
+  "matches": [
+   "the 1583 tax list has the same two brothers after Jobst"
+  ],
+  "rival": "Jobst of the Dröswein and Thierbach family, dead by 1612, whose widow's guardian was Thomas Undeutsch of Dröswein",
+  "grade_suggested": "probable",
+  "why": "No change. Now read in a court book that they were brothers and joint owners, but the page doesn't name their father."
+ }
+]
