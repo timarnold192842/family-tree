@@ -1,8 +1,9 @@
 # Rebuild the whole site:  python3 scripts/build.py
 import json,csv,os,shutil,subprocess,sys,re,datetime
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
-# files nothing generates: portraits, map tiles, Leaflet, the Ancestry records list
-os.makedirs('site',exist_ok=True);shutil.copytree('static','site',dirs_exist_ok=True)
+# files nothing generates: portraits, the base map, the map engine, the Ancestry records list. Relief and old maps go in through build_map.py
+os.makedirs('site',exist_ok=True);shutil.copytree('static','site',dirs_exist_ok=True,ignore=shutil.ignore_patterns('sheets','maps'))
+for d in('sheets','maps'):shutil.rmtree('site/'+d,ignore_errors=True)
 for f in os.listdir('capture/originals'):
     os.makedirs('site/documents',exist_ok=True);o='site/documents/'+f
     if not os.path.exists(o):shutil.copy2('capture/originals/'+f,o)

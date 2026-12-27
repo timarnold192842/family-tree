@@ -240,3 +240,10 @@ King & Queen County is a burned county — the courthouse lost its records in 18
 - Save a readable image of every record, and give the full citation with the collection name and the record's own numbers, not only a URL.
 - Do not research living people. Elizabeth Hillman, her parents Bradley Hillman and Valerie Werstler, and the children are out of scope.
 - If two sources disagree, report both and say which you believe and why. Do not quietly pick one.
+
+## Old maps that would put more land on the Places map
+- **Cass (Bartow) County, Georgia:** a land lot map of the 17th district, 3rd section, for lot 410 (John F. Countryman, 1850) and lot 453 (Andrew Countryman, 1848).
+- **St Dennis and St Stephen, Cornwall:** tithe maps and apportionments, about 1840, for Menna, Carbean and Trelavour (Grigg).
+- **Fulda:** a house-number plan from before the 1874 fire, for house 661 in the Eichsfeld (Fischer).
+- **Deutschkreutz (Németkeresztúr):** the 1850s cadastral map, for house 395 (Pultz).
+- **Husby and Hedemora, Sweden:** land survey maps for Örängarna, Bergsgärde and Ytternora (Annestrand).

@@ -1,0 +1,1 @@
+{"name":"basemap","private":true,"type":"module","description":"Cuts the bundled base map out of the free Protomaps/OpenStreetMap build","dependencies":{"@mapbox/vector-tile":"^2.0.0","pbf":"^4.0.0","pmtiles":"^4.0.0","vt-pbf":"^3.1.3"}}

@@ -136,6 +136,8 @@ Tim's helper brought back 12 register pages. Eight records added, four new peopl
 
 Everything is in `research/runs/2026-12-26-proven-links/`. Start with `report.md`.
 
+**Dec 26, 2026: Places rebuilt.** New map with towns, rivers and roads at every zoom, faces and family names at each place, and lines that always end on a place. The atlas pages for Merritt (1896, 1916), Monitor (1916) and Beaver (1916) are pinned to the government survey corners, usually within 50 to 70 feet, with today's air photos under them. Plots are in `data/land.json`. Five pieces of land have no spot on the map yet, and each needs an old map: lot 410 in Cass County, Georgia; house 661 in Fulda; house 395 in Deutschkreutz; the Lars Ols farm at Örängarna; and the two farms at Carbean in Cornwall.
+
 - **Every proven link was checked against its scan.** 13 fell to probable and 13 others rose to proven. The Swedish marriage extracts of 1924 and 1934 name no parents, though our reasons said they did.
 - **Every family record was compared with its picture.** 102 corrections, several of them hard facts we had left out.
 - **John James Trabue (h362) died in late 1775, not 1803,** and wasn't the ensign. His will and his father-in-law's are on the site, from printed copies.

@@ -47,14 +47,15 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 |---|---|
 | `data/family.json` | People, sources, grades. The main file |
 | `data/lives_extra.json`, `data/journeys.json`, `data/tree_facts.json` | Map events and voyages |
+| `data/land.json`, `data/oldmaps.json` | Farm plots, mills and houses for the Places map, and where each old atlas page sits on the ground |
 | `data/app.json` | Which records belong to which story |
 | `capture/records/` + `records.json` | Record images, with text, marked regions, transcription, translation |
 | `capture/sources/sources.json` | One entry per source, with an image or a card's facts |
 | `capture/originals/` | Images used by the page that have no other home |
 | `src/book.md` | The book |
 | `src/old/page.html` | Stories, open questions and answered questions. Data only, not shown |
-| `src/app.js`, `tree.js`, `places.js`, `app.css` | The app: views, circle, map, styles |
-| `static/` | Portraits, map tiles, Leaflet. Copied into `site/` as they are |
+| `src/app.js`, `tree.js`, `places.js`, `app.css` | The app: views, circle, map, styles. `src/basemap.js` and `atlas.css` are the map's ground and look |
+| `static/` | Portraits, the bundled base map, MapLibre. Copied into `site/`. Relief and old maps go in as scripts, so the map works from a plain folder |
 | `research/` | Raw findings and full scans, by batch |
 | `private/` | Everything Tim uploaded, as it came. Not in git |
 
@@ -85,7 +86,9 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 
 Stories: `<article id="story-1903">` in date order. Link records and people through `data/app.json` and `ST`.
 Book: `# Title | years` starts a chapter, `% key | Title | subtitle` a family. `[[32|John]]` links a person, `[^x]` is a footnote, `!record-id|Region|Caption` shows a record or one marked part of it. Figures need a blank line before and after.
-New map places: add a line to `GZ` in `scripts/build_map.py`.
+New map places: add a line to `GZ` in `scripts/build_map.py`. If it's far from every old place, cut the base map again so its streets show: `cd tools/basemap && npm install && node cut.mjs <date>`, with a recent date from the Protomaps builds.
+New land: add a plot to `data/land.json`, as a piece of a survey section. For a new atlas page, add it to `SH` in `scripts/pin_maps.py` and run that; it says how many feet the page is off. A plot that isn't proven ours gets `sure: 0` and a dashed border.
+On the map a solid line is a journey from `data/journeys.json`. Dashed lines are worked out from where the records put someone, so check those before trusting them.
 
 ## Research tricks that worked
 

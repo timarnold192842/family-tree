@@ -11,5 +11,5 @@ thumbs/               Small versions of the pictures
 ancestry-records.csv  Records cited in Kevin's Ancestry tree, with where to look them up
 evidence-log.csv      Every ancestor, the sources used, and how sure we are
 
-Maps: GEBCO, Natural Earth, BKG (TopPlusOpen), USGS. Map software: Leaflet.
+Maps: OpenStreetMap contributors (ODbL), cut from the Protomaps build. Relief: GEBCO. Air photos: USGS. Survey corners: BLM. Map software: MapLibre GL JS (license in maplibre-LICENSE.txt).
 Each period picture lists its own source and licence. Obituaries are linked, not copied.
