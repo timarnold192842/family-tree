@@ -2513,7 +2513,7 @@
   "date": "1908-04-15",
   "title": "Emma Grigg, 26",
   "kind": "Death certificate",
-  "text": "Ernest Grigg gave the details for his wife's death certificate. Emma was 26 and left three children, one of them Mable, who was three. She had been ill for six months with tuberculosis of the lungs.",
+  "text": "Ernest Grigg gave the details for his wife's death certificate. Emma was 26 and left three children. One was probably Mabel, who was three or four. She had been ill for six months with tuberculosis of the lungs.",
   "people": [
    23,
    46,
@@ -9404,7 +9404,7 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "The Chattanooga Times had printed nearly the same family notice the day before, January 1, on page 15. All three notices say he died in a local hospital. His death certificate and the News-Free Press of December 31 say he died in the county jail, and we go by those. We don't know who gave the paper the word hospital, or why. They give his age as 49, but he was 50. We don't know if the Rev. James R. Lee was a relative."
+  "unsure": "The Chattanooga Times had printed nearly the same family notice the day before, January 1, on page 15. All three notices say he died in a local hospital. His death certificate and the News-Free Press of December 31 say he died in the county jail, and we go by those. The Times story of December 31 says an ambulance took his body to a hospital, and that may be where the word came from. They give his age as 49, but he was 50. We don't know if the Rev. James R. Lee was a relative."
  },
  {
   "file": "1900-census-powell-dade-county.jpg",
@@ -9765,5 +9765,685 @@
   "original": "",
   "english": "",
   "unsure": "The wife's name looks like Phillomen, not Wilhelmine."
+ },
+ {
+  "file": "1941-04-22-obituary-edward-powell.jpg",
+  "date": "1941-04-22",
+  "title": "Edward Powell's obituary",
+  "kind": "Obituary",
+  "text": "Edward G. Powell, known as Balk, died in a Chattanooga hospital on the night of April 21, 1941, aged 58. He left his wife, Callie, two sons and four daughters. One daughter is Mrs. Robert Lee, who is Mallie. It also names a brother, Tom Powell of Birmingham, and two sisters, Mrs. J. R. Carson of Birmingham and Mrs. Ed Elliott of Rising Fawn. The funeral was at the graveside, at 2 p.m. on Wednesday, April 23.",
+  "people": [
+   "k26",
+   "k27",
+   "k13",
+   "k12"
+  ],
+  "place": "Rising Fawn, Georgia",
+  "source": "Chattanooga News-Free Press, April 22, 1941, page 2",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1941, copyright not checked. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "His daughters",
+    "note": "Mrs. Robert Lee is Mallie.",
+    "x": 0.0212,
+    "y": 0.2168,
+    "w": 0.9561,
+    "h": 0.127
+   },
+   {
+    "label": "His brother and sisters",
+    "note": "Tom Powell, Mrs. J. R. Carson and Mrs. Ed Elliott.",
+    "x": 0.0212,
+    "y": 0.3123,
+    "w": 0.9561,
+    "h": 0.1586
+   },
+   {
+    "label": "The burial",
+    "note": "It says Metler Cemetery. His wife and his daughter Maude are at Miller Cemetery.",
+    "x": 0.0212,
+    "y": 0.5057,
+    "w": 0.9561,
+    "h": 0.1642
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It doesn't name his parents. Metler may be a misprint for Miller, because Callie and Maude were both buried at Miller Cemetery near Rising Fawn. That's a guess, and his gravestone would settle it. The other Chattanooga paper calls the sister Mrs. H. R. Carson."
+ },
+ {
+  "file": "1941-04-22-death-notice-edward-powell.jpg",
+  "date": "1941-04-22",
+  "title": "Balk Powell of Rising Fawn",
+  "kind": "Death notice",
+  "text": "The morning paper's notice, the same day. It has the same family: his wife, Callie, sons Carol and Lamarr, and daughters Mrs. Clifford Stalvey, Mrs. Robert Lee, Delilah and Bessie. We knew this one only from an index, which had left out the two married daughters.",
+  "people": [
+   "k26",
+   "k27",
+   "k13",
+   "k12"
+  ],
+  "place": "Rising Fawn, Georgia",
+  "source": "Chattanooga Times, April 22, 1941, page 7",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1941, copyright not checked. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "His daughters",
+    "note": "Mrs. Robert Lee is Mallie.",
+    "x": 0.0628,
+    "y": 0.368,
+    "w": 0.9077,
+    "h": 0.1719
+   },
+   {
+    "label": "His brother and sisters",
+    "note": "Tom Powell, Mrs. H. R. Carson and Mrs. Ed Elliott.",
+    "x": 0.0628,
+    "y": 0.5433,
+    "w": 0.9077,
+    "h": 0.1719
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The two papers printed nearly the same words on the same day, so together they count as one witness. The print is blotted. \"H. R.\" could be misread."
+ },
+ {
+  "file": "1942-06-14-death-notice-maude-stalvey.jpg",
+  "date": "1942-06-14",
+  "title": "Maude Stalvey, 32",
+  "kind": "Death notice",
+  "text": "Mallie's older sister, Maude, died at home in Rising Fawn late on Friday, June 12, 1942. Her mother is Mrs. Callie Powell, and her sisters are Mrs. Robert Lee, Delilah and Bessie Powell. She was buried in Miller Cemetery. Robert Lee helped carry the coffin.",
+  "people": [
+   "k13",
+   "k27",
+   "k12"
+  ],
+  "place": "Rising Fawn, Georgia",
+  "source": "Chattanooga Times, June 14, 1942, page 7",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1942, copyright not checked. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "Her mother and sisters",
+    "note": "Mrs. Callie Powell, and Mrs. Robert Lee, who is Mallie.",
+    "x": 0.038,
+    "y": 0.3339,
+    "w": 0.9241,
+    "h": 0.1802
+   },
+   {
+    "label": "Where she was buried",
+    "note": "Miller Cemetery.",
+    "x": 0.038,
+    "y": 0.5993,
+    "w": 0.9241,
+    "h": 0.0887
+   },
+   {
+    "label": "The pallbearers",
+    "note": "Robert Lee, her brother-in-law, is the last one named.",
+    "x": 0.038,
+    "y": 0.7319,
+    "w": 0.9241,
+    "h": 0.1693
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It agrees with the Dade County Times of June 18."
+ },
+ {
+  "file": "1942-06-13-death-notice-maude-stalvey.jpg",
+  "date": "1942-06-13",
+  "title": "Two lines in the wrong order",
+  "kind": "Death notice",
+  "text": "The first notice of Maude's death. The printer put two lines in the wrong places, so it seems to name a \"Mrs. Callie Lee\" and a son called Thedford Powell. Swap them back and it matches the notice in the Times the next day: mother, Mrs. Callie Powell, and sister, Mrs. Robert Lee.",
+  "people": [
+   "k13",
+   "k27",
+   "k12"
+  ],
+  "place": "Rising Fawn, Georgia",
+  "source": "Chattanooga News-Free Press, June 13, 1942, page 2",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1942, copyright not checked. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "The mixed-up lines",
+    "note": "\"Powell; three sisters, Mrs. Robert\" and \"Stalvey; mother, Mrs. Callie\" changed places.",
+    "x": 0.0431,
+    "y": 0.2118,
+    "w": 0.9483,
+    "h": 0.149
+   },
+   {
+    "label": "Where she was to be buried",
+    "note": "Miller Cemetery, near Rising Fawn.",
+    "x": 0.0431,
+    "y": 0.5511,
+    "w": 0.9483,
+    "h": 0.1125
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "There was no Mrs. Callie Lee. Use the notice of June 14."
+ },
+ {
+  "file": "1967-12-31-times-robert-lee-county-jail.jpg",
+  "date": "1967-12-31",
+  "title": "The other paper on the county jail",
+  "kind": "Newspaper",
+  "text": "The Times ran its own story the same Sunday. Robert was booked at 5:45 p.m. for public drunkenness. He hanged himself with his belt, tied to an upper bunk, and the jailer found him shortly after 10:30. The story adds that he was reportedly with a woman when he was arrested, and that she was booked at the same time. It doesn't name her. An ambulance took his body to a hospital.",
+  "people": [
+   "k12"
+  ],
+  "place": "Chattanooga, Tennessee",
+  "source": "\"Man Hangs Self In County Jail,\" Chattanooga Times, December 31, 1967, page 19",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1967, probably still in copyright. Private copy saved by Tim from GenealogyBank. Check before publishing.",
+  "regions": [
+   {
+    "label": "How he died",
+    "note": "He tied his belt to an upper bunk in the drunk tank.",
+    "x": 0.0229,
+    "y": 0.1526,
+    "w": 0.9375,
+    "h": 0.25
+   },
+   {
+    "label": "When he was found",
+    "note": "Shortly after 10:30 p.m. They thought he had been dead only a few minutes.",
+    "x": 0.0229,
+    "y": 0.4112,
+    "w": 0.9375,
+    "h": 0.1645
+   },
+   {
+    "label": "The arrest",
+    "note": "Booked at 5:45 p.m. for public drunkenness, and reportedly with a woman, who was booked too.",
+    "x": 0.0229,
+    "y": 0.6724,
+    "w": 0.9375,
+    "h": 0.2539
+   },
+   {
+    "label": "After he died",
+    "note": "An ambulance took his body to a hospital.",
+    "x": 0.0229,
+    "y": 0.9309,
+    "w": 0.9375,
+    "h": 0.0625
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It says he was 40. He was 50. It gives a Vance Avenue address, and the death certificate gives 4107 Cleo Avenue. The certificate says he used the bars of the cell, not the bunk. The two obituaries say he died in a hospital. This may be where that came from, but that is a guess."
+ },
+ {
+  "file": "1968-01-01-death-notice-robert-lee.jpg",
+  "date": "1968-01-01",
+  "title": "Robert Lee's first death notice",
+  "kind": "Death notice",
+  "text": "The first notice of Robert's death names his wife, Mallie Lucille, five sons, three daughters, three sisters, and his father, Homer Lee of Head River, Georgia. The first son is Robert O. Lee Jr., with the U.S. Air Force in Germany.",
+  "people": [
+   "k12",
+   "k13",
+   "k6",
+   "k24"
+  ],
+  "place": "Chattanooga, Tennessee",
+  "source": "Chattanooga Times, January 1, 1968, page 15",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1968, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "His wife",
+    "note": "Mrs. Mallie Lucille Lee.",
+    "x": 0.066,
+    "y": 0.2766,
+    "w": 0.8929,
+    "h": 0.0764
+   },
+   {
+    "label": "His son Bob",
+    "note": "Robert O. Lee Jr., U.S. Air Force in Germany.",
+    "x": 0.066,
+    "y": 0.3144,
+    "w": 0.8929,
+    "h": 0.0822
+   },
+   {
+    "label": "His father",
+    "note": "Homer Lee of Head River, Georgia.",
+    "x": 0.066,
+    "y": 0.5932,
+    "w": 0.8929,
+    "h": 0.0801
+   },
+   {
+    "label": "Where it says he died",
+    "note": "A local hospital. His death certificate says the jail.",
+    "x": 0.066,
+    "y": 0.1164,
+    "w": 0.8929,
+    "h": 0.0786
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It says he died in a hospital, but his death certificate and both Sunday papers say the jail. His age is scratched and is probably 49. He was 50. It leaves out his sister Audrey."
+ },
+ {
+  "file": "1972-05-09-obituary-mabel-arndt.jpg",
+  "date": "1972-05-09",
+  "title": "Mabel Arndt's obituary",
+  "kind": "Obituary",
+  "text": "The first record we have read that names both Mabel and her father. She was \"the former Mabel R. Grigg\", and she was survived by \"her father, Mr. Ernest Grigg of Bay City\". He was 96. She left her husband, Arthur W. Arndt, whom she married in 1930, and three daughters. One is Mrs. Norman (Janet) Arnold of Columbus, Ohio. Mabel died in Port Charlotte, Florida, on May 8, 1972. The same paper ran a shorter notice, shown below the long one.",
+  "people": [
+   11,
+   10,
+   5,
+   22
+  ],
+  "place": "Bay City, Michigan",
+  "source": "Bay City Times, May 9, 1972, pages 9-B and 5-A",
+  "url": "https://www.genealogybank.com/",
+  "licence": "Newspaper page from 1972, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "Her maiden name",
+    "note": "\"The former Mabel R. Grigg, she married Arthur W. Arndt in 1930.\"",
+    "x": 0.0694,
+    "y": 0.2621,
+    "w": 0.9182,
+    "h": 0.0441
+   },
+   {
+    "label": "Her daughter Janet",
+    "note": "Mrs. Norman (Janet) Arnold of Columbus, Ohio.",
+    "x": 0.0694,
+    "y": 0.3625,
+    "w": 0.9182,
+    "h": 0.0428
+   },
+   {
+    "label": "Her father",
+    "note": "Mr. Ernest Grigg of Bay City, still living.",
+    "x": 0.0694,
+    "y": 0.4616,
+    "w": 0.9182,
+    "h": 0.0392
+   },
+   {
+    "label": "Her birth",
+    "note": "Munger, January 10, 1904. The tree says 1905.",
+    "x": 0.0694,
+    "y": 0.1522,
+    "w": 0.9182,
+    "h": 0.0392
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It doesn't name her mother. Both notices say she was born in Munger on January 10, 1904. The family's online tree says Reese, in 1905. The two notices are one paper on one day, so they count as one witness."
+ },
+ {
+  "file": "1979-08-04-obituary-ernest-grigg.jpg",
+  "date": "1979-08-04",
+  "title": "Ernest Grigg dies at 103",
+  "kind": "Obituary",
+  "text": "Ernest was one of the oldest people in Bay County when he died on August 3, 1979. He was born in Merritt Township on May 1, 1876. He was a carpenter who liked gardening and music, and he still played the harmonica and concertina now and then up to the time he died. He married twice, to Emma Kleinert and Emma Plessner, and had seven children. The photograph shows him at 100, in a party hat.",
+  "people": [
+   22,
+   23,
+   11
+  ],
+  "place": "Bay City, Michigan",
+  "source": "Bay City Times, August 4, 1979, page 5-A",
+  "url": "https://www.genealogybank.com/",
+  "licence": "Newspaper page from 1979, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "His birth",
+    "note": "May 1, 1876, in Merritt Township.",
+    "x": 0.0241,
+    "y": 0.124,
+    "w": 0.4642,
+    "h": 0.0417
+   },
+   {
+    "label": "His music",
+    "note": "He still played the harmonica and concertina.",
+    "x": 0.0241,
+    "y": 0.18,
+    "w": 0.4642,
+    "h": 0.0417
+   },
+   {
+    "label": "His two wives",
+    "note": "Emma Kleinert, then Emma Plessner.",
+    "x": 0.5124,
+    "y": 0.0955,
+    "w": 0.4677,
+    "h": 0.0417
+   },
+   {
+    "label": "Grigg at 100",
+    "note": "In a party hat.",
+    "x": 0.0441,
+    "y": 0.2561,
+    "w": 0.8897,
+    "h": 0.7279
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It doesn't name his parents, or say which children were Emma Kleinert's. It doesn't name Mabel, who had died in 1972. We know he is the same Ernest because his daughter Mrs. Ernest Thorson fits Mabel's sister, Mrs. Hazel Thorson. The paper calls him Ernest B., but the tree has Ernest Erwin. It gives his second wife as Plessner, not Plesdonath. It says there were two boys and five girls in his family, but the 1880 census shows three boys and three girls."
+ },
+ {
+  "file": "1985-01-20-obituary-homer-lee.jpg",
+  "date": "1985-01-20",
+  "title": "Homer Lee's obituary",
+  "kind": "Obituary",
+  "text": "Homer E. Lee of Cloudland, Georgia, died on Saturday, January 19, 1985, aged 86. His wife, Mary Lou, his son Robert and his daughter Audrey had died before him. He left three daughters, and a brother, Albert Lee of Rockmart, Georgia. He belonged to Mount Carmel Baptist Church and was buried at Sulphur Springs, Alabama. The paper printed the notice again the next day, and that one is below.",
+  "people": [
+   "k24",
+   "k25",
+   "k12"
+  ],
+  "place": "Cloudland, Georgia",
+  "source": "Chattanooga News-Free Press, January 20, 1985, page C11, and January 21, page B5",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1985, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "His wife and son",
+    "note": "Mary Lou and Robert, who both died before him.",
+    "x": 0.0271,
+    "y": 0.1473,
+    "w": 0.9566,
+    "h": 0.0582
+   },
+   {
+    "label": "A brother",
+    "note": "Albert Lee of Rockmart, Georgia. We didn't know about him.",
+    "x": 0.0271,
+    "y": 0.2652,
+    "w": 0.9566,
+    "h": 0.0313
+   },
+   {
+    "label": "The burial",
+    "note": "Sulphur Springs, Alabama.",
+    "x": 0.0271,
+    "y": 0.4294,
+    "w": 0.9566,
+    "h": 0.0503
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It doesn't name his parents. It doesn't say Mary Lou was Robert's mother, but she is the only wife it names, and there is no one called Farr. Albert isn't one of the eight children of John and Celia Lee in 1900. He may be a half-brother, or a brother we know by another name."
+ },
+ {
+  "file": "1985-01-21-death-notice-homer-lee.jpg",
+  "date": "1985-01-21",
+  "title": "Homer Lee of Cloudland",
+  "kind": "Death notice",
+  "text": "The morning paper's notice of Homer's death has the same family: his wife, Mary Lou, and son, Robert, who had died before him, three living daughters, and his brother Albert Lee of Rockmart.",
+  "people": [
+   "k24",
+   "k25",
+   "k12"
+  ],
+  "place": "Cloudland, Georgia",
+  "source": "Chattanooga Times, January 21, 1985, page A4",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1985, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "His wife and son",
+    "note": "Mary Lou and Robert, who both died before him.",
+    "x": 0.0301,
+    "y": 0.2515,
+    "w": 0.9371,
+    "h": 0.1515
+   },
+   {
+    "label": "A brother",
+    "note": "Albert Lee of Rockmart, Georgia.",
+    "x": 0.0301,
+    "y": 0.5152,
+    "w": 0.9371,
+    "h": 0.1
+   },
+   {
+    "label": "The burial",
+    "note": "Sulphur Springs Cemetery, Alabama.",
+    "x": 0.0301,
+    "y": 0.7803,
+    "w": 0.9572,
+    "h": 0.1023
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "Nearly the same words as the other Chattanooga paper, probably from the funeral home. They count as one witness."
+ },
+ {
+  "file": "1988-11-28-obituary-callie-powell.jpg",
+  "date": "1988-11-28",
+  "title": "Callie Powell dies on her 100th birthday",
+  "kind": "Obituary",
+  "text": "Callie Guinn Slaton Powell died on Saturday, November 26, 1988, the day she turned 100. She was born at Rising Fawn and was a Methodist. Her husband, Edward G. Powell, had died before her, and so had two of her children. Her daughter Lucille Lee of Chattanooga is Mallie. She had 23 grandchildren, 57 great-grandchildren and 26 great-great-grandchildren. The photograph shows her in old age.",
+  "people": [
+   "k27",
+   "k26",
+   "k13"
+  ],
+  "place": "Trenton, Georgia",
+  "source": "Chattanooga News-Free Press, November 28, 1988, page B5",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1988, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "Callie",
+    "note": "In old age.",
+    "x": 0.0606,
+    "y": 0.0542,
+    "w": 0.899,
+    "h": 0.459
+   },
+   {
+    "label": "Her full name",
+    "note": "Callie Guinn Slaton Powell.",
+    "x": 0.0289,
+    "y": 0.5152,
+    "w": 0.9163,
+    "h": 0.0368
+   },
+   {
+    "label": "Her daughters",
+    "note": "Lucille Lee of Chattanooga is Mallie.",
+    "x": 0.0289,
+    "y": 0.7282,
+    "w": 0.9163,
+    "h": 0.0705
+   },
+   {
+    "label": "The burial",
+    "note": "Miller Cemetery, Rising Fawn.",
+    "x": 0.0328,
+    "y": 0.9566,
+    "w": 0.9293,
+    "h": 0.0352
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It doesn't name her parents. Guinn is printed as a middle name. It could be her mother's maiden name, but the paper doesn't say so."
+ },
+ {
+  "file": "1988-11-28-death-notice-callie-powell.jpg",
+  "date": "1988-11-28",
+  "title": "Callie Guinn Slaton Powell",
+  "kind": "Death notice",
+  "text": "The morning paper's notice of Callie's death. It has her full name, Callie Guinn Slaton, her husband, Edward G. Powell, and her daughters Lucille Lee, Delilah Hines and Bessie Stone.",
+  "people": [
+   "k27",
+   "k26",
+   "k13"
+  ],
+  "place": "Trenton, Georgia",
+  "source": "Chattanooga Times, November 28, 1988, page A4",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1988, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "Her full name",
+    "note": "Powell, Callie Guinn Slaton.",
+    "x": 0.0252,
+    "y": 0.008,
+    "w": 0.9424,
+    "h": 0.0489
+   },
+   {
+    "label": "Her daughters",
+    "note": "Lucille Lee of Chattanooga is Mallie.",
+    "x": 0.0252,
+    "y": 0.4317,
+    "w": 0.9424,
+    "h": 0.1774
+   },
+   {
+    "label": "The burial",
+    "note": "Miller Cemetery, Rising Fawn.",
+    "x": 0.0108,
+    "y": 0.838,
+    "w": 0.9568,
+    "h": 0.0924
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "Nearly the same words as the other Chattanooga paper. They count as one witness."
+ },
+ {
+  "file": "1997-12-24-obituary-mollie-lee.jpg",
+  "date": "1997-12-24",
+  "title": "Mollie Lee's obituary",
+  "kind": "Obituary",
+  "text": "Mollie Lucille Lee, our Mallie, died on December 23, 1997, aged 81. She had worked at the Rebel Drive-In for 34 years and retired in 1981. She was the widow of Robert O. Lee Sr. and left four sons, one of them Robert O. Lee Jr. of San Antonio, who is Bob. Her brother and sisters are Lamar Powell, Bessie Stone and Delilah Hines, the same three who are Callie Powell's children in 1988. The photograph is small and dark.",
+  "people": [
+   "k13",
+   "k12",
+   "k6"
+  ],
+  "place": "Chattanooga, Tennessee",
+  "source": "Chattanooga Free Press, December 24, 1997, page A6",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1997, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "Mollie",
+    "note": "A small, dark photograph.",
+    "x": 0.5189,
+    "y": 0.1342,
+    "w": 0.4348,
+    "h": 0.314
+   },
+   {
+    "label": "Her husband",
+    "note": "The widow of Robert O. Lee Sr.",
+    "x": 0.021,
+    "y": 0.3241,
+    "w": 0.4867,
+    "h": 0.0733
+   },
+   {
+    "label": "Her son Bob",
+    "note": "Robert O. Lee Jr. of San Antonio.",
+    "x": 0.021,
+    "y": 0.5524,
+    "w": 0.9467,
+    "h": 0.0846
+   },
+   {
+    "label": "Her sisters and brother",
+    "note": "Bessie Stone, Delilah Hines and Lamar Powell.",
+    "x": 0.021,
+    "y": 0.6398,
+    "w": 0.9467,
+    "h": 0.1167
+   },
+   {
+    "label": "The burial",
+    "note": "Sulphur Springs Cemetery.",
+    "x": 0.021,
+    "y": 0.8766,
+    "w": 0.9467,
+    "h": 0.0479
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "It doesn't name her parents or give her maiden name. It calls her a lifelong Chattanooga resident, but the censuses have her in Dade County, Georgia, until at least 1950. Thirty-four years ending in 1981 would start about 1947, before the family left the mountain. She may have traveled to work, or the number may be off."
+ },
+ {
+  "file": "1997-12-24-death-notice-mollie-lee.jpg",
+  "date": "1997-12-24",
+  "title": "Mollie Lucille Lee, 81",
+  "kind": "Death notice",
+  "text": "The other Chattanooga paper's notice of Mallie's death, with the same family: the widow of Robert O. Lee Sr., mother of Robert O. Lee Jr. of San Antonio, and sister of Bessie Stone, Delilah Hines and Lamar Powell.",
+  "people": [
+   "k13",
+   "k12",
+   "k6"
+  ],
+  "place": "Chattanooga, Tennessee",
+  "source": "Chattanooga Times, December 24, 1997, page B2",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1997, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names relatives who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "Her husband",
+    "note": "The widow of Robert O. Lee Sr.",
+    "x": 0.0285,
+    "y": 0.1906,
+    "w": 0.9544,
+    "h": 0.0763
+   },
+   {
+    "label": "Her son Bob",
+    "note": "Robert O. Lee Jr. of San Antonio, Texas.",
+    "x": 0.0285,
+    "y": 0.4031,
+    "w": 0.9544,
+    "h": 0.1307
+   },
+   {
+    "label": "Her sisters and brother",
+    "note": "Bessie Stone, Delilah Hines and Lamar Powell.",
+    "x": 0.0285,
+    "y": 0.5272,
+    "w": 0.9544,
+    "h": 0.1536
+   },
+   {
+    "label": "The burial",
+    "note": "Sulphur Springs Cemetery.",
+    "x": 0.0285,
+    "y": 0.8115,
+    "w": 0.9544,
+    "h": 0.0871
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "Nearly the same words as the Free Press. They count as one witness."
  }
 ]

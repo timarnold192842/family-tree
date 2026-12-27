@@ -1708,6 +1708,16 @@
     1940,
     "risingfawn",
     "farmed"
+   ],
+   [
+    1941,
+    "chattanooga",
+    "died"
+   ],
+   [
+    1941,
+    "risingfawn",
+    "buried"
    ]
   ]
  },
@@ -1734,6 +1744,11 @@
     1950,
     "risingfawn",
     "lived"
+   ],
+   [
+    1988,
+    "risingfawn",
+    "buried"
    ]
   ]
  },
@@ -3544,5 +3559,14 @@
    ]
   ],
   "b": 1805
+ },
+ "11": {
+  "add": [
+   [
+    1904,
+    "merritt",
+    "born"
+   ]
+  ]
  }
 }

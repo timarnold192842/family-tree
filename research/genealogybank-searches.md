@@ -33,34 +33,6 @@ tier_1:   # each could settle an open question
     search: ["Mrs. Homer Lee", "Lee + Rising Fawn", "Countryman"]
     question: Is Robert, 19, listed as her son? His own death certificate says his mother was Mary Farr.
     why_first: It decides whether the Countryman, Crow and Yarbrough lines are Kelly's at all.
-  - id: 2
-    who: Edward G. Powell
-    died: 1941-04, Rising Fawn, Georgia, aged 58
-    papers: [Chattanooga Daily Times]
-    dates: 1941-04-22 page 7 (from a library index), then 1941-04-20 to 04-25 in other papers
-    search: ["Powell + Rising Fawn", "E. G. Powell", "Ed Powell"]
-    question: Who were his parents? Pete S. Powell, and Mary or May? Are Cricket, Charles, Hattie, Effie, Thomas or Bertha named?
-  - id: 3
-    who: Mallie Lee (Mollie Lucille Lee, Mrs. Robert O. Lee Sr., born Powell)
-    died: 1997-12-23, Hamilton County, Tennessee
-    papers: [Chattanooga Free Press, Chattanooga Times]
-    dates: 1997-12-24 to 1997-12-28
-    search: ["Lee + Mollie", "Lee + Mallie", "Lee + Powell + Sulphur Springs"]
-    question: Are her parents, Edward and Callie Powell, named?
-  - id: 4
-    who: Homer Eugene Lee
-    died: 1985-01-19, last known at Head River, Georgia
-    papers: [Chattanooga Times, Chattanooga News-Free Press]
-    dates: 1985-01-19 to 1985-01-25
-    search: ["Homer Lee", "Homer E. Lee", "Lee + Head River"]
-    question: Are his parents, John Lee and Celia Posey, named? Is there a second wife, perhaps born Farr?
-  - id: 5
-    who: Callie Powell (born Slaton), widow of Edward
-    died: 1988-11-26, aged about 100
-    papers: [Chattanooga Times, Chattanooga News-Free Press]
-    dates: 1988-11-26 to 1988-12-02. Also a 100th birthday item, November 1988
-    search: ["Callie Powell", "Powell + Slaton"]
-    question: Her parents (John C. and Laura Slaton), her mother's maiden name (Guinn?), and Mallie as a daughter.
   - id: 6
     who: Laura L. Slaton (maiden name perhaps Guinn), mother of Callie
     died: after 1950. Born January 1861, so she may have reached 90 or more
@@ -68,20 +40,6 @@ tier_1:   # each could settle an open question
     dates: 1950 to 1962
     search: ["Mrs. Laura Slaton", "Slaton + Rising Fawn", "Slaton + oldest"]
     question: Her maiden name.
-  - id: 7
-    who: Ernest Erwin Grigg
-    died: 1979-08-03 (tree), Bay City area, Michigan, aged 102 or 103
-    papers: [Bay City Times, Saginaw News]
-    dates: 1979-08-03 to 08-10. Also 100th birthday items, 1976 and 1977
-    search: ["Ernest Grigg", "Grigg + 100"]
-    question: Are his parents, William Grigg and Martha Erwin, and his daughter Mabel Arndt named?
-  - id: 8
-    who: Mabel Arndt (born Grigg)
-    died: 1972-05-08 (tree), Bay City
-    papers: [Bay City Times, Saginaw News]
-    dates: 1972-05-08 to 05-14
-    search: ["Mrs. Arthur Arndt", "Mabel Arndt", "Arndt + Grigg"]
-    question: Her father, Ernest Grigg, was still living. Is he named?
   - id: 9
     who: Arthur W. Arndt
     died: 1979-12-28 (tree), Bay City
@@ -98,10 +56,11 @@ tier_2:   # strong support for links that are only possible or probable
   - {id: 14, who: "Wilhelm (William) Undeutsch", died: "1951-05-19 (tree), Hamilton, Ohio", papers: [Hamilton Journal-News, Cincinnati Enquirer], search: ["Undeutsch"], question: "Birthplace, parents, brothers and sisters. The name is rare, so search it alone, all years."}
   - {id: 15, who: "Theresa Boehm", died: "1962, Hamilton, Ohio", papers: [Hamilton Journal-News, Cincinnati Enquirer], search: ["Theresa Boehm", "Boehm + St. Stephen"], question: "Is Susanna (Undeutsch, later Swartz) a daughter? Is Marie Artner another?"}
   - {id: 16, who: "Theresa Fuchs 1961, Stephen Artner 1966, Marie Artner 1980, Susanna Swartz 1992-11-22", died: "Hamilton, Ohio", papers: [Hamilton Journal-News], search: ["Artner", "Fuchs + Boehm", "Swartz + Boehm"], question: "Who are named as sisters?"}
-  - {id: 17, who: "Maude Stalvey (born Powell), Mallie's sister", died: "1942-06, aged 32", papers: [Chattanooga Times, Chattanooga News-Free Press], dates: "1942-06-10 to 06-20", search: ["Stalvey"], question: "Another list of the Powell family. We already have the Dade County Times version."}
-  - {id: 18, who: "Robert Owen Lee Sr.", died: "1967-12-30, Chattanooga", papers: [Chattanooga Times], dates: "1967-12-31 to 1968-01-03", search: ["Robert Owen Lee", "Robert O. Lee", "county jail"], question: "A second account of his arrest and death. We already have both News-Free Press pieces."}
   - {id: 19, who: "Benjamin F. Butler and Mary Standard Butler", died: "1936-11-23, and 1936", papers: [Augusta Chronicle, Atlanta Constitution], search: ["Butler + Lincolnton", "B. F. Butler"], question: "Is Agnes, Mrs. J. L. Hillman of Mississippi, a daughter?"}
   - {id: 20, who: "Charles M. Hillman, and Virginia Green Hillman", died: "1935-07-25, and 1932-10-16, Neely, Mississippi", papers: [Mobile Register, Hattiesburg American, Jackson Clarion-Ledger], search: ["Hillman + Neely", "Hillman + Leakesville"], question: "Is Bud or Joseph a son?"}
+
+  - {id: 21, who: "Albert Lee, brother of Homer Lee", died: "after 1985-01, Rockmart, Georgia", papers: [Chattanooga Times, Chattanooga Free Press, Rome News-Tribune], search: ["Albert Lee + Rockmart"], question: "His parents. Is he a son of John Lee by a second wife?"}
+  - {id: 22, who: "Tom Powell, Mrs. J. R. or H. R. Carson (Birmingham), Mrs. Ed Elliott (Rising Fawn)", died: "after 1941-04", papers: [Birmingham News, Chattanooga Times, Chattanooga News-Free Press], search: ["Powell + Rising Fawn", "Carson + Powell", "Mrs. Ed Elliott"], question: "Edward Powell's brother and sisters. Are Pete S. Powell and Mary named as parents?"}
 
 surname_sweeps:   # no date limit
   - Undeutsch, all states
@@ -116,6 +75,8 @@ surname_sweeps:   # no date limit
   - Jaudon and Polhill, South Carolina and Georgia, before 1870
 
 already_have:   # don't spend searches on these
+  - Searches 2, 3, 4, 5, 7, 8, 17 and 18, done December 26, 2026. Sixteen pages, in research/newspapers/2026-12-26-genealogybank/
+  - Edward Powell 1941, Maude Stalvey 1942, Robert Lee 1967 and 1968, Mabel Arndt 1972, Ernest Grigg 1979, Homer Lee 1985, Callie Powell 1988, Mallie Lee 1997
   - Chattanooga News-Free Press 1967-12-31 p1 and 1968-01-02 p8 (Robert Lee)
   - Dade County Times, April to May 1941 and June 1942 (Powell, Stalvey)
   - Notice of Maria Arnold's death, 1951-09-29

@@ -1,6 +1,19 @@
 # Family tree: status and plan
 
 
+## December 26, late: sixteen newspaper pages from GenealogyBank
+
+Tim's searches. Notes and full words: `research/newspapers/2026-12-26-genealogybank/`. The page PDFs are in `private/originals/genealogybank-newspapers-2026-12-26.zip`. Fourteen new records. Papers from the same day mostly print the same funeral home text, so each death counts as one witness.
+
+- **Now proven:** Arthur and Mabel Arndt to Janet (10, 11), Mallie to Bob (k13), Callie Powell to Mallie (k27).
+- **Now probable, were possible:** Ernest Grigg to Mabel (22), from her 1972 obituary. Emma Kleinert to Mabel (23), by the dates; no record says it.
+- **Not changed:** Mary Lou to Robert (k25). Homer's 1985 obituary names no wife but Mary Lou, but doesn't say who Robert's mother was. Pete Powell to Edward (k52): no parents named.
+- **Dates:** Mabel's birth is now January 10, 1904, in Munger, from her obituary. The tree has 1905, in Reese. The 1910 census (aged 5) fits 1905, and the 1920 census (16) fits 1904, so the year isn't settled. Ernest was born May 1, 1876, so he died at 103.
+- **Robert Lee's arrest:** the Times says he was reportedly with a woman, not named, who was booked too. It also says his body was taken to a hospital, which may be why the obituaries say he died in one.
+- **Conflicts kept:** Ernest B. or Ernest Erwin. His second wife Plessner or Plesdonath. Edward's burial at Metler or Miller Cemetery.
+- **New people to follow:** Albert Lee of Rockmart, Homer's brother. Tom Powell and Mrs. Carson of Birmingham, and Mrs. Ed Elliott of Rising Fawn, brother and sisters of Edward.
+- **Next:** what is left in `research/genealogybank-searches.md`, with Mary Lou Lee's death in December 1936 first.
+
 ## December 26, night: the long run for deeper lines
 
 Report: `research/runs/2026-12-26-deeper-lines/report.md`. Nine new people, 23 links stronger, 6 weaker. Nothing before 1506.
@@ -493,7 +506,7 @@ Already searched on Ancestry, nothing found:
 - Karl Undeutsch's birth, Teltow, 1875
 - William Grigg's Ontario marriage, about 1866
 - Baby Maria Gerhäuser on the Celle, June 1853, passengers 43 to 185. Passengers 1 to 42 not checked
-- William Grigg in St Columb, England birth index, Oct–Dec 1841. Wrong district: St Dennis was in St Austell
+- William Grigg in the GRO birth index, 1840 to 1842, all England (Tim, December 26, 2026): 15 boys, none with a mother born Meager or Magor, none in St Columb. Nothing to order. Griggs (12 boys) and Gregg (13) too: none ours. Still to try: a search by the mother's name, Meager or Magor, and the spellings Greig, Gregor and Grig. List in `research/runs/2026-12-26-keystones/ontario/notes.md`
 - Barbara Bischoff Lee (k7) naturalization or arrival
 
 ## 4. Next gets

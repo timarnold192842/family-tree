@@ -51,12 +51,18 @@ William's son [[22|Ernest]] was four years old in the 1880 census.[^c1880]
 
 In the summer of 1932, in his mid-fifties, he seems to have gone back to see where they came from. Passenger lists have him landing at Plymouth, the port next door to Cornwall, in June and sailing home in September.
 
-He was barely past halfway. Ernest was born before the light bulb and lived to see people walk on the moon. He died in Bay City in 1979, at 102 or 103, depending on which record you believe.
+He was barely past halfway. Ernest was a carpenter, and he liked gardening and music. He married twice, to two Emmas, and had seven children. The first, [[23|Emma Kleinert]], died of tuberculosis in 1908, at 26. She was probably the mother of his daughter [[11|Mabel]]. Mabel married [[10|Arthur Arndt]] in 1930, and their daughter Janet comes into this story later. When Mabel died in 1972, her obituary said she was survived by her father. He was 96.[^mabel]
+
+Ernest was born before the light bulb and lived to see people walk on the moon. In 1979 he moved to a nursing home, and he still played the harmonica and the concertina now and then. He died that August, at 103.[^ernest]
+
+!1979-08-04-obituary-ernest-grigg|Grigg at 100|Ernest at 100, in a party hat, from his obituary.
 
 [^will19]: [Will of Robert Grigg, proved June 26, 1819](https://www.ancestry.com/mediaui-viewer/collection/1030/tree/2350174/person/584529959/media/681f2fde-0801-4646-8774-7a642ede6b45), AP/G/7582, and [will of Robert Grigg, proved December 12, 1755](https://www.ancestry.com/mediaui-viewer/collection/1030/tree/2350174/person/584624245/media/4679913e-11f1-4a3c-8f7e-7af393fa0ba4), AP/G/7071. Typed transcripts, Victoria County History.
 [^watts]: Headstone photo and transcription, May 2019, in Kevin Arnold's Ancestry tree. [Watts's hymn](https://ccel.org/ccel/watts/psalmshymns.II.102.html), Book II, no. 102.
 [^opc]: [Cornwall OPC Database](https://www.cornwall-opc-database.org/), volunteer transcripts of the parish registers of St Dennis and St Columb Major.
 [^c1880]: [1880 census, Merritt Township](https://archive.org/details/10thcensus0572unit/page/n136/mode/1up), scanned by the Internet Archive.
+[^mabel]: Bay City Times, May 9, 1972, pages 9-B and 5-A. It doesn't name her mother. Emma's death certificate says she left three children, and Mabel was three or four that year.
+[^ernest]: Bay City Times, August 4, 1979, page 5-A. It says he was born in Merritt Township on May 1, 1876.
 [^grigg]: *The County of Bay, Michigan* (1896), [portrait page](https://archive.org/details/2911273.0001.001.umich.edu/page/n102/mode/1up) and [Merritt map](https://archive.org/details/2911273.0001.001.umich.edu/page/n31/mode/1up).
 
 # Two families, one ship | 1853
@@ -525,19 +531,25 @@ In 1950 the family lived on top of the mountain. His father drove a lumber truck
 
 On his 18th birthday, February 15, 1955, Bob registered for the draft. The clerk wrote down a boy six feet one and a half inches tall and 158 pounds, with brown hair, blue eyes and a scar on his left leg.[^bobdraft] About three years later he joined the Air Force, and it sent him a very long way from Lookout Mountain.
 
-Robert and Mallie moved to Chattanooga, just over the state line, and he managed a tire shop. On Saturday, December 30, 1967, at 5:45 in the evening, Highway Patrol officers arrested him for public drunkenness and put him in the county jail in Chattanooga. Five hours later the jailer, making his rounds, found him hanged in his cell.[^jail67] The medical examiner marked it as a suicide.[^cert67] He was 50. It was on the front page of the Sunday paper the next morning.
+Robert and Mallie moved to Chattanooga, just over the state line, and he managed a tire shop. On Saturday, December 30, 1967, at 5:45 in the evening, Highway Patrol officers arrested him for public drunkenness and put him in the county jail in Chattanooga. Another paper said he was reportedly with a woman, who was booked at the same time. It didn't name her.[^times67] Five hours later the jailer, making his rounds, found him hanged in his cell.[^jail67] The medical examiner marked it as a suicide.[^cert67] He was 50. It was on the front page of the Sunday paper the next morning.
 
 !1967-12-31-robert-lee-county-jail|Why he was arrested|The News-Free Press, December 31, 1967. It has his age wrong: he was 50, not 40.
 
-Two days later the same paper said he had died in a local hospital. We don't know who told it so.[^obit68] He left Mallie, five sons, three daughters and eight grandchildren. His father, Homer, was still living, at Head River, Georgia. Bob was with the Air Force in Germany. The funeral was on Thursday, January 4, and he was buried at Sulphur Springs.
+Two days later the same paper said he had died in a local hospital.[^obit68] The Times had said an ambulance took his body to one, so perhaps that's how the mistake began. He left Mallie, five sons, three daughters and eight grandchildren. His father, Homer, was still living, at Head River, Georgia. Bob was with the Air Force in Germany. The funeral was on Thursday, January 4, and he was buried at Sulphur Springs.
 
 !1968-01-02-obituary-robert-lee|His son Bob|Robert's obituary, January 2, 1968. It names Bob and says where he was.
 
-Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Edward had grown up in the same county, on the farm of his father, [[k52|Pete]].[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slaton]], 71, who was very probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward died the next April. In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
+Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Edward had grown up in the same county, on the farm of his father, [[k52|Pete]].[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slaton]], 71, who was very probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward, whom people called Balk, died the next April, at 58.[^balk] In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
 
 !1942-06-18-obituary-maude-powell-stalvey|Her mother and sisters|The county paper in June 1942. "Mrs. Robert Lee" is Mallie, and this is how we know she was a Powell.
 
-Mallie lived thirty years after Robert, and they share a stone at Sulphur Springs, near Homer and Mary Lou.[^stone]
+Callie lived 47 years after Edward. She died on November 26, 1988, the day she turned 100, and left 23 grandchildren, 57 great-grandchildren and 26 great-great-grandchildren.[^callie]
+
+!1988-11-28-obituary-callie-powell|Callie|Callie Powell in old age, from her obituary.
+
+Homer had died in January 1985, at 86. His obituary names a brother we'd never heard of, Albert Lee of Rockmart.[^homer85]
+
+Mallie lived thirty years after Robert. Her obituary says she worked at the Rebel Drive-In for 34 years and retired in 1981.[^mollie] She and Robert share a stone at Sulphur Springs, near Homer and Mary Lou.[^stone]
 
 !1967-12-31-headstone-robert-mallie-lee||Robert and Mallie's stone. It's how we know her name was Mallie, and it finally settled the year he was born.
 
@@ -569,7 +581,12 @@ Mallie lived thirty years after Robert, and they share a stone at Sulphur Spring
 [^nye]: [Marriage license](https://www.ancestry.com/search/collections/4766/records/729483), Bartow County, Georgia, page 427.
 [^ga1880]: [1880 U.S. census](https://www.ancestry.com/search/collections/6742/records/8241388), 851st militia district, Bartow County, Georgia, page 33.
 [^jail67]: "Man Hangs Self In County Jail," Chattanooga News-Free Press, December 31, 1967, page 1. It gives his address as 2100 Vance Avenue. The death certificate says 4107 Cleo Avenue.
-[^obit68]: Chattanooga News-Free Press, January 2, 1968, page 8, two notices.
+[^times67]: "Man Hangs Self In County Jail," Chattanooga Times, December 31, 1967, page 19.
+[^obit68]: Chattanooga News-Free Press, January 2, 1968, page 8, two notices. The Chattanooga Times printed nearly the same notice on January 1, page 15.
+[^balk]: Chattanooga News-Free Press, page 2, and Chattanooga Times, page 7, both April 22, 1941. They name Mrs. Robert Lee as his daughter.
+[^callie]: Chattanooga News-Free Press, page B5, and Chattanooga Times, page A4, both November 28, 1988. They name Lucille Lee of Chattanooga, who is Mallie, as her daughter.
+[^homer85]: Chattanooga News-Free Press, January 20, 1985, page C11, and Chattanooga Times, January 21, 1985, page A4.
+[^mollie]: Chattanooga Free Press, page A6, and Chattanooga Times, page B2, both December 24, 1997. They call her Mollie.
 [^cert67]: [Tennessee death certificate](https://teva.contentdm.oclc.org/digital/collection/p15138coll54/id/395173), 1967, no. 67-034695. His gravestone says December 31.
 [^powell]: [Dade County Times](https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053747/1942-06-18/ed-1/seq-1/), June 18, 1942, page 1. It names Maude's sisters as Mrs. Robert Lee, Delilah and Bessie Powell. The census gives the Powells one other daughter, Lucile M., and Robert's death certificate says his wife was Mallie Lucille. In [1940](https://www.ancestry.com/search/collections/2442/records/48892791) the Powell daughter of her age had left home. The [1920](https://www.ancestry.com/search/collections/6061/records/7487645) and [1930](https://www.ancestry.com/search/collections/6224/records/19295739) censuses show a Powell daughter in Dade County who would be about Mallie's age.
 [^stone]: [Headstone photograph](https://www.findagrave.com/memorial/120164064/robert-o.-lee), Sulphur Springs Cemetery, DeKalb County, Alabama.
