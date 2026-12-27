@@ -155,7 +155,7 @@ His father's old place is partly houses now. A street loops through the south ha
 
 !1953-valparaiso-norman-arnold-senior||His senior picture, 1953.
 
-He graduated in 1953, and that June he married a Bay City girl, [[5|Janet Arndt]]. She was Ernest Grigg's granddaughter. Between them they had the Arnolds of Bavaria, the Griggs of St Dennis, and maybe the Pommerenings of farm number 24.
+He graduated in 1953, and that June he married a Bay City girl, [[5|Janet Arndt]]. She was Ernest Grigg's granddaughter. Between them they had the Arnolds of Bavaria, the Griggs of St Dennis, and possibly, though it now looks unlikely, the Pommerenings of farm number 24.
 
 !1952-bay-city-janet-arndt-womens-league||Janet at about 18, at Bay City Junior College.
 
@@ -184,7 +184,7 @@ In 1541 [[49164|Jorg Hadlach]] was paying 17½ groschen there, and [[24580|Nicke
 
 The Undeutsches themselves turn up in 1539. Two years later one of them, Hans, shared a clearing in the woods with the Pausa baker.[^hans] In 1542 [[24576|Jobst Undeutsch]] was paying tax on the mill at Wallengrün. In 1551 it was worth 90 schock groschen. By 1576 it was down to 33, and nobody has found out why. He died in 1583, and that year the mill belonged to two brothers, Gallus and Jacob. They were probably his sons.[^wall]
 
-There was another Undeutsch in the village before him. Veit had a farm at Wallengrün and died some time around the 1530s, leaving a wife and five children. In January 1558 Jobst made his last payment to a Caspar Undeutsch, probably Veit's eldest, for something he had bought. The clerk began to write how the two were related, then crossed it out and put "seller" instead. So we still don't know who Jobst's father was.[^veit]
+There was another Undeutsch in the village before him. Veit had a farm at Wallengrün and died some time around the 1530s, leaving a wife and five children. In January 1558 Jobst made his last payment to a Caspar Undeutsch, probably Veit's eldest, for something he had bought. The clerk began to write how the two were related, then crossed it out and put "seller" instead. The court books name all five of Veit's children, and Jobst isn't one of them. So we still don't know who Jobst's father was.[^veit]
 
 !1844-pausa-town-view||Pausa in 1844, with its church and its windmill. The family's watermills were just outside the town.
 

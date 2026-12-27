@@ -11479,7 +11479,7 @@
    "On April 16, 1619 Adam Prager of Wallengrün was in his 80th year and had been married 50 years without children. He and Ursula left everything to each other, and then to his heirs and hers in equal shares. Their maid, Eva Nöltel, was to have 50 gulden and a cow.",
    "When Gall Undeutsch died, his son Thomas, who couldn't hear or speak, got two guardians: Jacob Kemnitz of Thierbach and Paul Nagler of Wallengrün.",
    "They tried to refuse. They said Thomas was bad-tempered, and that worse would come of it if he were put out of the mill. He had let that be understood by pointing and signs.",
-   "Gall's brother promised to help with a wedding of three tables, if Thomas should ever marry.",
+   "Thomas's elder brother, also named Gall, promised to help with a wedding of three tables, if Thomas should ever marry.",
    "Gall's four sons-in-law were Hans Schimmel, Peter Lang, Christoph Hadlich and Hans Schuster.",
    "The archive doesn't allow its pages to be shown without permission. The link opens the book."
   ],
@@ -11489,6 +11489,70 @@
    "12289"
   ],
   "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=67f70b01-4fd9-43a1-a7e5-619d5013d4c7#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓥ",
+  "name": "1820 census, Hall County, Georgia: Lewis R. Powel",
+  "kind": "source",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1820",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Lewis R. Powel, with one man of 16 to 26, one woman of 16 to 26 and a girl under 10.",
+   "The ink is faint. The printed index agrees on the name.",
+   "Nobody was enslaved in the house."
+  ],
+  "people": [
+   "k104"
+  ],
+  "url": "https://archive.org/details/populationsc18200006unit/page/n84",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓦ",
+  "name": "The Cherokee Land Lottery, by James F. Smith, 1838",
+  "kind": "source",
+  "publisher": "Printed in New York, 1838",
+  "date": "1838",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Page 38: lot 66 in the 10th district, 1st section, went to \"Peter Y. Crow, Higginbotham's, Rabun.\"",
+   "It doesn't say anything about his family."
+  ],
+  "people": [
+   "k202"
+  ],
+  "url": "https://archive.org/details/cherokeelandlott00smit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓧ",
+  "name": "John Posey and his neighbors, 1850, and the Poseys of Henderson County, North Carolina",
+  "kind": "source",
+  "publisher": "1850 census, Cass County, Georgia; Sadie Smathers Patton, The Story of Henderson County, 1947, pages 38 and 65",
+  "date": "1850 and 1947",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "1850: John Posey, 41, born in North Carolina, with Susan, 32, Sarah, Benjamin, 2, and Rachel, six months. Next door was Sarah Williamson, 47, born in North Carolina.",
+   "The local history says Benjamin Posey married Rachel Williamson in 1802 and had ten children in the Mills River valley. It doesn't name the children or give a source."
+  ],
+  "people": [
+   "k98"
+  ],
+  "url": "https://archive.org/details/storyofhenderson00patt",
   "note": "",
   "covers": []
  }

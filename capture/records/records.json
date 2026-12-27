@@ -11054,7 +11054,7 @@
   "date": "1614-11-09",
   "title": "Johannes Nagler names his parents",
   "kind": "Church record",
-  "text": "When Johannes Nagler became a pastor in 1614, he wrote a short account of his life in Latin. He was born at Pausa on August 15, 1585, a son of Lorenz Nagler and Anna Seusel. He had been called to serve at Lichtenburg by the elector's widow, Hedwig. This is how we know Anna's first name. Johannes was the brother of our Simon Nagler.",
+  "text": "When Johannes Nagler became a pastor in 1614, he wrote a short account of his life in Latin. He was born at Pausa on August 15, 1585, a son of Lorenz Nagler and Anna Seusel. He had been called to serve at Lichtenburg by the elector's widow, Hedwig. This is how we know Anna's first name. Johannes was the brother of our Simon Nagler. The heading, Rodau, is the parish where he was pastor from 1619.",
   "people": [
    24628,
    24629,
@@ -11239,7 +11239,7 @@
   "date": "1840",
   "title": "Four Slayton homes in a row",
   "kind": "Census",
-  "text": "By 1840 four Slayton households stood together on the DeKalb County list: E., F., W. M. and a J. or I. Slayton. F. is probably Benjamin F. He was between 30 and 40, and a woman between 40 and 50 was in his house. She was probably Susan. In 1860 William, Elisha, Stephen, Samuel and George Slaton lived near Benjamin, and the first four said they were born in Georgia, as he did.",
+  "text": "By 1840 four Slayton households stood together on the DeKalb County list: E., F., W. M. and a J. or I. Slayton. F. is probably Benjamin F. The older man there was between 30 and 40, and a woman between 40 and 50 was in the house. She was probably Susan. In 1860 William, Elisha, Stephen, Samuel and George Slaton lived near Benjamin, and the first four said they were born in Georgia, as he did.",
   "people": [
    "k108",
    "k217",
@@ -11288,7 +11288,7 @@
   ],
   "original": "Lewis R Powell: males, 3 under 5, 1 of 5 to 10, 1 of 20 to 30. Females, 1 of 10 to 15, 1 of 20 to 30",
   "english": "",
-  "unsure": "His ages don't agree. This page makes him born after 1800, and the 1850 census about 1792."
+  "unsure": "The ages don't agree. This page makes him born after 1800, and so does 1820, when he was 16 to 26. The 1850 census makes our Lewis born about 1792."
  },
  {
   "file": "1900-census-zoellman-as-selwin-merritt.jpg",
@@ -11308,18 +11308,18 @@
    {
     "label": "Michel and Jozanna",
     "note": "Married 49 years. Both came in 1873.",
-    "x": 0.155,
-    "y": 0.0,
-    "w": 0.795,
-    "h": 0.36
+    "x": 0.02,
+    "y": 0.19,
+    "w": 0.96,
+    "h": 0.35
    },
    {
     "label": "Henry Zallman",
     "note": "Next door.",
-    "x": 0.155,
-    "y": 0.36,
-    "w": 0.795,
-    "h": 0.24
+    "x": 0.02,
+    "y": 0.54,
+    "w": 0.96,
+    "h": 0.17
    }
   ],
   "original": "72 Selwin Michel, head, Apr 1826, 74, married 49 years, Germany, 1873, farmer\n73 Jozanna, wife, Oct 1829, 70, 6 children, 3 living, 1873\n74 Zallman Henry, head, Aug 1856, 43, Germany, 1873, farmer\n75 Henrietta, wife, Apr 1862, 38, 1881",
@@ -11395,7 +11395,7 @@
   ],
   "original": "32 Bailey Etta, head, 29, widowed, Georgia, farmer\n33 Maxie F., 10\n34 Cora L., 8\n35 Minnie D., 6\n36 C. E., son, 4\n37 Lee John W., father, 68, widowed, South Carolina, South Carolina, South Carolina",
   "english": "",
-  "unsure": "His age keeps changing: 38 in 1900, 55 in 1910, 68 here. In 1900 his parents were down as born in Georgia. The next family, Joseph and Mary K. Bailey, may be another daughter's."
+  "unsure": "His age keeps changing: 38 in 1900, 55 in 1910, 68 here. In 1900 his parents were down as born in Georgia. The family just before, Joseph and Mary K. Bailey, may be another daughter's."
  },
  {
   "file": "1880-06-21-census-nancy-crow-bartow.jpg",

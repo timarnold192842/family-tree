@@ -29,3 +29,4 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 11:10 stories-3 done: six stories up (83 now), k40, k41, k86, k87 to probable from the index cards, story 1777 corrected (apply14).
 - 11:19 soundex: Albert Lee found in 1920, John Lee with Etta Bailey, Nancy Crow in 1880 (apply15). Helper sent on to Homer in 1910, Oconee, Crow 1870.
 - 11:20 muehltroff-2 done: father of Gall and Jacob not named; Jacob had a son Jobst; Ursula Prager probably their sister; Thomas not yet married in 1619. Blind reading of 11 images started. To correct: Jacob Kemnitz was guardian of Thomas in 1619, not of the daughters (my reason for 12289).
+- 11:36 Second look at today: no wrong link, no grade moves. Six errors and most doubts fixed (apply17).
