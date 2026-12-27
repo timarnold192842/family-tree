@@ -11,3 +11,6 @@ The list from last night still stands: `../2026-12-26-keystones/needs-tim.md`. N
 - **John W. Lee's gravestone listing:** does it say where "June 22, 1861, Pickens County" comes from?
 
 - **Archion, Pausa church books, new from today:** the marriage of Matthes Frotzscher and Rebecca Nagler, before April 1615, for his father's name. The marriage of Lorenz Hase and Maria Düntzsch, before 1618. Still first: the baptism of Caspar Undeutsch, March 8, 1662.
+
+- **The Klan case, National Archives at Atlanta, Record Group 21,** U.S. District and Circuit Courts, Northern District of Georgia, 1871 to 1874: United States against W. P. H. Tatum and G. W. M. Tatum, and the papers of Commissioner John L. Conley, December 1871. Powell's sworn statement could give his age and home. (A letter or email, so yours to send.)
+- **Ancestry, Georgia marriages, Walker and Dade Counties:** James Gann and a Powell, about April or May 1883. Is she Nancy? Then a Powell and Mary Mahan, Mayhan or Mayhew, 1880 to 1893. A Mary Mahan, 20, lived two houses from Pete in 1870, and an "M. Mayhan," 29, next door in 1880. She may be Edward's mother (k53), but nothing says so yet.

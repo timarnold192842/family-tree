@@ -16,3 +16,4 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 09:46 johnlee done: parents not found, nothing for the tree. Conflicts added to k48's note, story 1985 up, three lookups on needs-tim.md. Started places.
 - 09:47 pausa done: 6158 to 12317 may be proven (1624), Fabian Düntzsch new (1618). Blind reading and muehltroff started.
 - 09:52 12317 Rebecca Nagler proven after a blind reading, Fabian Düntzsch (24614) added as probable, story 1624 (apply6).
+- 10:04 klan done: McKaigs were Powell's neighbors in 1870; 1883 clipping on Sevier Powell's daughter. Outcome of the case not found. Built (apply7). Erwin started.

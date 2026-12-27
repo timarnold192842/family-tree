@@ -10962,5 +10962,91 @@
   "original": "42 Arnoldt George, W, M, 50, farmer, Prussia\n43 Barbary, W, F, 50, wife, keeping house, Prussia\n44 Margret, W, F, 25, daughter, Michigan\n45 Barbary, W, F, 19, daughter, Michigan\n46 George, W, M, 18, son, farmer, Michigan\n47 Mary, W, F, 16, daughter, Michigan\n48 Annie, W, F, 15, daughter, Michigan\n49 Meichael, W, M, 13, son, farmer, Michigan",
   "english": "",
   "unsure": "That this is the same family is our conclusion. The names of the children match the 1905 history one by one. The ages are off by a year or more, and Barbara is 19 where we would expect about 22."
+ },
+ {
+  "file": "1870-08-06-census-dade-powell-mckaig.jpg",
+  "date": "1870-08-06",
+  "title": "Severe Powell and his neighbors, the McKaigs",
+  "kind": "Census",
+  "text": "In August 1870, about a month before the Klan came, \"Powel Saviare,\" a farmer of 30, was living in Dade County with Florida, 18, and Nancy, 3. That's very likely our Pete. Seven and eight houses on are Francis McKaig, 25, and John McKaig, 34. The next year an F. McKaig was named as one of the men who whipped Severe Powell, and a J. P. McKaig said he had given the order.",
+  "people": [
+   "k52"
+  ],
+  "place": "Dade County, Georgia",
+  "source": "1870 U.S. census, Dade County, Georgia, post office Trenton, pages 74 and 75, dwellings 579, 586 and 587. National Archives microfilm M593, reel 146. Internet Archive",
+  "url": "https://archive.org/details/populationschedu0146unit/page/n231",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Powel Saviare, 30",
+    "note": "With Florida, 18, and Nancy, 3. He owned land worth $200.",
+    "x": 0.0062,
+    "y": 0.4152,
+    "w": 0.9815,
+    "h": 0.2634
+   },
+   {
+    "label": "Francis McKaig, 25",
+    "note": "In the house of Elizabeth McKaig, 69, a widow.",
+    "x": 0.0065,
+    "y": 0.7549,
+    "w": 0.987,
+    "h": 0.1649
+   },
+   {
+    "label": "John McKaig, 34",
+    "note": "A farmer, next door to Francis.",
+    "x": 0.0065,
+    "y": 0.9109,
+    "w": 0.987,
+    "h": 0.0847
+   },
+   {
+    "label": "Place and date",
+    "note": "Dade County, August 6 and 9, 1870.",
+    "x": 0.0062,
+    "y": 0.085,
+    "w": 0.9815,
+    "h": 0.2678
+   }
+  ],
+  "original": "25 Powel Saviare, 30, M, W, farmer, $200, $400, Georgia\n26 Florida, 18, F, W, keeping house\n27 Nancy, 3, F, W\n\n24 McKaig Elizabeth, 69, F, W, widow, keeping house, North Carolina\n25 Francis, 25, M, W, farmer, Georgia\n26 McKaig John, 34, M, W, farmer, $400, $175, Tennessee",
+  "english": "",
+  "unsure": "The census doesn't give middle names or say who was in the Klan. That these two are the F. and J. P. McKaig of the case is very likely, from the names and the place."
+ },
+ {
+  "file": "1883-10-24-newspaper-sevier-powell-daughter.jpg",
+  "date": "1883-10-24",
+  "title": "Conjured with a graveyard rabbit's foot",
+  "kind": "Newspaper",
+  "text": "The Chattanooga Times told how James Gann's wife, five months married, ran off with Henry Copenger. It calls her \"a daughter of Sevier Powell, one of the best known citizens in that section,\" the southwest corner of Walker County, Georgia. She said Copenger had conjured her with the \"left hind foot of a graveyard rabbit.\" The paper mocks her schooling and her neighbors.",
+  "people": [
+   "k52"
+  ],
+  "place": "Walker County, Georgia",
+  "source": "Juniata Sentinel and Republican, Mifflintown, Pennsylvania, October 24, 1883, page 2, copied from the Chattanooga Times",
+  "url": "https://archive.org/details/per_juniata-sentinel-and-republican_juniata-sentinel-and-republican_1883-10-24_1/page/n1",
+  "licence": "Newspaper of 1883, public domain in the United States.",
+  "regions": [
+   {
+    "label": "A daughter of Sevier Powell",
+    "note": "She had been married about five months.",
+    "x": 0.1,
+    "y": 0.2,
+    "w": 0.85,
+    "h": 0.155
+   },
+   {
+    "label": "The rabbit's foot",
+    "note": "What she said when they were caught.",
+    "x": 0.1,
+    "y": 0.83,
+    "w": 0.85,
+    "h": 0.13
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "Her first name isn't given. She was probably Nancy, who would have been about 16. That this Sevier Powell is our Pete is probable: he was in Walker County in 1880 with a daughter Nancy, 13."
  }
 ]

@@ -11076,5 +11076,41 @@
   "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓑ",
+  "name": "1870 U.S. census, Dade County, Georgia, post office Trenton, pages 74 and 75, dwellings 579, 586 and 587. National Archives microfilm M593, reel 146. Internet Archive",
+  "kind": "record",
+  "publisher": "National Archives, scanned by the Internet Archive",
+  "date": "1870-08-06",
+  "viewed": "December 27, 2026",
+  "doc": "1870-08-06-census-dade-powell-mckaig",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k52"
+  ],
+  "url": "https://archive.org/details/populationschedu0146unit/page/n231",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓒ",
+  "name": "Juniata Sentinel and Republican, Mifflintown, Pennsylvania, October 24, 1883, page 2, copied from the Chattanooga Times",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1883-10-24",
+  "viewed": "December 27, 2026",
+  "doc": "1883-10-24-newspaper-sevier-powell-daughter",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k52"
+  ],
+  "url": "https://archive.org/details/per_juniata-sentinel-and-republican_juniata-sentinel-and-republican_1883-10-24_1/page/n1",
+  "note": "",
+  "covers": []
  }
 ]

@@ -1,0 +1,72 @@
+[
+ {
+  "child": "k52 Pete S. (Sevier) Powell",
+  "parent": "(identity, not a parent) Severe Powell of the 1871 Klan hearing",
+  "role": "identity",
+  "dates": "August 6 and 9, 1870; whipped about September 15, 1870",
+  "place": "Dade County, Georgia",
+  "source": "1870 U.S. census, Dade County, Georgia, post office Trenton, page 74, dwelling 579, lines 25 to 27, and page 75, dwellings 586 and 587, lines 24 to 34. National Archives M593 reel 146",
+  "url": "https://archive.org/details/populationschedu0146unit/page/n231 and https://archive.org/details/populationschedu0146unit/page/n232",
+  "image": "research/runs/2026-12-27-open-ends/klan/1870-dade-ga-census-francis-and-john-mckaig.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/klan/1870-dade-ga-census-francis-and-john-mckaig-crop.jpg",
+  "image2": "research/runs/2026-12-27-open-ends/klan/1870-dade-ga-census-powell-saviare.jpg",
+  "crop2": "research/runs/2026-12-27-open-ends/klan/1870-dade-ga-census-powell-saviare-crop.jpg",
+  "words": "Powel Saviare 30 M W Farmer 200 400 Georgia / Florida 18 / Nancy 3. Next page: McKaig Elizabeth 69 / Francis 25 Farmer / McKaig John 34 Farmer 400 175",
+  "translation": "",
+  "matches": [
+   "rare first name",
+   "Dade County",
+   "five weeks before the whipping",
+   "F. McKaig and John P. McKaig, named in the case, live 7 and 8 houses away",
+   "a wife, which fits the charge of adultery"
+  ],
+  "rival": "Newton Powel, 36, two houses before: wrong first name. Walker County in 1870 was not read.",
+  "grade_suggested": "probable",
+  "why": "No page about the case gives his age or his wife's name. The step from Saviare to Pete S. rests on Florida, Nancy and Cricket in 1870, 1880 and 1900."
+ },
+ {
+  "child": "A daughter of Sevier Powell, wife of James Gann; probably Nancy Powell",
+  "parent": "Sevier Powell",
+  "role": "father",
+  "dates": "married about May 1883",
+  "place": "southwest corner of Walker County, Georgia",
+  "source": "Juniata Sentinel and Republican (Mifflintown, Pa.), October 24, 1883, page 2, copying the Chattanooga Times",
+  "url": "https://archive.org/details/per_juniata-sentinel-and-republican_juniata-sentinel-and-republican_1883-10-24_1/page/n1",
+  "image": "research/runs/2026-12-27-open-ends/klan/1883-10-24-juniata-sentinel-page-2-whole.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/klan/1883-10-24-sevier-powell-daughter-gann-crop.jpg",
+  "words": "The couple were married about 5 months ago, the woman being a daughter of Sevier Powell, one of the best known citizens in that section.",
+  "translation": "",
+  "matches": [
+   "Sever Powell in Cedar Grove, Walker County, in 1880",
+   "his only daughter there, Nancy, 13, would be about 16"
+  ],
+  "rival": "Another daughter not at home in 1880, or another Sevier Powell. Her first name isn't given.",
+  "grade_suggested": "probable for a daughter of our Sevier; possible that she is Nancy",
+  "why": "A newspaper copied from another newspaper. A marriage record would settle it."
+ },
+ {
+  "child": "k26 Edward G. Powell",
+  "parent": "Mary Mahan (Mayhan), a candidate for k53 Mary Powell",
+  "role": "mother",
+  "dates": "born about 1850 to 1851",
+  "place": "Dade County, 1870; perhaps Walker County, 1880",
+  "source": "1870 U.S. census, Dade County, page 74, dwelling 581, line 34; 1880 U.S. census, Walker County, Cedar Grove, enumeration district 183, page 35, dwelling 317",
+  "url": "https://archive.org/details/populationschedu0146unit/page/n231",
+  "image": "research/runs/2026-12-27-open-ends/klan/1870-dade-ga-census-powell-saviare.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/klan/1870-dade-ga-census-powell-saviare-crop.jpg",
+  "image2": "research/runs/2026-12-27-open-ends/klan/1880-walker-ga-census-sever-powell-m-mayhan.jpg",
+  "crop2": "research/runs/2026-12-27-open-ends/klan/1880-walker-ga-census-sever-powell-m-mayhan-crop.jpg",
+  "words": "1870: Mahan John 60 / Nancy 60 / Mary 20 F W Georgia, cannot read, cannot write. 1880: Mayhan M W F 29 single, cannot read, cannot write, Georgia Georgia Georgia",
+  "translation": "",
+  "matches": [
+   "first name Mary",
+   "close to him in 1870 and perhaps 1880",
+   "born in Georgia, parents born in Georgia (1880)",
+   "couldn't read or write",
+   "age within a few years"
+  ],
+  "rival": "Any other Mary. Nobody states a link.",
+  "grade_suggested": "possible, and not for the tree yet",
+  "why": "Neighbors only. Look for a marriage or Edward's 1941 death certificate."
+ }
+]

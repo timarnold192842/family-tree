@@ -13097,6 +13097,63 @@
   "u": "In 1880 George still had a daughter Mary, 17 and single, on the page before John Countryman and his new wife. She was probably the same girl, counted twice."
  },
  {
+  "id": "1870-08-06-census-dade-powell-mckaig",
+  "f": "documents/1870-08-06-census-dade-powell-mckaig.jpg",
+  "t": "thumbs/1870-08-06-census-dade-powell-mckaig.webp",
+  "w": 1900,
+  "h": 703,
+  "d": "1870-08-06",
+  "y": 1870,
+  "title": "Severe Powell and his neighbors, the McKaigs",
+  "kind": "Census",
+  "g": "Records",
+  "text": "In August 1870, about a month before the Klan came, \"Powel Saviare,\" a farmer of 30, was living in Dade County with Florida, 18, and Nancy, 3. That's very likely our Pete. Seven and eight houses on are Francis McKaig, 25, and John McKaig, 34. The next year an F. McKaig was named as one of the men who whipped Severe Powell, and a J. P. McKaig said he had given the order.",
+  "p": [
+   "k52"
+  ],
+  "place": "Dade County, Georgia",
+  "src": "1870 U.S. census, Dade County, Georgia, post office Trenton, pages 74 and 75, dwellings 579, 586 and 587. National Archives microfilm M593, reel 146. Internet Archive",
+  "url": "https://archive.org/details/populationschedu0146unit/page/n231",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Powel Saviare, 30",
+    "With Florida, 18, and Nancy, 3. He owned land worth $200.",
+    0.0062,
+    0.4152,
+    0.9815,
+    0.2634
+   ],
+   [
+    "Francis McKaig, 25",
+    "In the house of Elizabeth McKaig, 69, a widow.",
+    0.0065,
+    0.7549,
+    0.987,
+    0.1649
+   ],
+   [
+    "John McKaig, 34",
+    "A farmer, next door to Francis.",
+    0.0065,
+    0.9109,
+    0.987,
+    0.0847
+   ],
+   [
+    "Place and date",
+    "Dade County, August 6 and 9, 1870.",
+    0.0062,
+    0.085,
+    0.9815,
+    0.2678
+   ]
+  ],
+  "o": "25 Powel Saviare, 30, M, W, farmer, $200, $400, Georgia\n26 Florida, 18, F, W, keeping house\n27 Nancy, 3, F, W\n\n24 McKaig Elizabeth, 69, F, W, widow, keeping house, North Carolina\n25 Francis, 25, M, W, farmer, Georgia\n26 McKaig John, 34, M, W, farmer, $400, $175, Tennessee",
+  "e": "",
+  "u": "The census doesn't give middle names or say who was in the Klan. That these two are the F. and J. P. McKaig of the case is very likely, from the names and the place."
+ },
+ {
   "id": "1870-08-16-census-floyd-yarbrough",
   "f": "documents/1870-08-16-census-floyd-yarbrough.jpg",
   "t": "thumbs/1870-08-16-census-floyd-yarbrough.webp",
@@ -14602,6 +14659,47 @@
   "o": "Nr. 2243.\nBerlin, am 17. Juli 1883.\n\nVor dem unterzeichneten Standesbeamten machte heute die Direction der hiesigen Königlichen Charité schriftlich die amtliche Anzeige, daß der Schlächtermeister Friedrich Ludwig Alexander Undeutsch, 34 Jahre 6 Monate 25 Tage alt, evangelischer Religion, wohnhaft zu Teltow, Lindenstraße 38, geboren zu Berlin, verheirathet mit Rosa geborenen Pilssarz in Teltow, Lindenstraße 38, Sohn des in Berlin verstorbenen Schneidermeisters Louis Undeutsch und seiner Ehefrau Charlotte geborenen Tenniges, jetzt verehelichten Einwohner Hennig, hier, Bülowstraße 38, zu Berlin in der Charité am siebenzehnten Juli des Jahres tausend acht hundert achtzig und drei Vormittags um ein dreiviertel Uhr verstorben sei.\n\nVorstehend 14 Druckworte gestrichen.\n\nDer Standesbeamte.\nv. Oppell, in Vertretung.\n\nDie Uebereinstimmung mit dem Hauptregister beglaubigt\nBerlin, am 17ten Juli 1883.\nDer Standesbeamte. v. Oppell, in Vertretung.",
   "e": "No. 2243.\nBerlin, July 17, 1883.\n\nThe management of the Royal Charité hospital here today gave the undersigned registrar official written notice that the master butcher Friedrich Ludwig Alexander Undeutsch, aged 34 years, 6 months and 25 days, of the Protestant religion, living in Teltow at Lindenstraße 38, born in Berlin, married to Rosa, born Pilssarz, of Teltow, Lindenstraße 38, son of the master tailor Louis Undeutsch, who died in Berlin, and his wife Charlotte, born Tenniges, now married to the resident Hennig, here, at Bülowstraße 38, died in Berlin at the Charité on July 17, 1883, at a quarter to two in the morning.\n\n14 printed words struck out above.\n\nThe registrar.\nv. Oppell, deputy.\n\nCertified to match the main register,\nBerlin, July 17, 1883.\nThe registrar. v. Oppell, deputy.",
   "u": "The record gives no cause of death. Pilssarz and Oppell are best readings. This record spells his mother's name Tenniges; the 1848 marriage has Tennius."
+ },
+ {
+  "id": "1883-10-24-newspaper-sevier-powell-daughter",
+  "f": "documents/1883-10-24-newspaper-sevier-powell-daughter.jpg",
+  "t": "thumbs/1883-10-24-newspaper-sevier-powell-daughter.webp",
+  "w": 1100,
+  "h": 1603,
+  "d": "1883-10-24",
+  "y": 1883,
+  "title": "Conjured with a graveyard rabbit's foot",
+  "kind": "Newspaper",
+  "g": "Records",
+  "text": "The Chattanooga Times told how James Gann's wife, five months married, ran off with Henry Copenger. It calls her \"a daughter of Sevier Powell, one of the best known citizens in that section,\" the southwest corner of Walker County, Georgia. She said Copenger had conjured her with the \"left hind foot of a graveyard rabbit.\" The paper mocks her schooling and her neighbors.",
+  "p": [
+   "k52"
+  ],
+  "place": "Walker County, Georgia",
+  "src": "Juniata Sentinel and Republican, Mifflintown, Pennsylvania, October 24, 1883, page 2, copied from the Chattanooga Times",
+  "url": "https://archive.org/details/per_juniata-sentinel-and-republican_juniata-sentinel-and-republican_1883-10-24_1/page/n1",
+  "lic": "Newspaper of 1883, public domain in the United States.",
+  "r": [
+   [
+    "A daughter of Sevier Powell",
+    "She had been married about five months.",
+    0.1,
+    0.2,
+    0.85,
+    0.155
+   ],
+   [
+    "The rabbit's foot",
+    "What she said when they were caught.",
+    0.1,
+    0.83,
+    0.85,
+    0.13
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "Her first name isn't given. She was probably Nancy, who would have been about 16. That this Sevier Powell is our Pete is probable: he was in Walker County in 1880 with a daughter Nancy, 13."
  },
  {
   "id": "1883-12-18-death-maria-anna-reiz-fischer-fulda",

@@ -34,7 +34,7 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 - [x] **Q18. Kochville, 1880 census:** Andreas Gerhäuser's house, which states how people were related.
 - [x] **Q19. Löhe's Kirchliche Mittheilungen, 1851 to 1853,** page images on the Internet Archive, for the home villages of the Frankenlust settlers.
 - [x] **Q20. (Done: no Eisenschmidt in the book.) Oelsnitz book no. 397 (Raschau, 1683 to 1732)** for an Abraham Eisenschmidt at the Steinmühle. Saxon State Archive, slowly.
-- [ ] **Q21. The Klan case, United States against Tatum, 1872:** how did it end? The Atlanta Constitution on the Internet Archive.
+- [x] **Q21. (Done: outcome not found. The court file is on Tim's list.) The Klan case, United States against Tatum, 1872:** how did it end? The Atlanta Constitution on the Internet Archive.
 
 ## Queued December 27, in this order (run `2026-12-27-open-ends`)
 

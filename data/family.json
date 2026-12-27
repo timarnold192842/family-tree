@@ -2375,7 +2375,7 @@
    "Powell",
    "Pete S. Powell",
    "born 1838",
-   "Edward's father. He was born in Georgia in September 1838. In 1900 he owned a farm in Dade County, Georgia, with no debt on it, and had seven children at home. His wife was Florida. They were together in 1880 too, and probably in 1870. But by 1900 she had borne only two children, who were very likely Nancy and Cricket. The younger six, Edward among them, were probably Mary's. Our guess is that Pete and Florida parted for some years and then married again. In 1908 a Sevier Powell owned the lot beside John Slaton's near Rising Fawn. That's probably him. He seems to have been called Sever, Severe or Sevier, and the S probably stood for that. In September 1870 five men of the Ku Klux Klan took a Severe Powell from his house in Dade County at midnight and whipped him. He testified against them in 1871. He was probably Pete.",
+   "Edward's father. He was born in Georgia in September 1838. In 1900 he owned a farm in Dade County, Georgia, with no debt on it, and had seven children at home. His wife was Florida. They were together in 1880 too, and probably in 1870. But by 1900 she had borne only two children, who were very likely Nancy and Cricket. The younger six, Edward among them, were probably Mary's. Our guess is that Pete and Florida parted for some years and then married again. In 1908 a Sevier Powell owned the lot beside John Slaton's near Rising Fawn. That's probably him. He seems to have been called Sever, Severe or Sevier, and the S probably stood for that. In September 1870 five men of the Ku Klux Klan took a Severe Powell from his house in Dade County at midnight and whipped him. In December 1871 he told his story to a federal commissioner in Atlanta, though he said he couldn't name the men. He was very likely Pete. The month before the whipping, two McKaigs lived seven and eight houses from him, and men of that name were in the case. In 1883 a Chattanooga paper called a Sevier Powell of Walker County \"one of the best known citizens in that section.\"",
    1
   ],
   [
@@ -4455,6 +4455,14 @@
   "ᓐ": [
    "Pausa town book no. 003: the heirs of Fabian Düntzsch, 1618",
    "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
+  ],
+  "ᓑ": [
+   "1870 U.S. census, Dade County, Georgia, post office Trenton, pages 74 and 75, dwellings 579, 586 and 587. National Archives microfilm M593, reel 146. Internet Archive",
+   "https://archive.org/details/populationschedu0146unit/page/n231"
+  ],
+  "ᓒ": [
+   "Juniata Sentinel and Republican, Mifflintown, Pennsylvania, October 24, 1883, page 2, copied from the Chattanooga Times",
+   "https://archive.org/details/per_juniata-sentinel-and-republican_juniata-sentinel-and-republican_1883-10-24_1/page/n1"
   ]
  },
  "REC": {
@@ -9169,7 +9177,7 @@
   ],
   "k52": [
    3,
-   "ᐳᑄᒵᓉᓊᓋ"
+   "ᐳᑄᒵᓉᓊᓋᓑᓒ"
   ],
   "k108": [
    2,
@@ -10582,7 +10590,8 @@
   ],
   "k52": [
    1870,
-   "1900a"
+   "1900a",
+   "1883b"
   ],
   "k108": [
    "1860s"

@@ -378,6 +378,7 @@
   },
   "1870": {
    "docs": [
+    "1870-08-06-census-dade-powell-mckaig",
     "1871-12-16-klan-hearing-severe-powell",
     "1871-12-17-klan-hearing-severe-powell",
     "1850-census-severe-powell-walker"
@@ -447,6 +448,12 @@
   },
   "1624": {
    "docs": []
+  },
+  "1883b": {
+   "docs": [
+    "1883-10-24-newspaper-sevier-powell-daughter",
+    "1880-06-census-powell-walker-county"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"
