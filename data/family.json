@@ -845,15 +845,15 @@
    "",
    "Thomas Meager",
    "born about 1787",
-   "Father of Mary Ann. A farmer at Tremain, in St Columb Major, Cornwall. The clerks spelled his name Meager, Meagre and Magor. He married Mary Hawken on May 31, 1814, and made his mark. In 1841 he was still farming at Tremain, with four grown children at home.",
+   "Father of Mary Ann. A farmer at Tremain, in St Columb Major, Cornwall. The clerks spelled his name Meager, Meagre and Magor. He married Mary Hawken on May 31, 1814, and made his mark. In 1841 he was still farming at Tremain, with four grown children at home. He was still living in 1871, when his wife died. He's very likely the Thomas Meager, farmer of St Breock, who died on December 9, 1875.",
    0
   ],
   [
    179,
    "",
    "Mary Hawken",
-   "born 1793",
-   "Mother of Mary Ann. She was baptized at St Columb Major on July 14, 1793. She was only 20 when she married, so the register notes her parents' consent, and she signed her own name. Two of her sons were given the family names Hawken and Morrish.",
+   "1793–1871",
+   "Mother of Mary Ann. She was baptized at St Columb Major on July 14, 1793. She was only 20 when she married, so the register notes her parents' consent, and she signed her own name. Two of her sons were given the family names Hawken and Morrish. A notice in the Royal Cornwall Gazette, by a transcript, says she died at Tredruston, St Breock, on January 22, 1871, aged 77.",
    0
   ],
   [
@@ -1084,8 +1084,8 @@
    355,
    "",
    "Dorothy Thomas",
-   "living 1802",
-   "Two girls named Dorothy Thomas were baptized at St Columb Minor, in 1745 and 1748, both to a John and Mary. We don't know which one she was. She was still living in January 1802, when her husband made his will.",
+   "1748–1819",
+   "Two girls named Dorothy Thomas were baptized at St Columb Minor, in 1745 and 1748, both to a John and Mary. She was probably the younger one. Her husband named her in his will in January 1802. A Dorothy Coode, another spelling of Coad, was buried at St Stephen in Brannel on January 12, 1819, aged 71, which fits a birth in 1748.",
    0
   ],
   [
@@ -1100,16 +1100,16 @@
    358,
    "",
    "Thomas Hawken",
-   "born about 1769",
-   "Father of Mary. He married Ann Morrish at St Columb Major on August 4, 1792, and signed the register. He was a witness at his daughter's wedding in 1814.",
+   "about 1769–1860",
+   "Father of Mary. He married Ann Morrish at St Columb Major on August 4, 1792, and signed the register. He was a witness at his daughter's wedding in 1814. A transcript of the burial register has him buried on May 21, 1860, aged 90, of Tremain. That was the farm of his daughter Mary and her husband, Thomas Meager.",
    0
   ],
   [
    359,
    "",
    "Ann Morrish",
-   "born about 1770",
-   "Mother of Mary. She made her mark when she married Thomas Hawken in 1792. Her grandson George was given Morrish as a middle name.",
+   "about 1770–1822",
+   "Mother of Mary. She made her mark when she married Thomas Hawken in 1792. Her grandson George was given Morrish as a middle name. She was buried on July 1, 1822, aged 52. Two girls could be her: one baptized at Colan in January 1770, and one at St Stephen in Brannel in April 1769. Both were daughters of a George and an Ann.",
    0
   ],
   [
@@ -1365,7 +1365,7 @@
    "",
    "Richard Hawken",
    "about 1736–1820",
-   "Probably the father of Thomas. The only Thomas Hawken in the parish baptisms of the time was his son, in 1769. A Richard Hawken of Ruthoes was buried at St Columb Major on September 6, 1820, aged 84.",
+   "Probably the father of Thomas. The only Thomas Hawken in the parish baptisms of the time was his son, in 1769. A Richard Hawken of Ruthoes was buried at St Columb Major on September 6, 1820, aged 84. He farmed at Ruthoes, and Thomas later held a lease there.",
    0
   ],
   [
@@ -1381,7 +1381,7 @@
    "",
    "George Morrish",
    "",
-   "Probably the father of Ann. His daughter Anne was baptized in 1770 at Colan, the next parish to St Columb Major.",
+   "Probably the father of Ann. An Anne, daughter of George, was baptized in 1770 at Colan, the next parish to St Columb Major, and another in 1769 at St Stephen in Brannel.",
    0
   ],
   [
@@ -1389,7 +1389,7 @@
    "",
    "Anne Morrish",
    "",
-   "Probably the mother of Ann, named on the 1770 baptism at Colan. We don't have her maiden name.",
+   "Probably the mother of Ann, named on the baptism at Colan and on the one at St Stephen in Brannel. If it was the St Stephen family, she may have been Ann Cloke, who married a George Morrish at St Ewe in 1758.",
    0
   ],
   [
@@ -13590,14 +13590,14 @@
    "The baptism page itself, from Kresen Kernow or a parish register film."
   ],
   "718": [
-   3,
-   "We think this is the right family, but the generation is not settled. Cornwall OPC Database: parish registers of St Dennis, St Columb Major and nearby names him as Ann's father.",
-   "The baptism page itself, from Kresen Kernow or a parish register film."
+   2,
+   "We think this is the right family, but there are two. An Ann, daughter of George and Ann Morrish, was baptized at Colan in 1770, and another at St Stephen in Brannel in 1769. The St Stephen family fits a little better.",
+   "George Morish's will, St Columb Major, 1785 (AP/M/2909), if it names his wife and daughters."
   ],
   "719": [
-   3,
-   "We think this is the right family, but the generation is not settled. Cornwall OPC Database: parish registers of St Dennis, St Columb Major and nearby names her as Ann's mother.",
-   "The baptism page itself, from Kresen Kernow or a parish register film."
+   2,
+   "We think this is the right family, but there are two. An Ann, daughter of George and Ann Morrish, was baptized at Colan in 1770, and another at St Stephen in Brannel in 1769. The St Stephen family fits a little better.",
+   "George Morish's will, St Columb Major, 1785 (AP/M/2909), if it names his wife and daughters."
   ],
   "768": [
    4,

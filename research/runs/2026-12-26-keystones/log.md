@@ -18,15 +18,17 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 9:30 Tim asked for the Bischoff line too (k7, k15). Sixth helper out. Father unknown; SS-5 request 57451 is waiting.
 - 9:50 Frankfurt: births of 1901 and 1902 are held by the city archive and can be ordered. Letter drafted for Tim: research/frankfurt-births-1901-1902.md. The Bischoff helper was stopped by a safety filter before it did any work. Not redone.
 - 9:55 Another session is building the site plan (core-family-burials). Not this run's job.
-- 10:00 Teltow back: 48 to 24 not settled, stays possible. New: the Teltow baptism book on Archion is "Taufen 1865-1894". An unmarried Undeutsch woman was engaged in Teltow in 1889. Slips by the helper: one page of the Brandenburg archive catalog opened before reading that it bars robots; one request to the newspaper portal's API after its website had blocked us; broad process kills.
+- About 9:50 Teltow back: 48 to 24 not settled, stays possible. New: the Teltow baptism book on Archion is "Taufen 1865-1894". An unmarried Undeutsch woman was engaged in Teltow in 1889. Slips by the helper: one page of the Brandenburg archive catalog opened before reading that it bars robots; one request to the newspaper portal's API after its website had blocked us; broad process kills.
 - 9:58 Tim added 16 GenealogyBank pages (zip). A worker is reading and cropping them.
 - 10:03 Ontario back: 44 to 22 has a second census (1900). 88 to 44 stronger, still probable. 183 contradicted by Jane McIntyre's 1911 entry. Thomas Meager's mother is Ann, not Catherine.
-- 10:10 Newspapers read: Mabel's 1972 obituary names father Ernest Grigg and daughter Mrs. Norman (Janet) Arnold. Two Kinds of support for k26, k27, k24. Needs blind reading.
-- 10:35 Michigan back: Alma, Arthur and Ernest each a 'son' or 'daughter' on census pages. Mabel a granddaughter in 1910 with Ernest in the house. Doubt on 38 and 39 to 19.
+- About 10:05 Newspapers read: Mabel's 1972 obituary names father Ernest Grigg and daughter Mrs. Norman (Janet) Arnold. Two Kinds of support for k26, k27, k24. Needs blind reading.
+- About 10:10 Michigan back: Alma, Arthur and Ernest each a 'son' or 'daughter' on census pages. Mabel a granddaughter in 1910 with Ernest in the house. Doubt on 38 and 39 to 19.
 - 10:20 p.m. MY MISTAKE: I reset data, capture and src and removed new images without checking whose they were. That wiped another session's uncommitted newspaper records (family-tree-bd). They have the script to redo it. Census finds applied and committed separately.
-- 10:55 Merged main (new site) and the newspaper commit. Slaton and Lee censuses added. 22 to 11 now proven. 425 people, 210 tests ok.
-- 11:15 Pausa round four back: 1653 page 'Gallus ... sein Sohn Simon'; 1651 meadow of Wolfgang Hase's late father-in-law. Needs blind reading.
-- 11:35 Pausa: 6144 to 3072 proven, 12314 to 6157 possible. Three breadth helpers out: Vogtland, Cornwall, Bay County.
-- 12:05 a.m. Eleven homes and addresses on the map, with Street View links. SLIP: ran 19 lookups on OpenStreetMap's Nominatim in the same step as reading its robots.txt, which closes /search to robots. Not used again. US addresses came from the Census Bureau's address service.
-- 12:25 a.m. Fourteen stories added (61 now). 'Head of the house' (Caroline Kraft, 1900) held for a second reading. Corrections: Caroline's certificate, Callie's caption, numbers of children, when the Griggs left. Graves helper back with 46.
-- 12:50 a.m. 29 new burials and 10 better (69 now), from our own death certificates and open lists. Left out: 6, h12, h18, h19, h35, h37, h144. A click list for Tim is graves/graves-for-tim.md. No stone photo with a usable licence was found.
+- 10:33 Merged main (new site) and the newspaper commit. Slaton and Lee censuses added. 22 to 11 now proven. 425 people, 210 tests ok.
+- 10:40 Pausa round four back: 1653 page 'Gallus ... sein Sohn Simon'; 1651 meadow of Wolfgang Hase's late father-in-law. Needs blind reading.
+- 10:47 Pausa: 6144 to 3072 proven, 12314 to 6157 possible. Three breadth helpers out: Vogtland, Cornwall, Bay County.
+- 11:01 p.m. Eleven homes and addresses on the map, with Street View links. SLIP: ran 19 lookups on OpenStreetMap's Nominatim in the same step as reading its robots.txt, which closes /search to robots. Not used again. US addresses came from the Census Bureau's address service.
+- 11:11 p.m. Fourteen stories added (61 now). 'Head of the house' (Caroline Kraft, 1900) held for a second reading. Corrections: Caroline's certificate, Callie's caption, numbers of children, when the Griggs left. Graves helper back with 46.
+- 11:17 p.m. 29 new burials and 10 better (69 now), from our own death certificates and open lists. Left out: 6, h12, h18, h19, h35, h37, h144. A click list for Tim is graves/graves-for-tim.md. No stone photo with a usable licence was found.
+- 11:20 p.m. Several times above were guesses, up to an hour and a half fast. Corrected from git.
+- 11:22 Cornwall breadth back: no new generation. Deaths and farms added for 178, 179, 355, 358, 359. 718 and 719 lowered to possible, because two families fit.

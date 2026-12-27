@@ -1,0 +1,185 @@
+[
+ {
+  "child": "179 Mary Hawken",
+  "parent": "Thomas Hawken (358)",
+  "role": "father",
+  "dates": "1769-1860",
+  "place": "Tremain, St Columb Major",
+  "source": "Burial of Thomas Hawken, St Columb Major, May 21, 1860, OPC 5309694; death notice, Royal Cornwall Gazette, May 25, 1860, OPC 4827707",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=5309694",
+  "image": "",
+  "crop": "",
+  "words": "(Summary in our words; the register page is not seen.) Thomas Hawken, 90, of Tremain. No relationship stated.",
+  "translation": "",
+  "matches": [
+   "Tremain was the farm of Mary and Thomas Meager, 1817 to 1852",
+   "Age fits the baptism of December 4, 1769",
+   "He witnessed Mary's wedding in 1814"
+  ],
+  "rival": "None found",
+  "grade_suggested": "probable",
+  "why": "Existing link, now with his death on her farm."
+ },
+ {
+  "child": "355 Dorothy Thomas",
+  "parent": "John and Mary Thomas (710, 711)",
+  "role": "father",
+  "dates": "1748-1819",
+  "place": "St Columb Minor; St Stephen in Brannel",
+  "source": "Baptism July 23, 1748, OPC 6039891; burial of an earlier Dorothy, OPC 4580252; burial of Dorothy Coode, January 12, 1819, aged 71, OPC 6050998",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6039891",
+  "image": "",
+  "crop": "",
+  "words": "(Summary in our words; the register page is not seen.) Baptism: Dorothy, daughter of John and Mary. Burial 1819: Dorothy Coode, 71, St Stephens.",
+  "translation": "",
+  "matches": [
+   "Age 71 gives a birth in 1747 or 1748",
+   "The 1745 Dorothy was very likely buried in March 1746",
+   "Husband's will of 1802 has a living wife Dorothy",
+   "The wedding entry puts the bride at St Columb Minor"
+  ],
+  "rival": "The Dorothy baptized in 1745; a wife of another Coode, none found",
+  "grade_suggested": "probable",
+  "why": "Existing link. Settles which baptism is hers and adds a death."
+ },
+ {
+  "child": "358 Thomas Hawken",
+  "parent": "Richard Hawken (716)",
+  "role": "father",
+  "dates": "about 1736-1820",
+  "place": "Ruthoes, St Columb Major",
+  "source": "Baptism December 4, 1769, OPC 4689338; burial of Richard, OPC 4861459; baptism of John Morish Hawken, 1822, OPC 7046295; voters list 1837, OPC voters 128020",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=voters&id=128020",
+  "image": "",
+  "crop": "",
+  "words": "(Summary in our words; the register page is not seen.) 1837: Thomas Hawken of Ruthoes, lease of Day's tenement there.",
+  "translation": "",
+  "matches": [
+   "Richard died of Ruthoes in 1820",
+   "Thomas's son William farmed there in 1822 and named a son John Morish",
+   "Only Thomas Hawken baptized in the parish then"
+  ],
+  "rival": "None found",
+  "grade_suggested": "probable",
+  "why": "Existing link, much stronger. Richard's will of 1820, AP/H/7549, could prove it."
+ },
+ {
+  "child": "359 Ann Morrish",
+  "parent": "George Morrish (718)",
+  "role": "father",
+  "dates": "perhaps will 1785",
+  "place": "St Stephen in Brannel, then St Columb Major",
+  "source": "Baptism of Ann, April 2, 1769, OPC 8061977 and 6450608; burial of George Morrish of Tremain, December 20, 1826, OPC 4879572; burial of Ann Hawken, 52, July 1, 1822, OPC 4861514",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=8061977",
+  "image": "",
+  "crop": "",
+  "words": "(Summary in our words; the register page is not seen.) Ann, daughter of George and Ann.",
+  "translation": "",
+  "matches": [
+   "Sisters Elizabeth and Mary and a George all turn up at St Columb Major in 1785",
+   "George Morrish lived at Tremain, the Meager farm",
+   "Grandsons with the middle name Morrish"
+  ],
+  "rival": "Anne, daughter of George and Anne, Colan, January 2, 1770, OPC 6036394 (the one on our tree). It fits the age at death a little better",
+  "grade_suggested": "probable",
+  "why": "The father's name is George in both. Which baptism is hers is not settled."
+ },
+ {
+  "child": "359 Ann Morrish",
+  "parent": "Ann Cloke (719)",
+  "role": "mother",
+  "dates": "m. December 13, 1758",
+  "place": "St Ewe",
+  "source": "Marriage of George Morrish of Grampound and Ann Cloke, OPC 1978276",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1978276",
+  "image": "",
+  "crop": "",
+  "words": "(Summary in our words; the register page is not seen.) George Morrish of Grampound married Ann Cloke of St Ewe.",
+  "translation": "",
+  "matches": [
+   "Children of George and Ann follow at Creed (1759, 1762) and St Stephen (1763 to 1769)"
+  ],
+  "rival": "An unknown Ann, if the Colan baptism is the right one. Ann Lobb (m. 1766) stayed at St Martin by Looe",
+  "grade_suggested": "possible",
+  "why": "Rests on the St Stephen baptism being hers. The 1785 will may settle it."
+ },
+ {
+  "child": "178 Thomas Meager",
+  "parent": "Ann Meager, birth name unknown (357)",
+  "role": "mother",
+  "dates": "about 1759-1828",
+  "place": "Ruthoes, St Columb Major",
+  "source": "Burial of Ann Meager, 69, November 7, 1828, OPC 4879649; baptism of Thomas, December 25, 1786, OPC 5973625",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=burials&id=4879649",
+  "image": "",
+  "crop": "",
+  "words": "(Summary in our words; the register page is not seen.) Ann Meager, 69, of Ruthoes. Baptism: mother Ann.",
+  "translation": "",
+  "matches": [
+   "Ruthoes was the farm of the Hawkens, his wife's family",
+   "Right age to be a mother in 1786"
+  ],
+  "rival": "Catherine Elory, wife of George from 1773, mother of his children to 1783",
+  "grade_suggested": "possible",
+  "why": "Place and name agree. No record states it."
+ },
+ {
+  "child": "711 Mary Thomas",
+  "parent": "Mary Clemow (her own birth name, not a parent)",
+  "role": "",
+  "dates": "m. May 14, 1733",
+  "place": "Crantock",
+  "source": "Marriage of John Thomas and Mary Clemow, OPC 1141701",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1141701",
+  "image": "",
+  "crop": "",
+  "words": "(Summary in our words; the register page is not seen.) John Thomas married Mary Clemow.",
+  "translation": "",
+  "matches": [
+   "First child of John and Mary at St Columb Minor baptized November 30, 1733",
+   "Next parish"
+  ],
+  "rival": "A second John and Mary Thomas, baptizing at Crantock in 1735 and 1741, may be this couple",
+  "grade_suggested": "possible",
+  "why": "A birth name for someone already on the tree. Two couples fit."
+ },
+ {
+  "child": "716 Richard Hawken",
+  "parent": "John Hawken (1432)",
+  "role": "father",
+  "dates": "perhaps died 1772",
+  "place": "Little Petherick",
+  "source": "Calendars of Wills and Administrations, Devon and Cornwall, Consistory Court of the Bishop of Exeter (1914), page 108; baptism April 12, 1737, OPC 6355930; baptism of Richard's first child, Little Petherick, August 19, 1764, OPC 4170310",
+  "url": "https://archive.org/details/calendarsofwills46exet/page/n117",
+  "image": "research/runs/2026-12-26-keystones/cornwall-breadth/1772-little-petherick-john-hawken-will-calendar.jpg",
+  "crop": "research/runs/2026-12-26-keystones/cornwall-breadth/1772-little-petherick-john-hawken-will-calendar-crop.jpg",
+  "words": "1772 ... Hawken, John, Little Petherick W.",
+  "translation": "",
+  "matches": [
+   "Richard was of Little Petherick in 1763 and baptized a child there in 1764",
+   "A John Hawken was buried at St Issey August 30, 1772"
+  ],
+  "rival": "A younger John, husband of Jane, in the same parish",
+  "grade_suggested": "probable",
+  "why": "Existing link. The page shows a John Hawken there in 1772; it does not name a son. The will burned in 1942."
+ },
+ {
+  "child": "717 Elizabeth Hicks",
+  "parent": "Thomas Hicks and Joan Eplet",
+  "role": "father",
+  "dates": "m. March 11, 1720; Thomas will 1757",
+  "place": "Little Petherick",
+  "source": "Baptism October 17, 1732, OPC 4170207; marriage OPC 1858664; will calendar as above, page 107",
+  "url": "https://archive.org/details/calendarsofwills46exet/page/n116",
+  "image": "research/runs/2026-12-26-keystones/cornwall-breadth/1757-little-petherick-thomas-hicks-will-calendar.jpg",
+  "crop": "research/runs/2026-12-26-keystones/cornwall-breadth/1757-little-petherick-thomas-hicks-will-calendar-crop.jpg",
+  "words": "1757 ... Hicks, Thomas, Little Petherick W.",
+  "translation": "",
+  "matches": [
+   "Married in the same parish in 1763"
+  ],
+  "rival": "Elizabeth Hawken, 82, buried 1822: born about 1740. If she was Richard's widow, this family is wrong",
+  "grade_suggested": "unresolved",
+  "why": "She would be 49 at the baptism of the last child in 1782. Don't add."
+ }
+]
