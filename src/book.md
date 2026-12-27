@@ -188,7 +188,7 @@ There was another Undeutsch in the village before him. Veit had a farm at Wallen
 
 !1844-pausa-town-view||Pausa in 1844, with its church and its windmill. The family's watermills were just outside the town.
 
-The first of them we can really meet is an old man's two sons. When [[12288|Gall]] died early in 1619, he left no will. The elder son, [[6144|also named Gall]], already ran a mill nearby. The younger, Thomas, could neither hear nor speak, and talked with his hands. He was married and raising a family.
+The first of them we can really meet is an old man's two sons. When [[12288|Gall]] died early in 1619, he left no will. The elder son, [[6144|also named Gall]], already ran a mill nearby. The younger, Thomas, could neither hear nor speak, and talked with his hands. He wasn't married yet, though he did marry later.
 
 Gall offered to buy the family mill. Thomas claimed it as the youngest son. The local lord doubted that Thomas could manage it alone. So they split it down the middle, half a mill each, and Thomas also got 200 gulden, two cows and a young ox.[^wall] Our line runs through Gall.
 

@@ -1773,7 +1773,7 @@
    "",
    "Gallus Undeutsch",
    "1555–1619",
-   "Miller at Wallengrün. In 1583 he owned the mill with his brother Jacob. Ten years later he gave Jacob a house and farm in Pausa for his half. He died early in 1619 without a will, leaving two sons and four married daughters.",
+   "Miller at Wallengrün. In 1583 he owned the mill with his brother Jacob. Ten years later he gave Jacob a house and farm in Pausa for his half. He died early in 1619 without a will, leaving two sons and four married daughters. Ursula Undeutsch, the wife of Adam Prager of Wallengrün, was probably his sister. She had no children, and in 1623 his son Gall and son-in-law Peter Lang bought the Pragers' farm.",
    0
   ],
   [
@@ -4559,6 +4559,14 @@
   "ᓢ": [
    "1880 U.S. census, Bartow County, Georgia, 851st district, enumeration district 3, page 29, dwellings 182 and 183. Internet Archive",
    "https://archive.org/details/10thcensusl0134unit/page/n53"
+  ],
+  "ᓣ": [
+   "Mühltroff court book no. 064: the heirs of Ursula Undeutsch, 1630, and Thomas Undeutsch's family, 1635",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=bc35ccea-7a0a-4476-8160-3fb687efe4a4#digitalisat"
+  ],
+  "ᓤ": [
+   "Mühltroff court book no. 061: Adam Prager and Ursula's will, and Gall Undeutsch's estate, 1619",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=67f70b01-4fd9-43a1-a7e5-619d5013d4c7#digitalisat"
   ]
  },
  "REC": {
@@ -8269,15 +8277,15 @@
   ],
   "6144": [
    2,
-   "Xtᐻᐼᑇᒧ"
+   "Xtᐻᐼᑇᒧᓣ"
   ],
   "12288": [
    2,
-   "Xtᐼᑈ"
+   "Xtᐼᑈᓣᓤ"
   ],
   "24576": [
    2,
-   "Xᒎᐽᑈᓚ"
+   "Xᒎᐽᑈᓚᓣ"
   ],
   "47": [
    3,
@@ -9473,7 +9481,7 @@
   ],
   "12289": [
    2,
-   "ᓘ"
+   "ᓘᓤ"
   ],
   "24578": [
    2,
@@ -10223,15 +10231,18 @@
   ],
   "6144": [
    1619,
-   1612
+   1612,
+   1630
   ],
   "12288": [
    1619,
-   1596
+   1596,
+   1630
   ],
   "24576": [
    1539,
-   1619
+   1619,
+   1630
   ],
   "k6": [
    1945,
@@ -14404,7 +14415,7 @@
   ],
   "12289": [
    3,
-   "In 1596 Gall the elder's wife was very likely a daughter of Jacob Kemnitz. In 1619, when Gall had died, one of the guardians for his daughters was a Jacob Kemnitz of Thierbach, which is what you'd expect of their mother's family. We know of only one wife. But no page calls her the mother of the younger Gall.",
+   "In 1596 Gall the elder's wife was very likely a daughter of Jacob Kemnitz. In 1619, when Gall had died, one of the two guardians for his son Thomas was a Jacob Kemnitz of Thierbach, which is what you'd expect of a mother's brother. We know of only one wife. But no page calls her the mother of the younger Gall.",
    "A page that names the younger Gall's mother, or his baptism at Thierbach, about 1584."
   ],
   "12290": [
@@ -14459,7 +14470,7 @@
   ],
   "24576": [
    3,
-   "Jobst had the mill at Wallengrün and died in 1583. The tax register of that year has the brothers Gallus and Jacob Undeutsch as its owners, and a court book of 1593 says the brothers had owned it together. That is what you'd expect if they were his sons, but nothing we have read says so. A Simon Undeutsch was at Wallengrün in 1556 and 1569, so Jobst isn't the only man there who could have been their father.",
+   "Jobst had the mill at Wallengrün and died in 1583. The tax register of that year has the brothers Gallus and Jacob Undeutsch as its owners, and a court book of 1593 says the brothers had owned it together. That is what you'd expect if they were his sons, but nothing we have read says so. A Simon Undeutsch was at Wallengrün in 1556 and 1569, so Jobst isn't the only man there who could have been their father. In 1630 one of the sons of Gall's brother Jacob is called Jobst, which fits a grandfather of that name. It's a clue, not proof.",
    "A court book that names the father of Gall and Jacob. The Mühltroff books have a gap from 1579 to 1595."
   ],
   "24577": [

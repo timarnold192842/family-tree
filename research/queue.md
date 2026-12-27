@@ -15,7 +15,7 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 
 - [ ] **Q12. Sweden, when the images are back.** Test https://lbiiif.riksarkivet.se/arkis!F0007974_00065/full/max/0/default.jpg. Then follow `research/runs/2026-12-26-deeper-lines/sweden/notes.md`, Rudskoga first.
 - [x] **Q13. (Done: the estate is in no. 007, folios 106 to 112.) Pausa town book no. 008 (1692 to 1694),** page by page, for Wolfgang Hase's estate. Then no. 005, folios 100 and 104. Saxon State Archive, slowly.
-- [ ] **Q14. (Running, second helper.) Mühltroff books nos. 058 and 059,** page by page, for the father of Gall and Jacob Undeutsch.
+- [x] **Q14. (Done twice: the father isn't named. Unread scans are listed in `muehltroff-2/notes.md`.) Mühltroff books nos. 058 and 059,** page by page, for the father of Gall and Jacob Undeutsch.
 - [x] **Q15. (Done: Pete Powell's possible father found. John Lee not found in Bartow or Cherokee.) Census film on the Internet Archive:** John Lee, about 9, in 1870; Pete Powell as a boy, 1850 and 1860, Walker County; Benjamin Slaton, 1850 and 1860, DeKalb County, Alabama.
 - [x] **Q16. (Done December 26. 6152 is proven, by an agreement of 1696.) Hans Zisch's will of 1687** (Pausa no. 006, folio 383) needs a blind second reading. It could prove 6152.
 
@@ -50,3 +50,5 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - [x] **Q29. (Done: eight stories.) Stories, third batch.** What the settlers found at Frankenlust (from the 1852 and 1853 newsletters), how the Klan case ended, Mallie's 34 years at the Rebel Drive-In (22), the granddaughters go to law (23).
 - [x] **Q30. (Done: no earlier generation.) The Griggs before St Dennis.** St Austell registers in print, and the Osborne and Law marriage licence of July 27, 1721.
 - Every hour: Q12, Sweden. If the images come back, it goes to the front.
+- [ ] **Q31. Mühltroff no. 061, scans 130 to 170,** for Christoph Hadlich, and Borna's court books, about 1606 to 1630, for Christoph Undeutsch, town judge. His heirs may name his father.
+- [ ] **Q32. The census name indexes** (`soundex1880..` to `soundex1920..` on the Internet Archive) for every southern and Michigan family still missing a census.

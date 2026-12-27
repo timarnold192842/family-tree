@@ -11438,5 +11438,58 @@
   "url": "https://archive.org/details/10thcensusl0134unit/page/n53",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓣ",
+  "name": "Mühltroff court book no. 064: the heirs of Ursula Undeutsch, 1630, and Thomas Undeutsch's family, 1635",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 064",
+  "date": "1630 to 1635",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Adam Prager of Wallengrün and his wife, Ursula Undeutsch, had died without children. On March 6, 1630 the four children of the late Jacob Undeutsch of Borna asked for a share of her side: Jobst, Christoph, Maria and Catharina.",
+   "They said they were as closely related to Ursula by blood as Gall Undeutsch and Peter Lang were. Peter Lang was married to Gall's sister.",
+   "The answer was that nothing had been heard of them for 24 years, so they were thought to be dead, and that their father had sold his claim to Gall in 1614. They settled for 12 thalers each.",
+   "On September 2, 1630 Catharina Pöner is called the wife of Thomas Undeutsch \"the mute.\" By December 1635 he was dead, and guardians were named for his widow and three small children, Maria, Catharina and Hans.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "6144",
+   "12288",
+   "24576"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=bc35ccea-7a0a-4476-8160-3fb687efe4a4#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓤ",
+  "name": "Mühltroff court book no. 061: Adam Prager and Ursula's will, and Gall Undeutsch's estate, 1619",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 061",
+  "date": "March and April 1619",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "On April 16, 1619 Adam Prager of Wallengrün was in his 80th year and had been married 50 years without children. He and Ursula left everything to each other, and then to his heirs and hers in equal shares. Their maid, Eva Nöltel, was to have 50 gulden and a cow.",
+   "When Gall Undeutsch died, his son Thomas, who couldn't hear or speak, got two guardians: Jacob Kemnitz of Thierbach and Paul Nagler of Wallengrün.",
+   "They tried to refuse. They said Thomas was bad-tempered, and that worse would come of it if he were put out of the mill. He had let that be understood by pointing and signs.",
+   "Gall's brother promised to help with a wedding of three tables, if Thomas should ever marry.",
+   "Gall's four sons-in-law were Hans Schimmel, Peter Lang, Christoph Hadlich and Hans Schuster.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "12288",
+   "6144",
+   "12289"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=67f70b01-4fd9-43a1-a7e5-619d5013d4c7#digitalisat",
+  "note": "",
+  "covers": []
  }
 ]

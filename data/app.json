@@ -507,6 +507,9 @@
     "1950-03-31-census-dade-lee",
     "1968-01-02-obituary-robert-lee"
    ]
+  },
+  "1630": {
+   "docs": []
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

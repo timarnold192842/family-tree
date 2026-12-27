@@ -1,0 +1,83 @@
+[
+ {
+  "child": "12288 Gall Undeutsch the elder",
+  "parent": "24576 Jobst Undeutsch",
+  "role": "father",
+  "dates": "March 6, 1630",
+  "place": "Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 064, folios 189 to 190b, scans 261 to 263",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=bc35ccea-7a0a-4476-8160-3fb687efe4a4#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff-2/1630-wallengruen-prager-heirs-jacob-undeutsch-of-borna-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff-2/1630-wallengruen-prager-heirs-jacob-undeutsch-of-borna-2-crop-jacobs-four-children.jpg",
+  "words": "Clagenden Jacob Undeutzschens Seel. Vier Kindern, als Jobst, Christoph, Marien und Catharinen Undeützschen",
+  "translation": "to the plaintiffs, the late Jacob Undeutsch's four children, Jobst, Christoph, Maria and Catharina Undeutsch",
+  "matches": [
+   "Jacob, brother and partner of Gall in the mill, had a son Jobst",
+   "No Simon is known among the children of Gall or Jacob, though the lists are only of children alive in 1619 and 1630"
+  ],
+  "rival": "Simon Undeutsch of Wallengrün, a witness in 1556 and 1569",
+  "grade_suggested": "probable",
+  "why": "No page names the father. A grandson called Jobst is a clue for Jobst, no more. Grade stays where it was."
+ },
+ {
+  "child": "Ursula Undeutsch, wife of Adam Prager (not an ancestor)",
+  "parent": "the same unnamed parents as 12288 Gall and his brother Jacob",
+  "role": "father",
+  "dates": "April 16, 1619 and March 6, 1630",
+  "place": "Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 064, folio 189b, scan 262",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=bc35ccea-7a0a-4476-8160-3fb687efe4a4#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff-2/1630-wallengruen-prager-heirs-jacob-undeutsch-of-borna-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff-2/1630-wallengruen-prager-heirs-jacob-undeutsch-of-borna-2-crop-ursula-undeutsch-and-kin.jpg",
+  "words": "Adam Pragers zu Wallengrühn Seel. seinem zuvornher verstorbenen Eheweibe Ursulenn Undeützschen, blutfreundtschafft halber So Nahe verwandt alß itzige ... beyde besitzere, Gall Undeützsch und Peter Lange",
+  "translation": "as closely related by blood to Ursula Undeutsch, the late Adam Prager's wife, who died before him, as the present two owners, Gall Undeutsch and Peter Lang",
+  "matches": [
+   "Gall and all four of his sisters' husbands are among the heirs in 1623",
+   "Jacob's children claimed an equal share",
+   "Ursula had no children (will of 1619)"
+  ],
+  "rival": "An aunt or cousin. The word sister is not on the page",
+  "grade_suggested": "probable",
+  "why": "Children of Gall and children of Jacob stood in the same degree to her and shared her estate. She had been married about 50 years in 1619."
+ },
+ {
+  "child": "four daughters: wives of Hans Schimmel, Peter Lang, Christoph Hadlich (Barbara) and Hans Schuster (Maral)",
+  "parent": "12288 Gall Undeutsch the elder",
+  "role": "father",
+  "dates": "March 1619 and June 18, 1627",
+  "place": "Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 061, folios 245b to 246b, scans 288 and 289; first names from no. 064, folio 31, scan 76",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=67f70b01-4fd9-43a1-a7e5-619d5013d4c7#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff-2/1619-wallengruen-gall-undeutsch-four-sons-in-law-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff-2/1619-wallengruen-gall-undeutsch-four-sons-in-law-2-crop-schimmel-lang-hadlich.jpg",
+  "words": "Hanß Schümmel von Wolfsheimb berichtet ... Peter Lang zu Wallengrün berichtet ... hette der Schweher ... Christoff Hadtlich zu Wallengrün bekennet ... Hanß Schuster zu Wallengrün bericht",
+  "translation": "Hans Schimmel of Wolfsheim(?) reports ... Peter Lang of Wallengrün reports ... his father-in-law had ... Christoph Hadlich of Wallengrün admits ... Hans Schuster of Wallengrün reports",
+  "matches": [
+   "The page says \"Tochtermänner\", daughters' husbands",
+   "Same four men in the 1623 heirs list"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "Aunts of 3072 Simon, not ancestors. Barbara and Maral are named as wives of Hadlich and Schuster in 1627. The first names of Schimmel's and Lang's wives were not found."
+ },
+ {
+  "child": "Thomas Undeutsch the mute (brother of 6144)",
+  "parent": "12288 Gall Undeutsch the elder",
+  "role": "father",
+  "dates": "1619, 1630, December 1635",
+  "place": "Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 064, folio 306b, scan 399",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=bc35ccea-7a0a-4476-8160-3fb687efe4a4#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff-2/1635-wallengruen-thomas-undeutsch-the-mute-widow-and-children.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff-2/1635-wallengruen-thomas-undeutsch-the-mute-widow-and-children-crop-thomas.jpg",
+  "words": "Domes Undeutzschen des Sprachlosen seel. nachgelasener Wittib und Erben ... der Wittib, Catharinen, Simon Pöner der bruder ... dem Töchterlein Marien ... Catharinen ... dem Söhnlein Henßlein ... beyseins Gall Undeutzschens",
+  "translation": "the widow and heirs of the late Thomas Undeutsch, who could not speak ... for the widow, Catharina, her brother Simon Pöner ... for the little daughter Maria ... Catharina ... for the little son Hans ... in the presence of Gall Undeutsch",
+  "matches": [
+   "1619 division names him as son",
+   "1630: Catharina Pöner, wife of Thomas Undeutsch the mute"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "He was dead by December 1635. Three small children."
+ }
+]
