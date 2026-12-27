@@ -23,3 +23,4 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 10:03 Ontario back: 44 to 22 has a second census (1900). 88 to 44 stronger, still probable. 183 contradicted by Jane McIntyre's 1911 entry. Thomas Meager's mother is Ann, not Catherine.
 - 10:10 Newspapers read: Mabel's 1972 obituary names father Ernest Grigg and daughter Mrs. Norman (Janet) Arnold. Two Kinds of support for k26, k27, k24. Needs blind reading.
 - 10:35 Michigan back: Alma, Arthur and Ernest each a 'son' or 'daughter' on census pages. Mabel a granddaughter in 1910 with Ernest in the house. Doubt on 38 and 39 to 19.
+- 10:20 p.m. MY MISTAKE: I reset data, capture and src and removed new images without checking whose they were. That wiped another session's uncommitted newspaper records (family-tree-bd). They have the script to redo it. Census finds applied and committed separately.

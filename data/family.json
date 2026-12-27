@@ -141,7 +141,7 @@
    "Pomerening",
    "Matilda J. Pomerening",
    "1867–1963",
-   "Mother of Alma. By the tree's dates, she lived to about 95.",
+   "Mother of Alma. She was born in Germany in November 1867 and came to America in 1891 or 1893. She married Herman about 1894, and they had at least seven children. By the tree's dates, she lived to about 95.",
    0
   ],
   [
@@ -149,7 +149,7 @@
    "Arndt",
    "Carl Friedrich Wilhelm Arndt",
    "1850–1925",
-   "Father of Arthur. Born in Wolfshagen, north of Berlin. Most records say 1852, but Kevin found his baptism record, and it says 1850. He died in Merritt Township on December 2, 1925, of heart disease.",
+   "Father of Arthur. Born in Wolfshagen, north of Berlin. Most records say 1852, but Kevin found his baptism record, and it says 1850. He died in Merritt Township on December 2, 1925, of heart disease. The 1900, 1910 and 1920 censuses all fit a birth in 1852, not 1850. He came to America in 1872, from Brandenburg.",
    0
   ],
   [
@@ -285,7 +285,7 @@
    "",
    "Caroline Rezek",
    "1842–1914",
-   "Mother of Herman. Her death certificate names her father as Carl Rezek. Her son Herman gave the details. The name was probably Resech, a Pomeranian one. The tree spells it that way, and her daughter Bertha's certificate seems to end in ch. The tree has a photo of her headstone. She died of pneumonia.",
+   "Mother of Herman. Her death certificate names her father as Carl Rezek. Her son Herman gave the details. The name was probably Resech, a Pomeranian one. The tree spells it that way, and her daughter Bertha's certificate seems to end in ch. The tree has a photo of her headstone. She died of pneumonia. She very probably married again, to Edward Kraft, about 1898. In 1910 they had the farm next to Herman's. That would be why her death certificate says Kraft.",
    0
   ],
   [
@@ -4075,6 +4075,34 @@
   "ᑑ": [
    "Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685",
    "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
+  ],
+  "ᑒ": [
+   "1900 U.S. census, Beaver Township, Bay County, Michigan, family 208",
+   "https://archive.org/details/12thcensusofpopu701unit"
+  ],
+  "ᑓ": [
+   "1910 U.S. census, Beaver Township, Bay County, Michigan, families 91 and 92",
+   "https://archive.org/details/13thcensus1910po636unit"
+  ],
+  "ᑔ": [
+   "1910 U.S. census, Merritt Township, Bay County, Michigan, family 252",
+   "https://archive.org/details/13thcensus1910po636unit"
+  ],
+  "ᑢ": [
+   "1920 U.S. census, Merritt Township, Bay County, Michigan, family 267",
+   "https://archive.org/details/14thcensusofpopu754unit"
+  ],
+  "ᑣ": [
+   "1900 U.S. census, Merritt Township, Bay County, Michigan, family 51",
+   "https://archive.org/details/12thcensusofpopu701unit"
+  ],
+  "ᑤ": [
+   "1910 U.S. census, Merritt Township, Bay County, Michigan, family 12",
+   "https://archive.org/details/13thcensus1910po636unit"
+  ],
+  "ᑥ": [
+   "1880 U.S. census, Ecorse, Wayne County, Michigan, family 331",
+   "https://archive.org/details/10thcensus0609unit"
   ]
  },
  "REC": {
@@ -7461,15 +7489,15 @@
   ],
   "9": [
    2,
-   "mdot"
+   "mdotᑒᑓ"
   ],
   "10": [
    2,
-   "ayt"
+   "aytᑔᑢ"
   ],
   "11": [
    2,
-   "ayt"
+   "aytᑤ"
   ],
   "12": [
    3,
@@ -7497,11 +7525,11 @@
   ],
   "18": [
    3,
-   "iRO"
+   "iROᑒᑓ"
   ],
   "22": [
    3,
-   "zfW"
+   "zfWᑣᑤ"
   ],
   "24": [
    3,
@@ -7533,11 +7561,11 @@
   ],
   "44": [
    3,
-   "ВUFlzfRWѡѩիլ"
+   "ВUFlzfRWѡѩիլᑣᑤ"
   ],
   "45": [
    3,
-   "ГБlzfWѡ"
+   "ГБlzfWѡᑣᑤ"
   ],
   "48": [
    3,
@@ -8065,11 +8093,11 @@
   ],
   "20": [
    2,
-   "ю"
+   "юᑔᑢ"
   ],
   "37": [
    3,
-   "шѣ"
+   "шѣᑓ"
   ],
   "74": [
    3,
@@ -8890,6 +8918,22 @@
   "6157": [
    3,
    "ᑑ"
+  ],
+  "19": [
+   2,
+   "ᑒᑓᑥ"
+  ],
+  "38": [
+   2,
+   "ᑥ"
+  ],
+  "39": [
+   2,
+   "ᑥ"
+  ],
+  "21": [
+   2,
+   "ᑔᑢ"
   ]
  },
  "FD": {
@@ -12562,29 +12606,29 @@
    "Three records agree. His death certificate in 1937 names John M. Arnold and Maria Kolb, and so do the 1905 History of Bay County and the index to his 1917 marriage."
   ],
   "18": [
-   2,
-   "No record we have seen names Alma's father. Ancestry's index of the 1900 and 1910 censuses lists her in Herman's house, but we haven't seen the pages.",
-   "The 1900 or 1910 census page for Beaver Township, or the full 1917 marriage record of John Arnold and Alma Draves."
+   4,
+   "The 1900 and 1910 censuses both list Alma as Herman's daughter, at 2 and at 12.",
+   ""
   ],
   "19": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Alma and Matilda together as child and mother."
+   4,
+   "In 1900 Matilda had borne three children and all three were in the house, Alma among them. In 1910 Alma, 12, is there again.",
+   ""
   ],
   "20": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Arthur and Carl together as child and father."
+   4,
+   "The 1910 and 1920 censuses both list Arthur as Carl Arndt's son, at 9 and at 19.",
+   ""
   ],
   "21": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Arthur and Florentine together as child and mother."
+   3,
+   "In 1910 Arthur, 9, was with Carl and his wife, Augusta, in the first marriage of both. The census gives his relation to Carl only. The tree calls her Florentine Augusta.",
+   "Arthur's birth or marriage record, naming his mother."
   ],
   "22": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Mable and Ernest together as child and father."
+   3,
+   "In 1910 Mabel, 5, was a granddaughter in William Grigg's house, and Ernest, his widowed son, was living there. The census doesn't say she was Ernest's.",
+   "A record that calls Mabel Ernest's daughter."
   ],
   "23": [
    2,
@@ -12656,14 +12700,14 @@
    "Herman's marriage or death record, naming his mother."
   ],
   "38": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Matilda and August together as child and father."
+   1,
+   "The online tree gives this link. Its American record is the 1880 census of Ecorse, where August Pomerening's daughter Matilda is 17. Ours would have been 12, and she told the census she came in the 1890s. They may be two different women.",
+   "Herman Draves and Matilda's marriage record, Bay County, about 1894, naming her parents."
   ],
   "39": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Matilda and Wilhelmine together as child and mother."
+   1,
+   "The online tree gives this link. Its American record is the 1880 census of Ecorse, where August Pomerening's daughter Matilda is 17. Ours would have been 12, and she told the census she came in the 1890s. They may be two different women.",
+   "Herman Draves and Matilda's marriage record, Bay County, about 1894, naming her parents."
   ],
   "40": [
    1,
@@ -12686,9 +12730,9 @@
    "Any record that names Florentine and Susanna together as child and mother."
   ],
   "44": [
-   3,
-   "The 1880 census lists Ernest, 4, as the son of William Grigg. We have no second record that names his father.",
-   "Ernest's death or marriage record, naming his parents."
+   4,
+   "The 1880 and 1900 censuses both list Ernest as William Grigg's son, at 4 and at 24.",
+   ""
   ],
   "45": [
    3,

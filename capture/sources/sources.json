@@ -9664,5 +9664,147 @@
   "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᑒ",
+  "name": "1900 U.S. census, Beaver Township, Bay County, Michigan, family 208",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1900",
+  "viewed": "December 26, 2026",
+  "doc": "1900-census-draves-beaver",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "9",
+   "18",
+   "19"
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu701unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑓ",
+  "name": "1910 U.S. census, Beaver Township, Bay County, Michigan, families 91 and 92",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1910",
+  "viewed": "December 26, 2026",
+  "doc": "1910-census-draves-kraft-beaver",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "9",
+   "18",
+   "19",
+   "37"
+  ],
+  "url": "https://archive.org/details/13thcensus1910po636unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑔ",
+  "name": "1910 U.S. census, Merritt Township, Bay County, Michigan, family 252",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1910",
+  "viewed": "December 26, 2026",
+  "doc": "1910-census-arndt-merritt",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "10",
+   "20",
+   "21"
+  ],
+  "url": "https://archive.org/details/13thcensus1910po636unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑢ",
+  "name": "1920 U.S. census, Merritt Township, Bay County, Michigan, family 267",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1920",
+  "viewed": "December 26, 2026",
+  "doc": "1920-census-arndt-merritt",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "10",
+   "20",
+   "21"
+  ],
+  "url": "https://archive.org/details/14thcensusofpopu754unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑣ",
+  "name": "1900 U.S. census, Merritt Township, Bay County, Michigan, family 51",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1900",
+  "viewed": "December 26, 2026",
+  "doc": "1900-census-grigg-merritt",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "22",
+   "44",
+   "45"
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu701unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑤ",
+  "name": "1910 U.S. census, Merritt Township, Bay County, Michigan, family 12",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1910",
+  "viewed": "December 26, 2026",
+  "doc": "1910-census-grigg-merritt",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "11",
+   "22",
+   "44",
+   "45"
+  ],
+  "url": "https://archive.org/details/13thcensus1910po636unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑥ",
+  "name": "1880 U.S. census, Ecorse, Wayne County, Michigan, family 331",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1880",
+  "viewed": "December 26, 2026",
+  "doc": "1880-census-pomerening-ecorse",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "19",
+   "38",
+   "39"
+  ],
+  "url": "https://archive.org/details/10thcensus0609unit",
+  "note": "",
+  "covers": []
  }
 ]

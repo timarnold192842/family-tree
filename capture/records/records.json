@@ -9623,5 +9623,147 @@
   "original": "",
   "english": "",
   "unsure": "Edward is put down as 23, but he was 17 in 1900 and 37 in 1920."
+ },
+ {
+  "file": "1900-census-draves-beaver.jpg",
+  "date": "1900",
+  "title": "Alma Draves, two years old",
+  "kind": "Census",
+  "text": "Herman Draves, 29, was farming in Beaver Township with his wife, Matilda, and three small children: Amos, Alma and Otto. Alma was born in July 1897. Matilda had borne three children, and all three are there. She'd come from Germany in 1891, and Herman the year before.",
+  "people": [
+   "9",
+   "18",
+   "19"
+  ],
+  "place": "Beaver Township, Michigan",
+  "source": "1900 U.S. census, Beaver Township, Bay County, Michigan, family 208",
+  "url": "https://archive.org/details/12thcensusofpopu701unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "Matilda's name is spelled Mytalda."
+ },
+ {
+  "file": "1910-census-draves-kraft-beaver.jpg",
+  "date": "1910",
+  "title": "Alma at twelve, and her grandmother next door",
+  "kind": "Census",
+  "text": "Alma, 12, was working on her father's farm and going to school. She was the second of seven children. On the next farm were Edward Kraft, 69, and his wife, 67, both married for the second time, 12 years before. She was very probably Herman's mother, Caroline.",
+  "people": [
+   "9",
+   "18",
+   "19",
+   "37"
+  ],
+  "place": "Beaver Township, Michigan",
+  "source": "1910 U.S. census, Beaver Township, Bay County, Michigan, families 91 and 92",
+  "url": "https://archive.org/details/13thcensus1910po636unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "Mrs. Kraft's first name is hard to read here and looks like Pauline. In 1900 it looks like Caroline."
+ },
+ {
+  "file": "1910-census-arndt-merritt.jpg",
+  "date": "1910",
+  "title": "Nine-year-old Arthur Arndt",
+  "kind": "Census",
+  "text": "Carl Arndt, 58, owned his farm in Merritt Township with no debt on it. He and his wife, called Augusta here, had had twelve children, and nine were living. Arthur, 9, was the youngest.",
+  "people": [
+   "10",
+   "20",
+   "21"
+  ],
+  "place": "Merritt Township, Michigan",
+  "source": "1910 U.S. census, Merritt Township, Bay County, Michigan, family 252",
+  "url": "https://archive.org/details/13thcensus1910po636unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "The years Carl and Augusta had been married could be 30 or 35."
+ },
+ {
+  "file": "1920-census-arndt-merritt.jpg",
+  "date": "1920",
+  "title": "Arthur Arndt at nineteen",
+  "kind": "Census",
+  "text": "Carl Arndt, 67, was a widower. Arthur, 19, worked on the farm. This page says where the family came from: Carl from Brandenburg, and the children's mother from West Prussia.",
+  "people": [
+   "10",
+   "20",
+   "21"
+  ],
+  "place": "Merritt Township, Michigan",
+  "source": "1920 U.S. census, Merritt Township, Bay County, Michigan, family 267",
+  "url": "https://archive.org/details/14thcensusofpopu754unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1900-census-grigg-merritt.jpg",
+  "date": "1900",
+  "title": "Ernest Grigg at home",
+  "kind": "Census",
+  "text": "William Grigg, born in England in September 1841, was farming in Merritt Township. He and Martha had four children at home, and a nephew. Ernest, 24, worked on the farm.",
+  "people": [
+   "22",
+   "44",
+   "45"
+  ],
+  "place": "Merritt Township, Michigan",
+  "source": "1900 U.S. census, Merritt Township, Bay County, Michigan, family 51",
+  "url": "https://archive.org/details/12thcensusofpopu701unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "Martha's age and birth year are written over."
+ },
+ {
+  "file": "1910-census-grigg-merritt.jpg",
+  "date": "1910",
+  "title": "Mabel, five, at her grandparents' farm",
+  "kind": "Census",
+  "text": "Ernest Grigg was a widower, back on the farm with his parents, William and Martha. Two grandchildren were there as well: Harold, 7, and Mabel, 5. Emma, Ernest's wife, had died two years before.",
+  "people": [
+   "11",
+   "22",
+   "44",
+   "45"
+  ],
+  "place": "Merritt Township, Michigan",
+  "source": "1910 U.S. census, Merritt Township, Bay County, Michigan, family 12",
+  "url": "https://archive.org/details/13thcensus1910po636unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "The census calls Mabel William's granddaughter. It doesn't say which of his children was her parent. The family runs over two sheets."
+ },
+ {
+  "file": "1880-census-pomerening-ecorse.jpg",
+  "date": "1880",
+  "title": "A Matilda Pomerening who may not be ours",
+  "kind": "Census",
+  "text": "August Pomerening, 55, was farming at Ecorse, near Detroit, in 1880. He had a daughter Matilda, 17. Our Matilda was born in November 1867, so she would have been 12, and she said she came to America in the 1890s.",
+  "people": [
+   "19",
+   "38",
+   "39"
+  ],
+  "place": "Ecorse, Michigan",
+  "source": "1880 U.S. census, Ecorse, Wayne County, Michigan, family 331",
+  "url": "https://archive.org/details/10thcensus0609unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "The wife's name looks like Phillomen, not Wilhelmine."
  }
 ]
