@@ -34,3 +34,4 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 11:22 Cornwall breadth back: no new generation. Deaths and farms added for 178, 179, 355, 358, 359. 718 and 719 lowered to possible, because two families fit.
 - 11:45 p.m. Tim's two fixes: tapping a group of cemeteries lists its people, and photos show in narrow boxes and on Kelly's side. Callie Powell's photo added. The first full test run stopped early on a mistake in a new test; fixed and run again in full.
 - 11:58 p.m. Five Norman, one Janet, one William photo added, 72 place pictures, two 1929 directory entries, 506 S. Euclid on the map. 216 tests ok. Left out: the Pausa museum board (rights) and a lynching postcard (link only; Tim told).
+- 12:20 a.m. Bay County: all pages read twice, second time blind. New: Andreas Gerhäuser (140), possible. 38 and 39 leaning against. 69 maybe a stepmother. Caroline Kraft story added. Pausa pages read blind too: every relation agrees.

@@ -10522,5 +10522,118 @@
   "url": "https://archive.org/details/bay-city-city-directory-1929",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᒸ",
+  "name": "1860 U.S. census, Kochville Township, Saginaw County, Michigan, families 1403 and 1404 (M653, roll 558)",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1860-07-10",
+  "viewed": "December 26, 2026",
+  "doc": "1860-census-gerhaeuser-kochville",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   70,
+   71,
+   35
+  ],
+  "url": "https://archive.org/details/populationschedu558unit/page/n241/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒹ",
+  "name": "1900 U.S. census, Kochville Township, Saginaw County, Michigan, family 150 (T623, roll 739)",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1900",
+  "viewed": "December 26, 2026",
+  "doc": "1900-census-george-gerhauser",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   70
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu739unit/page/n551/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒺ",
+  "name": "1860 U.S. census, Bangor, Bay County, Michigan, family 434 (M653, roll 536)",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1860",
+  "viewed": "December 26, 2026",
+  "doc": "1860-census-kolb-as-curbe",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   68,
+   69,
+   34
+  ],
+  "url": "https://archive.org/details/populationschedu536unit/page/n416/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒻ",
+  "name": "1900 U.S. census, Homer Township, Midland County, Michigan (T623, roll 732)",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1900",
+  "viewed": "December 26, 2026",
+  "doc": "1900-census-pomaranky-homer",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   38,
+   39
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu732unit/page/n94/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒼ",
+  "name": "1920 U.S. census, Beaver Township, Bay County, Michigan, family 29 (T625, roll 755)",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1920",
+  "viewed": "December 26, 2026",
+  "doc": "1920-census-draves-matilda",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   19
+  ],
+  "url": "https://archive.org/details/14thcensusofpopu755unit/page/n1016/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᒽ",
+  "name": "1900 U.S. census, Beaver Township, Bay County, Michigan, family 152 (T623)",
+  "kind": "record",
+  "publisher": "National Archives, film on the Internet Archive",
+  "date": "1900",
+  "viewed": "December 26, 2026",
+  "doc": "1900-census-kraft-caroline-beaver",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   37
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n620/mode/1up",
+  "note": "",
+  "covers": []
  }
 ]

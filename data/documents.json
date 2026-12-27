@@ -11159,6 +11159,32 @@
   "u": "The word for his father's work looks like Zeugarbeiter, someone who built and repaired the gears in a mill. The wedding was in Gera, and the Schkölen clerk didn't know the day."
  },
  {
+  "id": "1860-census-kolb-as-curbe",
+  "f": "documents/1860-census-kolb-as-curbe.jpg",
+  "t": "thumbs/1860-census-kolb-as-curbe.webp",
+  "w": 2000,
+  "h": 209,
+  "d": "1860",
+  "y": 1860,
+  "title": "Michael Curbe, very likely Kolb",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Michael \"Curbe,\" a farmer of 40, is with Rachel, 36, and Thomas, 15. The families around them are the Kolbs' neighbors ten years later. Michael and Rachel both have a mark in the column for couples married within the year.",
+  "p": [
+   "68",
+   "69",
+   "34"
+  ],
+  "place": "Bangor Township, Bay County, Michigan",
+  "src": "1860 U.S. census, Bangor, Bay County, Michigan, family 434 (M653, roll 536)",
+  "url": "https://archive.org/details/populationschedu536unit/page/n416/mode/1up",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": "We think this is our family, but the name is written Curbe, and Michael's wife was usually Katherine or Kate."
+ },
+ {
   "id": "1860-01-09-guardian-angeline-yarborough",
   "f": "documents/1860-01-09-guardian-angeline-yarborough.jpg",
   "t": "thumbs/1860-01-09-guardian-angeline-yarborough.webp",
@@ -11328,6 +11354,32 @@
   "o": "",
   "e": "",
   "u": "It gives only the owners' initials. They're in the same order, H., G. and J., as the three farms in the regular census that summer. In 1870 two Black families named Yarber lived near George. The men in them were Lewis and Robert, and the 1857 inventory has a Lewis and a Bob. We can't match the other names to the ages here."
+ },
+ {
+  "id": "1860-census-gerhaeuser-kochville",
+  "f": "documents/1860-census-gerhaeuser-kochville.jpg",
+  "t": "thumbs/1860-census-gerhaeuser-kochville.webp",
+  "w": 2000,
+  "h": 367,
+  "d": "1860-07-10",
+  "y": 1860,
+  "title": "Andrew, Anna B. and Margaret, 6",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Andrew, 34, a farmer from Bavaria, is in one house with Anna B., 30, Margaret, 6, George, 3, and a baby, Barbara. All three children were born in Michigan. The surname is written something like Gerhesher. The next house is George Gerheuser, 23, on his own.",
+  "p": [
+   "70",
+   "71",
+   "35"
+  ],
+  "place": "Kochville Township, Saginaw County, Michigan",
+  "src": "1860 U.S. census, Kochville Township, Saginaw County, Michigan, families 1403 and 1404 (M653, roll 558)",
+  "url": "https://archive.org/details/populationschedu558unit/page/n241/mode/1up",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": "The 1860 census does not say how people were related."
  },
  {
   "id": "1860-07-23-census-cass-countryman",
@@ -15460,6 +15512,79 @@
   "o": "",
   "e": "",
   "u": "Martha's age and birth year are written over."
+ },
+ {
+  "id": "1900-census-george-gerhauser",
+  "f": "documents/1900-census-george-gerhauser.jpg",
+  "t": "thumbs/1900-census-george-gerhauser.webp",
+  "w": 2000,
+  "h": 282,
+  "d": "1900",
+  "y": 1900,
+  "title": "George Gerhauser, who came in 1853",
+  "kind": "Census",
+  "g": "Records",
+  "text": "George was a farmer of 64 in Kochville, born in Germany in March 1836. The census says he came in 1853. That is the year Georg Andreas Gerhäuser sailed with a 16-year-old called John. He and Emma had been married seven years.",
+  "p": [
+   "70"
+  ],
+  "place": "Kochville Township, Saginaw County, Michigan",
+  "src": "1900 U.S. census, Kochville Township, Saginaw County, Michigan, family 150 (T623, roll 739)",
+  "url": "https://archive.org/details/12thcensusofpopu739unit/page/n551/mode/1up",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": "The last digits of the year he came are thick with ink."
+ },
+ {
+  "id": "1900-census-pomaranky-homer",
+  "f": "documents/1900-census-pomaranky-homer.jpg",
+  "t": "thumbs/1900-census-pomaranky-homer.webp",
+  "w": 2000,
+  "h": 197,
+  "d": "1900",
+  "y": 1900,
+  "title": "August and Minnie Pomaranky with their son",
+  "kind": "Census",
+  "g": "Records",
+  "text": "August, born in 1825, and his wife Minnie, born in May 1835, live with their son Edward. All three came to America in 1874. August and Minnie had been married 50 years, and all six of her children were living.",
+  "p": [
+   "38",
+   "39"
+  ],
+  "place": "Homer Township, Midland County, Michigan",
+  "src": "1900 U.S. census, Homer Township, Midland County, Michigan (T623, roll 732)",
+  "url": "https://archive.org/details/12thcensusofpopu732unit/page/n94/mode/1up",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "1900-census-kraft-caroline-beaver",
+  "f": "documents/1900-census-kraft-caroline-beaver.jpg",
+  "t": "thumbs/1900-census-kraft-caroline-beaver.webp",
+  "w": 2000,
+  "h": 125,
+  "d": "1900",
+  "y": 1900,
+  "title": "Caroline Kraft, first head, then wife",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Caroline Kraft, 56, comes first in the house, and \"Farmer\" is written for her work and then crossed out. Under the correction in the next box, \"Head\" seems to have been changed to \"Wife.\" Below her is her husband of two years, and a daughter whose surname looks like Draves. Caroline had borne eight children, and four were living.",
+  "p": [
+   "37"
+  ],
+  "place": "Beaver Township, Bay County, Michigan",
+  "src": "1900 U.S. census, Beaver Township, Bay County, Michigan, family 152 (T623)",
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n620/mode/1up",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": "The page is very dark. The husband's first name and the daughter's can't be read for sure."
  },
  {
   "id": "1900-01-15-birth-wilhelm-undeutsch-erfurt-108",
@@ -19774,6 +19899,30 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1920-census-draves-matilda",
+  "f": "documents/1920-census-draves-matilda.jpg",
+  "t": "thumbs/1920-census-draves-matilda.webp",
+  "w": 2000,
+  "h": 196,
+  "d": "1920",
+  "y": 1920,
+  "title": "Matilda Draves, who came in 1887",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Matilda, 51, is Herman's wife. This time the census says she came in 1887. The earlier ones say 1891 and 1893. Elsie and Albert, both 15, Helen, 13, and Adolph, 9, are at home.",
+  "p": [
+   "19"
+  ],
+  "place": "Beaver Township, Bay County, Michigan",
+  "src": "1920 U.S. census, Beaver Township, Bay County, Michigan, family 29 (T625, roll 755)",
+  "url": "https://archive.org/details/14thcensusofpopu755unit/page/n1016/mode/1up",
+  "lic": "U.S. government record, public domain.",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": "Herman is at the foot of the page before."
  },
  {
   "id": "1920-01-09-census-werstler-chicago",

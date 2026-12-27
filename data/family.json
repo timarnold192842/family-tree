@@ -149,7 +149,7 @@
    "Pomerening",
    "Matilda J. Pomerening",
    "1867–1963",
-   "Mother of Alma. She was born in Germany in November 1867 and came to America in 1891 or 1893. She married Herman about 1894, and they had at least seven children. By the tree's dates, she lived to about 95.",
+   "Mother of Alma. She was born in Germany in November 1867 and came to America in 1887, 1891 or 1893. She told each census something different. She married Herman about 1894, and they had at least seven children. By the tree's dates, she lived to about 95.",
    0
   ],
   [
@@ -277,7 +277,7 @@
    "Gerhaenser",
    "Maria Margaret Gerhaenser",
    "1852–1912",
-   "Wife of Thomas Kolb. The 1905 book spells her name Gerhaenser; the family tree has Gerhäuser and Gerhauser. Her death certificate says she was born in Germany on October 4, 1852. But no baby is listed with her parents when they landed in June 1853. She died of chronic bronchitis.",
+   "Wife of Thomas Kolb. The 1905 book spells her name Gerhaenser; the family tree has Gerhäuser and Gerhauser. Her death certificate says she was born in Germany on October 4, 1852. But no baby is listed with her parents when they landed in June 1853, and in 1860 the census has Margaret, 6, born in Michigan. So she may have been born here in the fall of 1853. She died of chronic bronchitis.",
    1
   ],
   [
@@ -293,7 +293,7 @@
    "",
    "Caroline Rezek",
    "1842–1914",
-   "Mother of Herman. Her death certificate names her father as Carl Rezek. Her son Herman gave the details. The name was probably Resech, a Pomeranian one. The tree spells it that way, and her daughter Bertha's certificate seems to end in ch. The tree has a photo of her headstone. She died of pneumonia. She very probably married again, to Edward Kraft, about 1898. In 1910 they had the farm next to Herman's. That would be why her death certificate says Kraft.",
+   "Mother of Herman. Her death certificate names her father as Carl Rezek. Her son Herman gave the details. The name was probably Resech, a Pomeranian one. The tree spells it that way, and her daughter Bertha's certificate seems to end in ch. The tree has a photo of her headstone. She died of pneumonia. She very probably married again, to Edward Kraft, about 1898. In 1910 they had the farm next to Herman's. That would be why her death certificate says Kraft. In 1900 the census taker first wrote her down as head of the house and a farmer, and then changed it. She'd had eight children, and four were living.",
    0
   ],
   [
@@ -301,7 +301,7 @@
    "",
    "August Christian Christlieb Pommerening",
    "1824–1914",
-   "Father of Matilda. The tree says he was born in the village of Grünwald in Pomerania, then part of Prussia, and died in Midland, Michigan, at 89.",
+   "Father of Matilda. The tree says he was born in the village of Grünwald in Pomerania, then part of Prussia, and died in Midland, Michigan, at 89. In 1900 he and his wife, called Minnie, lived with their son Edward in Homer Township, Midland County. Matilda was probably not their daughter.",
    0
   ],
   [
@@ -309,7 +309,7 @@
    "",
    "Wilhelmine Mueller",
    "1824–1918",
-   "Mother of Matilda. A photo in the tree gives her maiden name as Mueller.",
+   "Mother of Matilda. A photo in the tree gives her maiden name as Mueller. In 1900 she was called Minnie, and all six of her children were living.",
    0
   ],
   [
@@ -533,7 +533,7 @@
    "",
    "Katherine Reussing",
    "born about 1818",
-   "Mother of Thomas. In 1880 she and Michael were living next door to him. She was called Kate. Her son's death certificate gives her maiden name as Reussing, as the tree does.",
+   "Mother of Thomas. In 1880 she and Michael were living next door to him. She was called Kate. Her son's death certificate gives her maiden name as Reussing, as the tree does. She may have been his stepmother. In 1860 a Michael \"Curbe,\" who was probably Michael Kolb, is marked as married within the year, when Thomas was already 15.",
    0
   ],
   [
@@ -791,6 +791,14 @@
    "died before 1828",
    "Probably Kunigunda's father. He was a farmer at Seitendorf, the small village she came from. He was dead by February 1828, when his fourth daughter, Anna Barbara, married in Neuendettelsau. No record we've seen calls Kunigunda his daughter. The baptism book at Rohr, the parish for Seitendorf, should settle it.",
    0
+  ],
+  [
+   140,
+   "",
+   "Andreas Gerhäuser",
+   "",
+   "Perhaps the father of Georg Andreas. A John Gerhauser, born on March 21, 1836, had a father called Andrew, by his death certificate. He was probably the 16-year-old John who sailed with Georg Andreas in 1853, and probably his brother. No page says so. They could have been uncle and nephew, or cousins.",
+   1
   ],
   [
    152,
@@ -4267,6 +4275,30 @@
   "ᒷ": [
    "Bay City Directory, 1929, page 171. Public Libraries of Saginaw, Internet Archive",
    "https://archive.org/details/bay-city-city-directory-1929"
+  ],
+  "ᒸ": [
+   "1860 U.S. census, Kochville Township, Saginaw County, Michigan, families 1403 and 1404 (M653, roll 558)",
+   "https://archive.org/details/populationschedu558unit/page/n241/mode/1up"
+  ],
+  "ᒹ": [
+   "1900 U.S. census, Kochville Township, Saginaw County, Michigan, family 150 (T623, roll 739)",
+   "https://archive.org/details/12thcensusofpopu739unit/page/n551/mode/1up"
+  ],
+  "ᒺ": [
+   "1860 U.S. census, Bangor, Bay County, Michigan, family 434 (M653, roll 536)",
+   "https://archive.org/details/populationschedu536unit/page/n416/mode/1up"
+  ],
+  "ᒻ": [
+   "1900 U.S. census, Homer Township, Midland County, Michigan (T623, roll 732)",
+   "https://archive.org/details/12thcensusofpopu732unit/page/n94/mode/1up"
+  ],
+  "ᒼ": [
+   "1920 U.S. census, Beaver Township, Bay County, Michigan, family 29 (T625, roll 755)",
+   "https://archive.org/details/14thcensusofpopu755unit/page/n1016/mode/1up"
+  ],
+  "ᒽ": [
+   "1900 U.S. census, Beaver Township, Bay County, Michigan, family 152 (T623)",
+   "https://archive.org/details/12thcensusofpopu701unit/page/n620/mode/1up"
   ]
  },
  "REC": {
@@ -7737,11 +7769,11 @@
   ],
   "34": [
    3,
-   "тKNgpb2"
+   "тKNgpb2ᒺ"
   ],
   "35": [
    3,
-   "уgbt"
+   "уgbtᒸ"
   ],
   "44": [
    3,
@@ -7817,11 +7849,11 @@
   ],
   "70": [
    3,
-   "уфARѝ"
+   "уфARѝᒸᒹ"
   ],
   "71": [
    3,
-   "уфAR"
+   "уфARᒸ"
   ],
   "66": [
    3,
@@ -7833,11 +7865,11 @@
   ],
   "68": [
    3,
-   "тKNg2"
+   "тKNg2ᒺ"
   ],
   "69": [
    3,
-   "тKN2"
+   "тKN2ᒺ"
   ],
   "31": [
    3,
@@ -8281,7 +8313,7 @@
   ],
   "37": [
    3,
-   "шѣᑓ"
+   "шѣᑓᒽ"
   ],
   "74": [
    3,
@@ -9101,15 +9133,15 @@
   ],
   "19": [
    2,
-   "ᑒᑓᑥ"
+   "ᑒᑓᑥᒼ"
   ],
   "38": [
    2,
-   "ᑥ"
+   "ᑥᒻ"
   ],
   "39": [
    2,
-   "ᑥ"
+   "ᑥᒻ"
   ],
   "21": [
    2,
@@ -9122,6 +9154,10 @@
   "12314": [
    2,
    "ᒨ"
+  ],
+  "140": [
+   1,
+   "ᒹ"
   ]
  },
  "FD": {
@@ -10297,6 +10333,15 @@
   ],
   "k54": [
    1988
+  ],
+  "37": [
+   "1900d"
+  ],
+  "36": [
+   "1900d"
+  ],
+  "18": [
+   "1900d"
   ]
  },
  "DC": {
@@ -12851,6 +12896,9 @@
   },
   "k217": {
    "b": "United States"
+  },
+  "140": {
+   "b": "Germany"
   }
  },
  "GR": {
@@ -13022,12 +13070,12 @@
   ],
   "38": [
    1,
-   "The online tree gives this link. Its American record is the 1880 census of Ecorse, where August Pomerening's daughter Matilda is 17. Ours would have been 12, and she told the census she came in the 1890s. They may be two different women.",
+   "The online tree gives this link, but it's probably wrong. August and Minnie came in 1874, by the 1900 census, and in 1880 their Matilda was 17. Ours would have been 12 then, and she told three censuses she came in 1887 or later.",
    "Herman Draves and Matilda's marriage record, Bay County, about 1894, naming her parents."
   ],
   "39": [
    1,
-   "The online tree gives this link. Its American record is the 1880 census of Ecorse, where August Pomerening's daughter Matilda is 17. Ours would have been 12, and she told the census she came in the 1890s. They may be two different women.",
+   "The online tree gives this link, but it's probably wrong. August and Minnie came in 1874, by the 1900 census, and in 1880 their Matilda was 17. Ours would have been 12 then, and she told three censuses she came in 1887 or later.",
    "Herman Draves and Matilda's marriage record, Bay County, about 1894, naming her parents."
   ],
   "40": [
@@ -13138,18 +13186,18 @@
   ],
   "69": [
    3,
-   "Thomas's 1915 death certificate names his mother as Katherine Reusing. In 1870 he was in the house with Michael and Kate Kolb, but that census doesn't say how people were related.",
+   "Thomas's 1915 death certificate names his mother as Katherine Reusing. In 1870 he was in the house with Michael and Kate Kolb, but that census doesn't say how people were related. An 1860 census mark hints that Michael had only just married her.",
    "Thomas's baptism in Germany, or his marriage record."
   ],
   "70": [
    3,
-   "Michigan death certificate, Archives of Michigan names him, but it was written down long after Maria was born.",
-   "A birth, baptism or marriage record made at the time, naming the parents."
+   "Maria's death certificate names him, and the 1860 census has Margaret, 6, in the house with Andrew and Anna B. That census doesn't say how they were related.",
+   "Maria's baptism, probably at Frankenlust in October 1853."
   ],
   "71": [
    3,
-   "Her 1912 death certificate names her mother as Margaretta Reidel. The surname fits Roedel, but the first name doesn't match Anna Barbara.",
-   "Her baptism, or a marriage or burial record for Andreas Gerhäuser's wife."
+   "The 1860 census has Margaret, 6, in the house with Andrew and Anna B. Her 1912 death certificate names her mother as Margaretta Reidel. The surname fits Roedel, but not the first name.",
+   "Maria's baptism, probably at Frankenlust in October 1853."
   ],
   "74": [
    3,
@@ -14857,6 +14905,11 @@
    3,
    "She was in Benjamin's house in 1850 and 1860, about twenty years older than he was, with the same name and birthplace. Neither census says how they were related. She could be an aunt or a stepmother.",
    "Benjamin's marriage record of about 1850, or an estate paper that names his mother."
+  ],
+  "140": [
+   2,
+   "John Gerhauser's 1921 death certificate names his father as Andrew. John and Georg Andreas seem to have come on the same ship, and they farmed near each other. Nothing says they were brothers.",
+   "The baptisms of Georg Andreas, about 1826, and Johann Georg, March 21, 1836, in the Ansbach church registers on Ancestry."
   ]
  },
  "CK": [

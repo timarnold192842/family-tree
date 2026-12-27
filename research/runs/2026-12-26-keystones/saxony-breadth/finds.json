@@ -1,0 +1,179 @@
+[
+ {
+  "child": "385 Rosina Eisenschmidt",
+  "parent": "mother, not named, dead by June 1, 1770 (would be 771)",
+  "role": "mother",
+  "dates": "June 1, 1770",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 045, folios 352 to 354, scans 387 to 389",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9034882a-0521-408f-b6c4-5963b766a2eb#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1770-pausa-rosina-mothers-share-and-stepchildren.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1770-pausa-rosina-mothers-share-and-stepchildren-crop-mothers-share.jpg",
+  "words": "150 fl. als ihr von ihrem Vater ausgezahltes Mutter Theil, dann 150 fl. aus obgedachter seiner Stief-Kinder Vermögen",
+  "translation": "150 gulden, her share from her mother, paid out by her father, then 150 gulden from the property of his aforesaid stepchildren",
+  "matches": [
+   "same entry that names her father"
+  ],
+  "rival": "The online tree names a mother Feustel. Georg Feustel in this entry is only Karl Heinrich's creditor",
+  "grade_suggested": "unresolved",
+  "why": "The page shows she had died and left property. It gives no name."
+ },
+ {
+  "child": "770 George Christoph Eisenschmidt",
+  "parent": "not found (leads: Abraham at a Steinmühle, before 1707; Georg, miller at the Neue Steinmühle, married 1712)",
+  "role": "father",
+  "dates": "",
+  "place": "Vogtland",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Plauen Nr. 308, folios 21 to 25, scans 46 to 50, names only a Hans Nicol Eisenschmidt of Mühltroff, 1747",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=e56f7569-ca5b-4cc2-aba7-619cd2b020bc#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1747-unterweischlitz-hans-nicol-eisenschmidt-lease.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1747-unterweischlitz-hans-nicol-eisenschmidt-lease-crop-name.jpg",
+  "words": "Mstr Hanß Nicol Eisenschmidt von Mühltroff, auf drey Jahr lang",
+  "translation": "Master Hans Nicol Eisenschmidt of Mühltroff, for three years",
+  "matches": [
+   "same surname and trade only"
+  ],
+  "rival": "",
+  "grade_suggested": "unresolved",
+  "why": "No page ties him to any of these."
+ },
+ {
+  "child": "6158 Johann (Hans) Frotzscher",
+  "parent": "Matthes Frotzscher (new, 12316), dead by July 1658",
+  "role": "father",
+  "dates": "July 21, 1658, and November 19, 1659",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 174, scans 223 and 224; receipt scan 257; with folio 144, scans 190 and 191; Nr. 009, folios 198 to 201, scans 204 to 207; Nr. 010, folio 49b, scan 64",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1658-pausa-hans-frotzscher-buys-tan-house.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1658-pausa-hans-frotzscher-buys-tan-house-crop-heirs.jpg",
+  "words": "H. Matthes Frozschers seel. Kinder erster und ander Ehe ... seinen dreyen Brüdern Jacoben, Mattheo und Adam. 1659: Matthes Frozschers seel. Erben, Hansen Frozschern Lohgerbern ... ihren respective Stieffbruder und Abkäufer",
+  "translation": "The late Matthes Frotzscher's children of the first and second marriage ... his three brothers Jacob, Matthes and Adam. 1659: the heirs of the late Matthes Frotzscher, to Hans Frotzscher, tanner ... their stepbrother and buyer",
+  "matches": [
+   "House: in 1656 Hans got a house \"unter der Pfarr gelegen\" by exchange with Hans Hase; in 1703 Johann's widow Catharina sells her house \"unter der Pfarr gelegen\"",
+   "Tan house: Johann's 1698 estate has a tan house he had given to his three sons, two of them tanners",
+   "Same town and first name"
+  ],
+  "rival": "Another Hans Frotzscher in Pausa: none seen with a tan house",
+  "grade_suggested": "proven",
+  "why": "Two pages call Hans brother and stepbrother of Matthes's other children. The 1658 ink has bled badly, so a second reader is needed before the site uses it."
+ },
+ {
+  "child": "6158 Johann Frotzscher",
+  "parent": "Matthes's first wife, not named (would be 12317)",
+  "role": "mother",
+  "dates": "before 1658",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006, folios 215 to 217, scans 250 to 253, August 25, 1682",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1682-pausa-maria-frotzscher-heirs.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1682-pausa-maria-frotzscher-heirs-crop-heirs.jpg",
+  "words": "Zwischen Weyland Marien Matthes Frozschers Wittiben nachgelaßenen Erben",
+  "translation": "Between the heirs left by the late Maria, widow of Matthes Frotzscher",
+  "matches": [
+   "1659 calls Hans a stepbrother",
+   "Hans was living in 1682 but is not among Maria's heirs"
+  ],
+  "rival": "Maria, the widow: ruled out as his mother",
+  "grade_suggested": "unresolved",
+  "why": "Shows who his mother was not. Don't enter Maria as his mother."
+ },
+ {
+  "child": "3076 Johann (Hans) Zisch the younger",
+  "parent": "Hans Zisch the elder (6152)",
+  "role": "father",
+  "dates": "February 27, 1696",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 009, folios 61 to 62b, scans 62 to 64; with Nr. 006, folio 383, scan 417",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1696-pausa-zisch-father-and-son.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1696-pausa-zisch-father-and-son-crop-names.jpg",
+  "words": "Zwischen Johann Zischen Sen: und deßen Sohn Johann Zischen Jun: ... Bürger und Schumachern alhier, erster Ehe",
+  "translation": "Between Johann Zisch senior and his son Johann Zisch junior ... citizen and shoemaker here, of the first marriage",
+  "matches": [
+   "shoemaker",
+   "1687 will: \"Sein Sohn, Hanß Zisch, Schuster\"",
+   "fields on the Schregel and in the Lohe, as in 1674"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "Names both men, the trade and the relationship. Our tree has this as probable because the 1674 page leaves the son unnamed."
+ },
+ {
+  "child": "3076 Johann Zisch the younger",
+  "parent": "a daughter of Lorenz Hase (6153), first name not found",
+  "role": "mother",
+  "dates": "1651, 1654, 1674, 1687, 1696",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folios 47b and 114, scans 63, 156 and 157; Nr. 005, folio 660, scan 717; Nr. 006, folios 383 to 384, scans 417 and 418; Nr. 009, folio 61, scan 62",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1654-pausa-hase-widow-and-zisch-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1654-pausa-hase-widow-and-zisch-2-crop-field.jpg",
+  "words": "1651: Lorenz Haasen seel. Witben mit ihrem Eydmann Hansen Zischen. 1654: ein stückl Acker hintern Brunnen. 1687: das Äckerlein hinderm Brunn. 1696: erster Ehe ... Weibe und Tochter anderer Ehe",
+  "translation": "1651: the widow of the late Lorenz Hase with her son-in-law Hans Zisch. 1654: a small field behind the well. 1687: the little field behind the well. 1696: of the first marriage ... wife and daughter of the second marriage",
+  "matches": [
+   "The field behind the well, from the Hase widow in 1654, is in Hans the elder's will in 1687: same man",
+   "Only a first and a second marriage are named; the second wife, Catharina, came by November 1674"
+  ],
+  "rival": "A wife before the Hase daughter: the will says he kept his son's maternal share \"an die 30 Jahr\"",
+  "grade_suggested": "probable",
+  "why": "Fits together from five pages. No page says in words that the son's mother was the Hase daughter."
+ },
+ {
+  "child": "6153, first wife of Hans Zisch the elder",
+  "parent": "Lorenz Hase (new, 12306), dead by December 1651",
+  "role": "father",
+  "dates": "December 1, 1651, and December 15, 1654",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 47b, scan 63; folio 114, scans 156 and 157",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1651-pausa-lorenz-hase-widow-and-zisch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1651-pausa-lorenz-hase-widow-and-zisch-crop-names.jpg",
+  "words": "Lorenz Haasen seel. hinterlaßene Witbe Maria ... mit ihrem Eydmann Hansen Zischen",
+  "translation": "Maria, the widow left by the late Lorenz Hase ... with her son-in-law Hans Zisch",
+  "matches": [
+   "1654: half of a debt fell on the mother and half on the daughter, and Zisch paid"
+  ],
+  "rival": "None seen",
+  "grade_suggested": "probable",
+  "why": "Son-in-law is stated twice. The daughter has no first name on the page. His tie to Mayor Wolfgang Hase is not known."
+ },
+ {
+  "child": "6153, first wife of Hans Zisch the elder",
+  "parent": "Maria, widow of Lorenz Hase (new, 12307), living 1654",
+  "role": "mother",
+  "dates": "December 1, 1651",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folio 47b, scan 63",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1651-pausa-lorenz-hase-widow-and-zisch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1651-pausa-lorenz-hase-widow-and-zisch-crop-names.jpg",
+  "words": "Lorenz Haasen seel. hinterlaßene Witbe Maria ... mit ihrem Eydmann Hansen Zischen",
+  "translation": "Maria, the widow left by the late Lorenz Hase ... with her son-in-law Hans Zisch",
+  "matches": [
+   "1654: \"die Mutter ... die Tochter\""
+  ],
+  "rival": "A stepmother: the 1654 page says mother and daughter",
+  "grade_suggested": "probable",
+  "why": "As above."
+ },
+ {
+  "child": "768 Simon Undeutsch",
+  "parent": "Caspar Undeutsch's wife, not found (would be 1537)",
+  "role": "mother",
+  "dates": "1731 to 1738",
+  "place": "Pausa and Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 012, folio 32b, scans 34 and 35, May 18, 1731; Nr. 044, scans 57, 58, 162 and 163",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=1325adc5-d1df-4e7b-ae2a-4ce8d26cdb2e#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1731-pausa-caspar-undeutsch-to-youngest-son.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-keystones/saxony-breadth/1731-pausa-caspar-undeutsch-to-youngest-son-crop-names.jpg",
+  "words": "Mstr Caspar Unteutsch, Bürger alhier und Müller auf der Zozmühle ... seinem jüngsten Sohne, Simon",
+  "translation": "Master Caspar Undeutsch, citizen here and miller at the Zoz mill ... to his youngest son, Simon",
+  "matches": [
+   "a third record of father and son"
+  ],
+  "rival": "Catharina Müller, in the online tree, was the wife of Caspar's brother Simon",
+  "grade_suggested": "unresolved",
+  "why": "None of the pages names his wife. She isn't mentioned as living in 1731 or 1738."
+ }
+]
