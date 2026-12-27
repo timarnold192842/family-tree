@@ -11432,5 +11432,137 @@
   "original": "45 Crow E M, 48, married, farmer, Georgia, S.C., S.C.\n46 M S, 47, wife\n47 Martha, 18, daughter, Alabama\n48 Nancy E, 11, daughter, Georgia\n49 Crow Nancy, 60, widowed, keeps house, South Carolina, S.C., S.C.\n50 Ed, 10, grandson, going to school",
   "english": "",
   "unsure": "She should be about 65 by the 1850 census, and the page says 60. It doesn't say how she and E. M. were related, or mention Margaret."
+ },
+ {
+  "file": "1930-04-18-census-hamilton-undeutsch.jpg",
+  "date": "1930-04-18",
+  "title": "The Undeutsches on Benninghofen Avenue, 1930",
+  "kind": "Census",
+  "text": "William C. Undeutsch, 30, his wife, Susie, 26, and their son William Jr., 4, at 2131 Benninghofen Avenue in Hamilton, Ohio. Wilhelm and Susanna both came in 1923 and were citizens by now. They owned the house, worth $3,800. He was an electrician, and the industry is given as \"automobile.\"",
+  "people": [
+   6,
+   12,
+   13
+  ],
+  "place": "Hamilton, Ohio",
+  "source": "1930 U.S. census, Hamilton, Butler County, Ohio, enumeration district 9-22, sheet 34A, lines 28 to 30. National Archives film T626, roll 1754",
+  "url": "https://archive.org/details/ohiocensus00reel1754/page/n528/mode/1up",
+  "licence": "U.S. census. Public record.",
+  "regions": [
+   {
+    "label": "William, Susie and William Jr.",
+    "note": "Head, wife, son.",
+    "x": 0.03,
+    "y": 0.67,
+    "w": 0.95,
+    "h": 0.32
+   }
+  ],
+  "original": "28 Undeutsch, William C., head, 30, married at 24, Germany, came 1923, naturalized, electrician, automobile\n29 Susie, wife, 26, married at 20, Austria, came 1923, naturalized\n30 William Jr., son, 4, Ohio; father born Germany, mother Austria",
+  "english": "",
+  "unsure": "Only the family's own lines are shown. Other people on the page may be living. A word is written small over the birthplaces on the lines for William Sr. and Susie. Over \"Germany\" it looks like Turingen, for Thuringia."
+ },
+ {
+  "file": "1940-04-05-census-hamilton-undeutsch.jpg",
+  "date": "1940-04-05",
+  "title": "The Undeutsches on Benninghofen Avenue, 1940",
+  "kind": "Census",
+  "text": "The same three in the same house ten years later. William Jr. was 14 and in school. His father was an electrician at a paper company and earned $1,664 in 1939. Susie did housework for another family 50 weeks of the year, for $500. The house was now put at $3,200.",
+  "people": [
+   6,
+   12,
+   13
+  ],
+  "place": "Hamilton, Ohio",
+  "source": "1940 U.S. census, Hamilton, Butler County, Ohio, enumeration district 9-41, sheet 2B, lines 53 to 55. National Archives film T627, roll 3033",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/butler-county/ed/9-41/m-t0627-03033-00727.jpg",
+  "licence": "U.S. census. Public record.",
+  "regions": [
+   {
+    "label": "William Sr., Susie B. and William Jr.",
+    "note": "The circled x means Susie answered the questions.",
+    "x": 0.02,
+    "y": 0.49,
+    "w": 0.93,
+    "h": 0.17
+   },
+   {
+    "label": "William Jr. again",
+    "note": "He was picked for extra questions. Father born in Germany, mother in Austria.",
+    "x": 0.01,
+    "y": 0.92,
+    "w": 0.49,
+    "h": 0.08
+   }
+  ],
+  "original": "53 Undeutsch William Sr., head, 40, Germany, naturalized, electrician, paper co., 52 weeks, $1,664\n54 Susie B., wife, 36, Austria, naturalized, housework, private family, 50 weeks, $500\n55 William Jr., son, 14, Ohio",
+  "english": "",
+  "unsure": "Only the family's own lines are shown. Other people on the page may be living. The red line marks the cut."
+ },
+ {
+  "file": "1950-04-20-census-hamilton-undeutsch.jpg",
+  "date": "1950-04-20",
+  "title": "The Undeutsches on Benninghofen Avenue, 1950",
+  "kind": "Census",
+  "text": "William Undeutsch, 50, was an electrician at a paper mill and had worked 40 hours the week before. His son, William C., 24, wasn't married and was living at home. By the family tree, Wilhelm died the next year.",
+  "people": [
+   6,
+   12,
+   13
+  ],
+  "place": "Hamilton, Ohio",
+  "source": "1950 U.S. census, Hamilton, Butler County, Ohio, enumeration district 96-97, sheet 16, lines 18 to 20. National Archives",
+  "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-163606/43290879-Ohio-163606-0017.jpg",
+  "licence": "U.S. census. Public record.",
+  "regions": [
+   {
+    "label": "William, Susie and William C.",
+    "note": "Head, wife, son.",
+    "x": 0.02,
+    "y": 0.77,
+    "w": 0.96,
+    "h": 0.22
+   }
+  ],
+  "original": "18 Undeutsch, William, head, 50, Germany, naturalized, electrician, paper mill\n19 Susie, wife, 46, Austria, naturalized, keeping house\n20 William C., son, 24, never married, Ohio",
+  "english": "",
+  "unsure": "Only the family's own lines are shown. Other people on the page may be living."
+ },
+ {
+  "file": "1940-04-03-census-bangor-arnold.jpg",
+  "date": "1940-04-03",
+  "title": "Alma Arnold and Norman, 8",
+  "kind": "Census",
+  "text": "Alma Arnold, 43, was a widow with her own house, worth $4,000. Norman, 8, is down as her son and had finished third grade. John had died in 1937. The page says they'd been in the same house in 1935. John's death certificate shows it was 506 South Euclid. It was just outside the city line. On the page his married sister Dorothy is in the next house.",
+  "people": [
+   4,
+   9,
+   8
+  ],
+  "place": "Bangor Township, Bay County, Michigan",
+  "source": "1940 U.S. census, Bangor Township, Bay County, Michigan, enumeration district 9-1B, sheet 2A, lines 15 and 18. National Archives film T627, roll 1727",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/bay-county/ed/9-1B/m-t0627-01727-00067.jpg",
+  "licence": "U.S. census. Public record.",
+  "regions": [
+   {
+    "label": "Alma, head, a widow",
+    "note": "She answered the questions herself.",
+    "x": 0.02,
+    "y": 0.73,
+    "w": 0.96,
+    "h": 0.13
+   },
+   {
+    "label": "Norman, son, 8",
+    "note": "The start of his name is written over a mistake.",
+    "x": 0.02,
+    "y": 0.87,
+    "w": 0.96,
+    "h": 0.12
+   }
+  ],
+  "original": "15 Arnold, Alma, head, 43, widowed, Michigan\n18 Norman, son, 8, single, Michigan, third grade",
+  "english": "",
+  "unsure": "Only the family's own lines are shown. Other people on the page may be living. The red line marks the cut. The page gives no house number."
  }
 ]

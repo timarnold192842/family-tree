@@ -1,0 +1,65 @@
+[
+ {
+  "child": "44",
+  "parent": "Robert Grigg (88)",
+  "role": "father",
+  "dates": "",
+  "place": "Merritt, Bay County, Michigan",
+  "source": "No new record names William's parents",
+  "url": "",
+  "image": "",
+  "crop": "",
+  "words": "",
+  "translation": "",
+  "matches": [
+   "1851 household in Caradoc, from the earlier run"
+  ],
+  "rival": "William, son of John and Hannah Grigg, ruled out on December 26",
+  "grade_suggested": "probable",
+  "why": "Unchanged. No census page read calls William a brother, uncle or nephew of Robert or Anna."
+ },
+ {
+  "child": "Anna De Graw, 1843 to 1923",
+  "parent": "Robert Grigg (88)",
+  "role": "father",
+  "dates": "May 1843 or 1844 to March 28, 1923",
+  "place": "Wales Township, St. Clair County, then Merritt, Michigan",
+  "source": "1900 U.S. census, Wales Township, St. Clair County, Michigan, ED 112, family 193, lines 54 to 57; joined to 1880, 1910 and 1920 censuses, her death certificate, and James Cobban's transcript of the 1867 marriage (Middlesex, volume 36, report 418)",
+  "url": "https://archive.org/details/12thcensusofpopu742unit/page/n320",
+  "image": "research/runs/2026-12-27-near-links/grigg-kin/1900-wales-elizabeth-degraw-and-mary-thomas.jpg",
+  "crop": "research/runs/2026-12-27-near-links/grigg-kin/1900-wales-elizabeth-degraw-and-mary-thomas-crop.jpg",
+  "words": "Degraw Elizabeth, Head, May 1844, 56, wd ... Thomas Mary E., Daughter ... Francis F., G. Son, Feb 1890",
+  "translation": "",
+  "matches": [
+   "daughter Mary E. in 1880, 1900, 1910 and 1920, and as informant in 1923",
+   "grandson with the initial F., about 1890, in 1900, 1910 and 1920",
+   "named Elizabeth A., Elizabeth, Lizzie A., then Anna",
+   "came in 1875"
+  ],
+  "rival": "Two sisters, Ann (8 in the 1851 census) and Eliza (4), could have been mixed up. The age and birthplace of 1867 fit Ann.",
+  "grade_suggested": "probable",
+  "why": "Shows that Anna De Graw is very probably the Elizabeth Ann Griggs of 1867. It adds an independent, earlier record of her parents, but it doesn't name William."
+ },
+ {
+  "child": "Eliza McIntosh, born January 1848",
+  "parent": "Robert Grigg (88)",
+  "role": "father",
+  "dates": "January 1848, still living in 1910",
+  "place": "Merritt, Bay County, Michigan",
+  "source": "1900 U.S. census, Merritt, family 42, line 14; 1880 census, Merritt, family 169; 1910 census, Merritt, family 38",
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n850",
+  "image": "research/runs/2026-12-27-near-links/grigg-kin/1900-merritt-eliza-mcintosh.jpg",
+  "crop": "research/runs/2026-12-27-near-links/grigg-kin/1900-merritt-eliza-mcintosh-crop.jpg",
+  "words": "Eliza, wife, Jan 1848, 52, M, 22, Canada Eng, England, England, 1876",
+  "translation": "",
+  "matches": [
+   "first name",
+   "age fits Eliza Grigg, 4 in the 1851 census and 13 in 1861",
+   "born in Canada, both parents born in England",
+   "on the same census page as Robert Grigg in 1880"
+  ],
+  "rival": "Any other Eliza born in Canada to English parents",
+  "grade_suggested": "possible",
+  "why": "A lead only. No record gives her maiden name."
+ }
+]

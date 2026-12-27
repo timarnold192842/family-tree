@@ -11709,5 +11709,107 @@
   "url": "",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓯ",
+  "name": "1930 U.S. census, Hamilton, Butler County, Ohio, enumeration district 9-22, sheet 34A, lines 28 to 30. National Archives film T626, roll 1754",
+  "kind": "record",
+  "publisher": "U.S. National Archives",
+  "date": "1930-04-18",
+  "viewed": "December 27, 2026",
+  "doc": "1930-04-18-census-hamilton-undeutsch",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   6,
+   12,
+   13
+  ],
+  "url": "https://archive.org/details/ohiocensus00reel1754/page/n528/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓰ",
+  "name": "1940 U.S. census, Hamilton, Butler County, Ohio, enumeration district 9-41, sheet 2B, lines 53 to 55. National Archives film T627, roll 3033",
+  "kind": "record",
+  "publisher": "U.S. National Archives",
+  "date": "1940-04-05",
+  "viewed": "December 27, 2026",
+  "doc": "1940-04-05-census-hamilton-undeutsch",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   6,
+   12,
+   13
+  ],
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/butler-county/ed/9-41/m-t0627-03033-00727.jpg",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓱ",
+  "name": "1950 U.S. census, Hamilton, Butler County, Ohio, enumeration district 96-97, sheet 16, lines 18 to 20. National Archives",
+  "kind": "record",
+  "publisher": "U.S. National Archives",
+  "date": "1950-04-20",
+  "viewed": "December 27, 2026",
+  "doc": "1950-04-20-census-hamilton-undeutsch",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   6,
+   12,
+   13
+  ],
+  "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-163606/43290879-Ohio-163606-0017.jpg",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓲ",
+  "name": "1940 U.S. census, Bangor Township, Bay County, Michigan, enumeration district 9-1B, sheet 2A, lines 15 and 18. National Archives film T627, roll 1727",
+  "kind": "record",
+  "publisher": "U.S. National Archives",
+  "date": "1940-04-03",
+  "viewed": "December 27, 2026",
+  "doc": "1940-04-03-census-bangor-arnold",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   4,
+   9,
+   8
+  ],
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/bay-county/ed/9-1B/m-t0627-01727-00067.jpg",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓳ",
+  "name": "1950 U.S. census, 506 South Euclid, Bangor Township, Michigan",
+  "kind": "source",
+  "publisher": "U.S. National Archives",
+  "date": "April 1950",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Leo R. Weinberg, 57, head, foreman at a chemical factory. \"Elma B,\" wife, 52, born in Michigan.",
+   "Alma Arnold was living in this house by 1929, and the age is right for her. Another Arnold in the house fits one of her children.",
+   "Norman, 18, isn't on the page."
+  ],
+  "people": [
+   "9"
+  ],
+  "url": "",
+  "note": "",
+  "covers": []
  }
 ]

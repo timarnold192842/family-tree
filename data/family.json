@@ -45,7 +45,7 @@
    "William",
    "William Charles Undeutsch",
    "1925–2008",
-   "Born October 6, 1925, and raised in Hamilton, Ohio. Navy veteran of the Pacific, with a PhD and 30 years at Chemical Abstracts Service. He graduated from the University of Cincinnati in 1948.",
+   "Born October 6, 1925, and raised in Hamilton, Ohio. By 1930 the family's home was 2131 Benninghofen Avenue, and he was living there in 1950, at 24. Navy veteran of the Pacific, with a PhD and 30 years at Chemical Abstracts Service. He graduated from the University of Cincinnati in 1948.",
    1
   ],
   [
@@ -69,7 +69,7 @@
    "Alma",
    "Alma Bertha Draves",
    "1897–1981",
-   "Married John in May 1917. Her own marriage record, her daughter Doris's marriage license and Dorothy's obituary all give her maiden name as Draves. Her dates come from the tree.",
+   "Married John in May 1917. Her own marriage record, her daughter Doris's marriage license and Dorothy's obituary all give her maiden name as Draves. She was left a widow at about 40, and in 1940 she had her own house at 506 South Euclid. She very probably married again. In 1950 an \"Elma B.,\" 52, was living at that address as the wife of Leo Weinberg, a foreman at a chemical factory. We haven't seen a marriage record. Her dates come from the tree.",
    1
   ],
   [
@@ -93,7 +93,7 @@
    "Wilhelm",
    "Wilhelm Karl Undeutsch",
    "1900–1951",
-   "Father of William, named in his obituary. Born at home in Erfurt, Germany, on January 12, 1900, and registered as Karl Wilhelm. A fitter by trade, he sailed from Bremen on the SS President Harding on May 26, 1923, bound for Hamilton, Ohio. The tree says he married Susanna in Butler County, Ohio, on September 4, 1924, and died in Hamilton on May 19, 1951.",
+   "Father of William. Born at home in Erfurt, Germany, on January 12, 1900, and registered as Karl Wilhelm. A fitter by trade, he sailed from Bremen on the SS President Harding on May 26, 1923, bound for Hamilton, Ohio. By 1930 he was a citizen and an electrician, working in the automobile business, and he and Susanna owned their house at 2131 Benninghofen Avenue. In 1940 he was an electrician at a paper company, and in 1950 at a paper mill. The tree says he married Susanna in Butler County, Ohio, on September 4, 1924, and died in Hamilton on May 19, 1951.",
    1
   ],
   [
@@ -101,7 +101,7 @@
    "Susanna",
    "Susanna Boehm",
    "1904–1992",
-   "Mother of William, whose obituary calls her Susie and gives her later surname, Swartz. She was born in Deutschkreutz, a small town that was in Hungary then and is in Austria now. Her father had died of pneumonia five months before. The family still has the birth certificate, and the town register behind it has turned up too. By the family's online tree, a 1923 passenger list has her sailing from Bremen to New York with her mother. We haven't seen the list. Her sister Mária very probably lived in Hamilton as well.",
+   "Mother of William, whose obituary calls her Susie and gives her later surname, Swartz. She was born in Deutschkreutz, a small town that was in Hungary then and is in Austria now. Her father had died of pneumonia five months before. The family still has the birth certificate, and the town register behind it has turned up too. By the family's online tree, a 1923 passenger list has her sailing from Bremen to New York with her mother. We haven't seen the list. The 1930 census says she came in 1923. In 1939 she did housework for another family for 50 weeks, and earned $500. Her sister Mária very probably lived in Hamilton as well.",
    1
   ],
   [
@@ -4607,6 +4607,26 @@
   "ᓮ": [
    "Bay City directory, 1929, from a typed copy",
    ""
+  ],
+  "ᓯ": [
+   "1930 U.S. census, Hamilton, Butler County, Ohio, enumeration district 9-22, sheet 34A, lines 28 to 30. National Archives film T626, roll 1754",
+   "https://archive.org/details/ohiocensus00reel1754/page/n528/mode/1up"
+  ],
+  "ᓰ": [
+   "1940 U.S. census, Hamilton, Butler County, Ohio, enumeration district 9-41, sheet 2B, lines 53 to 55. National Archives film T627, roll 3033",
+   "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/butler-county/ed/9-41/m-t0627-03033-00727.jpg"
+  ],
+  "ᓱ": [
+   "1950 U.S. census, Hamilton, Butler County, Ohio, enumeration district 96-97, sheet 16, lines 18 to 20. National Archives",
+   "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-163606/43290879-Ohio-163606-0017.jpg"
+  ],
+  "ᓲ": [
+   "1940 U.S. census, Bangor Township, Bay County, Michigan, enumeration district 9-1B, sheet 2A, lines 15 and 18. National Archives film T627, roll 1727",
+   "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/bay-county/ed/9-1B/m-t0627-01727-00067.jpg"
+  ],
+  "ᓳ": [
+   "1950 U.S. census, 506 South Euclid, Bangor Township, Michigan",
+   ""
   ]
  },
  "REC": {
@@ -7993,7 +8013,7 @@
   ],
   "4": [
    3,
-   "ndVᒮᒯᒰᒱᒲ"
+   "ndVᒮᒯᒰᒱᒲᓲ"
   ],
   "5": [
    3,
@@ -8001,7 +8021,7 @@
   ],
   "6": [
    3,
-   "wjᒳ"
+   "wjᒳᓯᓰᓱ"
   ],
   "7": [
    3,
@@ -8009,11 +8029,11 @@
   ],
   "8": [
    3,
-   "эmogdtᒶ"
+   "эmogdtᒶᓲ"
   ],
   "9": [
-   2,
-   "mdotᑒᑓᒶ"
+   3,
+   "mdotᑒᑓᒶᓲᓳэ"
   ],
   "10": [
    2,
@@ -8025,11 +8045,11 @@
   ],
   "12": [
    3,
-   "ehwt"
+   "ehwtᓯᓰᓱ"
   ],
   "13": [
    3,
-   "ᐠᒘwBt"
+   "ᐠᒘwBtᓯᓰᓱ"
   ],
   "14": [
    3,
@@ -10136,18 +10156,21 @@
   ],
   "6": [
    "1940s",
-   1951
+   1951,
+   1930
   ],
   "7": [
    1951,
    "1883a"
   ],
   "12": [
-   1923
+   1923,
+   1930
   ],
   "13": [
    1923,
-   "1903"
+   "1903",
+   1930
   ],
   "15": [
    1916
@@ -13526,13 +13549,13 @@
   ],
   "8": [
    3,
-   "Obituary of Dorothy E. Cooper names him, but it was written down long after Norman was born.",
-   "A birth, baptism or marriage record made at the time, naming the parents."
+   "Dorothy's obituary calls Norman her brother, and names her parents as John Arnold and Alma Draves. In 1940 Norman, 8, is the son of John's widow, Alma. He was born during their marriage, and by her answer they were in the same house in 1935. John's death certificate gives his home as 506 South Euclid in August 1937 and names Alma as his wife.",
+   "Norman's birth or baptism record, or his 1953 marriage license, naming both parents."
   ],
   "9": [
-   3,
-   "Obituary of Dorothy E. Cooper names her, but it was written down long after Norman was born.",
-   "A birth, baptism or marriage record made at the time, naming the parents."
+   4,
+   "In 1940 Norman, 8, is the son of Alma Arnold, a widow, by the census. Next door is Dorothy Cooper, 22, his married sister. Her obituary calls Norman her brother and names her own parents as John Arnold and Alma Draves.",
+   ""
   ],
   "10": [
    4,
@@ -13545,14 +13568,14 @@
    ""
   ],
   "12": [
-   3,
-   "Obituary of William Undeutsch names him, but it was written down long after William was born.",
-   "A birth, baptism or marriage record made at the time, naming the parents."
+   4,
+   "The censuses of 1930, 1940 and 1950 all list William as the son of William Undeutsch, an electrician born in Germany, at 2131 Benninghofen Avenue in Hamilton. William's 2008 obituary names his father as Wilhelm Karl Undeutsch.",
+   ""
   ],
   "13": [
    3,
-   "Obituary of William Undeutsch names her, but it was written down long after William was born.",
-   "A birth, baptism or marriage record made at the time, naming the parents."
+   "William's obituary names his mother as Susie Böhm. In 1930 and 1940 he's in the house with Susie, his father's wife, born in Austria, and both pages say his mother was born in Austria. By her age at marriage in the 1930 census, she had married before he was born. No page says outright that she was his mother.",
+   "William's birth record, Hamilton, Ohio, October 1925, naming both parents."
   ],
   "14": [
    3,

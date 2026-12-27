@@ -510,6 +510,13 @@
   },
   "1630": {
    "docs": []
+  },
+  "1930": {
+   "docs": [
+    "1930-04-18-census-hamilton-undeutsch",
+    "1940-04-05-census-hamilton-undeutsch",
+    "1950-04-20-census-hamilton-undeutsch"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

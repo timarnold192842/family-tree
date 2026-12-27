@@ -9,3 +9,4 @@ Branch run/2026-12-27-near-links, from run/2026-12-27-open-ends at a618ae7. Tim 
 - 14:16 Claim checkers done: about 2,800 sentences, 147 flags. Applied (apply2, apply3). No other bio like Gall's.
 - 17:32 The session had ended early. Four helpers resumed, server and Sweden check restarted. Tim's-side fixes (apply3) were built but not tested; testing again.
 - 17:37 12 to 6 and 9 to 4 proven by the 1930 to 1950 censuses, read blind. The claim checker kept 8 and 13 at probable. Waiting for the tests on apply3 before applying.
+- 17:39 grigg-kin done: William's parents not proved. Anna De Graw was probably the Elizabeth Ann Griggs of an 1867 marriage. Eliza McIntosh a possible sister. Two lookups for Tim.

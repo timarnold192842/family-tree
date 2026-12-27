@@ -1,0 +1,198 @@
+[
+ {
+  "child": "6",
+  "dates": "1930-04-18",
+  "place": "2131 Benninghofen Ave, Hamilton, Ohio",
+  "source": "1930 U.S. census, Hamilton (ward 6), Butler County, Ohio, ED 9-22, sheet 34A, lines 28-30, family 888, 2131 Benninghofen Ave. T626, roll 1754, image n528",
+  "url": "https://archive.org/details/ohiocensus00reel1754/page/n528/mode/1up",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1930-hamilton-undeutsch-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1930-hamilton-undeutsch-crop.jpg",
+  "words": "Undeutsch, William C., Head, 30, Germany, 1923, na; Susie, Wife-H, 26, Austria, 1923, na; William Jr., Son, 4, Ohio, father Germany, mother Austria",
+  "translation": "",
+  "rival": "None found.",
+  "grade_suggested": "proven",
+  "parent": "Wilhelm Karl Undeutsch (12)",
+  "role": "father",
+  "matches": [
+   "came in 1923",
+   "born in Thuringia",
+   "married at 24, so 1924",
+   "age 30"
+  ],
+  "why": "Written when William was 4. Names both and says son."
+ },
+ {
+  "child": "6",
+  "dates": "1930-04-18",
+  "place": "2131 Benninghofen Ave, Hamilton, Ohio",
+  "source": "1930 U.S. census, Hamilton (ward 6), Butler County, Ohio, ED 9-22, sheet 34A, lines 28-30, family 888, 2131 Benninghofen Ave. T626, roll 1754, image n528",
+  "url": "https://archive.org/details/ohiocensus00reel1754/page/n528/mode/1up",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1930-hamilton-undeutsch-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1930-hamilton-undeutsch-crop.jpg",
+  "words": "Undeutsch, William C., Head, 30, Germany, 1923, na; Susie, Wife-H, 26, Austria, 1923, na; William Jr., Son, 4, Ohio, father Germany, mother Austria",
+  "translation": "",
+  "rival": "None found.",
+  "grade_suggested": "proven",
+  "parent": "Susanna Boehm (13)",
+  "role": "mother",
+  "matches": [
+   "came in 1923",
+   "born in Austria",
+   "married at 20, so 1924",
+   "age 26"
+  ],
+  "why": "Son is stated to the head, but his mother is down as born in Austria, and the couple married about a year before his birth."
+ },
+ {
+  "child": "6",
+  "parent": "Wilhelm Karl Undeutsch (12)",
+  "role": "father",
+  "dates": "1940-04-05",
+  "place": "2131 Benninghofen Ave, Hamilton, Ohio",
+  "source": "1940 U.S. census, Hamilton (ward 6), Butler County, Ohio, ED 9-41, sheet 2B, lines 53-55, household 41, 2131 Benninghofen Ave. National Archives, T627, roll 3033, image 727",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/butler-county/ed/9-41/m-t0627-03033-00727.jpg",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1940-hamilton-undeutsch-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1940-hamilton-undeutsch-crop.jpg",
+  "words": "Undeutsch William Sr, Head, 40, Germany, Na; Susie B, wife, 36, Austria, Na; William Jr, Son, 14, Ohio. Foot of page: Undeutsch William Jr, father Germany, mother Austria, English",
+  "translation": "",
+  "matches": [
+   "wife Susie, as in the obituary",
+   "ages fit 1900, 1904 and 1925",
+   "born Germany",
+   "rare surname",
+   "Hamilton"
+  ],
+  "rival": "No other Undeutsch turned up in Butler County in the 1950 name search, which reads names badly.",
+  "grade_suggested": "proven",
+  "why": "A census names both and says son. The 1950 census and the obituary agree."
+ },
+ {
+  "child": "6",
+  "parent": "Wilhelm Karl Undeutsch (12)",
+  "role": "father",
+  "dates": "1950-04-20",
+  "place": "2131 Benninghoffen Ave, Hamilton, Ohio",
+  "source": "1950 U.S. census, Hamilton, Butler County, Ohio, ED 96-97, sheet 16, lines 18-20, 2131 Benninghoffen Ave. National Archives",
+  "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-163606/43290879-Ohio-163606-0017.jpg",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1950-hamilton-undeutsch-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1950-hamilton-undeutsch-crop.jpg",
+  "words": "Undeutsch, William, Head, 50, Germany; Susie, wife, 46, Austria; William C, Son, 24, Nev, Ohio",
+  "translation": "",
+  "matches": [
+   "same house as 1940",
+   "middle initial C",
+   "age 24",
+   "electrician at a paper mill both times"
+  ],
+  "rival": "No other Undeutsch turned up in Butler County in the 1950 name search, which reads names badly.",
+  "grade_suggested": "proven",
+  "why": "Second census, ten years later, same words."
+ },
+ {
+  "child": "6",
+  "parent": "Susanna Boehm (13)",
+  "role": "mother",
+  "dates": "1940-04-05",
+  "place": "2131 Benninghofen Ave, Hamilton, Ohio",
+  "source": "1940 U.S. census, Hamilton (ward 6), Butler County, Ohio, ED 9-41, sheet 2B, lines 53-55, household 41, 2131 Benninghofen Ave. National Archives, T627, roll 3033, image 727",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/butler-county/ed/9-41/m-t0627-03033-00727.jpg",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1940-hamilton-undeutsch-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1940-hamilton-undeutsch-crop.jpg",
+  "words": "Undeutsch William Sr, Head, 40, Germany, Na; Susie B, wife, 36, Austria, Na; William Jr, Son, 14, Ohio. Foot of page: Undeutsch William Jr, father Germany, mother Austria, English",
+  "translation": "",
+  "matches": [
+   "Susie B",
+   "age 36 fits February 1904",
+   "born Austria (Deutschkreutz)",
+   "she gave the answers herself",
+   "his mother born in Austria"
+  ],
+  "rival": "A stepmother is the only rival. She married Wilhelm in 1924 by the tree, before William was born in 1925.",
+  "grade_suggested": "proven",
+  "why": "Son is stated to the head, not to her. The mother's birthplace, the marriage date and the obituary, which calls his mother Susie, close the gap."
+ },
+ {
+  "child": "4",
+  "parent": "Alma Bertha Draves (9)",
+  "role": "mother",
+  "dates": "1940-04-03",
+  "place": "Bangor Township (S. Euclid), Bay County, Michigan",
+  "source": "1940 U.S. census, Bangor Township, Bay County, Michigan, ED 9-1B, sheet 2A, lines 15 and 18, household 25. National Archives, T627, roll 1727, image 67",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/bay-county/ed/9-1B/m-t0627-01727-00067.jpg",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1940-bangor-arnold-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1940-bangor-arnold-crop.jpg",
+  "words": "Arnold, Alma, Head, F, 43, Wd, Michigan; Norman, Son, M, 8, Michigan",
+  "translation": "",
+  "matches": [
+   "widow, John died 1937",
+   "ages fit 1897 and 1931",
+   "neighbors place her at 506 S. Euclid",
+   "same house in 1935"
+  ],
+  "rival": "The Norman Arnolds elsewhere in Bay County in 1950 are 35 or married men. Alma Frank, on the same page, is a wife of 41.",
+  "grade_suggested": "proven",
+  "why": "The census names both and says son. She answered herself. It says Arnold, not Draves: that comes from her marriage and her daughters' records."
+ },
+ {
+  "child": "4",
+  "parent": "John George Arnold (8)",
+  "role": "father",
+  "dates": "1940-04-03",
+  "place": "Bangor Township (S. Euclid), Bay County, Michigan",
+  "source": "1940 U.S. census, Bangor Township, Bay County, Michigan, ED 9-1B, sheet 2A, lines 15 and 18, household 25. National Archives, T627, roll 1727, image 67",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/bay-county/ed/9-1B/m-t0627-01727-00067.jpg",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1940-bangor-arnold-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1940-bangor-arnold-crop.jpg",
+  "words": "Arnold, Alma, Head, Wd; Norman, Son, 8",
+  "translation": "",
+  "matches": [
+   "John's widow",
+   "the house John owned",
+   "Norman born 1931, during the marriage"
+  ],
+  "rival": "None known.",
+  "grade_suggested": "probable",
+  "why": "John was dead, so the page does not name him. Strong with the 1937 death certificate, the directories and the daughter's obituary. Whether that adds up to proven is for the reviewer."
+ },
+ {
+  "child": "8",
+  "parent": "John Michael Arnold (16)",
+  "role": "father",
+  "dates": "1900-06-28",
+  "place": "Monitor Township, Bay County, Michigan",
+  "source": "1900 U.S. census, Monitor Township, Bay County, Michigan, ED 55, sheet 20B, lines 58-64. T623, roll 701, image n917",
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n917/mode/1up",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1900-monitor-arnold-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1900-monitor-arnold-crop.jpg",
+  "words": "Arnold John M, Head, June 1868, 31, M 10; Maria C, Wife, Oct 1870, 29; John G, Son, Jan 1892, 8",
+  "translation": "",
+  "matches": [
+   "all three birth months agree",
+   "ten years married",
+   "farmer, owns, mortgaged"
+  ],
+  "rival": "Other Arnold homes in Monitor in 1900 have other fathers and wives.",
+  "grade_suggested": "proven",
+  "why": "Adds a direct census statement to a link already proven."
+ },
+ {
+  "child": "8",
+  "parent": "Maria Katharina Kolb (17)",
+  "role": "mother",
+  "dates": "1900-06-28",
+  "place": "Monitor Township, Bay County, Michigan",
+  "source": "1900 U.S. census, Monitor Township, Bay County, Michigan, ED 55, sheet 20B, lines 58-64. T623, roll 701, image n917",
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n917/mode/1up",
+  "image": "research/runs/2026-12-27-near-links/ohio-census/1900-monitor-arnold-page.jpg",
+  "crop": "research/runs/2026-12-27-near-links/ohio-census/1900-monitor-arnold-crop.jpg",
+  "words": "Maria C, Wife, Oct 1870, 29, M 10, 6 born, 5 living; John G, Son, Jan 1892",
+  "translation": "",
+  "matches": [
+   "birth month and year",
+   "married ten years, 1890"
+  ],
+  "rival": "None.",
+  "grade_suggested": "proven",
+  "why": "Already proven. Son is stated to the head."
+ }
+]

@@ -1,0 +1,138 @@
+[
+ {
+  "where": "G 8 (grade)",
+  "kind": "too sure",
+  "now": "G['8']=[4,",
+  "source_says": "No record we hold names Norman as John's son. Dorothy's obituary calls Norman her brother and names HER parents. The census names Norman as Alma's son. Good clues that agree, which AGENTS.md calls probable.",
+  "source": "Source card d (Dorothy Cooper obituary); research/runs/2026-12-27-near-links/ohio-census/1940-bangor-arnold-page.jpg; AGENTS.md, Grading",
+  "replace_with": "G['8']=[3, ...] and fill the last field: 'A birth or baptism record for Norman, naming both parents.'"
+ },
+ {
+  "where": "G 8",
+  "kind": "wrong",
+  "now": "by her answer they were in the same house in 1935, two years before John died there or nearby.",
+  "source_says": "The death certificate settles his home: residence 506 S. Euclid, wife Alma, informant Alma of 506 S. Euclid. Place of death is Bangor Township, with no street given, so it doesn't say he died in the house.",
+  "source": "capture/records/1937-08-09-death-john-g-arnold.jpg",
+  "replace_with": "by her answer they were in the same house in 1935. John's death certificate gives his home as 506 South Euclid in August 1937 and names Alma as his wife."
+ },
+ {
+  "where": "G 13 (grade)",
+  "kind": "too sure",
+  "now": "G['13']=[4,",
+  "source_says": "Only the obituary names Susie as William's mother. The censuses call him son of the head, William Sr., and say his mother was born in Austria. That fits Susie but doesn't name her. An obituary plus agreeing clues is probable under AGENTS.md.",
+  "source": "Source card w (William Undeutsch obituary); research/runs/2026-12-27-near-links/ohio-census/1930 and 1940 crops; AGENTS.md, Grading",
+  "replace_with": "G['13']=[3, ...] and fill the last field: 'A birth or baptism record for William, naming both parents.'"
+ },
+ {
+  "where": "G 13",
+  "kind": "too sure",
+  "now": "By her age at marriage she had married about a year before he was born.",
+  "source_says": "1930 says she married at 20. Born February 25, 1904, that means between February 1924 and February 1925. William was born October 6, 1925: about 7 to 19 months later.",
+  "source": "research/runs/2026-12-27-near-links/ohio-census/1930-hamilton-undeutsch-crop.jpg; birth extract 1904-02-25-birth-extract-susanna-boehm",
+  "replace_with": "By her age at marriage in the 1930 census, she had married before he was born."
+ },
+ {
+  "where": "G 9",
+  "kind": "too sure",
+  "now": "Her obituary names their parents as John Arnold and Alma Draves.",
+  "source_says": "The obituary names Dorothy's parents and calls Norman her brother. It doesn't name his parents outright. Grade 4 for Alma still stands: the 1940 census names both and says son.",
+  "source": "Source card d",
+  "replace_with": "Her obituary calls Norman her brother and names her own parents as John Arnold and Alma Draves."
+ },
+ {
+  "where": "G 9",
+  "kind": "source missing",
+  "now": "Next door is Dorothy Cooper, 22, his married sister.",
+  "source_says": "True: next household, line 20, wife of William Cooper, 22. But the picture going on the site leaves her line out, so nobody can check it. She died in 2015.",
+  "source": "research/runs/2026-12-27-near-links/ohio-census/1940-bangor-arnold-page.jpg, lines 19 and 20; source card d",
+  "replace_with": "In the next household is Dorothy Cooper, 22, his married sister. (Add lines 19 and 20 to the crop, or say in the caption that they're on the page but not shown.)"
+ },
+ {
+  "where": "record 1940-04-03-census-bangor-arnold, text",
+  "kind": "too sure",
+  "now": "The neighbors' names show it was 506 South Euclid, just outside the city line.",
+  "source_says": "The page gives no number and neighbors only suggest it: our 1950 page shows Brissette at 510, but the other neighbors' 1950 pages aren't held. The firm proof is John's 1937 death certificate, 506 S. Euclid, with 'same house' since 1935.",
+  "source": "capture/records/1937-08-09-death-john-g-arnold.jpg; research/runs/2026-12-27-near-links/ohio-census/1940-bangor-arnold-page.jpg",
+  "replace_with": "John's death certificate shows it was 506 South Euclid. It was just outside the city line, in Bangor Township."
+ },
+ {
+  "where": "note 9",
+  "kind": "source missing",
+  "now": "in 1940 she had her own house at 506 South Euclid.",
+  "source_says": "True, but the 1940 page has no number. The address in 1937 is on John's death certificate, which isn't among Alma's keys.",
+  "source": "capture/records/1937-08-09-death-john-g-arnold.jpg (key э)",
+  "replace_with": "Keep the words. Add key э to E['9'], and Alma is already in the record's people."
+ },
+ {
+  "where": "card e",
+  "kind": "too sure",
+  "now": "The house is the one where Alma Arnold lived from 1929, and the age is right for her.",
+  "source_says": "The 1929 directory shows her there that year. It doesn't say when she moved in.",
+  "source": "capture/records/1929-directory-john-and-alma-arnold.jpg",
+  "replace_with": "Alma Arnold was living in this house by 1929, and the age is right for her."
+ },
+ {
+  "where": "record 1950-04-20-census-hamilton-undeutsch, text",
+  "kind": "too sure",
+  "now": "Wilhelm died the next year.",
+  "source_says": "The death date, May 19, 1951, comes only from the online tree. The story and note 12 say so; this caption doesn't.",
+  "source": "Source card t; no death record in capture/records/",
+  "replace_with": "By the family tree, Wilhelm died the next year."
+ },
+ {
+  "where": "note 12",
+  "kind": "too sure",
+  "now": "In 1940 and 1950 he was an electrician at a paper mill.",
+  "source_says": "1940 says 'paper co'. Only 1950 says 'paper mill'.",
+  "source": "research/runs/2026-12-27-near-links/ohio-census/1940 and 1950 Hamilton crops",
+  "replace_with": "In 1940 he was an electrician at a paper company, and in 1950 at a paper mill."
+ },
+ {
+  "where": "note 6",
+  "kind": "too sure",
+  "now": "raised in Hamilton, Ohio, at 2131 Benninghofen Avenue. At 24, after college, he was living at home again.",
+  "source_says": "The house is shown from 1930, when he was 4. 1950 shows him at home at 24. No record says he'd left and come back, and he took two Cincinnati degrees, so we can't say college was over.",
+  "source": "research/runs/2026-12-27-near-links/ohio-census/1930, 1940 and 1950 Hamilton crops; source card w",
+  "replace_with": "raised in Hamilton, Ohio. By 1930 the family's home was 2131 Benninghofen Avenue, and he was living there in 1950, at 24."
+ },
+ {
+  "where": "story, paragraph 2",
+  "kind": "too sure",
+  "now": "Here he was an electrician, first in the automobile business and by 1940 at a paper company.",
+  "source_says": "1930 shows the automobile job. We hold nothing on his work from 1923 to 1930, so 'first' isn't known.",
+  "source": "research/runs/2026-12-27-near-links/ohio-census/1930 and 1940 Hamilton crops",
+  "replace_with": "Here he was an electrician, in the automobile business in 1930 and at a paper company by 1940."
+ },
+ {
+  "where": "story, paragraph 4",
+  "kind": "too sure",
+  "now": "William Jr. was 24, home from the Navy with a college degree.",
+  "source_says": "Both facts are true, but not together like that. He served in World War II, then graduated from Cincinnati in 1948. It reads as if he'd just come home. The page itself says only 24, never married, not working.",
+  "source": "Source card w; capture/records/1948-cincinnati-william-undeutsch-graduate.jpg; research/runs/2026-12-27-near-links/ohio-census/1950-hamilton-undeutsch-crop.jpg",
+  "replace_with": "William Jr. was 24 and living at home. He'd served in the Navy and had graduated from the University of Cincinnati in 1948."
+ },
+ {
+  "where": "story, paragraph 4",
+  "kind": "too sure",
+  "now": "By the family tree, Wilhelm died the next May, at 51.",
+  "source_says": "The tree says May 19, 1951. After 'April 1950', 'the next May' reads as May 1950, when he was 50.",
+  "source": "Source card t",
+  "replace_with": "By the family tree, Wilhelm died in May 1951, at 51."
+ },
+ {
+  "where": "story, source line",
+  "kind": "source missing",
+  "now": "<small>1930, 1940 and 1950 censuses, Hamilton, Butler County, Ohio</small>",
+  "source_says": "The fitter trade is from the 1923 passenger list, the Navy from William's obituary, the degree from the 1948 yearbook.",
+  "source": "Keys h, w and ᒳ",
+  "replace_with": "<small>1930, 1940 and 1950 censuses, Hamilton, Butler County, Ohio; the 1923 passenger list; The Cincinnatian, 1948; and William's obituary, 2008</small>"
+ },
+ {
+  "where": "record 1930-04-18-census-hamilton-undeutsch, unsure",
+  "kind": "wrong",
+  "now": "A word is written small over each birthplace.",
+  "source_says": "The small words are over Germany on line 28 and Austria on line 29. Nothing is written over Ohio, or over the parents' birthplaces on William Jr.'s line.",
+  "source": "research/runs/2026-12-27-near-links/ohio-census/1930-hamilton-undeutsch-crop.jpg",
+  "replace_with": "A word is written small over the birthplaces on William's and Susie's lines."
+ }
+]

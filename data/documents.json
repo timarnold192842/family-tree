@@ -5179,6 +5179,30 @@
   "u": ""
  },
  {
+  "id": "c-3ae4ee",
+  "f": "documents/c-3ae4ee.jpg",
+  "t": "documents/c-3ae4ee.jpg",
+  "w": 1260,
+  "h": 809,
+  "d": "",
+  "y": 0,
+  "title": "1950 U.S. census, 506 South Euclid, Bangor Township, Michigan",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "9"
+  ],
+  "place": "",
+  "src": "1950 U.S. census, 506 South Euclid, Bangor Township, Michigan, U.S. National Archives, April 1950",
+  "url": "",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
   "id": "c-905223",
   "f": "documents/c-905223.jpg",
   "t": "documents/c-905223.jpg",
@@ -23184,6 +23208,41 @@
   "u": "Mallie would have been 13, not 12."
  },
  {
+  "id": "1930-04-18-census-hamilton-undeutsch",
+  "f": "documents/1930-04-18-census-hamilton-undeutsch.jpg",
+  "t": "thumbs/1930-04-18-census-hamilton-undeutsch.webp",
+  "w": 2200,
+  "h": 221,
+  "d": "1930-04-18",
+  "y": 1930,
+  "title": "The Undeutsches on Benninghofen Avenue, 1930",
+  "kind": "Census",
+  "g": "Records",
+  "text": "William C. Undeutsch, 30, his wife, Susie, 26, and their son William Jr., 4, at 2131 Benninghofen Avenue in Hamilton, Ohio. Wilhelm and Susanna both came in 1923 and were citizens by now. They owned the house, worth $3,800. He was an electrician, and the industry is given as \"automobile.\"",
+  "p": [
+   "6",
+   "12",
+   "13"
+  ],
+  "place": "Hamilton, Ohio",
+  "src": "1930 U.S. census, Hamilton, Butler County, Ohio, enumeration district 9-22, sheet 34A, lines 28 to 30. National Archives film T626, roll 1754",
+  "url": "https://archive.org/details/ohiocensus00reel1754/page/n528/mode/1up",
+  "lic": "U.S. census. Public record.",
+  "r": [
+   [
+    "William, Susie and William Jr.",
+    "Head, wife, son.",
+    0.03,
+    0.67,
+    0.95,
+    0.32
+   ]
+  ],
+  "o": "28 Undeutsch, William C., head, 30, married at 24, Germany, came 1923, naturalized, electrician, automobile\n29 Susie, wife, 26, married at 20, Austria, came 1923, naturalized\n30 William Jr., son, 4, Ohio; father born Germany, mother Austria",
+  "e": "",
+  "u": "Only the family's own lines are shown. Other people on the page may be living. A word is written small over the birthplaces on the lines for William Sr. and Susie. Over \"Germany\" it looks like Turingen, for Thuringia."
+ },
+ {
   "id": "1930-04-22-census-werstler-champaign",
   "f": "documents/1930-04-22-census-werstler-champaign.jpg",
   "t": "thumbs/1930-04-22-census-werstler-champaign.webp",
@@ -23898,6 +23957,92 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1940-04-03-census-bangor-arnold",
+  "f": "documents/1940-04-03-census-bangor-arnold.jpg",
+  "t": "thumbs/1940-04-03-census-bangor-arnold.webp",
+  "w": 2200,
+  "h": 325,
+  "d": "1940-04-03",
+  "y": 1940,
+  "title": "Alma Arnold and Norman, 8",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Alma Arnold, 43, was a widow with her own house, worth $4,000. Norman, 8, is down as her son and had finished third grade. John had died in 1937. The page says they'd been in the same house in 1935. John's death certificate shows it was 506 South Euclid. It was just outside the city line. On the page his married sister Dorothy is in the next house.",
+  "p": [
+   "4",
+   "9",
+   "8"
+  ],
+  "place": "Bangor Township, Bay County, Michigan",
+  "src": "1940 U.S. census, Bangor Township, Bay County, Michigan, enumeration district 9-1B, sheet 2A, lines 15 and 18. National Archives film T627, roll 1727",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/bay-county/ed/9-1B/m-t0627-01727-00067.jpg",
+  "lic": "U.S. census. Public record.",
+  "r": [
+   [
+    "Alma, head, a widow",
+    "She answered the questions herself.",
+    0.02,
+    0.73,
+    0.96,
+    0.13
+   ],
+   [
+    "Norman, son, 8",
+    "The start of his name is written over a mistake.",
+    0.02,
+    0.87,
+    0.96,
+    0.12
+   ]
+  ],
+  "o": "15 Arnold, Alma, head, 43, widowed, Michigan\n18 Norman, son, 8, single, Michigan, third grade",
+  "e": "",
+  "u": "Only the family's own lines are shown. Other people on the page may be living. The red line marks the cut. The page gives no house number."
+ },
+ {
+  "id": "1940-04-05-census-hamilton-undeutsch",
+  "f": "documents/1940-04-05-census-hamilton-undeutsch.jpg",
+  "t": "thumbs/1940-04-05-census-hamilton-undeutsch.webp",
+  "w": 2200,
+  "h": 428,
+  "d": "1940-04-05",
+  "y": 1940,
+  "title": "The Undeutsches on Benninghofen Avenue, 1940",
+  "kind": "Census",
+  "g": "Records",
+  "text": "The same three in the same house ten years later. William Jr. was 14 and in school. His father was an electrician at a paper company and earned $1,664 in 1939. Susie did housework for another family 50 weeks of the year, for $500. The house was now put at $3,200.",
+  "p": [
+   "6",
+   "12",
+   "13"
+  ],
+  "place": "Hamilton, Ohio",
+  "src": "1940 U.S. census, Hamilton, Butler County, Ohio, enumeration district 9-41, sheet 2B, lines 53 to 55. National Archives film T627, roll 3033",
+  "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/oh/butler-county/ed/9-41/m-t0627-03033-00727.jpg",
+  "lic": "U.S. census. Public record.",
+  "r": [
+   [
+    "William Sr., Susie B. and William Jr.",
+    "The circled x means Susie answered the questions.",
+    0.02,
+    0.49,
+    0.93,
+    0.17
+   ],
+   [
+    "William Jr. again",
+    "He was picked for extra questions. Father born in Germany, mother in Austria.",
+    0.01,
+    0.92,
+    0.49,
+    0.08
+   ]
+  ],
+  "o": "53 Undeutsch William Sr., head, 40, Germany, naturalized, electrician, paper co., 52 weeks, $1,664\n54 Susie B., wife, 36, Austria, naturalized, housework, private family, 50 weeks, $500\n55 William Jr., son, 14, Ohio",
+  "e": "",
+  "u": "Only the family's own lines are shown. Other people on the page may be living. The red line marks the cut."
  },
  {
   "id": "1940-04-20-census-dade-powell",
@@ -25238,6 +25383,41 @@
   "o": "",
   "e": "",
   "u": "Several answers are wrong. William was born in Kolomea, not Ohio, and John's obituary says he was born in Rochester, New York, not Minnesota. The notes that came with this scan missed that John and Edna belong to this household, and read James as married."
+ },
+ {
+  "id": "1950-04-20-census-hamilton-undeutsch",
+  "f": "documents/1950-04-20-census-hamilton-undeutsch.jpg",
+  "t": "thumbs/1950-04-20-census-hamilton-undeutsch.webp",
+  "w": 2200,
+  "h": 511,
+  "d": "1950-04-20",
+  "y": 1950,
+  "title": "The Undeutsches on Benninghofen Avenue, 1950",
+  "kind": "Census",
+  "g": "Records",
+  "text": "William Undeutsch, 50, was an electrician at a paper mill and had worked 40 hours the week before. His son, William C., 24, wasn't married and was living at home. By the family tree, Wilhelm died the next year.",
+  "p": [
+   "6",
+   "12",
+   "13"
+  ],
+  "place": "Hamilton, Ohio",
+  "src": "1950 U.S. census, Hamilton, Butler County, Ohio, enumeration district 96-97, sheet 16, lines 18 to 20. National Archives",
+  "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Ohio/43290879-Ohio-163606/43290879-Ohio-163606-0017.jpg",
+  "lic": "U.S. census. Public record.",
+  "r": [
+   [
+    "William, Susie and William C.",
+    "Head, wife, son.",
+    0.02,
+    0.77,
+    0.96,
+    0.22
+   ]
+  ],
+  "o": "18 Undeutsch, William, head, 50, Germany, naturalized, electrician, paper mill\n19 Susie, wife, 46, Austria, naturalized, keeping house\n20 William C., son, 24, never married, Ohio",
+  "e": "",
+  "u": "Only the family's own lines are shown. Other people on the page may be living."
  },
  {
   "id": "1951-valparaiso-norman-arnold-portrait",
