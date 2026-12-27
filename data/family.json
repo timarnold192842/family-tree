@@ -1085,7 +1085,7 @@
    "",
    "Jonathan Coad",
    "1739–1802",
-   "He married Dorothy Thomas in 1770. The wedding was entered in two parish registers, his and hers.",
+   "He married Dorothy Thomas in 1770. It was entered in two parish registers. The printed marriages of St Stephen, his parish, don't have it, so only the banns were probably read there.",
    0
   ],
   [
@@ -1779,9 +1779,9 @@
   [
    12289,
    "",
-   "Katherine Kemnitz",
+   "Catharina Kemnitz",
    "born 1559",
-   "",
+   "Probably the wife of Gall the elder. His wife was very likely one of the four daughters of Jacob Kemnitz of Thierbach: when Jacob's estate was divided in 1596, Gall got a cow on her account. The page doesn't say which daughter she was. The family's online tree calls her Katherine, and one of the four was Catharina.",
    0
   ],
   [
@@ -1901,7 +1901,7 @@
    "",
    "Jobst Undeutsch",
    "living 1542, died 1583",
-   "Probably the father of Gallus. He is the first miller known at Wallengrün, on a tax list of 1542. In 1551 his mill was put at 90 schock groschen, and in 1576 at only 33. He died in 1583, and that year's tax register has two brothers, Gallus and Jacob, as the owners. The online tree has a Jacob Undeutsch (1524–1580) in this place instead. In January 1558 he finished paying a Caspar Undeutsch for something he'd bought, perhaps a farm. He was probably the Caspar whose father, Veit Undeutsch of Wallengrün, had died before 1545 or so. We don't know how Jobst and Veit were related.",
+   "Probably the father of Gallus. He is the first miller known at Wallengrün, on a tax list of 1542. In 1551 his mill was put at 90 schock groschen, and in 1576 at only 33. He died in 1583, and that year's tax register has two brothers, Gallus and Jacob, as the owners. The online tree has a Jacob Undeutsch (1524–1580) in this place instead. In January 1558 he finished paying a Caspar Undeutsch for something he'd bought, perhaps a farm. He was probably the Caspar whose father, Veit Undeutsch of Wallengrün, had died before 1545 or so. Jobst wasn't Veit's son: Veit left five children, and the court books name all five. Another man of the family, Simon Undeutsch, was at Wallengrün in 1556 and 1569.",
    0
   ],
   [
@@ -1911,6 +1911,14 @@
    "born 1528",
    "The online tree has her as the wife of a Jacob Undeutsch, so she may not belong here. The Nottlings were real enough. In 1541 there were several at Ebersgrün, near Pausa, and one at Unterreichenau.",
    0
+  ],
+  [
+   24578,
+   "",
+   "Jacob Kemnitz",
+   "died by June 1596",
+   "Probably the father of Gall Undeutsch's wife. He lived at Thierbach, a village next to Wallengrün, and was called the elder. He left seven children, about 250 old schock in cash and nearly 400 out on loan. Before he died he had the loans written down. He was said to have promised five thalers to the late pastor's youngest son, and his children disputed it.",
+   1
   ],
   [
    24580,
@@ -1983,6 +1991,14 @@
    "",
    "",
    0
+  ],
+  [
+   49156,
+   "",
+   "Conrad Kemnitz",
+   "died before March 1558",
+   "Perhaps the father of Jacob. In 1558 a Jacob Kemnitz paid out the inheritance of his sister Anna, a daughter left by Conrad Kemnitz. The witnesses were all from Thierbach.",
+   1
   ],
   [
    49160,
@@ -4491,6 +4507,22 @@
   "ᓗ": [
    "Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157, numbers 178 and 179. National Archives microfilm M237, reel 372. Internet Archive",
    "https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up"
+  ],
+  "ᓘ": [
+   "Mühltroff court book no. 057: the heirs of Jacob Kemnitz of Thierbach, 1596",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=661bb8bc-dba5-4246-9bfa-597429420e71#digitalisat"
+  ],
+  "ᓙ": [
+   "Mühltroff court book no. 055: Jacob Kemnitz and his sister Anna, 1558",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat"
+  ],
+  "ᓚ": [
+   "Mühltroff court books nos. 055 and 056: the children of Veit Undeutsch, 1556 to 1571",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=aa7dfb22-068c-43e4-b64e-c2726bdf5e62#digitalisat"
+  ],
+  "ᓛ": [
+   "W. P. W. Phillimore, editor, Cornwall Parish Registers: Marriages, volume 10, St Stephen in Brannel, page 69. Internet Archive",
+   "https://archive.org/details/cornwallparishr01rowegoog/page/n81"
   ]
  },
  "REC": {
@@ -8093,11 +8125,11 @@
   ],
   "176": [
    3,
-   "CRժլ"
+   "CRժլᓛ"
   ],
   "177": [
    3,
-   "CR"
+   "CRᓛ"
   ],
   "352": [
    3,
@@ -8209,7 +8241,7 @@
   ],
   "24576": [
    2,
-   "Xᒎᐽᑈ"
+   "Xᒎᐽᑈᓚ"
   ],
   "47": [
    3,
@@ -9402,6 +9434,18 @@
   "49257": [
    2,
    "ᓕ"
+  ],
+  "12289": [
+   2,
+   "ᓘ"
+  ],
+  "24578": [
+   2,
+   "ᓘᓙ"
+  ],
+  "49156": [
+   2,
+   "ᓙ"
   ]
  },
  "FD": {
@@ -10142,7 +10186,8 @@
    1612
   ],
   "12288": [
-   1619
+   1619,
+   1596
   ],
   "24576": [
    1539,
@@ -10665,6 +10710,12 @@
   ],
   "12317": [
    1624
+  ],
+  "12289": [
+   1596
+  ],
+  "24578": [
+   1596
   ]
  },
  "DC": {
@@ -13257,6 +13308,13 @@
   },
   "49257": {
    "b": "Germany"
+  },
+  "24578": {
+   "b": "Germany",
+   "w": "Farming"
+  },
+  "49156": {
+   "b": "Germany"
   }
  },
  "GR": {
@@ -14226,9 +14284,9 @@
    ""
   ],
   "12289": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Gallus's mother."
+   3,
+   "In 1596 Gall the elder's wife was very likely a daughter of Jacob Kemnitz. In 1619, when Gall had died, one of the guardians for his daughters was a Jacob Kemnitz of Thierbach, which is what you'd expect of their mother's family. We know of only one wife. But no page calls her the mother of the younger Gall.",
+   "A page that names the younger Gall's mother, or his baptism at Thierbach, about 1584."
   ],
   "12290": [
    4,
@@ -14282,7 +14340,7 @@
   ],
   "24576": [
    3,
-   "Jobst had the mill at Wallengrün and died in 1583. The tax register of that year has the brothers Gallus and Jacob Undeutsch as its owners, and a court book of 1593 says the brothers had owned it together. That is what you'd expect if they were his sons, but nothing we have read says so.",
+   "Jobst had the mill at Wallengrün and died in 1583. The tax register of that year has the brothers Gallus and Jacob Undeutsch as its owners, and a court book of 1593 says the brothers had owned it together. That is what you'd expect if they were his sons, but nothing we have read says so. A Simon Undeutsch was at Wallengrün in 1556 and 1569, so Jobst isn't the only man there who could have been their father.",
    "A court book that names the father of Gall and Jacob. The Mühltroff books have a gap from 1579 to 1595."
   ],
   "24577": [
@@ -15323,6 +15381,16 @@
    2,
    "In 1600 Lorenz's brother Georg named his parents as Johannes, mayor of Pausa, and Anna. But by the tree Lorenz was born about 12 years before Georg, so he could be from an earlier marriage.",
    "A page that names Lorenz Nagler's mother."
+  ],
+  "24578": [
+   3,
+   "On June 9, 1596 his children divided what he left, and Gall Undeutsch got one of three cows \"on account of\" his wife. Two readers read it the same way. It fits a son-in-law, but the page doesn't use the word, and it doesn't match any daughter to her husband.",
+   "A page that calls Gall his son-in-law, or names Gall's wife as a Kemnitz."
+  ],
+  "49156": [
+   2,
+   "In March 1558 a Jacob Kemnitz is the brother of Anna, Conrad's daughter. He was probably the Jacob the elder who died by 1596, but no page says he was the same man.",
+   "A page that ties the Jacob of 1558 to the Jacob who died in 1596."
   ]
  },
  "CK": [

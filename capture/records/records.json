@@ -11176,5 +11176,33 @@
   "original": "178 Michael Zoellmann, 47, m, labourer, Germany\n179 Andres do, 16, m",
   "english": "",
   "unsure": "The list doesn't say that Andres was his son. Our Michael would have been 46."
+ },
+ {
+  "file": "1811-07-27-marriage-robert-grigg-ann-coad.jpg",
+  "date": "1811-07-27",
+  "title": "Robert Grigg marries Ann Coad",
+  "kind": "Marriage record",
+  "text": "The printed marriage register of St Stephen in Brannel has \"Robert Grigg, of Dennis, & Ann Coad\" on July 27, 1811. Dennis is St Dennis, the next parish. Their son Robert was baptized there the following June.",
+  "people": [
+   176,
+   177
+  ],
+  "place": "St Stephen in Brannel, Cornwall",
+  "source": "W. P. W. Phillimore, editor, Cornwall Parish Registers: Marriages, volume 10, St Stephen in Brannel, page 69. Internet Archive",
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n81",
+  "licence": "Printed about 1906. Public domain.",
+  "regions": [
+   {
+    "label": "Robert and Ann",
+    "note": "He was \"of Dennis.\"",
+    "x": 0.02,
+    "y": 0.42,
+    "w": 0.97,
+    "h": 0.38
+   }
+  ],
+  "original": "Robert Grigg, of Dennis, & Ann Coad ... 27 July 1811",
+  "english": "",
+  "unsure": "This is a printed copy of the register, made about 1900, not the page they signed."
  }
 ]

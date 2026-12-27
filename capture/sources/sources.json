@@ -11213,5 +11213,97 @@
   "url": "https://archive.org/details/passengerlistsof0372unit/page/n87/mode/1up",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓘ",
+  "name": "Mühltroff court book no. 057: the heirs of Jacob Kemnitz of Thierbach, 1596",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 057",
+  "date": "June 9, 1596",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Jacob Kemnitz the elder of Thierbach left three sons, Nicol, Thomas and Jacob, and four daughters, Ursula, Maria, Catharina and Barbara.",
+   "There were three cows. Gall Undeutsch, Nicol Kemnitz and Philipp Gasser each got one \"on account of their wives.\"",
+   "Each heir got a little over 32 gulden in cash, after the beer, bread, meat and spices for the division were paid for. The four sisters shared the linen and bedding.",
+   "Nearly 400 old schock were still out on loan.",
+   "The page doesn't say which daughter was married to Gall.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "12288",
+   "12289",
+   "24578"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=661bb8bc-dba5-4246-9bfa-597429420e71#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓙ",
+  "name": "Mühltroff court book no. 055: Jacob Kemnitz and his sister Anna, 1558",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055",
+  "date": "March 1558",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Matthes Steinbrecher of Thierbach had been paid his wife's inheritance by his brother-in-law, Jacob Kemnitz.",
+   "His wife was Anna, a daughter left by Conrad Kemnitz, and Jacob's sister.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "24578",
+   "49156"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓚ",
+  "name": "Mühltroff court books nos. 055 and 056: the children of Veit Undeutsch, 1556 to 1571",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055 and 056",
+  "date": "1556 to 1571",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Veit Undeutsch of Wallengrün left five living children. The eldest brother was Caspar and the youngest heir was Melchior.",
+   "In March 1571 Martha, wife of Christoph Schwemler, is called a daughter of the late Veit of Wallengrün. In June 1571 Anna, wife of Blesel Höfer, is called a daughter of the late Veit, but of Thierbach, and a sister of Caspar.",
+   "An earlier page has a daughter Margaretha. That makes five, and Jobst isn't one of them.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "24576"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=aa7dfb22-068c-43e4-b64e-c2726bdf5e62#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓛ",
+  "name": "W. P. W. Phillimore, editor, Cornwall Parish Registers: Marriages, volume 10, St Stephen in Brannel, page 69. Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1811-07-27",
+  "viewed": "December 27, 2026",
+  "doc": "1811-07-27-marriage-robert-grigg-ann-coad",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   176,
+   177
+  ],
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n81",
+  "note": "",
+  "covers": []
  }
 ]

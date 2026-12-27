@@ -1,0 +1,103 @@
+[
+ {
+  "child": "88 Robert Grigg",
+  "parent": "Robert Grigg and Anne Coad (176, 177)",
+  "role": "father and mother",
+  "dates": "married July 27, 1811",
+  "place": "St Stephen in Brannel, Cornwall",
+  "source": "W. P. W. Phillimore, ed., Cornwall Parish Registers: Marriages, vol. 10, St Stephen, page 69",
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n81",
+  "image": "research/runs/2026-12-27-open-ends/cornwall/1811-st-stephen-brannel-robert-grigg-ann-coad-marriage.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/cornwall/1811-st-stephen-brannel-robert-grigg-ann-coad-marriage-crop.jpg",
+  "words": "Robert Grigg, of Dennis, & Ann Coad ... 27 July 1811",
+  "translation": "",
+  "matches": [
+   "couple",
+   "date",
+   "his parish"
+  ],
+  "rival": "None found in the printed volumes",
+  "grade_suggested": "probable",
+  "why": "Second source for the parents' wedding. It names no child, so the grade does not change."
+ },
+ {
+  "child": "1410 Joseph Osborne",
+  "parent": "Richard Osborne (2820)",
+  "role": "father",
+  "dates": "brothers married January 7, 1709/10 and May 7, 1710",
+  "place": "St Stephen in Brannel, Cornwall",
+  "source": "W. P. W. Phillimore, ed., Cornwall Parish Registers: Marriages, vol. 10, St Stephen, page 43; with the 1707 will summary already saved",
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n55",
+  "image": "research/runs/2026-12-27-open-ends/cornwall/1710-st-stephen-brannel-osburne-brothers-marriages.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/cornwall/1710-st-stephen-brannel-osburne-brothers-marriages-crop.jpg",
+  "words": "Benjamin Osburne & Ann Tregenza ... 7 Jan. / Richard Osburne, of St. Enodor, & Thamasine Tregenza ... 7 May",
+  "translation": "",
+  "matches": [
+   "two sons named in the will",
+   "parish St Enoder",
+   "same church as Joseph in 1721"
+  ],
+  "rival": "Philemon Osborne of St Dennis and his family",
+  "grade_suggested": "probable",
+  "why": "Fits the family in the will. No page calls Joseph their brother. Says nothing on whether 705 is Joseph's daughter."
+ },
+ {
+  "child": "359 Ann Morrish",
+  "parent": "George Morrish and Ann Cloke (718, 719)",
+  "role": "father and mother",
+  "dates": "married December 13, 1758",
+  "place": "St Ewe, Cornwall",
+  "source": "W. P. W. Phillimore, ed., Cornwall Parish Registers: Marriages, vol. 10, St Ewe, page 29",
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n41",
+  "image": "research/runs/2026-12-27-open-ends/cornwall/1758-st-ewe-george-morrice-ann-cloke-marriage.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/cornwall/1758-st-ewe-george-morrice-ann-cloke-marriage-crop.jpg",
+  "words": "George Morrice & Ann Cloke ... 13 Dec. \"",
+  "translation": "",
+  "matches": [
+   "couple first names",
+   "date"
+  ],
+  "rival": "The George and Anne who baptized Anne at Colan in January 1770; no wedding found for them",
+  "grade_suggested": "possible",
+  "why": "Page image for the wedding only. It names no child."
+ },
+ {
+  "child": "358 Thomas Hawken",
+  "parent": "Richard Hawken and Elizabeth (716, 717)",
+  "role": "father and mother",
+  "dates": "sister Elizabeth buried July 18, 1770",
+  "place": "St Columb Major, Cornwall",
+  "source": "The Registers of the Parish of St. Columb Major, Cornwall, 1539 to 1780, ed. A. J. Jewers (1881), page 285",
+  "url": "https://archive.org/details/registersofparis00stco/page/n318",
+  "image": "research/runs/2026-12-27-open-ends/cornwall/1770-st-columb-major-elizabeth-hawken-burial.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/cornwall/1770-st-columb-major-elizabeth-hawken-burial-crop.jpg",
+  "words": "Elizabeth d. of Richard & Elizabeth Hawken",
+  "translation": "",
+  "matches": [
+   "parents",
+   "parish"
+  ],
+  "rival": "No other Hawken couple in the printed baptisms to 1780",
+  "grade_suggested": "probable",
+  "why": "A sister, not Thomas himself. See also the entries of 1773 (page 130) and 1775 (page 133), images saved."
+ },
+ {
+  "child": "1411 Honour Law",
+  "parent": "Symon and Tamsin Lawe",
+  "role": "father and mother",
+  "dates": "baptized September 27, 1685",
+  "place": "St Columb Major, Cornwall",
+  "source": "The Registers of the Parish of St. Columb Major, Cornwall, 1539 to 1780, ed. A. J. Jewers (1881), page 73",
+  "url": "https://archive.org/details/registersofparis00stco/page/n102",
+  "image": "research/runs/2026-12-27-open-ends/cornwall/1685-st-columb-major-honour-law-baptism.jpg",
+  "crop": "research/runs/2026-12-27-open-ends/cornwall/1685-st-columb-major-honour-law-baptism-crop.jpg",
+  "words": "Honour d. of Symon & Tamsin Lawe",
+  "translation": "",
+  "matches": [
+   "name only"
+  ],
+  "rival": "Two other Honor Laws married at St Columb Major, 1717 (Butson, page 165) and 1725 (Solomon, page 167). Another was baptized at St Issey in 1690",
+  "grade_suggested": "unresolved",
+  "why": "Do not link. The 1685 girl may be Butson's wife."
+ }
+]

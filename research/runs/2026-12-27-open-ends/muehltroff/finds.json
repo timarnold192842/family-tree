@@ -1,0 +1,142 @@
+[
+ {
+  "child": "6144 Gall Undeutsch the younger",
+  "parent": "12288 Gall Undeutsch the elder, miller at Wallengrün",
+  "role": "father",
+  "dates": "October 1, 1606",
+  "place": "Pausa",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 002, folios 80b to 81b, scans 117 and 118",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1606-pausa-gall-undeutsch-buyer-and-son-gall-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1606-pausa-gall-undeutsch-buyer-and-son-gall-1-crop-son.jpg",
+  "words": "Gallen vndeutzschen, vmb vnd vor Dreyvndt zwantzigk gulden ... An abkauffers Sohn auch Gally genandt",
+  "translation": "to Gall Undeutsch, for twenty-three gulden ... to the buyer's son, also named Gall",
+  "matches": [
+   "Same place and trade",
+   "1619 division names the son Gall"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "Already proven by the 1619 division. This is a second page, 13 years earlier."
+ },
+ {
+  "child": "6144 Gall Undeutsch the younger",
+  "parent": "12289, a daughter of Jacob Kemnitz (the online tree calls her Katherine)",
+  "role": "mother",
+  "dates": "June 9, 1596",
+  "place": "Thierbach",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 057, folios 67b and 68, scan 71",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=661bb8bc-dba5-4246-9bfa-597429420e71#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1596-thierbach-jacob-kemnitz-heirs-gall-undeutsch-son-in-law.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1596-thierbach-jacob-kemnitz-heirs-crop-gall-undeutsch.jpg",
+  "words": "Ist Gall Vndeuzschen, Nicoll Kemnizen vnnd Phillip Gassern, wegen Ihrer Eheweibere, ein Jeden ein Kuhe gefolget worden",
+  "translation": "Gall Undeutsch, Nicol Kemnitz and Philipp Gasser were each given a cow, on account of their wives",
+  "matches": [
+   "In 1619 a Jacob Kemnitz of Thierbach was guardian for one of Gall's daughters",
+   "Online tree: Katherine Kemnitz"
+  ],
+  "rival": "An earlier wife of Gall as mother of the son",
+  "grade_suggested": "probable",
+  "why": "Proves whom Gall was married to in 1596. No page calls her the mother of the younger Gall, who was old enough to be owed money in 1606."
+ },
+ {
+  "child": "12289, wife of Gall Undeutsch the elder",
+  "parent": "new: Jacob Kemnitz the elder, of Thierbach, dead by June 9, 1596 (would be 24578)",
+  "role": "father",
+  "dates": "June 9, 1596",
+  "place": "Thierbach",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 057, folios 67b and 68, scan 71",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=661bb8bc-dba5-4246-9bfa-597429420e71#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1596-thierbach-jacob-kemnitz-heirs-gall-undeutsch-son-in-law.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1596-thierbach-jacob-kemnitz-heirs-crop-heading-and-children.jpg",
+  "words": "Jacob Kemnizs der elter zu Tirpach vorruckter weyle mit Tode abgangen, vnnd nach sich seine drey Söhne Nicoln, Thomassen vnd Jacoben, so wol seine vier Töchtere als Vrsula, Maria, Catharina vnnd Barbara, vorlassen",
+  "translation": "Jacob Kemnitz the elder of Thierbach died a while ago and left his three sons, Nicol, Thomas and Jacob, and his four daughters, Ursula, Maria, Catharina and Barbara",
+  "matches": [
+   "Gall Undeutsch shares in the estate through his wife",
+   "Catharina is among the daughters, as in the online tree",
+   "Thierbach is next to Wallengrün"
+  ],
+  "rival": "Another Gall Undeutsch: the younger married Anna Hase about 1612, and no third is known",
+  "grade_suggested": "proven",
+  "why": "That Gall's wife was one of the four daughters is on the page. Which daughter is not. \"Catharina\" rests on the online tree and is probable. The page gives Gall no home or trade."
+ },
+ {
+  "child": "new: Jacob Kemnitz the elder (would be 24578)",
+  "parent": "new: Conrad Kemnitz, dead by 1558 (would be 49156)",
+  "role": "father",
+  "dates": "Saturday after Reminiscere 1558",
+  "place": "Thierbach",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055, folio 154b, scan 131",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1558-thierbach-jacob-kemnitz-sister-anna-daughter-of-conrad.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1558-thierbach-jacob-kemnitz-sister-anna-daughter-of-conrad-crop.jpg",
+  "words": "Mathes Steinbrecher hat heut dato In beisein seines ehlichen weibs, [margin: Anna] ein nachgelassenne tochter Cunrathen Kemnitz, seinem schwager Jacoffenn Kemnitz als seiner schwester ... vetterlichenn vnnd mutterlich erbtheil",
+  "translation": "Matthes Steinbrecher today, in the presence of his wife Anna, a daughter left by Conrad Kemnitz, to his brother-in-law Jacob Kemnitz, as his sister ... her share from father and mother",
+  "matches": [
+   "Same name and village"
+  ],
+  "rival": "A Jacob of the generation before: 38 years lie between the two pages",
+  "grade_suggested": "probable",
+  "why": "The page proves Conrad was the father of the Jacob of 1558. That he is Jacob the elder who died by 1596 is likely, not shown."
+ },
+ {
+  "child": "12289, wife of Gall Undeutsch the elder",
+  "parent": "new: a sister of Matthes Hase of Thierbach, no first name (would be 24579)",
+  "role": "mother",
+  "dates": "Friday after Lucy, 1553 (one entry seems to say 1554)",
+  "place": "Thierbach",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055, folio 149, scan 125",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1553-thierbach-jacob-kemnitz-wife-sister-of-matthes-hase-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1553-thierbach-jacob-kemnitz-wife-sister-of-matthes-hase-1-crop.jpg",
+  "words": "Jacoff Kemnitz thut seinem schwager Mathes Hasen, vonn wegenn seines weibes ... nach deme Jacoff Kemnitz des Mathes Hasen schwester gehabt",
+  "translation": "Jacob Kemnitz to his brother-in-law Matthes Hase, on behalf of his wife ... since Jacob Kemnitz has had Matthes Hase's sister",
+  "matches": [
+   "Same name and village"
+  ],
+  "rival": "A later second wife",
+  "grade_suggested": "possible",
+  "why": "Jacob had this wife in 1553. The daughter was probably born after that, but a second wife can't be ruled out."
+ },
+ {
+  "child": "new: the Hase sister, wife of Jacob Kemnitz (would be 24579)",
+  "parent": "new: old Hans Hase of Thierbach, dead by 1553",
+  "role": "father",
+  "dates": "1553",
+  "place": "Thierbach",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055, folio 148b, scan 125",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1553-thierbach-jacob-kemnitz-wife-sister-of-matthes-hase-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1553-thierbach-old-hans-hase-son-matthes-crop.jpg",
+  "words": "Nachdem Allt Hans Hass zu Tirbach In got vorschieden, so hat Mathes Hass als der Jung, seinem schwager Hansen Toltzenn, vonn wegenn seines weibes vetterlichs erbtheils, vorgenuget",
+  "translation": "Since old Hans Hase of Thierbach has died in God, Matthes Hase, as the youngest, has paid his brother-in-law Hans Töltz his wife's share from her father",
+  "matches": [
+   "Matthes, the youngest, pays out his sisters, and Jacob Kemnitz's receipt follows at once"
+  ],
+  "rival": "None",
+  "grade_suggested": "probable",
+  "why": "Two entries side by side. The page doesn't name Hans in Jacob Kemnitz's own entry. Whether this Hans is kin to the Hases of Pausa and Unterreichenau isn't known."
+ },
+ {
+  "child": "24576 Jobst Undeutsch",
+  "parent": "Veit Undeutsch of Wallengrün",
+  "role": "father",
+  "dates": "1555, 1556 and 1571",
+  "place": "Wallengrün and Thierbach",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 056, folio 161, scan 153, and folio 164, scans 156 and 157; with Nr. 055, scans 213 and 218",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=aa7dfb22-068c-43e4-b64e-c2726bdf5e62#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1571-thierbach-martha-daughter-of-veit-undeutsch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-open-ends/muehltroff/1571-thierbach-martha-daughter-of-veit-undeutsch-crop.jpg",
+  "words": "1556: veit vnndeutzsch zu wallengrun ... nebenn seinem Weibe funff lebendige kinder ... hinder sich gelassen. 1571: Martha ein gelassene tochter Veit Vndeutzschen zu Wallengrun seligen; Anna ein gewesene tochter Veit Vndeutzschen ... seligenn, durch derselben brudern, Caspar",
+  "translation": "1556: Veit Undeutsch of Wallengrün left his wife and five living children. 1571: Martha, a daughter left by the late Veit Undeutsch of Wallengrün; Anna, a daughter of the late Veit Undeutsch, by her brother Caspar",
+  "matches": [
+   "Caspar (eldest) and Melchior (youngest), 1556",
+   "Margaretha, 1555",
+   "Martha and Anna, 1571",
+   "That makes five"
+  ],
+  "rival": "",
+  "grade_suggested": "disproven",
+  "why": "All five of Veit's children now have names and Jobst isn't one. That count assumes all five entries mean the same Veit; one of 1571 says \"zu Tyrbach\". Keep Veit off the tree."
+ }
+]

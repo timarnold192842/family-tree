@@ -4807,6 +4807,81 @@
   "u": ""
  },
  {
+  "id": "c-bd8407",
+  "f": "documents/c-bd8407.jpg",
+  "t": "documents/c-bd8407.jpg",
+  "w": 1260,
+  "h": 1179,
+  "d": "",
+  "y": 0,
+  "title": "Mühltroff court book no. 057: the heirs of Jacob Kemnitz of Thierbach, 1596",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "12288",
+   "12289",
+   "24578"
+  ],
+  "place": "",
+  "src": "Mühltroff court book no. 057: the heirs of Jacob Kemnitz of Thierbach, 1596, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 057, June 9, 1596",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=661bb8bc-dba5-4246-9bfa-597429420e71#digitalisat",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-3aaab0",
+  "f": "documents/c-3aaab0.jpg",
+  "t": "documents/c-3aaab0.jpg",
+  "w": 1260,
+  "h": 906,
+  "d": "",
+  "y": 0,
+  "title": "Mühltroff court book no. 055: Jacob Kemnitz and his sister Anna, 1558",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "24578",
+   "49156"
+  ],
+  "place": "",
+  "src": "Mühltroff court book no. 055: Jacob Kemnitz and his sister Anna, 1558, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055, March 1558",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-56b639",
+  "f": "documents/c-56b639.jpg",
+  "t": "documents/c-56b639.jpg",
+  "w": 1260,
+  "h": 1044,
+  "d": "",
+  "y": 0,
+  "title": "Mühltroff court books nos. 055 and 056: the children of Veit Undeutsch, 1556 to 1571",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "24576"
+  ],
+  "place": "",
+  "src": "Mühltroff court books nos. 055 and 056: the children of Veit Undeutsch, 1556 to 1571, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055 and 056, 1556 to 1571",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=aa7dfb22-068c-43e4-b64e-c2726bdf5e62#digitalisat",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
   "id": "c-905223",
   "f": "documents/c-905223.jpg",
   "t": "documents/c-905223.jpg",
@@ -8868,6 +8943,40 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1811-07-27-marriage-robert-grigg-ann-coad",
+  "f": "documents/1811-07-27-marriage-robert-grigg-ann-coad.jpg",
+  "t": "thumbs/1811-07-27-marriage-robert-grigg-ann-coad.webp",
+  "w": 1900,
+  "h": 231,
+  "d": "1811-07-27",
+  "y": 1811,
+  "title": "Robert Grigg marries Ann Coad",
+  "kind": "Marriage record",
+  "g": "Records",
+  "text": "The printed marriage register of St Stephen in Brannel has \"Robert Grigg, of Dennis, & Ann Coad\" on July 27, 1811. Dennis is St Dennis, the next parish. Their son Robert was baptized there the following June.",
+  "p": [
+   "176",
+   "177"
+  ],
+  "place": "St Stephen in Brannel, Cornwall",
+  "src": "W. P. W. Phillimore, editor, Cornwall Parish Registers: Marriages, volume 10, St Stephen in Brannel, page 69. Internet Archive",
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n81",
+  "lic": "Printed about 1906. Public domain.",
+  "r": [
+   [
+    "Robert and Ann",
+    "He was \"of Dennis.\"",
+    0.02,
+    0.42,
+    0.97,
+    0.38
+   ]
+  ],
+  "o": "Robert Grigg, of Dennis, & Ann Coad ... 27 July 1811",
+  "e": "",
+  "u": "This is a printed copy of the register, made about 1900, not the page they signed."
  },
  {
   "id": "1814-07-12-marriage-reiz-merz",
@@ -15036,6 +15145,34 @@
   "src": "Fulda cathedral parish, deaths 1867-1908, page 115, no. 1813: Anna Maria Theresia Fischer, 1884, Diocese of Fulda archives, on Matricula, 1884-04-07",
   "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=118",
   "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "1887-st-dennis-churchyard-cross",
+  "f": "documents/1887-st-dennis-churchyard-cross.jpg",
+  "t": "thumbs/1887-st-dennis-churchyard-cross.webp",
+  "w": 2200,
+  "h": 1428,
+  "d": "1887",
+  "y": 1887,
+  "title": "The old cross in St Dennis churchyard",
+  "kind": "Drawing",
+  "g": "The places",
+  "text": "Four sides of the stone cross that stands in the churchyard at St Dennis. Arthur Langdon drew it in February 1887 and measured it at more than ten feet high. The church is on a hill, inside a much older earthwork. Several generations of Griggs are buried here.",
+  "p": [
+   "88",
+   "176",
+   "177",
+   "352",
+   "353"
+  ],
+  "place": "St Dennis, Cornwall, England",
+  "src": "Journal of the Royal Institution of Cornwall, volume 10, plate 5. Internet Archive",
+  "url": "https://archive.org/details/journalofroyalin10189091roya/page/n99/mode/1up",
+  "lic": "Printed about 1890. Public domain.",
   "r": [],
   "o": "",
   "e": "",
