@@ -2552,6 +2552,10 @@
    "Told to us by the family, December 2026",
    ""
   ],
+  "ᙵ": [
+   "Told by Tim, December 26, 2026",
+   ""
+  ],
   "A": [
    "Passenger list of the bark Celle, New York, June 13, 1853, list 549, lines 115–117 and 145",
    "#docscelle"
@@ -4091,10 +4095,6 @@
   "ᑑ": [
    "Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685",
    "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
-  ],
-  "ᑒ": [
-   "Told by Tim, December 26, 2026",
-   ""
   ]
  },
  "REC": {
@@ -7451,6 +7451,26 @@
   ]
  },
  "E": {
+  "1": [
+   1,
+   "xᙵ"
+  ],
+  "k1": [
+   1,
+   "xᙵ"
+  ],
+  "h1": [
+   1,
+   "xᙵ"
+  ],
+  "s1": [
+   1,
+   "xᙵ"
+  ],
+  "r1": [
+   1,
+   "xᙵ"
+  ],
   "2": [
    3,
    "nj"
@@ -8263,10 +8283,6 @@
    2,
    "զ"
   ],
-  "h1": [
-   1,
-   "xᑒ"
-  ],
   "h2": [
    2,
    "xსტ"
@@ -8910,25 +8926,21 @@
   "6157": [
    3,
    "ᑑ"
-  ],
-  "1": [
-   1,
-   "xᑒ"
-  ],
-  "k1": [
-   1,
-   "xᑒ"
-  ],
-  "s1": [
-   1,
-   "xᑒ"
-  ],
-  "r1": [
-   1,
-   "xᑒ"
   ]
  },
  "FD": {
+  "h1": [
+   "Oct 27, 1985",
+   ""
+  ],
+  "s1": [
+   "Oct 21, 2013",
+   ""
+  ],
+  "r1": [
+   "Sep 30, 2015",
+   ""
+  ],
   "4": [
    "Sep 10, 1931",
    "Nov 23, 2014"
@@ -9487,18 +9499,6 @@
   ],
   "453": [
    "Dec 5, 1751",
-   ""
-  ],
-  "h1": [
-   "Oct 27, 1985",
-   ""
-  ],
-  "s1": [
-   "Oct 21, 2013",
-   ""
-  ],
-  "r1": [
-   "Sep 30, 2015",
    ""
   ]
  },

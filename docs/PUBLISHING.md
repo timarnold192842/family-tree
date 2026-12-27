@@ -20,7 +20,7 @@ git push -u origin main
 
 The site names living people. Decide each of these with the people concerned:
 
-- [ ] **Simon Camber (`s1`), Ruth Camber (`r1`) and Elizabeth Camber, born Hillman (`h1`)**: remove their entries and birth dates from any public copy. They are in `CP`, `KD`, `HP`, `FD` and `E` in `data/family.json`, in source `ᑒ`, in the notes for `1`, `h2` and `h3`, in `FAMILY-HISTORY-FOR-LLM.md`, and written into `src/app.js` (`CORE`)
+- [ ] **Simon Camber (`s1`), Ruth Camber (`r1`) and Elizabeth Camber, born Hillman (`h1`)**: remove their entries and birth dates from any public copy. They are in `CP`, `KD`, `HP`, `FD` and `E` in `data/family.json`, in source `ᙵ`, in the notes for `1`, `h2` and `h3`, in `FAMILY-HISTORY-FOR-LLM.md`, and written into `src/app.js` (`CORE`)
 - [ ] Tim, Kelly, and everyone's living parents: names, dates, photos
 - [ ] `k2`: Peter's dates and Thomas's birthday, and the two 1978 naturalization records
 - [ ] `h6`, `h7`: birthdays of James and Dorothy Werstler, who may be living

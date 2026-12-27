@@ -1,6 +1,6 @@
 # Plan: core family, family switches, title and burials
 
-For an LLM coding agent. Asked for by Tim on December 26, 2026. **Built the same night** on the branch `core-family-burials`; see the diary for what was left out.
+For an LLM coding agent. Asked for by Tim on December 26, 2026. Nothing here is built yet.
 Read `AGENTS.md` first. Its rules hold, above all: don't publish or push, only Tim sets `CK`, and plain, warm, short words.
 
 ```yaml
