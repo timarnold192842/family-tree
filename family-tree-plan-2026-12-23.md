@@ -147,6 +147,26 @@ Everything is in `research/runs/2026-12-26-proven-links/`. Start with `report.md
 - **Undeutsch before 1539:** none in Raab's Regesten, volume 1 (1350 to 1485, whole U index read), or the Leipzig University register to 1559. Not yet read: Das Amt Plauen (1506) and Raab, volume 2.
 - **The rule used:** a typed or printed copy, or an index, is probable at best until we see the page. A death certificate alone is probable. With a record from the person's own youth, it can be proven.
 
+### December 26, night: why Robert Lee was in jail
+
+**Answered.** Chattanooga News-Free Press, Sunday, December 31, 1967, page 1, "Man Hangs Self In County Jail." Tim found it on GenealogyBank. Highway Patrol officers arrested Robert Owen Lee for public drunkenness at 5:45 p.m. on Saturday, December 30. Jailer Young Thomas found him five hours later, so about 10:45 p.m.
+
+- **It's him:** full name, date, five hours, county jail, and Lane funeral home all match the certificate. Dr. George Beckman, county medical examiner, fits its signature. Young M. Thomas is on the jail payroll for December 1967 (Hamilton County Council minutes, vol. 12, PDF p. 261, read by a helper).
+- **Conflicts:** the paper says age 40 (he was 50), 2100 Vance Avenue (the certificate says 4107 Cleo) and a belt tied to the bunk (the certificate says the bars). The stone's December 31 is still unexplained.
+- **Still unknown:** where he was arrested and what led to it. The Highway Patrol, the sheriff's jail register or a medical examiner's file might say. All are optional.
+- **Files:** redacted full page in `research/newspapers/`. The page prints strangers' Social Security numbers in a contest notice, so the untouched PDF is in `private/originals/`, out of git.
+- The 1949 Newspapers.com clipping 208737496 is about someone else. Newspapers.com's Daily Times stops at 1963.
+- Unread: the Chattanooga Times of January 3, 1968 (obituary), and the Times of December 31, which may have its own story.
+
+**His obituary, too.** Chattanooga News-Free Press, Tuesday, January 2, 1968, page 8, two notices. Full page in `research/newspapers/`.
+
+- **k12 to k6 is now proven** (not yet checked by Tim): the 1950 census calls Bobby his son, and the obituary names Robert Lee Jr., U.S. Air Force, in Germany.
+- **Conflict:** both notices say he died in "a local hospital." The certificate and the December 31 story say the jail. Age given as 49; he was 50.
+- **Same notice, a day earlier:** Chattanooga Times, Monday, January 1, 1968, page 15, saved beside it. It also says "a local hospital" and "Robert O. Lee Jr., U.S. Air Force in Germany." It has Shelby J. where the other has Shelly A., and Shelby matches the 1950 census. Not a separate witness: it is plainly the same family notice.
+- **The address** is 4107 Cleo Avenue, as on the certificate. The 2100 Vance Avenue of December 31 is unexplained.
+- **Family:** wife Mallie Lucille; five sons and three daughters, two more than in 1950; eight grandchildren; father Homer Lee of Head River, Ga.
+- **Sisters, for Homer's line:** Mrs. Mary Lucille Milstead, Farwell, Texas; Mrs. Kathleen Forster and Mrs. Inez Harris, Head River. A fourth may be Mrs. Neil C. Gledhill, who died in 1956 (Dade County Times, August 30, 1956, page 6, computer-read text only). That would make five children, the number we have for Homer. If any of them has died, a death record could settle the mother's name, Countryman or Farr.
+
 ## How well proved it is (added December 23, 2026)
 
 Tim asked for the tree to be judged by the Genealogical Proof Standard and for the grade to show. Every link from a person to their child now has one, in `GR` in `data/family.json`.
@@ -175,7 +195,7 @@ Date: 2026-12-23 (updated late afternoon, after the Swedish census search). Repl
 
 ## Summary: what changed today
 1. **Mallie Lee was a Powell: CONFIRMED.** Her sister's 1942 obituary lists "Mrs. Robert Lee" among the Powell sisters.
-2. **Robert Lee Sr.'s death certificate** is in the app in full: suicide in the Chattanooga jail, Dec 30, 1967. Why he was held is unknown.
+2. **Robert Lee Sr.'s death certificate** is in the app in full: suicide in the Chattanooga jail, Dec 30, 1967. He was held for public drunkenness (News-Free Press, Dec 31, 1967, p. 1).
 3. **John G. Arnold's parents** married July 1, 1827, not 1828. Both died in 1840, when he was 11. The church book CONFIRMS his mother was a widow named Maurer, and his two sisters in Frankenlust were probably her Maurer daughters.
 4. **Gottlob Undeutsch** was renting the castle mill at Schkölen by March 1816. All five sons are placed except the first, whose name is unknown.
 5. **William Grigg (44):** the 1841 birth certificate arrived and is for a different boy (parents Richard Grigg and Grace Roach). William's parents stay "probable". The 1755 and 1819 Grigg wills are in, and they prove 1408 → 704 and 352 → 176.
@@ -192,7 +212,7 @@ Date: 2026-12-23 (updated late afternoon, after the Swedish census search). Repl
 1. Archion pass (active to Jan 22, 2027), **Rohr** church books: Kunigunda Barbara Blümlein's baptism, about Feb 1, 1795, Seitendorf. Then her first wedding, to a Maurer, about 1817–1819, in Rohr or Neuendettelsau.
 2. Archion: Schkölen burials 1800–1847 for Gottlob Undeutsch; Teltow books for Karl's mother.
 3. William Grigg's marriage in Ontario, about 1866. The register should name his parents.
-4. Hamilton County Sheriff: 1967 jail register. Library: Chattanooga newspapers, Dec 30, 1967 – Jan 3, 1968.
+4. ~~Why Robert Lee was in jail.~~ DONE: public drunkenness.
 5. 1851 census, St Dennis: a William Grigg, about 10, with Richard and Grace. If he's there, the April 1841 birth is his.
 6. **Henry Yarborough's will and inventory: DONE.** They prove k204 and k205 as George's parents. Next: the Superior Court file of the 1860 challenge, Cass Co. (George and John Yarborough, executors, v. Andrew J. Jones and wife, and Angeline Yarborough). It may give testimony and a list of heirs.
 
@@ -203,7 +223,7 @@ Date: 2026-12-23 (updated late afternoon, after the Swedish census search). Repl
 | ID | Person | Dates | Status |
 |---|---|---|---|
 | k6 | Robert "Bob" Owen Lee Jr. | 1937–2020 | CONFIRMED |
-| k12 | Robert Owen Lee Sr. | Nov 6, 1917 – Dec 30, 1967, Chattanooga | CONFIRMED by Tennessee death certificate 67-034695. The headstone says Dec 31. He died by suicide (hanging) in the Chattanooga jail, 609 Walnut St., after 5 hours there. Reason held not stated. It gives his mother as "Mary Farr," an error |
+| k12 | Robert Owen Lee Sr. | Nov 6, 1917 – Dec 30, 1967, Chattanooga | CONFIRMED by Tennessee death certificate 67-034695. The headstone says Dec 31. He died by suicide (hanging) in the Chattanooga jail, 609 Walnut St., after 5 hours there. Arrested by the Highway Patrol for public drunkenness, 5:45 p.m., Dec 30 (News-Free Press, Dec 31, 1967). It gives his mother as "Mary Farr," an error |
 | k13 | Mallie Lucille Powell | Dec 3, 1916 – Dec 23, 1997, Hamilton Co., TN | Person CONFIRMED. Middle name Lucille CONFIRMED (husband's certificate, 1997 obituary index). Maiden name Powell CONFIRMED by her sister's 1942 obituary |
 | k26 | Edward G. Powell | about 1883 – Apr 1941 | CONFIRMED as Mallie's father |
 | k27 | Callie Guinn Slaton | Nov 26, 1888 – Nov 26, 1988 (indexes only) | CONFIRMED as Mallie's mother. Birth name Slaton CONFIRMED (1900 census, 1909 marriage) |
@@ -458,7 +478,7 @@ Already searched on Ancestry, nothing found:
 - Celia Posey in the 1870 census
 - Homer Lee in the 1910 census, including the homes of his father, Will, Grady and Sims
 - John Lee (k48) in the 1870 census
-- Robert Lee Sr.'s obituary, Jan 1968
+- ~~Robert Lee Sr.'s obituary, Jan 1968~~ FOUND, News-Free Press, Jan 2, 1968, p. 8
 - Klara Bischoff in Berlin records
 - Karl Undeutsch's birth, Teltow, 1875
 - William Grigg's Ontario marriage, about 1866
@@ -476,7 +496,7 @@ For each: full-size page image, collection name, record URL, and exact text incl
 
 ### Do first
 1. **Mallie's obituary:** "Lee, Mollie Lucille (Mrs. Robert O., Sr.)," Chattanooga Free Press, Dec 24, 1997 (library index no. 355647). Ask the Chattanooga Public Library's local history department. Should name her siblings or parents.
-2. **Robert's obituary:** Chattanooga Times, Jan 3, 1968 (index no. 148360). Same request. Also any news report, Dec 30, 1967 – Jan 3, 1968, of a death in the city jail, and the police or jail record saying why he was held.
+2. **Robert's obituary:** FOUND in the News-Free Press, Jan 2, 1968, p. 8. The Chattanooga Times version, Jan 3, 1968 (index no. 148360), is still on order from the library. The news report is FOUND: Chattanooga News-Free Press, Dec 31, 1967, p. 1.
 3. **Edward G. Powell's obituary:** Chattanooga Daily Times, Apr 22, 1941, page 7. Same request. Also Maude Stalvey, June 14, 1942.
 4. **Mallie's death certificate:** Tennessee, 1997, no. 51845. Should name both parents.
 
@@ -502,10 +522,11 @@ For each: full-size page image, collection name, record URL, and exact text incl
 
 When one is found: save the full page, copy it word for word, and note anything that disagrees.
 
-### Why Robert Lee was in jail
-- [ ] **Hamilton County Sheriff,** openrecords@hcsheriff.gov, 423-209-7111: jail register, Dec 29–30, 1967; arrest record; shift report. Draft written, not known to be sent.
-- [ ] **City of Chattanooga Open Records Center:** police arrest report. We don't know if the city or county ran the jail at 609 Walnut St.
-- [ ] **Chattanooga Public Library,** localhistory@lib.chattanooga.gov, 423-643-7725: news stories, Dec 30, 1967 – Jan 3, 1968. Check that the request already sent asks for these.
+### Why Robert Lee was in jail: ANSWERED Dec 26, 2026, public drunkenness
+These are optional now. They could add where he was arrested and what happened.
+- [ ] **Hamilton County Sheriff,** openrecords@hcsheriff.gov, 423-209-7111: jail register, Dec 29–30, 1967; arrest record; shift report. Sent Dec 23, 2026. No reply known.
+- [ ] **City of Chattanooga Open Records Center:** not needed. The Highway Patrol arrested him, and it was the county jail.
+- [ ] **Chattanooga Public Library,** localhistory@lib.chattanooga.gov, 423-643-7725: news story no longer needed. The four obituaries are still on order.
 - [ ] **State Chief Medical Examiner,** 423-439-8403: 1967–68 investigation report. Long shot.
 
 ### Grigg wills
@@ -570,11 +591,10 @@ Links:
 15. **Abtlöbnitz baptism, about 1785–1792:** Dorothea Henrietta Förster, with her mother's name.
 
 ## 5. Next steps outside Ancestry
-- **Ask Kelly's mother:** does she know why Robert was in jail in December 1967?
 - **Barbara Bischoff Lee's SS-5:** request no. 57451 filed Dec 22, 2026. Waiting.
 - **Guadalupe Co., TX divorce file 91-0612-CV:** may say where Bob and Barbara married (Oct 21, 1960). It should also explain the **temporary restraining order** against Bob, issued May 30, 1991, served June 5, followed by temporary orders June 17. The online page gives no reason.
 - **Stepparents: taken out of the app on Dec 23, 2026 at Tim's request.** Sharon (k3) married Irdle Ray Inman, from South Carolina. Peter (k2) married Linda Swanson Jones in North Carolina. Told by Tim, no record yet. Don't put them back unless he asks.
-- **Dade County Times, Sept 25, 1958:** notice about a Robert O. Lee. Unread, and may be a different man.
+- **Dade County Times, Sept 25, 1958:** page 2, now read. A jury found Robert O. Lee guilty of abandonment and recommended probation and full support of his wife and children. PROBABLE match only. The Dade County Superior Court file might settle it. Clipping in `research/leads/robert-lee-jail/`.
 - **Teltow registry office:** Karl Undeutsch's birth, Aug 1875. Civil registration had begun by then, so a record should exist.
 - **Erfurt Standesamt or Stadtarchiv:** Karl's marriage to Dorothea Marie Latsch, before 1900. Should name his mother.
 - **Klara Bischoff (k15), Berlin:** marriage or birth record.

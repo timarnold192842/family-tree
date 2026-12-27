@@ -1,0 +1,89 @@
+[
+ {
+  "child": "k26 Edward G. Powell",
+  "parent": "Mary (May) Powell, maiden name unknown",
+  "role": "mother",
+  "dates": "born about 1853 to 1855",
+  "place": "Georgia; Rising Fawn, Dade County",
+  "source": "1910 U.S. census, Dade County, Georgia, Upper militia district, enumeration district 54, sheet 13A, dwelling 219, family 193, lines 20 to 23, April 29, 1910. National Archives T624 reel 181, Internet Archive frame n551",
+  "url": "https://archive.org/details/13thcensus1910po181unit",
+  "image": "research/runs/2026-12-26-deeper-lines/south2/1910-dade-ga-census-ed-powell-may-slaton.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south2/1910-dade-ga-census-ed-powell-may-slaton-crop.jpg",
+  "words": "Powell Ed, Head, 23, M1, 1 ... Callie, Wife, 21 ... Maude, Daughter, 5/12 ... May, Mother, 57, Wd, 9 [born], 7 [living], Georgia, Georgia, Georgia",
+  "translation": "",
+  "matches": [
+   "wife Callie, one year married (they married January 1909)",
+   "daughter Maude",
+   "John C. and Laura Slaton, Callie's parents, next door",
+   "widow, Georgia-born, can't read or write, as in 1920"
+  ],
+  "rival": "Florida, Pete's wife. She had borne only 2 children by 1900, and May had borne 9.",
+  "grade_suggested": "probable",
+  "why": "Two censuses, 1910 and 1920, call her his mother. The clerk's age for Edward, 23, is about four years low. This supports the entry we have for k53."
+ },
+ {
+  "child": "k26 Edward G. Powell",
+  "parent": "Pete S. (probably Sevier) Powell",
+  "role": "father",
+  "dates": "born September 1838",
+  "place": "Georgia; Walker and Dade counties",
+  "source": "1880 U.S. census, Walker County, Georgia, Cedar Grove district, enumeration district 183, page 35, dwelling 316, lines 24 to 27, June 24 and 25, 1880. National Archives T9 reel 169, Internet Archive frame n470",
+  "url": "https://archive.org/details/10thcensus0169unit",
+  "image": "research/runs/2026-12-26-deeper-lines/south2/1880-walker-ga-census-sevier-powell.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south2/1880-walker-ga-census-sevier-powell-crop.jpg",
+  "words": "Powell Sever [reading doubtful], 41, Farmer ... Florida, 31, wife ... Nancy, 13, Daughter ... Crick, 2, son",
+  "translation": "",
+  "matches": [
+   "wife Florida, as in 1870 and 1900",
+   "son Crick, 2 = Cricket, born March 1878, in 1900",
+   "daughter Nancy, as in 1870",
+   "age"
+  ],
+  "rival": "None seen. His parents' birthplace is Georgia here and Alabama in 1900.",
+  "grade_suggested": "probable",
+  "why": "Edward wasn't born yet, so this page doesn't name him. It identifies his father in 1870 and 1880, and shows Florida was his wife long before 1895. The link from Edward to Pete still rests on the 1900 census."
+ },
+ {
+  "child": "k54 John C. Slaton",
+  "parent": "Benjamin F. Slaton",
+  "role": "father",
+  "dates": "born about 1809 to 1810",
+  "place": "Georgia; Valley Head, DeKalb County, Alabama; Dade County, Georgia",
+  "source": "1870 U.S. census, DeKalb County, Alabama, township 5 range 9, post office Valley Head, page 5, dwelling 38, lines 28 to 31, June 30, 1870. National Archives M593 reel 15, Internet Archive frame n121",
+  "url": "https://archive.org/details/populationschedu0015unit",
+  "image": "research/runs/2026-12-26-deeper-lines/south2/1870-dekalb-al-census-slaton.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south2/1870-dekalb-al-census-slaton-crop.jpg",
+  "words": "Slaton B F, 60, Farmer, 400, 400, Ga ... Jane, 48, Ten ... John, 12, at home, Al ... Mary J, 8, Al",
+  "translation": "",
+  "matches": [
+   "John's age fits January 1858",
+   "John born in Alabama",
+   "Benjamin born in Georgia and Jane in Tennessee, as in 1880",
+   "next door to John and Laura in 1880",
+   "John's 1880 parents' birthplaces, Georgia and Tennessee"
+  ],
+  "rival": "A nephew or grandson raised in the house. Nothing points to one.",
+  "grade_suggested": "probable",
+  "why": "The 1870 census lists John in the house but doesn't state the relationship. With 1880 it is a strong probable."
+ },
+ {
+  "child": "k54 John C. Slaton",
+  "parent": "Jane, wife of Benjamin F. Slaton, maiden name unknown",
+  "role": "mother",
+  "dates": "born about 1813 to 1822",
+  "place": "Tennessee",
+  "source": "Same page as Benjamin F. Slaton, 1870",
+  "url": "https://archive.org/details/populationschedu0015unit",
+  "image": "research/runs/2026-12-26-deeper-lines/south2/1870-dekalb-al-census-slaton.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south2/1870-dekalb-al-census-slaton-crop.jpg",
+  "words": "Jane, 48, Keeping house, Ten",
+  "translation": "",
+  "matches": [
+   "name and Tennessee birthplace agree with 1880",
+   "John's 1880 mother's birthplace, Tennessee"
+  ],
+  "rival": "An earlier wife of Benjamin's. In 1900 and 1910 John's mother is put down as born in Alabama.",
+  "grade_suggested": "probable",
+  "why": "Her age is 48 in 1870 and 67 in 1880, which can't both be right. The 1870 census doesn't state relationships."
+ }
+]

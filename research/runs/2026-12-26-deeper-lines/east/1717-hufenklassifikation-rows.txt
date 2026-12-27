@@ -1,0 +1,58 @@
+Rows copied from the Pommerscher Greif Hufenklassifikation database page, read 2026-12-26:
+https://www.pommerscher-greif.de/datenbanken/hufenklassifikation/
+Columns: surname, first name, standing, Hufen, place, Kreis
+
+All of Grünewald, Kreis Neustettin (1717):
+ Abraham Michel Bauer 1/2 Grünewald Neustettin 
+ Hagelberg Stoffel Bauer 1/2 Grünewald Neustettin 
+ Tecker Michel Bauer 1/2 Grünewald Neustettin 
+ Lohde Marten Bauer 1/2 Grünewald Neustettin 
+ Glasenap Casimir Bauer 3/8 Grünewald Neustettin 
+ Kruse Daniel Bauer 1/2 Grünewald Neustettin 
+ Hintz Marten Bauer 1/2 Grünewald Neustettin 
+ Lübcke Hanß Bauer 1/2 Grünewald Neustettin 
+ Bdun Steffen Bauer 1/2 Grünewald Neustettin 
+ Bdun Peter Bauer 1/2 Grünewald Neustettin 
+ Lübcke Michel Bauer 1/2 Grünewald Neustettin 
+ Glasenap Jörg Bauer 1/2 Grünewald Neustettin 
+ Kruse Christian Bauer 1/2 Grünewald Neustettin 
+ Pomeränick Peter Bauer 1/2 Grünewald Neustettin 
+ Lubcke Adam Bauer 1/2 Grünewald Neustettin 
+
+All Pommerening spellings:
+ Pomerening Christian Bauer 1/2 Stibboborn Neustettin 
+ Pomeränick Jürgen Bauer 1/2 Zülkenhagen Neustettin 
+ Pomeränick Peter Bauer 1/2 Zülkenhagen Neustettin 
+ Pomeränick Hanß Bauer 1/2 Zülkenhagen Neustettin 
+ Pomeräning Mart. Halbbauer 1/4 Alt Valm Neustettin 
+ Pomeraning Mart. Halbbauer 1/8 Alt Valm Neustettin 
+ Pomeränick Peter Bauer 1/2 Grünewald Neustettin 
+ Pomerantz Christian Bauer 1 Nippoglense Stolp 
+ Pomeränick David Kossät 1/4 Wartekow Kolberg-Körlin 
+ Pomeranick Hanß Bauer 1 Kieckow Belgard 
+ Pomeräning Michel Bauer 1 Schmenzin Belgard 
+ Pomeräning Carsten Bauer 1 Schmenzin Belgard 
+ Pomeräning Erdmann Kossät Schmenzin Belgard 
+ Pommeräning Heinrich Bauer 9/16 Lankow bei Woldisch-Tychow Belgard 
+ Pommerennig Christian Bauer 1/2 Grumsdorf Neustettin 
+ Pommerennig Michel Kossät 1/4 Grumsdorf Neustettin 
+ Pommerennig Frantz Kossät 1/4 Grumsdorf Neustettin 
+ Pomerännig Christian Bauer 1 Schwerin Regenwalde 
+ Pomerännig Christian Bauer 1 Schwerin Regenwalde 
+ Pomerening Michel Tagelöhner Cammin Cammin 
+
+All Beduhn spellings:
+ Bdun Steffen Bauer 1/2 Grünewald Neustettin 
+ Bdun Peter Bauer 1/2 Grünewald Neustettin 
+
+All Resech:
+ Resech Michel Halbbauer 1/2 Stepen Neustettin 
+ Resech Andreß Halbbauer 1/2 Stepen Neustettin 
+ Resech Marten Bauer 17/20 Zerrehne Köslin 
+ Resech Christian (Stoffer) Bauer 17/20 Zerrehne Köslin 
+
+Glasenap(p) farmers:
+ Glasenapp Friedr. Kossät 1/4 Alt Priebkow Neustettin 
+ Glasenap Mart. Halbbauer 3/8 Lübgust Neustettin 
+ Glasenap Casimir Bauer 3/8 Grünewald Neustettin 
+ Glasenap Jörg Bauer 1/2 Grünewald Neustettin 

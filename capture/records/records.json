@@ -4619,7 +4619,7 @@
   "date": "1967-12-30",
   "title": "Robert Lee's death certificate",
   "kind": "Death record",
-  "text": "Robert died by suicide in the Chattanooga jail on December 30, 1967, at 50. The certificate says he had been there five hours, and that he hanged himself from the bars of his cell. It doesn't say why he was being held. He lived at 4107 Cleo Avenue and managed Phil's Tire Shop. His son Alton gave the family details, including his mother's full name, Mallie Lucille Lee.",
+  "text": "Robert died by suicide in the Chattanooga jail on December 30, 1967, at 50. The certificate says he had been there five hours, and that he hanged himself from the bars of his cell. It doesn't say why he was being held, but the next day's newspaper does: public drunkenness. He lived at 4107 Cleo Avenue and managed Phil's Tire Shop. His son Alton gave the family details, including his mother's full name, Mallie Lucille Lee.",
   "people": [
    "k12",
    "k13",
@@ -4665,7 +4665,7 @@
   ],
   "original": "",
   "english": "",
-  "unsure": "His Social Security number was already blacked out on the copy we were given. His gravestone says he died on December 31. The certificate calls his mother Mary Farr. She was Mary Lou Countryman in every other record, so that's a mistake. The doctor's signature is hard to read."
+  "unsure": "His Social Security number was already blacked out on the copy we were given. His gravestone says he died on December 31. The certificate calls his mother Mary Farr. She was Mary Lou Countryman in every other record, so that's a mistake. The doctor's signature is hard to read, but it fits Dr. George Beckman, the county medical examiner named in the newspaper. The box for medical examiner is marked. The paper gives a different address, 2100 Vance Avenue."
  },
  {
   "file": "1967-12-30-death-robert-owen-lee-page-2.jpg",
@@ -7969,9 +7969,9 @@
     "h": 0.235
    }
   ],
-  "original": "1740. Dammersbach. D. 17. Maii mane in Dammersbach copulatus est p. honestus viduus Joannes Adamus Barth cum pudica virgine Anna Maria Julin ex …, testes N. N.",
-  "english": "1740. Dammersbach. On May 17, in the morning at Dammersbach, the honorable widower Johann Adam Barth was married to the maiden Anna Maria Jul of …. Witnesses not named.",
-  "unsure": "The bride's surname is written Julin, the form for a woman. We can't read her village. It looks like Moeles or Maeles."
+  "original": "1740. Dammersbach. D. 17. Maii mane in Dammersbach copulatus est p. honestus viduus Joannes Adamus Barth cum pudica virgine Anna Maria Julin ex Mo[r]les, testes N. N.",
+  "english": "1740. Dammersbach. On May 17, in the morning at Dammersbach, the honorable widower Johann Adam Barth was married to the maiden Anna Maria Jul of Morles. Witnesses not named.",
+  "unsure": "The bride's surname is written Julin, the form for a woman. Her village is probably Morles. The middle letters aren't clear."
  },
  {
   "file": "1729-11-22-marriage-barth-vogt.jpg",
@@ -9308,5 +9308,320 @@
   "original": "",
   "english": "",
   "unsure": "It says he had brothers and sisters but does not name them, so it does not mention Charles. The paper misprints oldest as \"oldesa.\" The day of his birth is blurred, 10 or 16."
+ },
+ {
+  "file": "1967-12-31-robert-lee-county-jail.jpg",
+  "date": "1967-12-31",
+  "title": "Why Robert Lee was in jail",
+  "kind": "Newspaper",
+  "text": "The front page of the Sunday paper, the morning after Robert died. Highway Patrol officers arrested him for public drunkenness at 5:45 on Saturday evening, December 30, and put him in the county jail. Five hours later the jailer, Young Thomas, found him hanged in his cell as he made his rounds. The jailer said he had used his leather belt, tied to the bunk. Dr. George Beckman, the county medical examiner, pronounced him dead at the jail. His family asked for his body to go to the Lane Routh Funeral Home.",
+  "people": [
+   "k12"
+  ],
+  "place": "Chattanooga, Tennessee",
+  "source": "\"Man Hangs Self In County Jail,\" Chattanooga News-Free Press, December 31, 1967, page 1",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1967, probably still in copyright. Private copy saved by Tim from GenealogyBank. Check before publishing.",
+  "regions": [
+   {
+    "label": "Why he was arrested",
+    "note": "Public drunkenness. Highway Patrol officers arrested him at 5:45 p.m. on Saturday, December 30.",
+    "x": 0.0153,
+    "y": 0.2064,
+    "w": 0.9816,
+    "h": 0.2222
+   },
+   {
+    "label": "How he was found",
+    "note": "The jailer found him on his rounds, five hours later.",
+    "x": 0.0153,
+    "y": 0.4356,
+    "w": 0.9816,
+    "h": 0.2787
+   },
+   {
+    "label": "The medical examiner",
+    "note": "Dr. George Beckman pronounced him dead at the jail.",
+    "x": 0.0153,
+    "y": 0.7178,
+    "w": 0.9816,
+    "h": 0.0988
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The paper says he was 40 and lived at 2100 Vance Avenue, in Highland Park. He was 50, and his death certificate gives 4107 Cleo Avenue. We're still sure it's him: the full name, the day, the five hours in jail and the funeral home's name all fit the certificate, and Beckman fits the doctor's signature on it. The certificate says he hanged himself from the bars of the cell, and the paper says from the bunk. The story doesn't say where he was arrested or what led up to it. The full page is in the research folder, with strangers' Social Security numbers from a contest notice blacked out."
+ },
+ {
+  "file": "1968-01-02-obituary-robert-lee.jpg",
+  "date": "1968-01-02",
+  "title": "Robert Lee's obituary",
+  "kind": "Obituary",
+  "text": "The Tuesday paper ran two notices for Robert: a short news item, and a longer one that lists his family. He left his wife, Mallie Lucille, five sons, three daughters, eight grandchildren, three sisters, and his father, Homer Lee, of Head River, Georgia. The first son named is Robert Lee Jr., with the U.S. Air Force in Germany. The funeral was set for 1 p.m. on Thursday, January 4, at Lane Funeral Home, with the Rev. James R. Lee. Robert belonged to a Baptist church and worked for Phil Tire Stores.",
+  "people": [
+   "k12",
+   "k13",
+   "k6",
+   "k24"
+  ],
+  "place": "Chattanooga, Tennessee",
+  "source": "Chattanooga News-Free Press, January 2, 1968, page 8",
+  "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
+  "licence": "Newspaper page from 1968, probably still in copyright. Private copy saved by Tim from GenealogyBank. It names children who may be living, so check before publishing.",
+  "regions": [
+   {
+    "label": "His son Bob",
+    "note": "Robert Lee Jr., of the U.S. Air Force, in Germany.",
+    "x": 0.0444,
+    "y": 0.6444,
+    "w": 0.9556,
+    "h": 0.0427
+   },
+   {
+    "label": "His wife",
+    "note": "Mrs. Mallie Lucille Lee.",
+    "x": 0.0444,
+    "y": 0.6251,
+    "w": 0.9556,
+    "h": 0.0234
+   },
+   {
+    "label": "His father",
+    "note": "Homer Lee, of Head River, Georgia, was still living.",
+    "x": 0.0444,
+    "y": 0.7726,
+    "w": 0.9556,
+    "h": 0.0262
+   },
+   {
+    "label": "Where it says he died",
+    "note": "A local hospital. His death certificate and the paper two days earlier both say the jail.",
+    "x": 0.0155,
+    "y": 0.1472,
+    "w": 0.9845,
+    "h": 0.0654
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The Chattanooga Times had printed nearly the same family notice the day before, January 1, on page 15. All three notices say he died in a local hospital. His death certificate and the News-Free Press of December 31 say he died in the county jail, and we go by those. We don't know who gave the paper the word hospital, or why. They give his age as 49, but he was 50. We don't know if the Rev. James R. Lee was a relative."
+ },
+ {
+  "file": "1900-census-powell-dade-county.jpg",
+  "date": "1900",
+  "title": "Edward Powell at 17, in his father's house",
+  "kind": "Census",
+  "text": "Pete S. Powell, born in September 1838, owned his farm in Dade County, Georgia, with no debt on it. His son Edward, 17, worked on it as a farm laborer. Bertha, 6, is the sister who was living with Edward in 1920. Pete's wife, Florida, had borne only two children, though seven were at home. So she probably wasn't Edward's mother.",
+  "people": [
+   "k26",
+   "k52"
+  ],
+  "place": "Dade County, Georgia",
+  "source": "1900 U.S. census, Dade County, Georgia, militia district 1129, household 75",
+  "url": "https://archive.org/details/12thcensusofpopu191unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Edward, son",
+    "note": "Born April 1883, 17, farm laborer.",
+    "x": 0.01,
+    "y": 0.4681,
+    "w": 0.71,
+    "h": 0.117
+   },
+   {
+    "label": "Married 5 years",
+    "note": "The clerk wrote 35, struck it out and put 5.",
+    "x": 0.33,
+    "y": 0.0319,
+    "w": 0.07,
+    "h": 0.2128
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The clerk wrote that Pete and Florida had been married 35 years, then changed it to 5. They were already together in 1880. They may have parted and married again, but that's a guess. In 1910 and 1920 Edward's mother is May or Mary, a widow."
+ },
+ {
+  "file": "1880-census-slayton-dade-county.jpg",
+  "date": "1880",
+  "title": "John and Laura, next door to Benjamin",
+  "kind": "Census",
+  "text": "John Slayton, 24, was farming in Dade County, Georgia, with his wife Laura, 19, and a baby called Puddie. Next door were Benjamin Slayton, 71, and his wife Jane, 67. Benjamin was born in Georgia and Jane in Tennessee, just where John said his parents were born.",
+  "people": [
+   "k54",
+   "k55",
+   "k108",
+   "k109"
+  ],
+  "place": "Dade County, Georgia",
+  "source": "1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362",
+  "url": "https://archive.org/details/10thcensus0142unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Benjamin and Jane",
+    "note": "Aged 71 and 67.",
+    "x": 0.0341,
+    "y": 0.25,
+    "w": 0.9545,
+    "h": 0.3088
+   },
+   {
+    "label": "John, Laura and the baby",
+    "note": "The next house on the list.",
+    "x": 0.0341,
+    "y": 0.5588,
+    "w": 0.9545,
+    "h": 0.3971
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The page doesn't say how the two houses were related. In 1900 and 1920 John's mother is put down as born in Alabama, not Tennessee."
+ },
+ {
+  "file": "1840-census-peter-crow-rabun-county.jpg",
+  "date": "1840",
+  "title": "Five people in Peter Crow's house",
+  "kind": "Census",
+  "text": "In 1840 the census named only the head of each house. Peter Crow, in his thirties, had a woman in her twenties with him, two boys and a girl under 5. That fits Nancy, Eli and Margaret Crow, who were in Cass County ten years later. The second boy isn't with them there.",
+  "people": [
+   "k101",
+   "k202",
+   "k203"
+  ],
+  "place": "Rabun County, Georgia",
+  "source": "1840 U.S. census, Rabun County, Georgia, militia district 509",
+  "url": "https://archive.org/details/populationsc18400049unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Peter Crow",
+    "note": "One mark for each person, by sex and age.",
+    "x": 0.0109,
+    "y": 0.55,
+    "w": 0.7174,
+    "h": 0.0936
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "No one but Peter is named, so this is a good fit and not proof. The marks sit a little higher than the names. We counted the columns on the full page."
+ },
+ {
+  "file": "1710-08-06-marriage-bullan-bullan.jpg",
+  "date": "1710-08-06",
+  "title": "A Bullan marries a Bullan",
+  "kind": "Marriage",
+  "text": "On August 6, 1710, Francis Bullan married Grace Bullan at St Stephen in Brannel, Cornwall. So Grace had the same surname before she married. We don't know if they were cousins.",
+  "people": [
+   "709",
+   "1418",
+   "1419"
+  ],
+  "place": "St Stephen in Brannel, Cornwall",
+  "source": "W. P. W. Phillimore, Cornwall Parish Registers: Marriages, volume 10, page 43",
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n55",
+  "licence": "Printed before 1931, in the public domain in the United States. Page image from the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "A printed copy of the register. We haven't seen the register itself."
+ },
+ {
+  "file": "1870-06-30-census-slaton-dekalb-county.jpg",
+  "date": "1870-06-30",
+  "title": "John Slaton at 12, in Alabama",
+  "kind": "Census",
+  "text": "B. F. Slaton, 60, had a farm at Valley Head, Alabama. In the house were Jane, 48, John, 12, and Mary J., 8. He was born in Georgia and she in Tennessee, the same as Benjamin and Jane, who lived next door to John ten years later.",
+  "people": [
+   "k54",
+   "k108",
+   "k109"
+  ],
+  "place": "Valley Head, DeKalb County, Alabama",
+  "source": "1870 U.S. census, DeKalb County, Alabama, township 5 range 9, dwelling 38",
+  "url": "https://archive.org/details/populationschedu0015unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "B. F., Jane, John and Mary J.",
+    "note": "Ages 60, 48, 12 and 8.",
+    "x": 0.0213,
+    "y": 0.0375,
+    "w": 0.7021,
+    "h": 0.6875
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The 1870 census doesn't say how the people in a house were related. Jane is 48 here and 67 in 1880, so one of the ages is wrong."
+ },
+ {
+  "file": "1880-06-census-powell-walker-county.jpg",
+  "date": "1880-06",
+  "title": "Pete and Florida Powell before Edward was born",
+  "kind": "Census",
+  "text": "In June 1880 a Powell, 41, was farming in Walker County, Georgia, with his wife Florida, 31, a daughter Nancy, 13, and a son of 2 whose name looks like Crick. In 1900 Pete and Florida had a son Cricket, born in March 1878. So this is very likely the same couple.",
+  "people": [
+   "k52"
+  ],
+  "place": "Walker County, Georgia",
+  "source": "1880 U.S. census, Walker County, Georgia, enumeration district 183, page 35, dwelling 316",
+  "url": "https://archive.org/details/10thcensus0169unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "The Powell house",
+    "note": "Florida, Nancy and the little boy.",
+    "x": 0.0111,
+    "y": 0.1346,
+    "w": 0.9556,
+    "h": 0.6154
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "We can't read the father's first name. One reader saw Sever and another Levis."
+ },
+ {
+  "file": "1910-04-29-census-powell-slaton-dade-county.jpg",
+  "date": "1910-04-29",
+  "title": "Two families side by side: Powell and Slaton",
+  "kind": "Census",
+  "text": "Edward and Callie Powell had been married a year and had a baby, Maude. His mother was living with them: May, 57, a widow. She had had nine children, and seven were living. Next door were John C. and Laura Slaton, Callie's parents, married 31 years with all eight children living.",
+  "people": [
+   "k26",
+   "k27",
+   "k53",
+   "k54",
+   "k55"
+  ],
+  "place": "Dade County, Georgia",
+  "source": "1910 U.S. census, Dade County, Georgia, enumeration district 54, sheet 13A, dwellings 218 and 219",
+  "url": "https://archive.org/details/13thcensus1910po181unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "John and Laura Slaton",
+    "note": "Dwelling 218. The name is spelled Slatin.",
+    "x": -0.0222,
+    "y": 0.0353,
+    "w": 1.0,
+    "h": 0.3412
+   },
+   {
+    "label": "Edward, Callie, Maude and May",
+    "note": "Dwelling 219. May is his mother.",
+    "x": -0.0222,
+    "y": 0.4941,
+    "w": 1.0,
+    "h": 0.4824
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "Edward is put down as 23, but he was 17 in 1900 and 37 in 1920."
  }
 ]

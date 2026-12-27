@@ -1,0 +1,132 @@
+[
+ {
+  "child": "461 Margaretha Dach",
+  "parent": "Johann Michael Dach (already on the tree as 922; grade can rise)",
+  "role": "father",
+  "dates": "died before 1787",
+  "place": "Petersberg near Fulda",
+  "source": "Fulda cathedral parish (Dompfarrei), marriages 1703-1801 (3-01), p. 92, January 9, 1787. Diocese of Fulda archives, on Matricula. Our own saved copy, read again December 26, 2026",
+  "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=159",
+  "image": "research/runs/2026-12-26-deeper-lines/hesse/1787-fulda-ullmiger-dach-page.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/hesse/1787-fulda-ullmiger-dach-crop.jpg",
+  "words": "Joannes Adamus Ullmiger et Margretha Dachin ex Monte S. Petri, Joannis Michaelis Dach p. m. et M. Elisabethae Rohnin ex eodem monte ibidemque copulatorum conjugum Filia. Testes erant Valentinus Kohler [?] et Michael Ullmiger, Joes Adam Rohn",
+  "translation": "Johann Adam Ullmiger and Margretha Dach of Petersberg, daughter of the couple Johann Michael Dach, of blessed memory, and M. Elisabeth Rohn, of the same Petersberg and married there. Witnesses: Valentin Kohler [?], Michael Ullmiger, Johann Adam Rohn",
+  "matches": [
+   "Husband's name, trade (mercenarius) and upper ward (coetus superior) are the same in son Franz's 1820 marriage",
+   "Petersberg",
+   "1854 family book lists Ulmicher and Dach as Franz's parents"
+  ],
+  "rival": "Johann Adam's first wife, Margarita Ochs, is named in the 1854 family book as mother of the elder Valentin. The same book gives Franz to Margarita Dach.",
+  "grade_suggested": "proven",
+  "why": "family.json says 'No record says Margaretha was his child.' This record says exactly that: '... conjugum Filia'."
+ },
+ {
+  "child": "461 Margaretha Dach",
+  "parent": "Maria Elisabeth Rohn (written M. Elisabethae Rohnin) (already on the tree as 923; grade can rise)",
+  "role": "mother",
+  "dates": "",
+  "place": "Petersberg near Fulda",
+  "source": "Fulda cathedral parish (Dompfarrei), marriages 1703-1801 (3-01), p. 92, January 9, 1787. Diocese of Fulda archives, on Matricula. Our own saved copy, read again December 26, 2026",
+  "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=159",
+  "image": "research/runs/2026-12-26-deeper-lines/hesse/1787-fulda-ullmiger-dach-page.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/hesse/1787-fulda-ullmiger-dach-crop.jpg",
+  "words": "Joannes Adamus Ullmiger et Margretha Dachin ex Monte S. Petri, Joannis Michaelis Dach p. m. et M. Elisabethae Rohnin ex eodem monte ibidemque copulatorum conjugum Filia. Testes erant Valentinus Kohler [?] et Michael Ullmiger, Joes Adam Rohn",
+  "translation": "Johann Adam Ullmiger and Margretha Dach of Petersberg, daughter of the couple Johann Michael Dach, of blessed memory, and M. Elisabeth Rohn, of the same Petersberg and married there. Witnesses: Valentin Kohler [?], Michael Ullmiger, Johann Adam Rohn",
+  "matches": [
+   "Husband's name, trade (mercenarius) and upper ward (coetus superior) are the same in son Franz's 1820 marriage",
+   "Petersberg",
+   "1854 family book lists Ulmicher and Dach as Franz's parents"
+  ],
+  "rival": "Johann Adam's first wife, Margarita Ochs, is named in the 1854 family book as mother of the elder Valentin. The same book gives Franz to Margarita Dach.",
+  "grade_suggested": "proven",
+  "why": "family.json says 'No record says Margaretha was his child.' This record says exactly that: '... conjugum Filia'."
+ },
+ {
+  "child": "126 Philipp F. Köhler",
+  "parent": "Johannes Köhler (already on the tree as 252)",
+  "role": "father",
+  "dates": "",
+  "place": "Heppenheim an der Bergstraße",
+  "source": "Helmut Becker, Sippenbuch Heppenheim a.d.B. IV, 1810-1880 (Heppenheimer Geschichtsverein, 2017), printed name and trade registers, family no. 11012; marriage date from the society's corrections of February 1, 2023, p. 67",
+  "url": "https://www.geschichtsverein-heppenheim.de/media/files/06_Sibu-IV-B2-03Register20170926.pdf",
+  "image": "research/runs/2026-12-26-deeper-lines/hesse/heppenheim-sippenbuch4-register-koehler-page.png",
+  "crop": "research/runs/2026-12-26-deeper-lines/hesse/heppenheim-sippenbuch4-register-koehler-crop.png",
+  "words": "No words state the relationship. Register: 'Köhler/Koller ... 11012'; 'Hirsch 10556, 11012'; 'Lohrmann ... 11012'; 'Weismantel/Weißmantel ... 11012'; 'Gemeindebaumeister in H 10311, 10319, 11012'. Corrections: '11012 @ H 28.09.1835 Philipp Ferdinand Köhler'",
+  "translation": "Family 11012 is Philipp Ferdinand Köhler, married at Heppenheim September 28, 1835. The register points to the same family for Hirsch, Lohrmann, Weismantel and the town master builder.",
+  "matches": [
+   "All four surnames from the tree meet in one family entry",
+   "Town master builder, as in his daughter's 1877 marriage",
+   "Heppenheim",
+   "Hirsch occurs in only two entries in the whole book"
+  ],
+  "rival": "The register also lists godparents, so a surname alone does not prove a parent. First names were not seen.",
+  "grade_suggested": "possible",
+  "why": "Strong support, but the entry itself is only in the printed book. Reading no. 11012 should move all four to probable, and the parish books to proven."
+ },
+ {
+  "child": "126 Philipp F. Köhler",
+  "parent": "Katharina Hirsch (already on the tree as 253)",
+  "role": "mother",
+  "dates": "",
+  "place": "Heppenheim an der Bergstraße",
+  "source": "Helmut Becker, Sippenbuch Heppenheim a.d.B. IV, 1810-1880 (Heppenheimer Geschichtsverein, 2017), printed name and trade registers, family no. 11012; marriage date from the society's corrections of February 1, 2023, p. 67",
+  "url": "https://www.geschichtsverein-heppenheim.de/media/files/06_Sibu-IV-B2-03Register20170926.pdf",
+  "image": "research/runs/2026-12-26-deeper-lines/hesse/heppenheim-sippenbuch4-register-hirsch-page.png",
+  "crop": "research/runs/2026-12-26-deeper-lines/hesse/heppenheim-sippenbuch4-register-hirsch-crop.png",
+  "words": "No words state the relationship. Register: 'Köhler/Koller ... 11012'; 'Hirsch 10556, 11012'; 'Lohrmann ... 11012'; 'Weismantel/Weißmantel ... 11012'; 'Gemeindebaumeister in H 10311, 10319, 11012'. Corrections: '11012 @ H 28.09.1835 Philipp Ferdinand Köhler'",
+  "translation": "Family 11012 is Philipp Ferdinand Köhler, married at Heppenheim September 28, 1835. The register points to the same family for Hirsch, Lohrmann, Weismantel and the town master builder.",
+  "matches": [
+   "All four surnames from the tree meet in one family entry",
+   "Town master builder, as in his daughter's 1877 marriage",
+   "Heppenheim",
+   "Hirsch occurs in only two entries in the whole book"
+  ],
+  "rival": "The register also lists godparents, so a surname alone does not prove a parent. First names were not seen.",
+  "grade_suggested": "possible",
+  "why": "Strong support, but the entry itself is only in the printed book. Reading no. 11012 should move all four to probable, and the parish books to proven."
+ },
+ {
+  "child": "127 Elisabeth Lohrmann",
+  "parent": "Andreas Lohrmann (already on the tree as 254)",
+  "role": "father",
+  "dates": "",
+  "place": "Heppenheim an der Bergstraße",
+  "source": "Helmut Becker, Sippenbuch Heppenheim a.d.B. IV, 1810-1880 (Heppenheimer Geschichtsverein, 2017), printed name and trade registers, family no. 11012; marriage date from the society's corrections of February 1, 2023, p. 67",
+  "url": "https://www.geschichtsverein-heppenheim.de/media/files/06_Sibu-IV-B2-03Register20170926.pdf",
+  "image": "research/runs/2026-12-26-deeper-lines/hesse/heppenheim-sippenbuch4-register-lohrmann-page.png",
+  "crop": "research/runs/2026-12-26-deeper-lines/hesse/heppenheim-sippenbuch4-register-lohrmann-crop.png",
+  "words": "No words state the relationship. Register: 'Köhler/Koller ... 11012'; 'Hirsch 10556, 11012'; 'Lohrmann ... 11012'; 'Weismantel/Weißmantel ... 11012'; 'Gemeindebaumeister in H 10311, 10319, 11012'. Corrections: '11012 @ H 28.09.1835 Philipp Ferdinand Köhler'",
+  "translation": "Family 11012 is Philipp Ferdinand Köhler, married at Heppenheim September 28, 1835. The register points to the same family for Hirsch, Lohrmann, Weismantel and the town master builder.",
+  "matches": [
+   "All four surnames from the tree meet in one family entry",
+   "Town master builder, as in his daughter's 1877 marriage",
+   "Heppenheim",
+   "Hirsch occurs in only two entries in the whole book"
+  ],
+  "rival": "The register also lists godparents, so a surname alone does not prove a parent. First names were not seen.",
+  "grade_suggested": "possible",
+  "why": "Strong support, but the entry itself is only in the printed book. Reading no. 11012 should move all four to probable, and the parish books to proven."
+ },
+ {
+  "child": "127 Elisabeth Lohrmann",
+  "parent": "Agnes Weissmantel (book: Weismantel/Weißmantel) (already on the tree as 255)",
+  "role": "mother",
+  "dates": "",
+  "place": "Heppenheim an der Bergstraße",
+  "source": "Helmut Becker, Sippenbuch Heppenheim a.d.B. IV, 1810-1880 (Heppenheimer Geschichtsverein, 2017), printed name and trade registers, family no. 11012; marriage date from the society's corrections of February 1, 2023, p. 67",
+  "url": "https://www.geschichtsverein-heppenheim.de/media/files/06_Sibu-IV-B2-03Register20170926.pdf",
+  "image": "research/runs/2026-12-26-deeper-lines/hesse/heppenheim-sippenbuch4-register-weismantel-page.png",
+  "crop": "research/runs/2026-12-26-deeper-lines/hesse/heppenheim-sippenbuch4-register-weismantel-crop.png",
+  "words": "No words state the relationship. Register: 'Köhler/Koller ... 11012'; 'Hirsch 10556, 11012'; 'Lohrmann ... 11012'; 'Weismantel/Weißmantel ... 11012'; 'Gemeindebaumeister in H 10311, 10319, 11012'. Corrections: '11012 @ H 28.09.1835 Philipp Ferdinand Köhler'",
+  "translation": "Family 11012 is Philipp Ferdinand Köhler, married at Heppenheim September 28, 1835. The register points to the same family for Hirsch, Lohrmann, Weismantel and the town master builder.",
+  "matches": [
+   "All four surnames from the tree meet in one family entry",
+   "Town master builder, as in his daughter's 1877 marriage",
+   "Heppenheim",
+   "Hirsch occurs in only two entries in the whole book"
+  ],
+  "rival": "The register also lists godparents, so a surname alone does not prove a parent. First names were not seen.",
+  "grade_suggested": "possible",
+  "why": "Strong support, but the entry itself is only in the printed book. Reading no. 11012 should move all four to probable, and the parish books to proven."
+ }
+]

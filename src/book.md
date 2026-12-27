@@ -172,11 +172,17 @@ In 1541 [[49164|Jorg Hadlach]] was paying 17½ groschen there, and [[24580|Nicke
 
 The Undeutsches themselves turn up in 1539. Two years later one of them, Hans, shared a clearing in the woods with the Pausa baker.[^hans] In 1542 [[24576|Jobst Undeutsch]] was paying tax on the mill at Wallengrün. In 1551 it was worth 90 schock groschen. By 1576 it was down to 33, and nobody has found out why. He died in 1583, and that year the mill belonged to two brothers, Gallus and Jacob. They were probably his sons.[^wall]
 
+There was another Undeutsch in the village before him. Veit had a farm at Wallengrün and died some time around the 1530s, leaving a wife and five children. In January 1558 Jobst made his last payment to a Caspar Undeutsch, probably Veit's eldest, for something he had bought. The clerk began to write how the two were related, then crossed it out and put "seller" instead. So we still don't know who Jobst's father was.[^veit]
+
 !1844-pausa-town-view||Pausa in 1844, with its church and its windmill. The family's watermills were just outside the town.
 
 The first of them we can really meet is an old man's two sons. When [[12288|Gall]] died early in 1619, he left no will. The elder son, [[6144|also named Gall]], already ran a mill nearby. The younger, Thomas, could neither hear nor speak, and talked with his hands. He was married and raising a family.
 
 Gall offered to buy the family mill. Thomas claimed it as the youngest son. The local lord doubted that Thomas could manage it alone. So they split it down the middle, half a mill each, and Thomas also got 200 gulden, two cows and a young ox.[^wall] Our line runs through Gall.
+
+He had married [[6145|Anna Hase]] about 1612. Her father, [[12290|Michael]], had died when she was young, and a guardian looked after her money. His accounts are still there. He paid ten schock to "her bridegroom, Gall Undeutsch," for the wedding, and her stepfather gave seven.[^anna13]
+
+Then the Thirty Years' War reached them. When the younger Gall died, he left half a mill, half a farm and a pile of debts. In 1643 his widow, [[6145|Anna]], told the court that in the "hard run of war" they could neither work the land nor pay. Earlier hearings had been called off because of the unrest. Four of the children had guardians. One was a boy named Simon, very likely [[3072|the Simon]] who later had the mill at Unterreichenau.[^gall43]
 
 By 1683 three Undeutsch men each had a mill along the first few miles of the Weida.[^index] One of them, [[1536|Caspar]], rented the town mill in Pausa and then bought the family's own mill from his brother for 600 gulden.[^hering]
 
@@ -189,6 +195,9 @@ He had six more years of fishing. He died in December 1737, and the children too
 [^rent]: Curt von Raab's edition of the [rent book of 1506](https://zs.thulb.uni-jena.de/rsc/viewer/jportal_derivate_00210893/Beilage_Mitteilungen_Plauen_1903_16_0107.tif) and the [accounts of 1541](https://zs.thulb.uni-jena.de/rsc/viewer/jportal_derivate_00210893/Beilage_Mitteilungen_Plauen_1903_16_0084.tif), Plauen, 1903. The rents match, but no record says who was whose son.
 [^hans]: The same book, [page 83](https://zs.thulb.uni-jena.de/rsc/viewer/jportal_derivate_00210893/Beilage_Mitteilungen_Plauen_1903_16_0088.tif).
 [^index]: [Index of millers in the Ore Mountains and Vogtland](https://www.muelsengrund.de/genealogie/Mueller%20und%20Muellerssoehne/u.htm), nos. 5685 to 5687, from church books.
+[^veit]: [Pausa court book no. 055](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat), folios 251, 252 and 259 (in German), Saxon State Archive.
+[^anna13]: [Pausa town book no. 003](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat), folios 19 to 23 (in German), Saxon State Archive.
+[^gall43]: [Pausa court book no. 066](https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=cb6d7bf7-3336-416c-88b1-4c3321b87740#digitalisat), folios 15 and 16 (in German), Saxon State Archive.
 [^hering]: [Kai Hering in the Erdachsenkurier](https://epaper.wittich.de/frontend/catalogs/510257/1/pdf/complete.pdf), March 2025 (in German). The Ancestry tree gives a different brother, Simon, as our ancestor. The sale records point to Caspar.
 
 # The tailor, the butcher and the locksmith | 1810 to 1900
@@ -513,9 +522,15 @@ In 1950 the family lived on top of the mountain. His father drove a lumber truck
 
 On his 18th birthday, February 15, 1955, Bob registered for the draft. The clerk wrote down a boy six feet one and a half inches tall and 158 pounds, with brown hair, blue eyes and a scar on his left leg.[^bobdraft] About three years later he joined the Air Force, and it sent him a very long way from Lookout Mountain.
 
-Robert and Mallie moved to Chattanooga, just over the state line, and he managed a tire shop. He died by suicide on December 30, 1967, in the Chattanooga jail. He was 50. The certificate says he had been there five hours, and that he hanged himself in his cell. It doesn't say why he was being held.[^cert67]
+Robert and Mallie moved to Chattanooga, just over the state line, and he managed a tire shop. On Saturday, December 30, 1967, at 5:45 in the evening, Highway Patrol officers arrested him for public drunkenness and put him in the county jail in Chattanooga. Five hours later the jailer, making his rounds, found him hanged in his cell.[^jail67] The medical examiner marked it as a suicide.[^cert67] He was 50. It was on the front page of the Sunday paper the next morning.
 
-Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] In 1940 Robert was farming his father-in-law's land. Edward died the next April. In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
+!1967-12-31-robert-lee-county-jail|Why he was arrested|The News-Free Press, December 31, 1967. It has his age wrong: he was 50, not 40.
+
+Two days later the same paper said he had died in a local hospital. We don't know who told it so.[^obit68] He left Mallie, five sons, three daughters and eight grandchildren. His father, Homer, was still living, at Head River, Georgia. Bob was with the Air Force in Germany. The funeral was on Thursday, January 4, and he was buried at Sulphur Springs.
+
+!1968-01-02-obituary-robert-lee|His son Bob|Robert's obituary, January 2, 1968. It names Bob and says where he was.
+
+Mallie was a Powell, the daughter of [[k26|Edward]] and [[k27|Callie Powell]] of Rising Fawn. Edward had grown up in the same county, on the farm of his father, [[k52|Pete]].[^pete] Callie was one of the eight children of [[k54|John]] and [[k55|Laura Slaton]], who farmed close by.[^slaton] Back in 1880 John and Laura had lived next door to [[k108|Benjamin Slaton]], 71, who was very probably John's father.[^ben] In 1940 Robert was farming his father-in-law's land. Edward died the next April. In June 1942 Mallie's older sister, Maude, died at 32, leaving three children, and Robert was one of the men who carried her coffin.[^powell]
 
 !1942-06-18-obituary-maude-powell-stalvey|Her mother and sisters|The county paper in June 1942. "Mrs. Robert Lee" is Mallie, and this is how we know she was a Powell.
 
@@ -542,12 +557,16 @@ Mallie lived thirty years after Robert, and they share a stone at Sulphur Spring
 [^y1850]: [1850 U.S. census](https://www.ancestry.com/imageviewer/collections/8054/images/4193087-00225), Cass County, Georgia, dwelling 150.
 [^slave60]: [1860 slave schedule](https://www.ancestry.com/imageviewer/collections/7668/images/gam653_143-0179), Cass County, Georgia, page 197.
 [^militia]: Georgia Archives, 1864 militia roll, Bartow County, district 828, no. 50. It gives his age, work and birthplace, and they all match.
+[^pete]: [1900 U.S. census](https://archive.org/details/12thcensusofpopu191unit), Dade County, Georgia, district 1129, household 75.
+[^ben]: [1880 U.S. census](https://archive.org/details/10thcensus0142unit), Dade County, Georgia, dwellings 361 and 362.
 [^slaton]: [1900 U.S. census](https://www.ancestry.com/imageviewer/collections/7602/images/4119714_00130), Dade County, Georgia, sheet 3A. Edward and Callie's [marriage license](https://www.ancestry.com/imageviewer/collections/4766/images/40951_294320-00192) is dated January 30, 1909.
 [^yarb]: The [1852 marriage](https://www.ancestry.com/search/collections/4766/records/158879) of George Yarbrough and Polly Jones, and the [1860](https://www.ancestry.com/search/collections/7667/records/7369014) and [1870](https://www.ancestry.com/search/collections/7163/records/3596742) U.S. censuses. No record we've seen calls Mary their daughter.
 [^inv57]: [Inventory of Henry Yarborough's estate](https://www.familysearch.org/ark:/61903/3:1:3QS7-L93R-6W5B), Cass County, November 6, 1857, Probate Records A, page 235. Harvey, Burrell and Nace are hard to read.
 [^will57]: [Will of Henry Yarborough](https://www.familysearch.org/ark:/61903/3:1:3QS7-893R-68C5), made May 10, 1852, proved November 2, 1857.
 [^nye]: [Marriage license](https://www.ancestry.com/search/collections/4766/records/729483), Bartow County, Georgia, page 427.
 [^ga1880]: [1880 U.S. census](https://www.ancestry.com/search/collections/6742/records/8241388), 851st militia district, Bartow County, Georgia, page 33.
+[^jail67]: "Man Hangs Self In County Jail," Chattanooga News-Free Press, December 31, 1967, page 1. It gives his address as 2100 Vance Avenue. The death certificate says 4107 Cleo Avenue.
+[^obit68]: Chattanooga News-Free Press, January 2, 1968, page 8, two notices.
 [^cert67]: [Tennessee death certificate](https://teva.contentdm.oclc.org/digital/collection/p15138coll54/id/395173), 1967, no. 67-034695. His gravestone says December 31.
 [^powell]: [Dade County Times](https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053747/1942-06-18/ed-1/seq-1/), June 18, 1942, page 1. It names Maude's sisters as Mrs. Robert Lee, Delilah and Bessie Powell. The census gives the Powells one other daughter, Lucile M., and Robert's death certificate says his wife was Mallie Lucille. In [1940](https://www.ancestry.com/search/collections/2442/records/48892791) the Powell daughter of her age had left home. The [1920](https://www.ancestry.com/search/collections/6061/records/7487645) and [1930](https://www.ancestry.com/search/collections/6224/records/19295739) censuses show a Powell daughter in Dade County who would be about Mallie's age.
 [^stone]: [Headstone photograph](https://www.findagrave.com/memorial/120164064/robert-o.-lee), Sulphur Springs Cemetery, DeKalb County, Alabama.
