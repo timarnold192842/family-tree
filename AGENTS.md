@@ -87,7 +87,7 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 Stories: `<article id="story-1903">` in date order. Link records and people through `data/app.json` and `ST`.
 Book: `# Title | years` starts a chapter, `% key | Title | subtitle` a family. `[[32|John]]` links a person, `[^x]` is a footnote, `!record-id|Region|Caption` shows a record or one marked part of it. Figures need a blank line before and after.
 New map places: add a line to `GZ` in `scripts/build_map.py`. If it's far from every old place, cut the base map again so its streets show: `cd tools/basemap && npm install && node cut.mjs <date>`, with a recent date from the Protomaps builds.
-New land: add a plot to `data/land.json`, as a piece of a survey section. For a new atlas page, add it to `SH` in `scripts/pin_maps.py` and run that; it says how many feet the page is off. A plot that isn't proven ours gets `sure: 0` and a dashed border.
+New land: add a plot to `data/land.json`, as a piece of a survey section. For a new atlas page, add it to `SH` in `scripts/pin_maps.py` and run that; it says how many feet the page is off. A plot that isn't proven ours gets `sure: 0` and a dashed border. A mill or house in `spots` can have an `air` photo and old `maps` too; see `MILL` in the same script. The Satellite switch uses only open photo services, listed in `AIR` in `src/basemap.js`.
 On the map a solid line is a journey from `data/journeys.json`. Dashed lines are worked out from where the records put someone, so check those before trusting them.
 
 ## Research tricks that worked

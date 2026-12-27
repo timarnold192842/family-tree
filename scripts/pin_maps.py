@@ -3,7 +3,7 @@
 # How: find where the section lines cross on the page, match them to the government's section corners
 # (research/land/sections.json, from the BLM survey service), and bend the page to fit.
 import json,math,os,io,time,urllib.request
-from PIL import Image,ImageOps,ImageDraw,ImageFilter
+from PIL import Image,ImageChops,ImageOps,ImageDraw,ImageFilter
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 SEC=json.load(open('research/land/sections.json'));R=6378137
 mx=lambda q:(math.radians(q[0])*R,math.log(math.tan(math.pi/4+math.radians(q[1])/2))*R)
@@ -85,4 +85,16 @@ for name,(tw,ns) in AIR.items():
             except Exception as e:print('  again:',e);time.sleep(8)
         else:print('  NO PICTURE',name);continue
     meta[name]={'c':[ll(x0,y1),ll(x1,y1),ll(x1,y0),ll(x0,y0)]};print(name,(w,h),os.path.getsize(o)//1024,'KB')
+# ---- the mills: air photo and old 1:25,000 survey sheet, already lined up by the Saxon survey office (GeoSN, dl-de/by-2-0)
+MILL={'zebaoth':(11.9869,50.5906),'wallen':(11.9843,50.5984)};GEO='https://geodienste.sachsen.de/'
+for name,c in MILL.items():
+    x,y=mx(c);r=900
+    for kind,lay in (('air','wms_geosn_dop-rgb/guest?LAYERS=sn_dop_020'),('survey','wms_geosn_hist/guest?LAYERS=messtischblatt_vor_1945')):
+        n=f'{kind}-{name}';o=f'static/maps/{n}.webp'
+        if not os.path.exists(o):
+            u=f'{GEO}{lay}&SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&STYLES=&CRS=EPSG:3857&BBOX={x-r},{y-r},{x+r},{y+r}&WIDTH=1600&HEIGHT=1600&FORMAT=image/png'
+            im=Image.open(io.BytesIO(urllib.request.urlopen(u,timeout=120).read())).convert('RGB')
+            if kind=='survey':im=ImageChops.multiply(im,Image.new('RGB',im.size,'#f6ecd3'))
+            im.save(o,quality=74,method=6)
+        meta[n]={'c':[ll(x-r,y+r),ll(x+r,y+r),ll(x+r,y-r),ll(x-r,y-r)]};print(n,os.path.getsize(o)//1024,'KB')
 json.dump(meta,open('data/oldmaps.json','w'),indent=1)

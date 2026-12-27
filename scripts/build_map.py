@@ -119,6 +119,9 @@ for g in LD['groups']:
     for p in g['plots']:p['g']=[[[q[1],q[0]] for q in PC[k]] for k in p.pop('par',[])]+[cut(*s) for s in p.pop('sec',[])]
     for m,_ in g['maps']+[[g['air'],0]]:
         if m not in OM or not glob.glob(f'static/maps/{m}.*'):print('NO PICTURE',m)
+for s in LD['spots']:
+    for m in [x[0] for x in s.get('maps',[])]+[s[a] for a in ['air'] if a in s]:
+        if m not in OM or not glob.glob(f'static/maps/{m}.*'):print('NO PICTURE',m)
 # do the journeys agree with the lives?
 for j in J:
     for k in j['p']:

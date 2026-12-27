@@ -16,6 +16,23 @@ const INK='#4b3d28',by=(...s)=>['interpolate',['linear'],['zoom'],...s],kind=(..
 const CAP=['Libre Caslon Text'],UI=['Figtree'],halo={'text-color':INK,'text-halo-color':'#fbf6e8','text-halo-width':1.5};
 const nm=['coalesce',['get','name:en'],['get','name']],own=[...new Set(Object.values(A.places).map(p=>p[0].split(',')[0]))]; // our own places carry their own labels
 const relief=A.sheets.filter(s=>s[0].startsWith('r-')),RO=u=>u>5000?[0,.62,4.5,.62,6,0]:u>1000?[3.4,0,4.4,.6,6.8,.6,8,0]:[5,0,6,.55,8,.5,10,.12];
+// photos from the air, for the Satellite switch. Nothing is asked for until it is turned on. All are open services that need no account: a soft
+// picture of the whole world, and sharp ones where a state or country gives them away. [id, address, zooms, west, south, east, north, credit]
+// Past their own border some services send plain white, which would hide the layer below, so white that fills a good part of a tile is cut away.
+M.addProtocol('air',async(p,stop)=>{const r=await fetch(p.url.slice(6),{signal:stop.signal});if(!r.ok)throw Error('no photo '+r.status);const b=await r.blob();if(!/^image/.test(b.type))throw Error('no photo');const i=await createImageBitmap(b),c=new OffscreenCanvas(i.width,i.height),x=c.getContext('2d',{willReadFrequently:true});x.drawImage(i,0,0);
+  const d=x.getImageData(0,0,i.width,i.height),a=d.data,w=[];for(let q=0;q<a.length;q+=4)if(a[q]>252&&a[q+1]>252&&a[q+2]>252)w.push(q);if(w.length<a.length/4*.008)return{data:i};for(const q of w)a[q]=a[q+1]=a[q+2]=a[q+3]=0;return{data:await createImageBitmap(d)}});
+const wms=(u,l)=>u+`SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=${l}&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&WIDTH=256&HEIGHT=256&FORMAT=image/png&TRANSPARENT=TRUE`;
+window.AIR=[['eox','https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg',0,14,-180,-80,180,84,'EOxCloudless (modified Copernicus Sentinel data 2016), CC BY 4.0'],
+ ['us','https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}',9,16,-125,24.4,-66.9,49.4,'USGS'],
+ ['fr','https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&FORMAT=image/jpeg&TILEMATRIXSET=PM&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}',12,18,-5,42.4,7.5,50.2,'IGN, Licence Ouverte'],
+ ['nl','https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0/Actueel_orthoHR/EPSG:3857/{z}/{x}/{y}.jpeg',12,18,3.3,51.2,6.9,53.5,'PDOK, CC BY 4.0'],
+ ['at','https://mapsneu.wien.gv.at/basemap/bmaporthofoto30cm/normal/google3857/{z}/{y}/{x}.jpeg',12,18,9.5,46.4,17.1,49,'basemap.at, CC BY 4.0'],
+ ['by',wms('https://geoservices.bayern.de/od/wms/dop/v1/dop20?','by_dop20c'),13,19,8.9,47.2,13.9,50.6,'Bayerische Vermessungsverwaltung, CC BY 4.0'],
+ ['he',wms('https://www.gds-srv.hessen.de/cgi-bin/lika-services/ogc-free-images.ows?','he_dop20_rgb'),15,19,7.7,49.3,10.3,51.7,'Hessian survey office (HVBG)'],
+ ['th',wms('https://www.geoproxy.geoportal-th.de/geoproxy/services/DOP?','th_dop'),13,19,9.8,50.2,12.7,51.7,'© GDI-Th, CC BY 4.0'],
+ ['sn',wms('https://geodienste.sachsen.de/wms_geosn_dop-rgb/guest?','sn_dop_020'),13,19,11.8,50.1,15.1,51.7,'GeoSN, dl-de/by-2-0'],
+ ['bb',wms('https://isk.geobasis-bb.de/mapproxy/dop20c/service/wms?','bebb_dop20c'),13,19,11.2,51.3,14.8,53.6,'© GeoBasis-DE/LGB and © Geoportal Berlin, dl-de/by-2-0'],
+ ['mv',wms('https://www.geodaten-mv.de/dienste/adv_dop?','mv_dop'),13,19,10.5,53.1,14.5,54.7,'© GeoBasis-DE/M-V, CC BY 4.0']];
 window.Basemap={style:()=>({version:8,sources:{osm:{type:'vector',tiles:['fam://{z}/{x}/{y}'],minzoom:0,maxzoom:13},...Object.fromEntries(relief.map(s=>[s[0],{type:'image',url:'pic://'+s[0],coordinates:[[s[2],s[3]],[s[4],s[3]],[s[4],s[1]],[s[2],s[1]]]}]))},
  layers:[{id:'bg',type:'background',paint:{'background-color':'#9cc4c4'}},
  {...V,id:'earth',type:'fill','source-layer':'earth',filter:is('Polygon'),paint:{'fill-color':'#f1e9d2'}},

@@ -5,7 +5,7 @@ U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../site/inde
 with S() as p:
     b=p.chromium.launch(args=['--allow-file-access-from-files'])
     for w,h,t in((1440,860,False),(390,800,True)):
-        c=b.new_context(viewport={'width':w,'height':h},has_touch=t,is_mobile=t);g=c.new_page();e=[]
+        c=b.new_context(viewport={'width':w,'height':h},has_touch=t,is_mobile=t);g=c.new_page();e=[];net=[];g.on('request',lambda r:net.append(r.url) if r.url.startswith('http') else 0)
         g.on('pageerror',lambda x:e.append(str(x)[:160]));g.on('requestfailed',lambda r:e.append('missing '+r.url[-60:]) if r.url.startswith('file') and 'ABORT' not in str(r.failure) else 0)
         g.goto(U);g.wait_for_timeout(2500);ok=lambda n,v:print(w,'ok  ' if v else 'FAIL',n)
         g.evaluate("Tree.focus('4',10)");g.wait_for_timeout(300);x=g.evaluate("(()=>{const c=Tree.cell['4'],m=Tree.cam,r=document.getElementById('ring').getBoundingClientRect();return[r.width/2+(Math.cos(c.am)*c.rm-m.x)*m.s,r.height/2+(Math.sin(c.am)*c.rm-m.y)*m.s]})()")
@@ -55,6 +55,9 @@ with S() as p:
         g.click('#ptabs [data-t=land]');g.wait_for_timeout(300);ok('land listed',g.locator('#pbody [data-land]').count()==5)
         for q in g.evaluate('ATLAS.land.groups.map(g=>g.id)'):g.evaluate(f"Places.land('{q}')");g.wait_for_timeout(1900);ok('old map of '+q,g.evaluate("Places.map.getStyle().layers.filter(l=>l.id.startsWith('o-')).length>1&&Places.map.queryRenderedFeatures({layers:['plot-f']}).length>0"))
         g.evaluate("(()=>{const r=document.getElementById('swipe');r.value=30;r.dispatchEvent(new Event('input',{bubbles:true}))})()");g.wait_for_timeout(200);ok('fade between then and now',g.evaluate("Places.map.getStyle().layers.some(l=>l.id.startsWith('o-')&&l.paint['raster-opacity']===.3)"))
+        for q in('zebaoth','wallen'):g.evaluate(f"Places.spot('{q}')");g.wait_for_timeout(1900);ok('old map of the mill '+q,g.evaluate("['o-air-','o-survey-'].every(p=>Places.map.getStyle().layers.some(l=>l.id==p+'"+q+"'))") and g.locator('#swipe').count()==1)
+        # the photos come from the internet, so stand in for them here: ask only once it is on, and put the map back after
+        ok('nothing from the internet until asked '+str(net[:2]),not net);ask=[];web=lambda u:u.startswith('https');c.route(web,lambda r:(ask.append(r.request.url),r.abort()));n=g.evaluate("Places.map.getStyle().layers.length");g.click('#sat');g.wait_for_timeout(700);ok('satellite asks for photos, and says so when they fail',len(ask)>0 and 'internet' in g.inner_text('#matt'));g.click('#sat');g.wait_for_timeout(200);ok('back to the map',g.evaluate("Places.map.getStyle().layers.filter(l=>l.id.startsWith('s-')).every(l=>l.layout.visibility==='none')") and 'OpenStreetMap' in g.inner_text('#matt'));c.unroute(web);e[:]=[x for x in e if 'ERR_FAILED' not in x]
         g.click('#pbody [data-bk]');g.click('#play');g.wait_for_timeout(2500);y=int(g.inner_text('#yr'));ok('play moves on',1510<y<1853);g.click('#play')
         g.click('#tabs [data-v=book]');g.wait_for_timeout(500);ok('book chapters',g.locator('.ch').count()==22);g.locator('.fn').first.click();g.wait_for_timeout(200);ok('footnote',g.locator('#fnp').is_visible());g.locator('.ch figure button').first.click();g.wait_for_timeout(500);ok('book picture opens',g.locator('#view').is_visible());g.keyboard.press('Escape')
         g.click('#find');g.fill('#q','drevs');g.wait_for_timeout(200);ok('search',g.locator('#res button').count()>0);g.keyboard.press('Escape');g.click('#brand');g.click('#menu [data-n=claims]');g.wait_for_timeout(400);ok('notes',g.locator('#cbars li').count()==9)
