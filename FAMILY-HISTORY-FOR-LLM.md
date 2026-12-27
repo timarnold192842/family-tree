@@ -43,7 +43,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 
 ### Tim's side, generation 2
 
-- **4. Norman John Arnold** (Tim's grandfather; 1931–2014; documented; LINK PROVEN (checked by a person)). Born in Bay City, Michigan, on September 10, 1931. He played for Valparaiso's unbeaten 1950 football team, and baseball too, served in the Army, and became controller of Dow Pacific in Hong Kong.
+- **4. Norman John Arnold** (Tim's grandfather; 1931–2014; documented; LINK PROVEN (checked by a person)). Born in Bay City, Michigan, on September 10, 1931. He played for Valparaiso's 1950 football team, unbeaten until its bowl game, and baseball too, served in the Army, and became controller of Dow Pacific in Hong Kong.
   - Buried (probable): Eternal Shepherd Lutheran Church columbarium, Seneca, South Carolina, United States. Source: Norman Arnold obituary (2014)
   - Why that grade: Tim knew them, and Norman's obituary names Kevin as his son.
   - Exact dates: Sep 10, 1931 to Nov 23, 2014
@@ -287,14 +287,14 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Sources: Michigan death certificate: Caroline Draves, 1914 <https://michigan.access.preservica.com/uncategorized/IO_6d4d6460-e6eb-4b00-8ba6-5a144bb0d42e/>; Michigan death certificate: Bertha Draves Kussro, 1941 <https://michigan.access.preservica.com/uncategorized/IO_14292b43-f1ad-477d-8a92-fc5bdf93fb69/>; 1910 U.S. census, Beaver Township, Bay County, Michigan, families 91 and 92 <https://archive.org/details/13thcensus1910po636unit>; 1900 U.S. census, Beaver Township, Bay County, Michigan, family 152 (T623) <https://archive.org/details/12thcensusofpopu701unit/page/n620/mode/1up>
   - Records cited on Ancestry: 1880 United States Federal Census; 1900 United States Federal Census; Find a Grave index; Michigan, County Marriage Records, 1822-1940; Michigan, Death Records, 1867-1950; Michigan, Death Records, 1897-1920; Michigan, Marriage Records, 1867-1952
 - **38. August Christian Christlieb Pommerening** (Tim's great-great-great-grandfather; 1824–1914; partly documented; LINK UNRESOLVED). Father of Matilda. The tree says he was born in the village of Grünwald in Pomerania, then part of Prussia, and died in Midland, Michigan, at 89. In 1900 he and his wife, called Minnie, lived with their son Edward in Homer Township, Midland County. Matilda was probably not their daughter.
-  - Why that grade: The online tree gives this link, but it's probably wrong. August and Minnie came in 1874, by the 1900 census, and in 1880 their Matilda was 17. Ours would have been 12 then, and she told three censuses she came in 1887 or later.
+  - Why that grade: The online tree gives this link, but it's probably wrong. A Matilda Pomerening was 17 in 1880, in Ecorse. Ours would have been 12, and she told three censuses she came in 1887 or later. An August and Minnie Pomaranky, in Homer in 1900, had come in 1874. They may be the same couple as in Ecorse, but the wife's name and age don't match.
   - What would settle it: Herman Draves and Matilda's marriage record, Bay County, about 1894, naming her parents.
   - Exact dates: Dec 13, 1824 to Jun 8, 1914
   - Tree entries (unchecked): BIRT 13 Dez 1824 Grunwald Pommern, Prussia; BAPM 1824 Gramenz, Pommern, Preußen; RESI 1880 Ecorse, Wayne, Michigan, USA; RESI 1910 Homer, Midland, Michigan, USA; DEAT 8 Jun 1914 Midland, Midland, Michigan, USA
   - Sources: 1880 U.S. census, Ecorse, Wayne County, Michigan, family 331 <https://archive.org/details/10thcensus0609unit>; 1900 U.S. census, Homer Township, Midland County, Michigan (T623, roll 732) <https://archive.org/details/12thcensusofpopu732unit/page/n94/mode/1up>
   - Records cited on Ancestry: 1880 United States Federal Census; 1910 United States Federal Census; Germany, Select Births and Baptisms, 1558-1898; Pomerania, Germany, Parish Register Transcripts, 1544-1883; U.S., Evangelical Lutheran Church of America, Records, 1875-1940
 - **39. Wilhelmine Mueller** (Tim's great-great-great-grandmother; 1824–1918; partly documented; LINK UNRESOLVED). Mother of Matilda. A photo in the tree gives her maiden name as Mueller. In 1900 she was called Minnie, and all six of her children were living.
-  - Why that grade: The online tree gives this link, but it's probably wrong. August and Minnie came in 1874, by the 1900 census, and in 1880 their Matilda was 17. Ours would have been 12 then, and she told three censuses she came in 1887 or later.
+  - Why that grade: The online tree gives this link, but it's probably wrong. A Matilda Pomerening was 17 in 1880, in Ecorse. Ours would have been 12, and she told three censuses she came in 1887 or later. An August and Minnie Pomaranky, in Homer in 1900, had come in 1874. They may be the same couple as in Ecorse, but the wife's name and age don't match.
   - What would settle it: Herman Draves and Matilda's marriage record, Bay County, about 1894, naming her parents.
   - Exact dates: Dec 1, 1824 to Sep 16, 1918
   - Tree entries (unchecked): BIRT 01 Dec 1824 Stuttgart, Württemberg, Germany; BAPM 12 Dec 1824 Württemberg, Deutschland; RESI 1870 New York Ward 5 District 5, New York, New York, USA; RESI 1880 Ecorse, Wayne, Michigan, USA; RESI 1910 Homer, Midland, Michigan, USA; DEAT 16 Sep 1918 Midland, Midland, Michigan, USA
@@ -640,7 +640,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: We think this is the right family, but the generation is not settled. Marriage book, Neuendettelsau, 1828, no. 1: Georg Michael Meyer and Anna Barbara Blümlein names him as Kunigunda's father.
   - What would settle it: A birth or baptism entry, or a death record that names the parents.
   - Sources: Marriage book, Neuendettelsau, 1828, no. 1: Georg Michael Meyer and Anna Barbara Blümlein <https://www.archion.de/de/viewer/churchRegister/290818>
-- **140. Andreas Gerhäuser** (Tim's 5x great-grandfather; dates not recorded; tree only; LINK POSSIBLE). Perhaps the father of Georg Andreas. A John Gerhauser, born on March 21, 1836, had a father called Andrew, by his death certificate. He was probably the 16-year-old John who sailed with Georg Andreas in 1853, and probably his brother. No page says so. They could have been uncle and nephew, or cousins.
+- **140. Andreas Gerhäuser** (Tim's 5x great-grandfather; dates not recorded; tree only; LINK POSSIBLE). Perhaps the father of Georg Andreas. A John Gerhauser, born on March 21, 1836, had a father called Andrew, by his 1921 death certificate. The undertaker gave the details, for a man who died in the county home. He was probably the 16-year-old John who sailed with Georg Andreas in 1853, and probably his brother. No page says so. They could have been uncle and nephew, or cousins.
   - Why that grade: John Gerhauser's 1921 death certificate names his father as Andrew. John and Georg Andreas seem to have come on the same ship, and they farmed near each other. Nothing says they were brothers.
   - What would settle it: The baptisms of Georg Andreas, about 1826, and Johann Georg, March 21, 1836, in the Ansbach church registers on Ancestry.
   - Sources: 1900 U.S. census, Kochville Township, Saginaw County, Michigan, family 150 (T623, roll 739) <https://archive.org/details/12thcensusofpopu739unit/page/n551/mode/1up>
@@ -1136,7 +1136,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - What would settle it: The will, AP/O/367, at Kresen Kernow in Cornwall.
   - Tree entries (unchecked): BIRT 1667 St Enoder, Cornwall, England.; DEAT 1705
   - Sources: Cornwall OPC Database, transcripts of parish registers <https://www.cornwall-opc-database.org/>; Wills at St Dennis, St Enoder and St Stephen, 1707 to 1829: summaries <https://www.cornwall-opc-database.org/search-database/wills-transcriptions/>
-- **3072. Simon Undeutsch** (Tim's 9x great-grandfather; 1623–1683; partly documented; LINK PROBABLE). A miller at Unterreichenau, named as the mill's owner in 1681 and 1683. A local historian gives his death as March 29, 1683. As a boy he had a guardian, after his father, Gall, died in the war. In 1653 he bought out his nephew's share of a small family field.
+- **3072. Simon Undeutsch** (Tim's 9x great-grandfather; 1623–1683; partly documented; LINK PROBABLE). A miller at Unterreichenau, named as the mill's owner in 1681 and 1683. A local historian gives his death as March 29, 1683. He was very likely the Simon who as a boy had a guardian, after his father, Gall, died in the war. In 1653 he bought out his nephew's share of a small family field.
   - Why that grade: Caspar's deed says he bought the mill from his brother Simon, and that their father had owned it before. It doesn't give the father's first name. Tax records name a Simon as owner in 1681 and 1683, and he was very likely Gall's son. The only other Undeutsch miller there, a Caspar, had died by 1678 and had no son Simon. In 1660 Simon was a miller, and Hans Undeutsch, the town miller, was his brother.
   - What would settle it: Caspar's baptism at Pausa, March 8, 1662, naming both parents.
   - Tree entries (unchecked): BIRT 12.05.1623 Pausa-Unterreichenau, Vogtland, Sachsen; DEAT 29.03.1682
@@ -1344,7 +1344,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - What would settle it: 
   - Sources: Pausa town book no. 002: the heirs of Mayor Hans Nagler, about 1608 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat>
 - **49258. Caspar Seusel** (Tim's 13x great-grandfather; living 1588; documented; LINK PROVEN (not yet checked by a person)). Father of Lorenz Nagler's wife. He was a councilman of Pausa, and in 1574 a warden of the town's common chest. In 1585 he sold his house to his son-in-law, Lorenz.
-  - Why that grade: In 1588 the Pausa town book calls Lorenz Nagler his son-in-law, three times.
+  - Why that grade: In 1588 the Pausa town book calls Lorenz Nagler his son-in-law, three times. That this daughter was called Anna comes only from the online tree.
   - What would settle it: 
   - Sources: Pausa town book no. 001: Lorenz Nagler, son-in-law of Caspar Seusel, 1588 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat>; Pausa town book no. 001: Mayor Hans Seusel and his son Caspar, 1574 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat>
 
@@ -1354,7 +1354,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: Hans paid 17 groschen, 3 pennies and a heller in 1506. Jorg paid 17½ in 1541. It looks like the same farm, passed down. A rent list doesn't say who was whose son. He could be an uncle or a grandfather.
   - What would settle it: The rent accounts of Pausa between 1506 and 1541, in the state archives.
   - Sources: Curt von Raab, Das Amt Pausa … und das Erbbuch vom Jahre 1506 (Plauen, 1903), page 104: Unterreichenau in the rent book of 1506 <https://zs.thulb.uni-jena.de/rsc/viewer/jportal_derivate_00210893/Beilage_Mitteilungen_Plauen_1903_16_0107.tif>; Curt von Raab, Das Amt Pausa … und das Erbbuch vom Jahre 1506 (Plauen, 1903), pages 79 and 80: rents at Unterreichenau, 1541 <https://zs.thulb.uni-jena.de/rsc/viewer/jportal_derivate_00210893/Beilage_Mitteilungen_Plauen_1903_16_0084.tif>
-- **98516. Hans Seusel** (Tim's 14x great-grandfather; living 1574; documented; LINK PROVEN (not yet checked by a person)). Father of Caspar. He was mayor of Pausa in 1574, when he and Caspar traded fields.
+- **98516. Hans Seusel** (Tim's 14x great-grandfather; living 1574; documented; LINK PROVEN (not yet checked by a person)). Father of Caspar. He was mayor of Pausa in 1574, when he and Caspar traded fields. By September 1587 he was dead, and Caspar was paying a stepmother, Katharina, what he had left her.
   - Why that grade: The Pausa town book of 1574 calls Caspar Seusel "his son." We take him to be the Caspar who sold his house in 1585.
   - What would settle it: 
   - Sources: Pausa town book no. 001: Mayor Hans Seusel and his son Caspar, 1574 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat>
@@ -2412,7 +2412,7 @@ Source: A typed copy of the will of Robert Grigg, 1819
 
 ### 1831: Franz Ulmicher's year
 
-Franz Ulmicher was a carpenter in Fulda. In January 1831 he had a wife, Margaretha, a daughter of nine and a baby of one and a half, at least one more child, and a father still living.
+Franz Ulmicher was a carpenter in Fulda. In January 1831 he had a wife, Margaretha, five children from 11 down to a baby of one and a half, and a father still living.
 
 Margaretha died on February 26. The baby, Elisabeth, died on April 12. His father, Johann Adam, died on June 12. On July 5 Franz married again.
 
@@ -2420,7 +2420,7 @@ The parish family book sets it all out on one page in a small, even hand. It giv
 
 It may look quick. Franz had a trade to work at and children at home, and nobody left to mind them that we know of.
 
-The nine-year-old was Maria Anna. Fifteen years later, when she married a day laborer named Simon Reiz, Franz stood beside her as a witness. He died in August 1860.
+One of the older children, Maria Anna, was nine. Fifteen years later, when she married a day laborer named Simon Reiz, Franz stood beside her as a witness. He died in August 1860.
 
 Source: Family book of Fulda cathedral parish, begun in 1854 from older books
 
@@ -2457,7 +2457,7 @@ In 1830 Andrew Countryman was living in the hills of Habersham County, Georgia. 
 
 In 1850 she has a name: Mary, 35, born in South Carolina, living with Andrew and Polly, who were in their sixties. The clerk wrote "Deaf & Dumb" at the edge of the page. In 1860 Polly is gone. Andrew, 74, was still farming, and a deaf woman of 47 was still with him.
 
-She was very likely their daughter. In 1850 a boy of 17 lived there as well. That was John F. Countryman, an ancestor of Kelly's. Mary was his aunt or his sister.
+She was very likely their daughter. In 1850 a boy of 17 lived there as well. That was John F. Countryman, an ancestor of Kelly's. Mary was probably his aunt or his sister. The census doesn't say, and she was old enough to be his mother.
 
 Source: Censuses of 1830 to 1860. For 1830 we have only an index
 
@@ -2578,7 +2578,7 @@ Powell said the men told him it was about a woman. He didn't deny knowing her. O
 
 Two men, W. P. H. and G. W. M. Tatum, were held for trial on bonds of $2,500 each. We don't know how it ended.
 
-The lawyers also tried to add a charge for the whipping of William Stephens, a Black man of Dade County, in 1871. The commissioner wouldn't allow it.
+The government's lawyer also tried to add a charge for the whipping of William Stephens, a Black man of Dade County, in 1871. The commissioner wouldn't allow it.
 
 Severe Powell was probably Pete S. Powell, Kelly's ancestor. The name, the county and the years fit, but the paper doesn't give his age or name a wife.
 
@@ -2658,7 +2658,7 @@ Maria Anna died on December 18, of meningitis. She was 36, and the baby was not 
 
 All three are in the same parish book, with the same house number each time. It had taken sixteen weeks.
 
-Their son Alexander was 15. He'd had a sister named Lioba, who would have been ten. We don't know who took the children in. Their grandmother on the Fischer side had died that May. Eight years later Alexander was an assistant brakeman in Frankfurt, and he signed his name in the marriage book. He was Jossy's grandfather.
+Their son Alexander was 15. He'd had a sister named Lioba, who would have been ten. We don't know who took the children in. Their grandmother on the Fischer side had died the May before, in 1883. Eight years later Alexander was an assistant brakeman in Frankfurt, and he signed his name in the marriage book. He was Jossy's grandfather.
 
 Source: Deaths in Fulda cathedral parish, 1883 and 1884, and the marriage of 1892
 
@@ -3273,7 +3273,7 @@ His father's old place is partly houses now. A street loops through the south ha
 
 [[4|Norman Arnold]] was a farmer's great-grandson who could play football. It got him a scholarship to Valparaiso University, in Indiana, and in 1950 his team went through the regular season without losing a game. They earned a trip to the Cigar Bowl in Tampa on New Year's Day. They lost it, 47 to 14. The whole team is in the university's Hall of Fame anyway.[^valpo]
 
-!1950-valparaiso-norman-arnold-halfback||Norman in the fall of 1950, the unbeaten season, from the college yearbook.
+!1950-valparaiso-norman-arnold-halfback||Norman in the fall of 1950, when the team was unbeaten until its bowl game. From the college yearbook.
 
 !1960-valparaiso-university-postcard||The campus at Valparaiso on an old postcard.
 
@@ -4541,7 +4541,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
   - English: 21. Johann Gottlob Adolph Undeutsch, journeyman miller from Schkölen. Lutheran. Gottlob Undeutsch, former resident and mill workman here. 35 [years old]. Parents dead. Never married. Mrs. Marie Rosine Wilhelmine, divorced from the shoemaker Hopf, of Gera.
   - Not sure: The word for his father's work looks like Zeugarbeiter, someone who built and repaired the gears in a mill. The wedding was in Gera, and the Schkölen clerk didn't know the day.
 - `documents/1860-census-kolb-as-curbe.jpg` (Census, 1860; people 68, 69, 34): **Michael Curbe, very likely Kolb**. Michael "Curbe," a farmer of 40, is with Rachel, 36, and Thomas, 15. The families around them are the Kolbs' neighbors ten years later. Michael and Rachel both have a mark in the column for couples married within the year. Source: 1860 U.S. census, Bangor, Bay County, Michigan, family 434 (M653, roll 536) <https://archive.org/details/populationschedu536unit/page/n416/mode/1up> U.S. government record, public domain.
-  - Not sure: We think this is our family, but the name is written Curbe, and Michael's wife was usually Katherine or Kate.
+  - Not sure: We think this is our family, but the name is written Curbe, and Michael's wife was usually Katherine or Kate. Rachel is 36 where Kate should be about 41, and she and Thomas are from Baden, not Bavaria.
 - `documents/1860-slave-schedule-benjamin-slayton.jpg` (Census, 1860; people k108): **Six people enslaved by Benjamin F. Slayton**. The slave schedule has Benjamin F. Slayton as the owner of six Black people: a man of 60, a woman of 35, a boy of 9, a girl of 7, a boy of 5 and a boy of 3. None of their names are written down. Source: 1860 U.S. census, slave schedule, DeKalb County, Alabama, lines 21 to 26 <https://archive.org/details/populationschedu029unit/page/n352> U.S. government record, public domain.
 - `documents/1860-01-09-guardian-angeline-yarborough.jpg` (Guardianship, 1860-01-09; people k204, k205, k102): **A guardian for Angeline**. Henry's granddaughter Angeline was over 14 but still a minor in January 1860. The court made Andrew J. Jones her guardian. Her mother, Mary, had died by 1852. The clerk wrote her name as Ann here. Source: Letters of guardianship, Angeline Yarborough, Cass County, Georgia, January 9, 1860. Letters, page 54 <https://www.familysearch.org/ark:/61903/3:1:3QS7-L93R-63YL> Public record. Scan saved from FamilySearch by Tim.
 - `documents/1860-02-06-caveat-yarborough-will.jpg` (Court minutes, 1860-02-06; people k204, k205, k102): **The granddaughters go to court**. More than two years after Henry died, his granddaughters challenged his will. Angeline was still a minor, so Andrew J. Jones spoke for her. He was suing for his own wife as well, and she was probably Angeline's sister, Elizabeth. The case moved up to a higher court, and we don't know who won. The two sides had well-known lawyers. George and John had Warren Akin, who had just run for governor. The granddaughters had W. T. Wofford, who became a Confederate general. Source: Court of Ordinary minutes, Cass County, Georgia, January and February 1860, pages 172 and 173 <https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLX-RS3S-W> Public record. Scan saved from FamilySearch by Tim.
@@ -4620,7 +4620,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
   - Not sure: Our Stefan's mother was Susanna Schöller, and his ages put his birth between January and September 1870. That page still has to be found.
 - `documents/1871-12-16-klan-hearing-severe-powell.jpg` (Newspaper, 1871-12-16; people k52): **"The So-Called Ku-Klux Case"**. Severe Powell told the hearing that in September 1870 five men in disguise came to his house around midnight and said they were lost. They led him about 200 yards away and whipped him, "four or five licks." They ordered him to leave within 30 days. T. W. Sharrock admitted he was there, and said the order came from J. P. McKaig, the Klan's "Grand Cyclops." Source: The Atlanta Constitution, December 16, 1871, page 3 <https://archive.org/details/per_atlanta-constitution_1871-12-16_4_159/page/n2> Newspaper of 1871, public domain in the United States.
   - Not sure: Probably our Pete S. Powell. The paper gives no age and names no wife.
-- `documents/1871-12-17-klan-hearing-severe-powell.jpg` (Newspaper, 1871-12-17; people k52): **Two men held for whipping Severe Powell**. The second day. Sharrock named the five men: W. P. H. Tatum, G. W. M. Tatum, F. McKaig, a Mr. Gwinn and himself. McKaig said he gave the order himself, and called Powell a thief who had been in the Home Guards, tied to the Federal army. Powell said the men told him it was over a woman, and that McKaig, one of the men who whipped him, had been at her house too. The two Tatums were bound over on $2,500 each. Source: The Atlanta Constitution, December 17, 1871, page 3 <https://archive.org/details/per_atlanta-constitution_1871-12-17_4_160/page/n2> Newspaper of 1871, public domain in the United States.
+- `documents/1871-12-17-klan-hearing-severe-powell.jpg` (Newspaper, 1871-12-17; people k52): **Two men held for whipping Severe Powell**. The second day. Sharrock named the five men: W. P. H. Tatum, G. W. M. Tatum, F. McKaig, a Mr. Gwinn and himself. J. P. McKaig, the Klan's leader there, said he gave the order himself. He called Powell a thief who had been in the Home Guards, tied to the Federal army. Powell said the men told him it was over a woman, and that the other McKaig, one of the men who whipped him, had been at her house too. The two Tatums were bound over on $2,500 each. Source: The Atlanta Constitution, December 17, 1871, page 3 <https://archive.org/details/per_atlanta-constitution_1871-12-17_4_160/page/n2> Newspaper of 1871, public domain in the United States.
   - Not sure: Probably our Pete S. Powell. The paper gives no age and names no wife.
 - `documents/1872-09-02-parrott-v-yarbrough.jpg` (Court minutes, 1872-09-02; people k102, k204): **The three brothers in court**. Judge Josiah R. Parrott sued George, Henry and John Yarbrough. He died in June 1872, and in September the court let his widow, Mary M. Parrott, carry on the case in his place. The minutes don't say what the suit was about, only that it was a complaint, which usually meant a debt. It's the last record we have of the three brothers together. Source: Bartow Superior Court minutes, September term 1872, pages 406 and 407 <https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSR1-Y34W-K> Public record. Scan saved from FamilySearch by Tim.
   - Not sure: We don't know how it ended. Later volumes may have the judgment.
@@ -5124,7 +5124,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
   - Not sure: We kept only the right half of the photo. The left half is a close view of a stranger.
 - `documents/1959-09-04-death-certificate-william-werstler.jpg` (Death certificate, 1959-09-04; people h12, h13, h24): **Father: Anton Werstler**. William J. Werstler, florist, died at St. Mary's Hospital in Tucson on September 4, 1959, aged 62, of a stroke, two days after a clot in his brain. He had had diabetes for 25 years, and an ulcer had been bleeding for those last two days. He was born on August 20, 1897, in Austria. His father was Anton Werstler. Edna gave the facts and didn't know his mother's maiden name. He was taken home to Champaign for burial. Source: Certificate of death of William J. Werstler, Pima County, Arizona, state file no. 7193, 1959. Arizona State Department of Health  Public record. Digital image supplied by the family.
   - Not sure: His Social Security number is blacked out.
-- `documents/1960-valparaiso-university-postcard.jpg` (Postcard, c. 1960; picture of a place, not a relative): **Valparaiso University campus**. This is the Indiana university where Norman Arnold went on a football scholarship. He played on the unbeaten 1950 team and graduated in 1953, a few years before the date given for this card. Source: L. L. Cook Company postcard N444, collection of Steven R. Shook (Flickr, via Wikimedia Commons) <https://commons.wikimedia.org/wiki/File:Valparaiso_University,_circa_1960_-_Valparaiso,_Indiana_(4199491429).jpg> CC BY 2.0, Steve Shook (as stated on Wikimedia Commons)
+- `documents/1960-valparaiso-university-postcard.jpg` (Postcard, c. 1960; picture of a place, not a relative): **Valparaiso University campus**. This is the Indiana university where Norman Arnold went on a football scholarship. He played on the 1950 team, unbeaten until its bowl game, and graduated in 1953, a few years before the date given for this card. Source: L. L. Cook Company postcard N444, collection of Steven R. Shook (Flickr, via Wikimedia Commons) <https://commons.wikimedia.org/wiki/File:Valparaiso_University,_circa_1960_-_Valparaiso,_Indiana_(4199491429).jpg> CC BY 2.0, Steve Shook (as stated on Wikimedia Commons)
   - Not sure: The licence was given by the card's owner, not its publisher, L. L. Cook. The date is the owner's estimate.
 - `documents/1966-11-24-death-certificate-beulah-mccartney.jpg` (Death certificate, 1966-11-24; people h40): **James's sister Beulah**. Beulah Avis McCartney, a widow of 74, died at Odessa, Texas, on November 24, 1966, at a place called Deering's. She had been in Odessa 11 months. The cause was hardening of the arteries in the brain, which she had had for a year. She was born at Bandera on December 13, 1891, and is the Bula of the 1900 census. Her daughter gave her parents as David S. Smith and Sarah Wedgworth. Source: Certificate of death of Beulah Avis McCartney, Ector County, Texas, no. 79806, 1966. Texas Department of Health  Public record. Digital image from FamilySearch, supplied by the family.
   - Not sure: Every other record has him as Solomon or S. D. He may have been Solomon David. Her Social Security number is blacked out.
@@ -5179,7 +5179,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
   - Not sure: The page has no birth date or address. We match it to Bob by his full name, his county and his wife's name.
 - `documents/sodrarada-old-church.jpg` (Picture of the time, undated, before the fire of 2001; picture of a place, not a relative): **Södra Råda old church**. The medieval timber church from the southwest. Source: Södra Råda old church, Sven Brandel, Swedish National Heritage Board, undated, before the fire of 2001 <https://commons.wikimedia.org/wiki/File:S%C3%B6dra_R%C3%A5da_gamla_kyrka_-_KMB_-_16000200147999.jpg> Public domain in Sweden (PD-Sweden-photo, as stated on Wikimedia Commons)
 - `documents/stdennis-1847-church.jpg` (Picture of the time, 2005-09-17; picture of a place, not a relative): **St Dennis parish church**. The church today, with the old granite tower and the wide roof line of 1847, rebuilt after the 1985 fire. Source: St Dennis parish church, Tony Atkin, 2005-09-17 <https://commons.wikimedia.org/wiki/File:St_Dennis_Parish_Church_-_geograph.org.uk_-_54639.jpg> CC BY-SA 2.0. Credit: Tony Atkin / St Dennis Parish Church / CC BY-SA 2.0
-- `documents/2019-unterreichenau-obere-muehle.jpg` (Photograph, 2019; picture of a place, not a relative): **The upper mill at Unterreichenau today**. The Obere Mühle at Unterreichenau, Mühlenweg 1, in 2019. It is also called the Oertelsmühle. An Undeutsch, probably Gall, bought a mill here around 1614. These buildings are much later. Source: Lysippos, Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Pausa,_Unterreichenau,_Obere_Muehle_-_saxony.jpg> CC BY-SA 4.0 (or earlier versions, or GFDL). Credit Lysippos
+- `documents/2019-unterreichenau-obere-muehle.jpg` (Photograph, 2019; picture of a place, not a relative): **The upper mill at Unterreichenau today**. The Obere Mühle at Unterreichenau, Mühlenweg 1, in 2019. It is also called the Oertelsmühle. An Undeutsch, probably Gall, may have bought a mill in this village around 1614. The mill our line owned later, the Zebaothsmühle, is a different one. These buildings are much later. Source: Lysippos, Wikimedia Commons <https://commons.wikimedia.org/wiki/File:Pausa,_Unterreichenau,_Obere_Muehle_-_saxony.jpg> CC BY-SA 4.0 (or earlier versions, or GFDL). Credit Lysippos
 - `documents/leuna-1921.jpg` (Picture of the time, July 15, 2026; picture of a place, not a relative): **Memorial to the dead of March 1921, Göhlitzsch churchyard**. A stone in Wilhelm's own village. The plaque names Karl Zillmann and two unknown men. Source: Memorial to the dead of March 1921, Göhlitzsch churchyard, Catatine (Wikimedia Commons), July 15, 2026 <https://commons.wikimedia.org/wiki/File:G%C3%B6hlitzsch,_Friedhof_02_M%C3%A4rzgefallene_1921.jpg> CC0
 
 ## Branches of the Ancestry tree we do not accept

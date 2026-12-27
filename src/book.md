@@ -149,7 +149,7 @@ His father's old place is partly houses now. A street loops through the south ha
 
 [[4|Norman Arnold]] was a farmer's great-grandson who could play football. It got him a scholarship to Valparaiso University, in Indiana, and in 1950 his team went through the regular season without losing a game. They earned a trip to the Cigar Bowl in Tampa on New Year's Day. They lost it, 47 to 14. The whole team is in the university's Hall of Fame anyway.[^valpo]
 
-!1950-valparaiso-norman-arnold-halfback||Norman in the fall of 1950, the unbeaten season, from the college yearbook.
+!1950-valparaiso-norman-arnold-halfback||Norman in the fall of 1950, when the team was unbeaten until its bowl game. From the college yearbook.
 
 !1960-valparaiso-university-postcard||The campus at Valparaiso on an old postcard.
 

@@ -31,8 +31,8 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 ## From the keystone run
 
 - [x] **Q17. Pausa town book no. 004, folio 143 (first read as 193), October 1, 1656:** read in full. A Caspar Undeutsch lends 6 thaler to Maria, Michael Lahren's daughter, of Elsterberg. No kin named. He was probably Gall's son, Simon's brother. Our Caspar was baptized in 1662.
-- [ ] **Q18. Kochville, 1880 census:** Andreas Gerhäuser's house, which states how people were related.
-- [ ] **Q19. Löhe's Kirchliche Mittheilungen, 1851 to 1853,** page images on the Internet Archive, for the home villages of the Frankenlust settlers.
+- [x] **Q18. Kochville, 1880 census:** Andreas Gerhäuser's house, which states how people were related.
+- [x] **Q19. Löhe's Kirchliche Mittheilungen, 1851 to 1853,** page images on the Internet Archive, for the home villages of the Frankenlust settlers.
 - [ ] **Q20. Oelsnitz book no. 397 (Raschau, 1683 to 1732)** for an Abraham Eisenschmidt at the Steinmühle. Saxon State Archive, slowly.
 - [ ] **Q21. The Klan case, United States against Tatum, 1872:** how did it end? The Atlanta Constitution on the Internet Archive.
 
@@ -40,7 +40,7 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 
 Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 and 1880, seven stories (six are up). Q14 follows Q20, because both use the Saxon archive.
 
-- [ ] **Q22. Second look at last night's work.** Every link, caption and story added on December 26 and 27, against its scan, by a reader who didn't write it. No websites.
+- [x] **Q22. Second look at last night's work.** Every link, caption and story added on December 26 and 27, against its scan, by a reader who didn't write it. No websites.
 - [ ] **Q23. Bay County arrivals.** August Draves (36), Caroline Rezek (37), Michael Zoellman and Susanna Maschke (42, 43), Frederick Kleinert (46), Sophia Arndt (41). The 1870 to 1910 censuses on film: arrival years, parents or in-laws in the house, neighbors from the same village. Who were Matilda's people, if not the Pomerenings?
 - [ ] **Q24. The Countrymans, Crows and Poseys.** John F. Countryman (k100) in 1880: alive elsewhere? Peter Crow's house in Rabun County, 1850. Posey, Yarbrough and Crow in Cass County, 1840. John T. Posey (k98) before Georgia.
 - [ ] **Q25. The Slatons and Powells.** Benjamin Slaton's neighbors Stephen and William, and Elisha Slaton in 1820 and 1830. Lewis Powell in 1830 and 1840. Newton Powell, who lived two doors from Sevier in 1870, as a boy. Jackson County, Alabama, 1850.
