@@ -1,0 +1,115 @@
+[
+ {
+  "child": "Etta Bailey, born Lee (sister of k24)",
+  "parent": "John W. Lee (k48)",
+  "role": "father",
+  "dates": "she 29, he 68 and widowed, January 1920",
+  "place": "Wolf Pen, Bartow County, Georgia",
+  "source": "1920 U.S. census, Bartow County, Georgia, ED 15, sheet 6A, lines 32 to 37; NARA T625 reel 235",
+  "url": "https://archive.org/details/14thcensusofpopu235unit/page/n137",
+  "image": "1920-bartow-ga-census-john-w-lee-with-daughter-etta-bailey.jpg",
+  "crop": "1920-bartow-ga-census-john-w-lee-with-daughter-etta-bailey-crop.jpg",
+  "card": "1920-bartow-ga-index-card-john-w-lee.jpg",
+  "words": "Bailey Etta, Head ... Lee John W., Father, M, W, 68, Wd, South Carolina, South Carolina, South Carolina",
+  "translation": "",
+  "matches": [
+   "Etta, daughter of John and Celia, in 1900",
+   "Wolf Pen",
+   "can't read or write",
+   "widowed, as on the 1922 death certificate"
+  ],
+  "rival": "William E. Lee, 76, also born South Carolina, in the same county. The first name and children differ.",
+  "grade_suggested": "proven",
+  "why": "The page names both and says 'Father'. That Etta Bailey is the Etta Lee of 1900 rests on age, place and John's details, so call that step very probable until her death certificate is seen. New for k48: both his parents born in South Carolina, against Georgia in 1900."
+ },
+ {
+  "child": "Albert C. Lee, born about 1909",
+  "parent": "John W. Lee (k48)",
+  "role": "father",
+  "dates": "10 in January 1920",
+  "place": "Wolf Pen, Bartow County, Georgia",
+  "source": "1920 U.S. census, Bartow County, Georgia, ED 15, sheet 6B, lines 61 to 65; NARA T625 reel 235",
+  "url": "https://archive.org/details/14thcensusofpopu235unit/page/n138",
+  "image": "1920-bartow-ga-census-grady-lee-and-brother-albert.jpg",
+  "crop": "1920-bartow-ga-census-grady-lee-and-brother-albert-crop.jpg",
+  "card": "1920-bartow-ga-index-card-albert-lee.jpg",
+  "words": "Lee Grady V., Head, 24 ... Lee Albert C., Brother, M, W, 10, S, Georgia, South Carolina, Georgia",
+  "translation": "",
+  "matches": [
+   "Grady V. Lee",
+   "Wolf Pen",
+   "father born South Carolina",
+   "Homer's 1985 obituary names a brother Albert"
+  ],
+  "rival": "Another Albert Lee of Rockmart.",
+  "grade_suggested": "probable",
+  "why": "The page says he is Grady's brother, not whose son. Celia died in 1901, so his mother was someone else, perhaps Fannie. He wasn't found in 1910."
+ },
+ {
+  "child": "k101 Margaret Crow",
+  "parent": "Nancy Crow (k203)",
+  "role": "mother",
+  "dates": "Nancy 60 and widowed, June 1880",
+  "place": "851st district, Bartow County, Georgia",
+  "source": "1880 U.S. census, Bartow County, Georgia, ED 3, page 29, dwellings 182 and 183, lines 45 to 50; NARA T9 reel 134",
+  "url": "https://archive.org/details/10thcensusl0134unit/page/n53",
+  "image": "1880-bartow-ga-census-nancy-crow-next-to-eli.jpg",
+  "crop": "1880-bartow-ga-census-nancy-crow-next-to-eli-crop.jpg",
+  "card": "1880-bartow-ga-index-card-nancy-crow.jpg",
+  "words": "Crow E M 48 Farmer Georgia SC SC ... Crow Nancy W F 60 [widowed] Keeps House South Carolina SC SC; Ed 10 Grandson",
+  "translation": "",
+  "matches": [
+   "Eli M., 18 in 1850 and 48 in 1880",
+   "Nancy born South Carolina both times",
+   "Margaret Countryman in the same district, dwelling 224",
+   "Margaret's mother born South Carolina"
+  ],
+  "rival": "Nancy Crow, 45, born Georgia, Hall County: wrong age and birthplace. Nancy could still be an aunt.",
+  "grade_suggested": "probable",
+  "why": "Supports the link already on the tree. No page says Margaret was her daughter."
+ },
+ {
+  "child": "k48 John Lee",
+  "parent": "John Lee and Laura F., Oconee County, South Carolina (candidate A)",
+  "role": "father",
+  "dates": "John the elder born October 1831",
+  "place": "Center Township, Oconee County, South Carolina, 1900",
+  "source": "1900 U.S. census, Oconee County, South Carolina, ED 65, sheet 13A, line 1; and ED 66, sheet 6B, lines 67 to 73; NARA T623 reel 1537",
+  "url": "https://archive.org/details/12thcensusofpopu1537unit/page/n27",
+  "image": "1900-oconee-sc-census-john-j-lee-born-1856.jpg",
+  "crop": "1900-oconee-sc-census-john-j-lee-born-1856-crop.jpg",
+  "image2": "1900-oconee-sc-census-john-lee-born-1831-with-margaret-harris.jpg",
+  "crop2": "1900-oconee-sc-census-john-lee-born-1831-with-margaret-harris-crop.jpg",
+  "words": "Lee John J, Head, June 1856, 43, South Carolina ... Lee John, Father, Oct 1831, 68, wd",
+  "translation": "",
+  "matches": [
+   "John, 14 in 1870, is 43 in 1900",
+   "John, 49 in 1880, is 68 in 1900",
+   "M. Elizabeth, 19 in 1880, is Margaret E., 39 in 1900",
+   "same township"
+  ],
+  "rival": "No page says John J. is the elder John's son.",
+  "grade_suggested": "disproven",
+  "why": "The boy was very probably still in Oconee in 1900, when our John was in Bartow with Celia. It rules out the candidate; the link was never on the tree."
+ },
+ {
+  "child": "Benjamin Posey, born North Carolina about 1848",
+  "parent": "John T. Posey (k98)",
+  "role": "father",
+  "dates": "31 in June 1880",
+  "place": "Cassville, Bartow County, Georgia",
+  "source": "1880 U.S. census, Bartow County, Georgia, ED 8, page 14, dwelling 124, lines 41 to 45; NARA T9 reel 134",
+  "url": "https://archive.org/details/10thcensusl0134unit/page/n226",
+  "image": "1880-cassville-ga-census-benjamin-posey.jpg",
+  "crop": "1880-cassville-ga-census-benjamin-posey-crop.jpg",
+  "words": "Posey Benjamin, W, M, 31, Farmer, N C, N C, Ga",
+  "translation": "",
+  "matches": [
+   "Benj., 2, born N.C., in John's home in 1850",
+   "three pages from John T. in 1880"
+  ],
+  "rival": "Another Posey. The mother's birthplace, Georgia, doesn't match Susan.",
+  "grade_suggested": "possible",
+  "why": "Age, birthplace and nearness only. Useful because his death certificate could name both parents."
+ }
+]

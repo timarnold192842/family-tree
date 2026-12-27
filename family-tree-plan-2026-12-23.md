@@ -644,3 +644,14 @@ Links:
 - Add history for each ancestor's time and place, kept separate from what we know about the person.
 - Don't censor or hide anything. Give causes of death, suicides, jail, divorces and other hard facts exactly as the record states them. Never crop a record.
 - Social Security numbers are the one exception: black out the number, keep the rest.
+
+### December 27, 2026: the open ends
+
+Everything is in `research/runs/2026-12-27-open-ends/`. Start with `report.md`. The ten best pages for Tim are in `needs-tim-top.md`.
+
+- **Proven:** Anna Hase was Simon Undeutsch's mother (6145), and Rebecca Nagler was Johann Frotzscher's (12317).
+- **New people:** Fabian Düntzsch and Jacob Kemnitz (probable). Conrad Kemnitz, Anna Nagler and Elisha Slayton (possible).
+- **Homer Lee's brother Albert** is in the 1920 census with Grady, aged 10. Very likely a half-brother.
+- **Ruled out:** Veit Undeutsch as Jobst's father. The John Lee, 14, of Oconee County, South Carolina, in 1870. John T. Countryman of St. Clair County, Alabama, isn't our John F.
+- **A new tool:** the census name indexes for 1880 to 1920 are on the Internet Archive.
+- **Closed to us now:** the Cornwall parish database.

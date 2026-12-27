@@ -46,3 +46,5 @@ The list from last night still stands: `../2026-12-26-keystones/needs-tim.md`. N
 
 - **Ancestry, Georgia death certificates, Bartow County:** Etta Bailey and Mary K. Bailey (parents John Lee and Celia Posey?). Eli M. Crow, born about 1832 (his parents would be Margaret Countryman's too, if they were brother and sister). William E. Lee, born in South Carolina about 1843 (his parents may be John Lee's).
 - **Nancy Crow's estate, Bartow County, after 1880:** any heirs named Countryman would prove Margaret's mother.
+
+- **More on the Lees, Ancestry:** Homer Lee, 11, in 1910, any county. John Lee and Fannie's marriage, about 1906, and her death, 1910 to 1920. Benjamin Posey, born in North Carolina about 1849, Bartow County: his death certificate may name John T. Posey (k98). Josephine Crow, born about 1853: hers may name Peter Crow (k202).

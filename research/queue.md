@@ -52,3 +52,4 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - Every hour: Q12, Sweden. If the images come back, it goes to the front.
 - [ ] **Q31. Mühltroff no. 061, scans 130 to 170,** for Christoph Hadlich, and Borna's court books, about 1606 to 1630, for Christoph Undeutsch, town judge. His heirs may name his father.
 - [ ] **Q32. The census name indexes** (`soundex1880..` to `soundex1920..` on the Internet Archive) for every southern and Michigan family still missing a census.
+- [ ] **Q33. The rest of Bartow County, 1910,** for Homer Lee, 11, and Albert, about 1. Wolf Pen and Pine Log are read.
