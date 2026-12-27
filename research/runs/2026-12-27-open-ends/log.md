@@ -13,3 +13,5 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 09:23 Bavarians helper done, no new parent. The two George Arnold households of 1880 are one family, by the 1905 history, page 681. Stories 'What they were told about Frankenlust' and 'Counted twice' built.
 - 09:30 Second look done: no wrong link. Corrections applied and built (apply3). Started slaton, undeutsch-print, and a blind reading for 6145 and 98516.
 - 09:36 6145 Anna Hase, mother of Simon, now proven after a blind reading (apply4).
+- 09:46 johnlee done: parents not found, nothing for the tree. Conflicts added to k48's note, story 1985 up, three lookups on needs-tim.md. Started places.
+- 09:47 pausa done: 6158 to 12317 may be proven (1624), Fabian Düntzsch new (1618). Blind reading and muehltroff started.

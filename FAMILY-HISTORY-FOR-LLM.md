@@ -2075,7 +2075,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: They are in one household in 1910 Swedish census index: Rut Asta Kristina, Mariestad, with the ages you would expect. No record says Gunhilda was her child.
   - What would settle it: Any record that names Gunhilda and Anna together as child and mother.
   - Sources: 1910 Swedish census, Mariestad (index) <https://sok.riksarkivet.se/folkrakningar?Fornamn=Rut+Asta+Kristina&AvanceradSok=False&page=2&postid=Folk_126644636&tab=post#tab>
-- **k48. John Lee** (Kelly's great-great-great-grandfather; 1861–1922; documented; LINK PROBABLE). Homer's father, born in Pickens County, South Carolina, on June 22, 1861, two months after the Civil War began. He married Celia Posey on June 29, 1877, when he had just turned 16. In 1900 he rented a farm at Wolf Pen, in the iron-mining hills of Bartow County, Georgia. He couldn't read or write. Celia died the next year. He seems to have married again and worked as a logger. He died at Wolf Pen on July 29, 1922. The day and county of his birth come from a gravestone listing.
+- **k48. John Lee** (Kelly's great-great-great-grandfather; 1861–1922; documented; LINK PROBABLE). Homer's father, born in Pickens County, South Carolina, on June 22, 1861, two months after the Civil War began. He married Celia Posey on June 29, 1877, when he had just turned 16. In 1900 he rented a farm at Wolf Pen, in the iron-mining hills of Bartow County, Georgia. He couldn't read or write. Celia died the next year. He seems to have married again and worked as a logger. He died at Wolf Pen on July 29, 1922. The day and county of his birth come from a gravestone listing. The records disagree about him. The 1900 census agrees with 1861 and South Carolina, but puts both his parents down as born in Georgia. In 1910 he's 55, and born in Georgia, and his death certificate makes him about 65, born in Georgia. His parents haven't been found.
   - Buried (probable): Wofford Crossroads Baptist Church Cemetery, White, Georgia, United States. Source: Find a Grave index: John W. Lee
   - Why that grade: The 1900 census lists Homer, 1, as the son of John Lee. We have no second record that names his father.
   - What would settle it: Homer's death certificate from 1985, or his Social Security application.
@@ -3022,6 +3022,23 @@ Helen Frances Smith came to Texas during the war and took a degree in botany at 
 He ran the agricultural economics department there from 1961 to 1990 and advised governments on both sides of the Atlantic. She taught Portuguese for the Peace Corps, and at ninety-four published a translation of a Brazilian poet made with her daughter. He died in 2015, she in 2023, at ninety-nine.
 
 Source: Jimmye's obituary <https://www.legacy.com/us/obituaries/tucson/name/jimmye-hillman-obituary?id=8974067>, 2015; Helen's obituary <https://www.legacy.com/us/obituaries/tucson/name/helen-hillman-obituary?id=53988289>, 2024; Center for the Art of Translation <https://www.catranslation.org/person/helen-hillman/>
+
+
+### 1985: The brother in the obituary
+
+Homer Lee died in January 1985, at 86. The Chattanooga papers listed the family he left, and near the end came "a brother, Albert Lee, Rockmart, Ga." We had never heard of him.
+
+In 1900 Homer was the baby of John and Celia Lee's eight children. We know all eight names, and none is Albert. Celia died the next year.
+
+By 1910 John Lee, probably the same man, had been married again for four years. He was a logger for a sawmill, and the clerk made him 55. His wife, Fannie, was 24. She had borne three children, and one was living, but no child is listed in the house. Homer, who was 11, isn't there either. He isn't with his brothers, and we can't find him anywhere.
+
+Was Albert the child of that second marriage, or one born later? It would explain why nobody listed him in 1900. When John died in 1922 he was a widower again, and the son who answered the questions was Grady, from the first family.
+
+Rockmart is in Polk County, where Homer married and first farmed. However they were related, somebody in 1985 knew Albert was Homer's brother and where he lived.
+
+Wolf Pen was iron-mining country. On the 1910 census page with two of Homer's brothers, neighbor boys of 9 and 7 are down as rock pickers at the ore washer.
+
+Source: Chattanooga News-Free Press, January 20, 1985; 1900 and 1910 censuses, Wolf Pen, Georgia; John Lee's 1922 death certificate
 
 
 ### 1988: A hundred years, to the day

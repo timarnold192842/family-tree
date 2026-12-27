@@ -436,6 +436,14 @@
     "1880-06-05-census-arnold-family",
     "history-of-bay-county-1905-page-681"
    ]
+  },
+  "1985": {
+   "docs": [
+    "1985-01-20-obituary-homer-lee",
+    "1985-01-21-death-notice-homer-lee",
+    "1900-06-04-census-wolf-pen-lee",
+    "1910-04-27-census-wolf-pen-john-lee"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

@@ -2335,7 +2335,7 @@
    "John",
    "John Lee",
    "1861–1922",
-   "Homer's father, born in Pickens County, South Carolina, on June 22, 1861, two months after the Civil War began. He married Celia Posey on June 29, 1877, when he had just turned 16. In 1900 he rented a farm at Wolf Pen, in the iron-mining hills of Bartow County, Georgia. He couldn't read or write. Celia died the next year. He seems to have married again and worked as a logger. He died at Wolf Pen on July 29, 1922. The day and county of his birth come from a gravestone listing.",
+   "Homer's father, born in Pickens County, South Carolina, on June 22, 1861, two months after the Civil War began. He married Celia Posey on June 29, 1877, when he had just turned 16. In 1900 he rented a farm at Wolf Pen, in the iron-mining hills of Bartow County, Georgia. He couldn't read or write. Celia died the next year. He seems to have married again and worked as a logger. He died at Wolf Pen on July 29, 1922. The day and county of his birth come from a gravestone listing. The records disagree about him. The 1900 census agrees with 1861 and South Carolina, but puts both his parents down as born in Georgia. In 1910 he's 55, and born in Georgia, and his death certificate makes him about 65, born in Georgia. His parents haven't been found.",
    1
   ],
   [
@@ -10157,7 +10157,8 @@
   "k24": [
    1900,
    1920,
-   1936
+   1936,
+   1985
   ],
   "k25": [
    1920,
@@ -10225,12 +10226,14 @@
    1972
   ],
   "k48": [
-   1900
+   1900,
+   1985
   ],
   "k49": [
    "1864k",
    1900,
-   1936
+   1936,
+   1985
   ],
   "k50": [
    "1864k",

@@ -1,0 +1,11 @@
+[
+ {"child":"k48","parent":"John Lee, wife Laura F.","role":"father","dates":"born about 1831 to 1833; living 1880","place":"Oconee County, South Carolina",
+  "source":"1870 U.S. census, Oconee County, South Carolina, dwelling 6, lines 26 to 33; Internet Archive populationschedu1505unit, PDF page 23",
+  "url":"https://archive.org/details/populationschedu1505unit",
+  "image":"1870-oconee-sc-census-john-laurah-lee.jpg","crop":"1870-oconee-sc-census-john-laurah-lee-crop.jpg",
+  "words":"Lee John 37 M W Farmer S C; Laurah 32 F; William 16 M; John 14 M; David 12 M; Eliz. 10 F; Harriet 6 F; Joseph 1 M",
+  "translation":"","matches":["name","old Pickens District","age fits 1910 and roughly 1922, but not 1861"],
+  "rival":"Any other John Lee. The 1870 census doesn't state relationships.",
+  "grade_suggested":"unresolved",
+  "why":"A candidate only; do not add. Born about 1856, not June 1861. Parents born in South Carolina, while the 1900 census says Georgia for both. Nothing links the family to Cherokee or Bartow County, Georgia. The 1880 census (1880-oconee-sc-census-john-laura-lee.jpg) shows the same family without this son."}
+]
