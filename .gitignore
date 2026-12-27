@@ -12,3 +12,9 @@ geo/*.json
 node_modules/
 __pycache__/
 .DS_Store
+# page images we may read but not pass on (Saxon State Archive, modern books, database pages)
+research/runs/2026-12-26-deeper-lines/saxony*/*.jpg
+research/runs/2026-12-26-deeper-lines/saxony*/*.png
+research/runs/2026-12-26-deeper-lines/franconia/*.jpg
+research/runs/2026-12-26-deeper-lines/hesse/*heppenheim*.png
+research/runs/2026-12-26-deeper-lines/cornwall/*.png

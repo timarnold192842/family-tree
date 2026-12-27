@@ -1,0 +1,170 @@
+[
+ {
+  "child": "192 Johann Gottlob Undeutsch",
+  "parent": "Rosina Eisenschmidt (385)",
+  "role": "mother",
+  "dates": "living 1770 and about 1785",
+  "place": "Oberreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 046 (Amt Pausa, court book 4, 1773-1803), folios 256b-257, scan 293",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=ee7616c4-3cc7-4f0f-b476-7312d3723224#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1783-oberreichenau-undeutsch-estate-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1783-oberreichenau-undeutsch-estate-1-crop-heirs.jpg",
+  "words": "am 4ten Julii 1783. Mstr: Carl Heinrich Unteutsch, Müller und Tischler zu Oberreichenau mit Tod abgegangen, und sein Eheweib Rosinen, gebh: Eisenschmidtin, verw: Unteutschin, dann eine Tochter erster Ehe, Christianen Sophien Unteutschin 18. Jahr alt, ingleichen vier Kinder zwoter Ehe, nahmentlich Carl Heinrichen, 12. Jahr alt, Christian Friedrichen 9. Jahr alt, Johann Augusten, 5. Jahr und Johann Gottloben 2. Jahr [doubtful: Gottloben or Gottlieben; the share page, scan 297, writes Johann Gottlob]",
+  "translation": "On July 4, 1783, Master Carl Heinrich Undeutsch, miller and cabinetmaker at Oberreichenau, died, leaving his wife Rosina, born Eisenschmidt, a daughter of the first marriage, Christiana Sophia, 18, and four children of the second marriage: Carl Heinrich, 12, Christian Friedrich, 9, Johann August, 5, and Johann Gottlob, 2.",
+  "matches": [
+   "Johann Gottlob aged 2 fits the birth in May 1781",
+   "miller and cabinetmaker, Oberreichenau, same as the 1810 marriage",
+   "he is the youngest son, as in 1810"
+  ],
+  "rival": "Anna Picker, first wife: ruled out, Gottlob is listed under the second marriage",
+  "grade_suggested": "proven",
+  "why": "A court record names the father, the second wife and the child with his age. Also a second, independent proof of 192 to 384."
+ },
+ {
+  "child": "384 Karl Heinrich Undeutsch",
+  "parent": "Simon Undeutsch (768)",
+  "role": "father",
+  "dates": "1707-1782",
+  "place": "Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 045 (Amt Pausa, court book 3, 1751-1773), folio 161b, scan 193",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9034882a-0521-408f-b6c4-5963b766a2eb#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1763-oberreichenau-carl-friedrich-eldest-son.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1763-oberreichenau-carl-friedrich-eldest-son-crop-names.jpg",
+  "words": "Mstr Carl Friedrich Unteutschens, über die Mühle zu Oberreichenau ... Mstr Simon Unteutschens, Zotzmüllers zu Unterreichenau ältester Sohn, Käuffer am andern Theil",
+  "translation": "Master Carl Friedrich Undeutsch's deed for the mill at Oberreichenau ... Master Simon Undeutsch's, the Zotz miller at Unterreichenau, eldest son, buyer on the other side. (October 17, 1763)",
+  "matches": [
+   "Carl Heinrich owned the same Oberreichenau mill by June 1, 1770 (Nr. 045, scan 387)",
+   "Simon had younger sons: the 1777 sale is to \"his youngest son\" Johann Simon",
+   "Johann Simon, now owner of the Zebaoth mill, was guardian of Carl Heinrich's four children in 1783",
+   "Kai Hering (Erdachsenkurier 4/2025), from the same archive, calls Carl Heinrich the younger brother of Carl Friedrich"
+  ],
+  "rival": "Hans Georg Undeutsch, miller of the other Unterreichenau mill, or a nephew: nothing seen for either, but no deed we read calls Carl Heinrich Simon's son in so many words",
+  "grade_suggested": "probable",
+  "why": "Up from possible. Only the brother, not Carl Heinrich himself, is named as Simon's son on a page we read. The deed by which the mill passed between the brothers, 1763 to 1767, would settle it."
+ },
+ {
+  "child": "385 Rosina Eisenschmidt",
+  "parent": "George Christoph Eisenschmidt (new, 770)",
+  "role": "father",
+  "dates": "living 1770",
+  "place": "tenant of the Steinmühle (place not given)",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 045 (Amt Pausa, court book 3, 1751-1773), folio 352 and following, scan 387",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9034882a-0521-408f-b6c4-5963b766a2eb#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1770-pausa-rosina-eisenschmidt-and-father.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1770-pausa-rosina-eisenschmidt-and-father-crop-names.jpg",
+  "words": "Mstr: Carl Heinrich Unteutsch, als Besitzer der, nach Pausa gehörigen Oberreichenauer Mühle, dann deßen andere Frau, Rosina, eine verwittb: gewesene Freundin und gebh: Eisenschmidtin mit ihrem Vater, Mstr: George Christoph Eisenschmidten, Pachtern der Stein Mühle",
+  "translation": "Master Carl Heinrich Undeutsch, owner of the Oberreichenau mill, then his second wife, Rosina, formerly the widow Freund and born Eisenschmidt, with her father, Master George Christoph Eisenschmidt, tenant of the Stein mill. (June 1, 1770)",
+  "matches": [
+   "husband, his mill and the first-marriage daughter Christiana Sophia all match the 1783 estate",
+   "the tree puts the marriage in 1770 at Strassberg; here he is tenant of the Strassberg mill"
+  ],
+  "rival": "A Georg Eisenschmidt, miller, married Elsterberg 1712 (Weiss index): age makes him a possible father of George Christoph, not a rival. Not checked.",
+  "grade_suggested": "proven",
+  "why": "The record says \"with her father\". Dated the year of the marriage."
+ },
+ {
+  "child": "768 Simon Undeutsch",
+  "parent": "Caspar Undeutsch (1536)",
+  "role": "father",
+  "dates": "1662-1737",
+  "place": "Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 044 (Amt Pausa, court book 2, 1729-1751), folio 152 (partly cut off on the scan), scan 162",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=711d8770-f378-420b-b469-0ab2fd3fa9fd#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1738-unterreichenau-caspar-heirs.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1738-unterreichenau-caspar-heirs-crop-heirs.jpg",
+  "words": "weyl. Mstr Caspar Unteutschens, Zotzmüllers zu Unterreichenau, nachgelaßene Erben ... Mstr Hannß Caspar Unteutsch, Müller zu Rößnitz, Mstr Sebastian Unteutsch, Bürger und Seiler zu Pausa, Mstr Simon Unteutsch, Zotz-Müller zu Unterreichenau, Mstr Johann Christoph Clauß ... seines Eheweibes Marien Salomeen, Mstr Hannß Adam Unteutsch ... seines Eheweibes Annen Magdalenen, und endl. Michael Sachße ... seines Eheweibes Annen Rosinen ... von dem jüngsten Bruder, Mstr Simon Unteutschen",
+  "translation": "The heirs of the late Master Caspar Undeutsch, Zotz miller at Unterreichenau: Hans Caspar, miller at Rössnitz; Sebastian, citizen and ropemaker at Pausa; Simon, Zotz miller at Unterreichenau; and the wives of J. C. Clauss, Hans Adam Undeutsch and Michael Sachse ... \"from the youngest brother, Master Simon Undeutsch\".",
+  "matches": [
+   "second record: the sale of April 13, 1731 to \"deßen Sohn Simon\" (scans 57 and 58)",
+   "same mill",
+   "the 1777 deed says Simon had held the mill since April 13, 1731"
+  ],
+  "rival": "Simon (brother of Caspar) of Rössnitz: ruled out, both deeds name Caspar as father",
+  "grade_suggested": "proven",
+  "why": "Two separate court records name both men and say father and son."
+ },
+ {
+  "child": "1536 Caspar Undeutsch",
+  "parent": "Simon Undeutsch (3072), first name from other records",
+  "role": "father",
+  "dates": "died 1683",
+  "place": "Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 043 (Amt Pausa, court book 1, 1659-1728), folios 46b-47, scan 52",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=42d7c320-e404-4049-bfd9-879e59dfc7aa#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1697-unterreichenau-caspar-buys-from-brother.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1697-unterreichenau-caspar-buys-from-brother-crop-names.jpg",
+  "words": "Meister Caspar Undeuzsch, Tischer und ieziger Zeit Pachtmüller ... sein Bruder, Simon Undeuzsch der Zeit Müller zu Rößniz, seine Zobs Mühle zu Unterreichenau ... allermaßen er, und sein Vater vor ihm dieselbe beseßen",
+  "translation": "Master Caspar Undeutsch, cabinetmaker and now tenant miller ... his brother Simon, now miller at Rössnitz, [has sold him] his Zobs mill at Unterreichenau ... just as he, and his father before him, held it.",
+  "matches": [
+   "the brothers' father held this mill before Simon the younger",
+   "Simon Undeutsch is on record as its owner in 1681 and 1683 (Hering, from the tax list and mill survey)"
+  ],
+  "rival": "Caspar (born 1617) as father: Hering calls that earlier guess wrong. The page does not give the father's first name",
+  "grade_suggested": "probable",
+  "why": "Stays probable, but now on a page we have read. The father is described, not named. The year on this deed was not read (Hering: summer 1697)."
+ },
+ {
+  "child": "3072 Simon Undeutsch",
+  "parent": "Gall Undeutsch (6144)",
+  "role": "father",
+  "dates": "died about 1641",
+  "place": "Wallengrün and Unterreichenau",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 066 (Herrschaft Mühltroff, court book 12, 1644-1655), folios 15b-16, scan 36",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=cb6d7bf7-3336-416c-88b1-4c3321b87740#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1643-wallengruen-gall-undeutsch-heirs.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1643-wallengruen-gall-undeutsch-heirs-crop-heirs.jpg",
+  "words": "endtlich am 12. May 1643. erschienen, die Wittib Anna benebens Ihrem Sohne Hanßen, der Sohn Siemon mit seinem Vormunde Adam Oberst von Reichenau, Siemon Myling in Vormundschafft der Tochter Margrethen, Siemon Hatlich von Reichenau in Vormundschafft deß Sohnes Galla, Und H. Oberförster Conrad Hatlich in Vormundschafft deß Jüngsten Sohnes Paul Undeutzschens",
+  "translation": "On May 12, 1643 there appeared the widow Anna with her son Hans, the son Simon with his guardian Adam Oberst of Reichenau, Simon Myling as guardian of the daughter Margaretha, Simon Hadlich of Reichenau as guardian of the son Gall, and chief forester Conrad Hadlich as guardian of the youngest son, Paul Undeutsch.",
+  "matches": [
+   "Simon still had a guardian in 1643, which fits a birth in 1623",
+   "his guardian came from Reichenau, where Simon later had the mill",
+   "his father had a mill there"
+  ],
+  "rival": "Another Simon Undeutsch of the next mill: none seen, but the later Simon is not tied to this estate by a page we read. Caspar (born 1617), whom Hering calls Gall's son, is not in this list",
+  "grade_suggested": "probable",
+  "why": "Up from possible. The page proves Gall had a son Simon of the right age. That he is the miller who died in 1683 is inferred."
+ },
+ {
+  "child": "3072 Simon Undeutsch",
+  "parent": "Anna, widow of Gall Undeutsch (6145; surname Hase is tree only)",
+  "role": "mother",
+  "dates": "living 1643",
+  "place": "Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 066 (Herrschaft Mühltroff, court book 12, 1644-1655), folios 15b-16 and 17b, scan 36 and 38",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=cb6d7bf7-3336-416c-88b1-4c3321b87740#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1643-wallengruen-gall-undeutsch-heirs-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1643-wallengruen-gall-undeutsch-heirs-2-crop-widow-guardian.jpg",
+  "words": "die Wittib Anna ... Die Wittib aber, nebens Ihrem kriegischen Vormund, Wolff Haaßen von Paußa",
+  "translation": "The widow Anna ... the widow, with her court guardian Wolff Haas of Pausa",
+  "matches": [
+   "first name Anna",
+   "her guardian was a Haas of Pausa",
+   "alive in 1643 (tree: 1592-1668)"
+  ],
+  "rival": "She could be a second wife and not Simon's mother: the clerk calls Hans \"her son\" but Simon only \"the son\". A guardian need not be kin",
+  "grade_suggested": "possible",
+  "why": "Up from unresolved. No record gives her maiden name."
+ },
+ {
+  "child": "6144 Gall Undeutsch the younger",
+  "parent": "Gall Undeutsch the elder (12288)",
+  "role": "father",
+  "dates": "died early 1619",
+  "place": "Wallengrün",
+  "source": "Hauptstaatsarchiv Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 061 (Herrschaft Mühltroff, court book 7, 1615-1620), folio 245 (old 239), scan 287",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=67f70b01-4fd9-43a1-a7e5-619d5013d4c7#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1619-wallengruen-gall-undeutsch-division.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-26-deeper-lines/saxony/1619-wallengruen-gall-undeutsch-division-crop-sons.jpg",
+  "words": "Galle Undeützsch der elter Müller zu Wallengrün seeliger, vor kurtzen wochen seelig verstorben, undt nach sich seine Mühle daselbsten neben andern güthern, undt zweyen Söhne, Gallen, Müllern zu Reichenau, dan Thomaßen, einen Armen Stummen Tauben Menschen, sambt Vier albereit Verehelichten töchtern Verlaßen",
+  "translation": "Gall Undeutsch the elder, miller at Wallengrün, died a few weeks ago and left his mill there and other property, two sons, Gall, miller at Reichenau, and Thomas, a poor deaf man who cannot speak, and four daughters already married.",
+  "matches": [
+   "names both",
+   "places",
+   "trade",
+   "Gall the younger is also called \"Der Sohn Galla\" on the next page"
+  ],
+  "rival": "None: father and son are named together with the same mill",
+  "grade_suggested": "proven",
+  "why": "Up from possible. Settlement of March 3, 1619, made at the time, names both and says son."
+ }
+]

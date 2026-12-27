@@ -1,0 +1,45 @@
+[
+ {
+  "child": "33 Anna Barbara Zill",
+  "parent": "Anna Barbara Stöhr (now on the tree as Sturm, 67)",
+  "role": "mother",
+  "dates": "1805-1888 (user tree)",
+  "place": "Ruppersdorf, parish of Flachslanden (user tree)",
+  "source": "Michigan death certificate, Anna Barbara Arnold, Monitor, August 10, 1915",
+  "url": "https://michigan.access.preservica.com/uncategorized/IO_7d830d53-440f-4e2b-83da-81c7fca4a781/",
+  "image": "1915-monitor-death-anna-arnold.jpg",
+  "crop": "1915-monitor-death-anna-arnold-crop.jpg",
+  "words": "Maiden name of mother: A. B. Sterin[?]",
+  "translation": "",
+  "matches": [
+   "initials A. B.",
+   "father G. F. Zill",
+   "surname in a FamilySearch user tree (seen only in a search result)"
+  ],
+  "rival": "Sturm (our old reading) and Pfeifer (1899 certificate of Margaretta Newinger). Pfeifer is not explained.",
+  "grade_suggested": "possible",
+  "why": "A spelling correction, not a new person. Sterin fits Stöhrin better than Sturm, but the last letter is doubtful and the tree is only a lead. Flachslanden baptism of March 2, 1828 would settle it."
+ },
+ {
+  "child": "64 Georg Leonhard Arnold",
+  "parent": "Conrad Arnold (128, already on the tree)",
+  "role": "father",
+  "dates": "*1747 in this book; 1754-1814 in the online tree",
+  "place": "House 35, Neuendettelsau",
+  "source": "Manfred Keßler, Häuserchronik der Kerngemeinde Neuendettelsau, in 700 Jahre Neuendettelsau, ed. Hans Rößler (Neuendettelsau 1998), p. 248",
+  "url": "https://loehe-zeit-museum-neuendettelsau.de/images/pdf/700%20Jahre%20Neuendettelsau.pdf",
+  "image": "1787-neuendettelsau-house35-conrad-arnold.jpg",
+  "crop": "1787-neuendettelsau-house35-conrad-arnold-crop.jpg",
+  "words": "1787 Conrad Arnold / ? Katharina Arnold [1817 zerschlagen] / 1822 (1.5.) Johann Jakob Arnold (S.)",
+  "translation": "1787 Conrad Arnold; then Katharina Arnold, farm broken up 1817; May 1, 1822 Johann Jakob Arnold (son)",
+  "matches": [
+   "name",
+   "village",
+   "wife Katharina",
+   "farmer"
+  ],
+  "rival": "Another Conrad Arnold of the right age: none in the house chronicle",
+  "grade_suggested": "proven",
+  "why": "No change. The link rests on the 1827 church book. This page adds the farm and a brother but does not name Georg Leonhard. Its 1747 conflicts with the tree's birth in 1754, so it weakens the next link up, 128 to 256 and 257."
+ }
+]

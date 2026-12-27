@@ -1,0 +1,335 @@
+[
+ {
+  "child": "705 Mary Osborne",
+  "parent": "John Osborne",
+  "role": "father",
+  "dates": "bap. 8 Oct 1692, will 20 Feb 1756, proved 20 Jan 1758",
+  "place": "St Dennis",
+  "source": "Will of John Osborne of St Dennis, yeoman, AP/O/516, Kresen Kernow; Cornwall OPC Database summary 14326. Full text not read",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_transcriptions&id=14326",
+  "image": "",
+  "crop": "",
+  "words": "Database summary lists beneficiaries: sons Richard and Philemon; wife Mary; daughter \"Mary Osborne\"",
+  "translation": "",
+  "matches": [
+   "Mary, daughter of John, bap. St Dennis 10 Oct 1731",
+   "The will was made 20 Feb 1756 and seems to call her Osborne still; Isaac Grigg's banns were called from 28 Mar and he married Mary Osborne, spinster, on 2 May 1756",
+   "Isaac's widow Mary was buried 6 Aug 1818 aged 88, nearer to 1731 than 1733"
+  ],
+  "rival": "Mary, daughter of Joseph, bap. 11 Aug 1733 (the one on our tree). But a Mary Osborne married Richard Martyn at St Dennis on 15 Apr 1754 and had a daughter Honor in 1765; Joseph's wife was Honour. That Mary looks like Joseph's daughter.",
+  "grade_suggested": "possible",
+  "why": "CONFLICTS WITH OUR TREE (1410, 1411). Read the full will before changing anything: a summary may use a maiden name for a married daughter. If the will calls her Mary Osborne, unmarried, this becomes probable and Joseph and Honour come off the line."
+ },
+ {
+  "child": "John Osborne (1692-1757)",
+  "parent": "Philemon Osborne",
+  "role": "father",
+  "dates": "will 8 Apr 1733, buried 1737, proved 27 Feb 1737",
+  "place": "St Dennis",
+  "source": "Will of Philemon Osborn of St Dennis, yeoman, AP/O/459; OPC summary 14327; and baptism of John, 8 Oct 1692, OPC 5735398",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_transcriptions&id=14327",
+  "image": "",
+  "crop": "",
+  "words": "Summary lists: daughters Dorothy Dyer, Constance Miners, Susanna Best; wife Susanna; son John",
+  "translation": "",
+  "matches": [
+   "Baptism 1692 names father Philemon",
+   "John named a son Philemon"
+  ],
+  "rival": "John, son of Richard Osborne of St Enoder, who stayed at St Enoder and made his own will in 1751",
+  "grade_suggested": "probable",
+  "why": "Two records agree, both read as transcripts. Only matters to our line if the step above holds."
+ },
+ {
+  "child": "John Osborne (1692-1757)",
+  "parent": "Susanna Woodman",
+  "role": "mother",
+  "dates": "m. 23 Aug 1691, buried 1738",
+  "place": "St Dennis",
+  "source": "Marriage of Philemon Osborne and Susanna Woodman, St Dennis, 23 Aug 1691, OPC 1962547",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1962547",
+  "image": "",
+  "crop": "",
+  "words": "Philemon Osborne and Susanna Woodman",
+  "translation": "",
+  "matches": [
+   "Married 14 months before John's baptism",
+   "Philemon's wife in 1694 and in his 1733 will is Susanna"
+  ],
+  "rival": "None found",
+  "grade_suggested": "probable",
+  "why": "John's baptism names only his father, but the dates and the will fit. Only matters if the first step holds."
+ },
+ {
+  "child": "1410 Joseph Osborne",
+  "parent": "Richard Osborne",
+  "role": "father",
+  "dates": "will 23 Jan 1707, proved 12 Apr 1709",
+  "place": "St Dennis, then St Enoder",
+  "source": "Will of Richard Osborn of St Enoder, AP/O/367, Kresen Kernow; OPC summary 2268. Baptism of Joseph, St Dennis, 17 Nov 1695, OPC 5735427",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_transcriptions&id=2268",
+  "image": "",
+  "crop": "",
+  "words": "Summary lists: sons Benjamin, Richard, John, Joseph and Peter; daughters Blanch and Bettres; wife Bettres",
+  "translation": "",
+  "matches": [
+   "St Dennis baptisms for Richard: Benjamin 1687, Richard 1689, Joseph 1695, the same names",
+   "Joseph's baptism names parents Richard and Beatrix; Bettres is the same name",
+   "Joseph first married at St Enoder in 1719"
+  ],
+  "rival": "None. No other Richard and Beatrix Osborne found",
+  "grade_suggested": "probable",
+  "why": "Will and baptism agree. Now \"tree only\"; this lifts it. Proven once the will itself is seen."
+ },
+ {
+  "child": "1410 Joseph Osborne",
+  "parent": "Beatrix (Bettres), maiden name unknown",
+  "role": "mother",
+  "dates": "buried 1 Aug 1726",
+  "place": "St Enoder",
+  "source": "Same will and baptism; burial of Beatrice Osborn, St Enoder, 1 Aug 1726, OPC 5385721",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_transcriptions&id=2268",
+  "image": "",
+  "crop": "",
+  "words": "Summary: \"wife Bettres\"; baptism 1695: mother Beatrix",
+  "translation": "",
+  "matches": [
+   "Peter, bap. St Enoder 1711, also has mother Beatrix"
+  ],
+  "rival": "None",
+  "grade_suggested": "probable",
+  "why": "CORRECTS OUR TREE: 2821 \"Blanche Bettres\" is a mix-up. Bettres was her first name (Beatrix). Blanch was her daughter. Her birth surname is unknown. Peter was baptized two years after his father's will was proved, so he was christened late."
+ },
+ {
+  "child": "709 Grace Bullon",
+  "parent": "Francis Bullan",
+  "role": "father",
+  "dates": "buried 8 Feb 1765",
+  "place": "St Stephen in Brannel",
+  "source": "Baptism of Grace, daughter of Francis, 1716, St Stephen in Brannel, OPC 6448729 and 8071470",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=8071470",
+  "image": "",
+  "crop": "",
+  "words": "Grace, father Francis",
+  "translation": "",
+  "matches": [
+   "Francis is the only Bullan father using that name there 1711-1725"
+  ],
+  "rival": "Another Grace Bullan was a daughter of Robert, buried 1745",
+  "grade_suggested": "probable",
+  "why": "The entry on the tree had no source; this is one."
+ },
+ {
+  "child": "709 Grace Bullon",
+  "parent": "Grace Bullan",
+  "role": "mother",
+  "dates": "m. 6 Aug 1710",
+  "place": "St Stephen in Brannel",
+  "source": "Phillimore, Cornwall Parish Registers, Marriages, vol. 10, St Stephen's in Brannel, p. 43",
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n55",
+  "image": "research/runs/2026-12-26-deeper-lines/cornwall/1710-st-stephen-brannel-bullan-marriage.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/cornwall/1710-st-stephen-brannel-bullan-marriage-crop.jpg",
+  "words": "Francis Bullan & Grace Bullan ... 6 Aug. [1710]",
+  "translation": "",
+  "matches": [
+   "Children of Francis baptized from 1711: Elizabeth, Robert, Grace, Jane, Ann, Francis, John, William"
+  ],
+  "rival": "None: no other marriage for a Francis Bullan there",
+  "grade_suggested": "probable",
+  "why": "ANSWERS THE SURNAME QUESTION: Bullan was her name before she married too. Her own parents are not known."
+ },
+ {
+  "child": "716 Richard Hawken",
+  "parent": "John Hawken",
+  "role": "father",
+  "dates": "perhaps buried St Issey 30 Aug 1772",
+  "place": "Little Petherick and St Issey",
+  "source": "Baptism of Richard, son of John and Mary Hawken, St Issey, 12 Apr 1737, OPC 6355930 (Exeter bishop's transcript)",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6355930",
+  "image": "",
+  "crop": "",
+  "words": "Richard, son of John and Mary Hawken",
+  "translation": "",
+  "matches": [
+   "Richard was \"of Little Petherick\" when he married in 1763; St Issey is next door",
+   "Witness Edward Hawken; an Edward, son of John and Mary, was baptized at Little Petherick 13 Mar 1730",
+   "Age 84 in Sept 1820 means born about 1736"
+  ],
+  "rival": "Richard bap. St Breward 1735 (Peter and Philippa) and St Merryn 1739 (Richard and Joan). Neither has a tie to Little Petherick.",
+  "grade_suggested": "probable",
+  "why": "Several clues agree but no record states it."
+ },
+ {
+  "child": "716 Richard Hawken",
+  "parent": "Mary (perhaps born Hawken)",
+  "role": "mother",
+  "dates": "m. 11 Feb 1715?",
+  "place": "Little Petherick",
+  "source": "Same baptism; marriage of John Hawken and Mary Hawken, Little Petherick, 11 Feb 1715, OPC 1858657",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=1858657",
+  "image": "",
+  "crop": "",
+  "words": "John Hawken and Mary Hawken",
+  "translation": "",
+  "matches": [
+   "Only John and Mary Hawken marriage at Little Petherick"
+  ],
+  "rival": "She may be a different Mary: nine years pass before the first baptism we found (1724), and Richard came 22 years after",
+  "grade_suggested": "probable",
+  "why": "First name probable; birth surname only possible."
+ },
+ {
+  "child": "John Hawken (father of Richard)",
+  "parent": "John Hawkin",
+  "role": "father",
+  "dates": "",
+  "place": "Little Petherick",
+  "source": "Baptism of John, son of John Hawkin, Little Petherick, 1 Nov 1683, OPC 6669667",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=6669667",
+  "image": "",
+  "crop": "",
+  "words": "John, son of John Hawkin",
+  "translation": "",
+  "matches": [
+   "Right parish, 31 at a 1715 wedding"
+  ],
+  "rival": "Registers there are thin, so other Johns may be missing",
+  "grade_suggested": "possible",
+  "why": "Name and place only."
+ },
+ {
+  "child": "356 George Meager",
+  "parent": "George Meager",
+  "role": "father",
+  "dates": "",
+  "place": "St Breock",
+  "source": "Baptism of George, son of George and Anne Meager, St Breock, 9 Jul 1731, OPC 5972959",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=baptisms&id=5972959",
+  "image": "",
+  "crop": "",
+  "words": "George, son of George and Anne Meager",
+  "translation": "",
+  "matches": [
+   "Only George Meager baptism of the right age in or near the parish"
+  ],
+  "rival": "He would be 42 at the 1773 marriage. A younger George could be missing from the transcripts",
+  "grade_suggested": "possible",
+  "why": "Weak on age. Thomas's own link to George is also unsettled."
+ },
+ {
+  "child": "356 George Meager",
+  "parent": "Ann Hawkins",
+  "role": "mother",
+  "dates": "m. 3 Jul 1723 or 1725",
+  "place": "St Breock",
+  "source": "Marriage of George Meager and Ann Hawkins, St Breock, OPC 364139 (Phillimore, 1723) and 1642472 (bishop's transcript, 1725)",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=marriages&id=364139",
+  "image": "",
+  "crop": "",
+  "words": "George Meager and Ann Hawkins",
+  "translation": "",
+  "matches": [
+   "Children of George and Ann from 1726"
+  ],
+  "rival": "None",
+  "grade_suggested": "possible",
+  "why": "Rests on the step above."
+ },
+ {
+  "child": "354 Jonathan Coad",
+  "parent": "Edward Coad",
+  "role": "father",
+  "dates": "will 16 May 1785, proved 12 Oct 1793",
+  "place": "St Stephen in Brannel",
+  "source": "Will of Edward Coad, AP/C/4239; OPC summary 13703",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_transcriptions&id=13703",
+  "image": "",
+  "crop": "",
+  "words": "Summary lists: sons Jonathan, James, Edward, William and Thomas; daughters Ann and Mary",
+  "translation": "",
+  "matches": [
+   "Baptism of Jonathan 1739 names Edward and Grace"
+  ],
+  "rival": "None",
+  "grade_suggested": "probable",
+  "why": "Existing link, now with a second record."
+ },
+ {
+  "child": "177 Anne Coad",
+  "parent": "Jonathan Coad",
+  "role": "father",
+  "dates": "will 2 Jan 1802, buried 5 Jan 1802",
+  "place": "St Stephen in Brannel",
+  "source": "Will of Jonathan Coad, shoemaker (cordwainer), AP/C/4386; OPC summary 7923",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_transcriptions&id=7923",
+  "image": "",
+  "crop": "",
+  "words": "Summary lists: children Grace, Mary, Jonathan, Catherine, Ann and Edward; wife Dorothy",
+  "translation": "",
+  "matches": [
+   "Edward Coad witnessed Ann's 1811 wedding"
+  ],
+  "rival": "None",
+  "grade_suggested": "probable",
+  "why": "Existing link, now with a second record. CONFLICT: Dorothy was alive in January 1802, so the 1790 death on our tree is wrong."
+ },
+ {
+  "child": "708 Edward Coad",
+  "parent": "Edward Coad and Mary Key",
+  "role": "father",
+  "dates": "wills 18 Jan 1748 (proved 24 Nov 1750) and 17 May 1751 (proved 8 May 1752)",
+  "place": "St Stephen in Brannel",
+  "source": "Wills of Edward Coad, AP/C/3579, and Mary Coad, AP/C/3614; OPC summaries 7900 and 7901",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_transcriptions&id=7901",
+  "image": "research/runs/2026-12-26-deeper-lines/cornwall/1707-st-stephen-brannel-coad-key-marriage.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/cornwall/1707-st-stephen-brannel-coad-key-marriage-crop.jpg",
+  "words": "Mary's summary lists: sons Henry, Edward and Jonathan; Mary Kent; Catherine Roberts",
+  "translation": "",
+  "matches": [
+   "Married 26 Apr 1707, printed register p. 43"
+  ],
+  "rival": "None",
+  "grade_suggested": "probable",
+  "why": "Existing link, now with two wills. Edward's own will lists sons Henry and Jonathan, and a grandson Edward."
+ },
+ {
+  "child": "176 Robert Grigg",
+  "parent": "Mary, birth name unknown",
+  "role": "mother",
+  "dates": "born about 1755, buried 21 Jul 1835",
+  "place": "Trelaver, St Dennis",
+  "source": "Will of Mary Grigg, widow, 20 May 1829, proved 14 Jan 1836, AP/G/7771, OPC summary 1988; burial 21 Jul 1835 aged 80, OPC 5359797",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_transcriptions&id=1988",
+  "image": "",
+  "crop": "",
+  "words": "Summary: widow; daughter Mary Varcoe",
+  "translation": "",
+  "matches": [
+   "Robert's 1819 will has a living wife and a daughter Mary",
+   "Mary Grigg married John Varcoe at St Dennis on 3 Jul 1819, witness Robert Grigg, with parents' consent"
+  ],
+  "rival": "A different Mary, the first wife, who died in 1798. No 1798 burial is in the database; there is one on 26 Dec 1790, but Robert and Mary had sons in 1792 and 1793",
+  "grade_suggested": "probable",
+  "why": "Clears up most of the 1798 puzzle: she seems to have outlived him. 31 or so in 1786 fits. The 1819 will of Robert should be read beside hers."
+ },
+ {
+  "child": "1416 Edward Coad",
+  "parent": "Anthony Coad",
+  "role": "father",
+  "dates": "will proved 1724",
+  "place": "St Stephen in Brannel",
+  "source": "Will of Anthony Coad, yeoman, AP/C/2956, Kresen Kernow. NOT READ",
+  "url": "https://www.cornwall-opc-database.org/search-database/more-info/?t=wills_index&id=1564300",
+  "image": "",
+  "crop": "",
+  "words": "",
+  "translation": "",
+  "matches": [
+   "Same parish",
+   "Grandchildren named Catherine"
+  ],
+  "rival": "William and Theophilus Coad were also having children there in 1670-1687",
+  "grade_suggested": "unresolved",
+  "why": "No baptisms survive in the database for St Stephen between about 1672 and 1684. This will is the one paper likely to settle it."
+ }
+]

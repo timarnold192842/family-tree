@@ -7969,9 +7969,9 @@
     "h": 0.235
    }
   ],
-  "original": "1740. Dammersbach. D. 17. Maii mane in Dammersbach copulatus est p. honestus viduus Joannes Adamus Barth cum pudica virgine Anna Maria Julin ex …, testes N. N.",
-  "english": "1740. Dammersbach. On May 17, in the morning at Dammersbach, the honorable widower Johann Adam Barth was married to the maiden Anna Maria Jul of …. Witnesses not named.",
-  "unsure": "The bride's surname is written Julin, the form for a woman. We can't read her village. It looks like Moeles or Maeles."
+  "original": "1740. Dammersbach. D. 17. Maii mane in Dammersbach copulatus est p. honestus viduus Joannes Adamus Barth cum pudica virgine Anna Maria Julin ex Mo[r]les, testes N. N.",
+  "english": "1740. Dammersbach. On May 17, in the morning at Dammersbach, the honorable widower Johann Adam Barth was married to the maiden Anna Maria Jul of Morles. Witnesses not named.",
+  "unsure": "The bride's surname is written Julin, the form for a woman. Her village is probably Morles. The middle letters aren't clear."
  },
  {
   "file": "1729-11-22-marriage-barth-vogt.jpg",
@@ -9405,5 +9405,128 @@
   "original": "",
   "english": "",
   "unsure": "The Chattanooga Times had printed nearly the same family notice the day before, January 1, on page 15. All three notices say he died in a local hospital. His death certificate and the News-Free Press of December 31 say he died in the county jail, and we go by those. We don't know who gave the paper the word hospital, or why. They give his age as 49, but he was 50. We don't know if the Rev. James R. Lee was a relative."
+ },
+ {
+  "file": "1900-census-powell-dade-county.jpg",
+  "date": "1900",
+  "title": "Edward Powell at 17, in his father's house",
+  "kind": "Census",
+  "text": "Pete S. Powell, born in September 1838, owned his farm in Dade County, Georgia, with no debt on it. His son Edward, 17, worked on it as a farm laborer. Bertha, 6, is the sister who was living with Edward in 1920. Pete's wife was Florida, 49. They had been married 5 years, so she wasn't Edward's mother.",
+  "people": [
+   "k26",
+   "k52"
+  ],
+  "place": "Dade County, Georgia",
+  "source": "1900 U.S. census, Dade County, Georgia, militia district 1129, household 75",
+  "url": "https://archive.org/details/12thcensusofpopu191unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Edward, son",
+    "note": "Born April 1883, 17, farm laborer.",
+    "x": 0.01,
+    "y": 0.4681,
+    "w": 0.71,
+    "h": 0.117
+   },
+   {
+    "label": "Married 5 years",
+    "note": "The clerk wrote 35, struck it out and put 5.",
+    "x": 0.33,
+    "y": 0.0319,
+    "w": 0.07,
+    "h": 0.2128
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "In 1920 Edward's mother is Mary, 65, a widow. She may have been an earlier wife of Pete's. We haven't found them together."
+ },
+ {
+  "file": "1880-census-slayton-dade-county.jpg",
+  "date": "1880",
+  "title": "John and Laura, next door to Benjamin",
+  "kind": "Census",
+  "text": "John Slayton, 24, was farming in Dade County, Georgia, with his wife Laura, 19, and a baby called Puddie. Next door were Benjamin Slayton, 71, and his wife Jane, 67. Benjamin was born in Georgia and Jane in Tennessee, just where John said his parents were born.",
+  "people": [
+   "k54",
+   "k55",
+   "k108",
+   "k109"
+  ],
+  "place": "Dade County, Georgia",
+  "source": "1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362",
+  "url": "https://archive.org/details/10thcensus0142unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Benjamin and Jane",
+    "note": "Aged 71 and 67.",
+    "x": 0.0341,
+    "y": 0.25,
+    "w": 0.9545,
+    "h": 0.3088
+   },
+   {
+    "label": "John, Laura and the baby",
+    "note": "The next house on the list.",
+    "x": 0.0341,
+    "y": 0.5588,
+    "w": 0.9545,
+    "h": 0.3971
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "The page doesn't say how the two houses were related. In 1900 and 1920 John's mother is put down as born in Alabama, not Tennessee."
+ },
+ {
+  "file": "1840-census-peter-crow-rabun-county.jpg",
+  "date": "1840",
+  "title": "Five people in Peter Crow's house",
+  "kind": "Census",
+  "text": "In 1840 the census named only the head of each house. Peter Crow, in his thirties, had a woman in her twenties with him, two boys and a girl under 5. That fits Nancy, Eli and Margaret Crow, who were in Cass County ten years later. The second boy isn't with them there.",
+  "people": [
+   "k101",
+   "k202",
+   "k203"
+  ],
+  "place": "Rabun County, Georgia",
+  "source": "1840 U.S. census, Rabun County, Georgia, militia district 509",
+  "url": "https://archive.org/details/populationsc18400049unit",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Peter Crow",
+    "note": "One mark for each person, by sex and age.",
+    "x": 0.0109,
+    "y": 0.55,
+    "w": 0.7174,
+    "h": 0.13
+   }
+  ],
+  "original": "",
+  "english": "",
+  "unsure": "No one but Peter is named, so this is a good fit and not proof. The marks sit a little higher than the names. We counted the columns on the full page."
+ },
+ {
+  "file": "1710-08-06-marriage-bullan-bullan.jpg",
+  "date": "1710-08-06",
+  "title": "A Bullan marries a Bullan",
+  "kind": "Marriage",
+  "text": "On August 6, 1710, Francis Bullan married Grace Bullan at St Stephen in Brannel, Cornwall. So Grace had the same surname before she married. We don't know if they were cousins.",
+  "people": [
+   "709",
+   "1418",
+   "1419"
+  ],
+  "place": "St Stephen in Brannel, Cornwall",
+  "source": "W. P. W. Phillimore, Cornwall Parish Registers: Marriages, volume 10, page 43",
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n55",
+  "licence": "Printed before 1931, in the public domain in the United States. Page image from the Internet Archive.",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": "A printed copy of the register. We haven't seen the register itself."
  }
 ]

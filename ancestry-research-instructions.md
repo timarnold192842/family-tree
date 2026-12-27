@@ -98,14 +98,16 @@ Kelly's father's side. Ids begin with `k`. Every end of line is a person born in
 | k42 Olof Hildebrand Olsson | 1865, Rudskoga | Östra Guttebol, Rudskoga, 1900 |
 | k86 Johan Gustaf Andersson | 1835, Rudskoga | Väglösa, Rudskoga, 1880 |
 | k87 Sofia Lovisa Jansdotter | 1833, Rudskoga | The same household |
-| k46 Nils Johan Svensson | 1844, Låstad | Mariestad town, 1910 |
+| k46 Nils Johan Svensson | 1844, Låstad | Mariestad town, 1910. Låstad's archive has no birth book that old. Look in the Odensåker books |
 | k47 Anna Kristina Larsdotter | 1854, Bällefors | The same household |
 
 **Moved up, December 26:** the birth entries of Frida Linnea Karlsson (May 9, 1902, Husby), Nils Ragnvald Hildebrand Olsson (May 16, 1911, Rudskoga) and Rut Asta Kristina Byfelt (June 12, 1910, Mariestad). Five links fell to probable without them.
 
 Also wanted: **Rut Asta Kristina Byfelt's birth**, June 12, 1910, Mariestad. Is a father named? And the birth entries of k17, k18, k19, k20, k21, k23 and k43, which would prove the parents already on the tree.
 
-There were several Varnum parishes. Ours is most likely the one near Kristinehamn in Värmland, but check.
+There were several Varnum parishes. Ours is most likely the one near Kristinehamn in Värmland, but check. Its births are in the Kristinehamn book.
+
+**December 26, evening:** the page images were still down. The archive's catalogue and search services are open to automated use, so a helper can do this job once the images are back. Exact volumes for all 14 people are in `research/runs/2026-12-26-deeper-lines/sweden/notes.md`. Rudskoga has one birth book for 1768 to 1850.
 
 ## Priority 1E: the German lines (Arnold and Undeutsch)
 
@@ -126,16 +128,23 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 2. **Nikolaus Kircher of Steinhaus**: his own baptism, about 1710 to 1725, and his marriage before 1747, Margretenhaun 1-01. He is not in the marriage index under K.
 3. **Johann Adam Ulmicher** (460), died June 12, 1831. The death entry in DE-Ful3_JCL/4-02 should give his age, and so his baptism.
 4. **Conrad Dimmerling and Eva Koch** (454, 455), Horas: marriage about 1784, DE-Ful3_JCM/1-06. The groom is not in the index under D.
-5. **Philipp Händler and Anna Margaretha Friedrich** (462, 463), Bachrain. Find which parish had Bachrain. It is not named at Johannesberg.
+5. **Philipp Händler and Anna Margaretha Friedrich** (462, 463), Bachrain. The parish was Florenberg (DE-Ful3_JHJ). Marriages 1727 to 1797 are in 1-01.
 6. **Anton Fischer** (224): the 1775 and 1776 marriages in DE-Ful3_JCL/3-01, and who Katharina Krämer was.
-7. **Lorenz Daube and Barbara Quanz** (58, 59): Burghaun (DE-Ful3_JBK). Oberstoppel was Protestant, so Archion too.
+7. **Lorenz Daube and Barbara Quanz** (58, 59): not Burghaun. Oberstoppel belonged to Kruspis, on Archion, with books from 1668.
+8. **Anna Maria Jul** (907) came from Morles, parish of Hofaschenbach: books 1-02 and 6-01.
+9. **Johann Michael Dach and Maria Elisabeth Rohn** (922, 923): Petersberg family books 6-02 and 6-01.
+
+Tim has to open these. Matricula bars AI agents, and so does digitalisate-he.arcinsys.de, which bars all automated visits.
 
 **Needs the Archion pass (to January 22, 2027).** This is where the Arnold side is:
 
 0. **Neuendettelsau, baptisms, August 1828:** Georg Arnold, born August 21, 1828. It would prove John George Arnold's parents (64, 65), who now rest on a typed card.
 1. **Rohr**, near Heilsbronn: Kunigunda Blümlein (65), baptized about February 1, 1795, Seitendorf. Both her parents.
-2. **Neuendettelsau**: Johann Arnold (512) and Anna Maria Ainge (513), married about 1705 to 1715. The Arnolds before him are the oldest open question on that side.
-3. **Heilsbronn**, for Ketteldorf: Riegel, Rohrer, Pirner, Zinsner.
+2. **Bürglein**, the parish of Höfstetten: Johann Arnold (512), baptized 1682; Sebastian (256), 1719; Conrad (128), 1747 or 1754. The marriages of 1680 to 1713 seem to be missing.
+   **And Neuendettelsau, marriages, February 10, 1672:** Philipp Hertz and Barbara Arnold of Höfstetten. It should name her father, who would be the oldest Arnold yet.
+   **And Neuendettelsau, burials, November 1814:** Conrad Arnold, with his age.
+3. **Großhaslach**, the parish of Ketteldorf and Wustendorf, not Heilsbronn: Riegel, Rohrer, Pirner, Zinsner. Books from 1558.
+   **Flachslanden**: Anna Barbara Zill, March 2, 1828, Ruppersdorf, and her parents' marriage.
 4. **Schkölen, Teltow, Luckenwalde**: Pauline Schenke (49), Charlotte Tennius (97) and their parents.
 5. **Schotten and Lich** in Hesse: Becker and Goebel, Krebs and Volz.
 
@@ -171,7 +180,7 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 4. **Günter Steiniger, Mühlen im Weidatal**, page 38, the Undeutsch family. He used the Thierbach church book.
 5. **Ewald Rannacher, Die Strafgeldregister des Bauernkrieges im Vogtland, 1525 to 1527**, Jahresschrift 43 (1941), pages 7 to 75. Fines after the Peasants' War, by name.
 
-**In the archives, Dresden:** 12613 Gerichtsbücher, GB AG Pausa (the Mühltroff court books, from the mid-1500s; no. 061 has the 1619 settlement). 10040 Obersteuerkollegium nos. 0346, 0708/01, 0751/01 and 1376 (the tax registers Kai Hering used). Ask for Jobst Undeutsch's estate, 1583.
+**In the archives, Dresden:** 12613 Gerichtsbücher, GB AG Pausa (the Mühltroff court books, from the mid-1500s; no. 061 has the 1619 settlement). 10040 Obersteuerkollegium nos. 0346, 0708/01, 0751/01 and 1376 (the tax registers Kai Hering used). These are now free to read online. Jobst's estate of 1583 won't be there: the Mühltroff books have a gap from 1579 to 1595. See `research/runs/2026-12-26-deeper-lines/saxony/notes.md`.
 
 **On Archion, with the pass:** Thierbach and Pausa church books, burials 1583, and the marriages of Gallus Undeutsch with Anna Hase, and of Michael Hase with Catharina Hadlich.
 

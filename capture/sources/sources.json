@@ -9018,5 +9018,394 @@
   "url": "https://www.genealogybank.com/explore/newspapers/all/usa/tennessee/chattanooga",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᐳ",
+  "name": "1900 U.S. census, Dade County, Georgia, militia district 1129, household 75",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1900",
+  "viewed": "December 26, 2026",
+  "doc": "1900-census-powell-dade-county",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k26",
+   "k52"
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu191unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐴ",
+  "name": "1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1880",
+  "viewed": "December 26, 2026",
+  "doc": "1880-census-slayton-dade-county",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k54",
+   "k55",
+   "k108",
+   "k109"
+  ],
+  "url": "https://archive.org/details/10thcensus0142unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐵ",
+  "name": "1840 U.S. census, Rabun County, Georgia, militia district 509",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1840",
+  "viewed": "December 26, 2026",
+  "doc": "1840-census-peter-crow-rabun-county",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k101",
+   "k202",
+   "k203"
+  ],
+  "url": "https://archive.org/details/populationsc18400049unit",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐶ",
+  "name": "Pausa court book no. 046: Karl Heinrich Undeutsch's estate, 1783",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 046",
+  "date": "July 1783",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Master Carl Heinrich Undeutsch, miller at Oberreichenau, died on July 4, 1783, without a will.",
+   "He left his wife, Rosina, born Eisenschmidt.",
+   "From his first marriage: Christiana Sophia, 18.",
+   "From his second: Carl Heinrich, 12; Christian Friedrich, 9; Johann August, 5; and Johann Gottlob, 2.",
+   "Johann Simon Undeutsch, miller at Unterreichenau, was guardian of the four younger ones.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "192",
+   "384",
+   "385"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=ee7616c4-3cc7-4f0f-b476-7312d3723224#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐷ",
+  "name": "Pausa court book no. 045: Rosina Eisenschmidt and her father, 1770",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 045",
+  "date": "June 1, 1770",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Karl Heinrich Undeutsch came to court as tenant of the Strassberg mill and owner of the mill at Oberreichenau.",
+   "With him was his second wife, Rosina. She had been the widow of a man named Freund, and was born Eisenschmidt.",
+   "\"Mit ihrem Vater\": with her father, Master George Christoph Eisenschmidt, tenant of the Stein mill.",
+   "Folio 352. The archive doesn't allow its pages to be shown without permission."
+  ],
+  "people": [
+   "384",
+   "385",
+   "770"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9034882a-0521-408f-b6c4-5963b766a2eb#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐸ",
+  "name": "Pausa court book no. 044: Caspar Undeutsch sells the mill, and his heirs, 1731 and 1738",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 044",
+  "date": "1731 to 1738",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "In 1731 Caspar, cabinetmaker and miller, sold the family mill at Unterreichenau to \"deßen Sohn Simon,\" his son Simon.",
+   "The clerk first wrote another name and changed it to Simon.",
+   "After Caspar died, his six children divided what was left: Hans Caspar, miller at Rössnitz; Sebastian, ropemaker at Pausa; Simon; Maria Salome; Anna Magdalena; and Anna Rosina.",
+   "Simon, who had the mill, is called the youngest brother.",
+   "The archive doesn't allow its pages to be shown without permission."
+  ],
+  "people": [
+   "768",
+   "1536"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=711d8770-f378-420b-b469-0ab2fd3fa9fd#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐹ",
+  "name": "Pausa court book no. 045: Simon's eldest son buys the Oberreichenau mill, 1763",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 045",
+  "date": "October 17, 1763",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Carl Friedrich Undeutsch bought the mill at Oberreichenau.",
+   "He is called the eldest son of Master Simon Undeutsch, miller at Unterreichenau.",
+   "By 1770 the same mill belonged to Karl Heinrich Undeutsch. A local historian calls the two men brothers.",
+   "No page we have read says that Karl Heinrich was Simon's son."
+  ],
+  "people": [
+   "384",
+   "768"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9034882a-0521-408f-b6c4-5963b766a2eb#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐺ",
+  "name": "Pausa court book no. 043: Caspar Undeutsch buys the mill from his brother",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 043",
+  "date": "About 1697",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Caspar bought the mill at Unterreichenau from his brother Simon, then miller at Rössnitz, for 600 gulden.",
+   "Simon and \"his father before him\" had owned it.",
+   "The father's first name isn't given. The year isn't on the page we read. A local historian puts it in 1697."
+  ],
+  "people": [
+   "1536",
+   "3072"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=42d7c320-e404-4049-bfd9-879e59dfc7aa#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐻ",
+  "name": "Pausa court book no. 066: Gall Undeutsch's widow and children, 1643",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 066",
+  "date": "May 12, 1643",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Gall Undeutsch of Wallengrün left half the mill and half a farm, both deep in debt.",
+   "In the \"hard run of war,\" his widow and heirs could neither work the land nor pay.",
+   "His widow, Anna, came to court with her son Hans.",
+   "The other children had guardians: Simon, Margaretha, Gall and Paul, the youngest.",
+   "It was the Thirty Years' War. Earlier court dates had been called off because of the unrest."
+  ],
+  "people": [
+   "3072",
+   "6144",
+   "6145"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=cb6d7bf7-3336-416c-88b1-4c3321b87740#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐼ",
+  "name": "Pausa court book no. 061: Dividing the mill at Wallengrün, 1619",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 061",
+  "date": "March 3, 1619",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Gall Undeutsch the elder, miller at Wallengrün, had died a few weeks before.",
+   "He left two sons and four married daughters.",
+   "The sons were Gall, miller at Reichenau, and Thomas, \"a poor, mute, deaf man.\"",
+   "Thomas was the youngest, and had the right to choose first."
+  ],
+  "people": [
+   "6144",
+   "12288"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=67f70b01-4fd9-43a1-a7e5-619d5013d4c7#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐽ",
+  "name": "Pausa court book no. 055: Veit and Jobst Undeutsch of Wallengrün, 1556 and 1558",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 055",
+  "date": "1556 to 1558",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Veit Undeutsch of Wallengrün had died years before, leaving a wife, five children and a farm.",
+   "His widow married again, and her new husband ran the farm for nearly 12 years. Then the eldest son, Caspar, had it.",
+   "In January 1558 Jobst Undeutsch made his last payment to a Caspar Undeutsch, probably the same one, for something he had bought.",
+   "The clerk began to say how Jobst and Caspar were related, struck it out and wrote \"seller.\" The word looks like brother-in-law.",
+   "No page says who Jobst's father was."
+  ],
+  "people": [
+   "24576"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=f5b2bf8b-2173-43ea-a577-c06e14704c71#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐾ",
+  "name": "Sippenbuch Heppenheim IV, 1810 to 1880: index, family 11012",
+  "kind": "source",
+  "publisher": "Heppenheimer Geschichtsverein, 2017 (in German)",
+  "date": "2017",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Philipp Ferdinand Köhler was married at Heppenheim on September 28, 1835.",
+   "The index sends the names Köhler, Hirsch, Lohrmann and Weismantel to the same family.",
+   "It also lists that family under town master builder.",
+   "We have only seen the free index. The entry itself is in the printed book."
+  ],
+  "people": [
+   "126",
+   "127",
+   "252",
+   "253",
+   "254",
+   "255"
+  ],
+  "url": "https://www.geschichtsverein-heppenheim.de/sippenbuecher.html",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᐿ",
+  "name": "Wills at St Dennis, St Enoder and St Stephen, 1707 to 1829: summaries",
+  "kind": "source",
+  "publisher": "Cornwall OPC Database. The wills are at Kresen Kernow, Redruth",
+  "date": "1707 to 1829",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Richard Osborn of St Enoder, 1707 (AP/O/367): five sons, Joseph among them, two daughters, Blanch and Bettres, and his wife, Bettres.",
+   "John Osborne of St Dennis, February 20, 1756 (AP/O/516): sons Richard and Philemon, his wife Mary, and a daughter, Mary Osborne.",
+   "Jonathan Coad of St Stephen, January 2, 1802 (AP/C/4386): six children, and his wife, Dorothy.",
+   "Mary Grigg of St Dennis, widow, 1829 (AP/G/7771): her daughter, Mary Varcoe. She died in July 1835.",
+   "These are our words, from volunteers' summaries. We haven't read the wills."
+  ],
+  "people": [
+   "176",
+   "353",
+   "354",
+   "355",
+   "705",
+   "1410",
+   "2820",
+   "2821"
+  ],
+  "url": "https://www.cornwall-opc-database.org/search-database/wills-transcriptions/",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑀ",
+  "name": "W. P. W. Phillimore, Cornwall Parish Registers: Marriages, volume 10, page 43",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1710-08-06",
+  "viewed": "December 26, 2026",
+  "doc": "1710-08-06-marriage-bullan-bullan",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "709",
+   "1418",
+   "1419"
+  ],
+  "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n55",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑁ",
+  "name": "Baptism of Richard Hawken, St Issey, 1737: transcript",
+  "kind": "source",
+  "publisher": "Cornwall OPC Database, from the bishop's copy at Exeter",
+  "date": "April 12, 1737",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Richard, son of John and Mary Hawken, was baptized at St Issey, Cornwall, on April 12, 1737.",
+   "Our Richard was living at Little Petherick, the next parish, when he married in 1763.",
+   "He was 84 when he was buried in September 1820, so he was born about 1736."
+  ],
+  "people": [
+   "716",
+   "1432",
+   "1433"
+  ],
+  "url": "https://www.cornwall-opc-database.org/search-database/baptisms/",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᑂ",
+  "name": "House history of old Neuendettelsau, by Manfred Kessler",
+  "kind": "source",
+  "publisher": "In 700 Jahre Neuendettelsau, 1998 (in German)",
+  "date": "1998",
+  "viewed": "December 26, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "House 28: Conrad Maurer in 1814, then his widow, Kunigunde Barbara. Georg Leonhard Arnold took it over on May 9, 1827 and married her.",
+   "It went to Georg Michael Schwab in February 1841, the year after both Arnolds died.",
+   "House 35: Conrad Arnold had half the farm before 1787, and bought the other half that April for 750 gulden. His son Johann Jakob had it from 1822.",
+   "The book gives Conrad's birth year as 1747.",
+   "A list of emigrants in the same book has a Georg Arnold, farm servant, who left for North America in 1853."
+  ],
+  "people": [
+   "32",
+   "64",
+   "65",
+   "128",
+   "129"
+  ],
+  "url": "https://www.loehe-zeit-museum-neuendettelsau.de/",
+  "note": "",
+  "covers": []
  }
 ]

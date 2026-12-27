@@ -1,0 +1,191 @@
+[
+ {
+  "child": "k26",
+  "parent": "Pete S. Powell",
+  "role": "father",
+  "dates": "born September 1838",
+  "place": "Dade County, Georgia; born in Georgia",
+  "source": "1900 U.S. census, Dade County, Georgia, militia district 1129, enumeration district 49, dwelling 75, lines 67 to 75. National Archives T623, reel 191",
+  "url": "https://archive.org/download/12thcensusofpopu191unit/page/n131.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1900-dade-ga-census-pete-powell.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1900-dade-ga-census-pete-powell-crop.jpg",
+  "words": "Powell Pete S., Head, Sept 1838, 61 ... Florida L., Wife ... Edward, Son, Apr 1883, 17 ... Bertha, Daughter, Oct 1893, 6",
+  "translation": "",
+  "matches": [
+   "age: 37 in 1920 and 58 at death in April 1941",
+   "same militia district, 1129, as in 1920",
+   "sister Bertha in both homes",
+   "Callie Slaton is in the same district in 1900"
+  ],
+  "rival": "Another Edward Powell of the same age. None seen on the Dade pages read, but the county was not read to the end for 1900.",
+  "grade_suggested": "probable",
+  "why": "One census states the relationship. The wife is Florida here, but Edward's mother is Mary in 1920, so the mother is unsettled."
+ },
+ {
+  "child": "k54",
+  "parent": "Benjamin Slayton (Slaton)",
+  "role": "father",
+  "dates": "born about 1809",
+  "place": "Dade County, Georgia; born in Georgia",
+  "source": "1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362, lines 1 to 5. National Archives T9, reel 142",
+  "url": "https://archive.org/download/10thcensus0142unit/page/n643.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1880-dade-ga-census-slayton.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1880-dade-ga-census-slayton-crop.jpg",
+  "words": "361 Slayton Benjamin W M 71 ... Georgia, Ga, Ga. 362 Slayton John W M 24 ... Alabama, Ga, Tenn. Laura 19 wife. Puddie 2/12 Apr",
+  "translation": "",
+  "matches": [
+   "next door",
+   "father born Georgia matches",
+   "mother born Tennessee matches Jane",
+   "wife Laura and baby Puddie match our John in 1900 (Purdle, born May 1880)"
+  ],
+  "rival": "John could be a nephew or a much younger brother.",
+  "grade_suggested": "probable",
+  "why": "Next door, same surname, and both parents' birthplaces match. No page states it, and the 1900 census says his mother was born in Alabama."
+ },
+ {
+  "child": "k54",
+  "parent": "Jane Slayton, birth name unknown",
+  "role": "mother",
+  "dates": "born about 1813",
+  "place": "Dade County, Georgia; born in Tennessee",
+  "source": "1880 U.S. census, Dade County, Georgia, enumeration district 39, dwellings 361 and 362. National Archives T9, reel 142",
+  "url": "https://archive.org/download/10thcensus0142unit/page/n643.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1880-dade-ga-census-slayton.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1880-dade-ga-census-slayton-crop.jpg",
+  "words": "Jane W F 67 wife ... Tennessee",
+  "translation": "",
+  "matches": [
+   "next door to John",
+   "John's mother is put down as born in Tennessee in 1880"
+  ],
+  "rival": "A second wife of Benjamin's. In 1900 and 1920 John's mother is put down as born in Alabama.",
+  "grade_suggested": "possible",
+  "why": "The birthplace fits in one census and not in two others."
+ },
+ {
+  "child": "k101",
+  "parent": "Peter Crow",
+  "role": "father",
+  "dates": "born 1800 to 1810; probably dead by 1850",
+  "place": "Rabun County, Georgia",
+  "source": "1840 U.S. census, Rabun County, Georgia, militia district 509. National Archives M704, reel 49",
+  "url": "https://archive.org/download/populationsc18400049unit/page/n123.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1840-rabun-ga-census-peter-crow.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1840-rabun-ga-census-peter-crow-crop-with-headings.jpg",
+  "words": "Peter Crow: males under 5, 1; 5 to 10, 1; 30 to 40, 1; females under 5, 1; 20 to 30, 1",
+  "translation": "",
+  "matches": [
+   "Margaret was born in Rabun County (son's death certificate)",
+   "girl under 5 fits Margaret",
+   "boy 5 to 10 fits Eli",
+   "woman 20 to 30 fits Nancy",
+   "Peter Crow married Nancy Countryman in 1830, two years before Eli was born"
+  ],
+  "rival": "William Crow of Bartow County, already ruled out by his estate. James P. Crow, on the same 1840 page, is younger and has no daughter.",
+  "grade_suggested": "probable",
+  "why": "Several clues agree: place, ages, the wife's first name and the marriage date. No page names Margaret's father. The original marriage page is unseen."
+ },
+ {
+  "child": "k101",
+  "parent": "Nancy Countryman, later Crow (k203)",
+  "role": "mother",
+  "dates": "born about 1814 to 1816; married December 9, 1830",
+  "place": "Habersham, Rabun and Cass counties, Georgia; born in South Carolina",
+  "source": "Habersham County, Georgia, marriages, 1818 to 1842, typed list (already in our sources); 1840 census, Rabun County; 1850 census, Cass County, dwelling 222, and the page after it. National Archives M432",
+  "url": "https://archive.org/download/7thcensus0053unit/page/n135.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1850-cass-ga-census-page-after-nancy-crow.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1850-cass-ga-census-page-after-nancy-crow-crop.jpg",
+  "words": "Typed list: Peter Crow and Nancy Countryman, December 9, 1830",
+  "translation": "",
+  "matches": [
+   "first name",
+   "Eli, 18 in 1850, fits a wedding in December 1830",
+   "Crows and Countrymans side by side in Habersham in 1830",
+   "Countrymans came from South Carolina, as Nancy did"
+  ],
+  "rival": "Another Nancy Crow. None looked for beyond our own files.",
+  "grade_suggested": "probable",
+  "why": "Gives a birth name for k203, who is already on the tree. Rests on a typed marriage list and matching ages."
+ },
+ {
+  "child": "k55",
+  "parent": "Covington C. Guinn",
+  "role": "father",
+  "dates": "born about 1811; living 1880",
+  "place": "Dade County, Georgia; born in Tennessee",
+  "source": "1870 U.S. census, Dade County, Georgia, dwelling 103, family 105, lines 8 to 19. National Archives M593, reel 146",
+  "url": "https://archive.org/download/populationschedu0146unit/page/n264.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1870-dade-ga-census-guinn.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1870-dade-ga-census-guinn-crop.jpg",
+  "words": "Guinn Covington C. 59 M W Farmer 4000 1546 Tennessee; Evaline 45; ... Lorrah [L. or C.] 9 F W Georgia",
+  "translation": "",
+  "matches": [
+   "first name and age",
+   "county",
+   "gone from the home by 1880, when Laura Slaton was 19",
+   "her daughter is called Callie Guinn on a member tree"
+  ],
+  "rival": "Any other Laura born about 1861. Laura's parents are put down as born in Georgia in 1900 and 1920, not Tennessee.",
+  "grade_suggested": "possible",
+  "why": "The name Guinn comes only from an online tree, and the birthplaces disagree. The marriage record would settle it."
+ },
+ {
+  "child": "k55",
+  "parent": "Evaline Guinn, perhaps born McKay or McKaig",
+  "role": "mother",
+  "dates": "born about 1825; living 1880",
+  "place": "Dade County, Georgia; born in Tennessee",
+  "source": "1870 U.S. census as above; 1880 U.S. census, Dade County, enumeration district 39, dwelling 250. National Archives T9, reel 142",
+  "url": "https://archive.org/download/10thcensus0142unit/page/n631.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1880-dade-ga-census-guinn.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1880-dade-ga-census-guinn-crop.jpg",
+  "words": "Guinn Covington 69; Eveline 55 wife; ... McKay Elizabeth 77 Mother",
+  "translation": "",
+  "matches": [
+   "as for Covington"
+  ],
+  "rival": "as for Covington",
+  "grade_suggested": "possible",
+  "why": "Depends on Laura being a Guinn."
+ },
+ {
+  "child": "Covington C. Guinn",
+  "parent": "John Guinn",
+  "role": "father",
+  "dates": "born about 1785; living 1860",
+  "place": "Dade County, Georgia; born in North Carolina",
+  "source": "1850 U.S. census, Dade County, Georgia, dwellings 269 and 271; 1860 U.S. census, Dade County, dwelling 220. National Archives",
+  "url": "https://archive.org/download/7thcensus0055unit/page/n312.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1850-dade-ga-census-guinn.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1850-dade-ga-census-guinn-crop.jpg",
+  "words": "269 Covington Guinn 39 ... Tennessee; 271 John Guinn 65 ... N Carolina; Sarah 63, Virginia",
+  "translation": "",
+  "matches": [
+   "two doors apart",
+   "Covington's father was born in North Carolina (1880)"
+  ],
+  "rival": "An uncle.",
+  "grade_suggested": "possible",
+  "why": "Neighbors with the same surname and a matching birthplace. Nothing states it."
+ },
+ {
+  "child": "Covington C. Guinn",
+  "parent": "Sarah Guinn, birth name unknown",
+  "role": "mother",
+  "dates": "born about 1787; living 1870",
+  "place": "Dade County, Georgia; born in Virginia",
+  "source": "1850 U.S. census, Dade County, dwelling 271; 1860, dwelling 220; 1870, dwelling 105",
+  "url": "https://archive.org/download/populationschedu118unit/page/n436.jpg",
+  "image": "research/runs/2026-12-26-deeper-lines/south/1860-dade-ga-census-john-sarah-guinn.jpg",
+  "crop": "research/runs/2026-12-26-deeper-lines/south/1860-dade-ga-census-john-sarah-guinn-crop.jpg",
+  "words": "John Guinn 75 ... N Carolina; Sarah 72 ... Virginia",
+  "translation": "",
+  "matches": [
+   "wife or companion of John in 1850 and 1860"
+  ],
+  "rival": "In 1880 Covington's mother is put down as born in Tennessee, not Virginia.",
+  "grade_suggested": "unresolved",
+  "why": "One clue is against it. \"Varnell\" as her birth name is from an online message only."
+ }
+]
