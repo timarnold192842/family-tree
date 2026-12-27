@@ -31,3 +31,4 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 11:20 muehltroff-2 done: father of Gall and Jacob not named; Jacob had a son Jobst; Ursula Prager probably their sister; Thomas not yet married in 1619. Blind reading of 11 images started. To correct: Jacob Kemnitz was guardian of Thomas in 1619, not of the daughters (my reason for 12289).
 - 11:36 Second look at today: no wrong link, no grade moves. Six errors and most doubts fixed (apply17).
 - 11:48 soundex round two done. Report written. Sweden still checked every hour.
+- 13:24 Sweden 503. Two leftover helper processes stopped. Nothing else running but the hourly Sweden check.

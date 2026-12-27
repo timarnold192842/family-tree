@@ -83,8 +83,9 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 1. Save the scans in `research/<batch>/` and read them.
 2. Copy `docs/example-update.py` and change it. `scripts/records.py` has `record`, `card`, `person`, `life` and `edit`.
 3. Update the note of everyone it touches, the story in `src/old/page.html`, the book, and the open or answered questions.
-4. Add a dated note to the plan. Cross the item off `ancestry-research-instructions.md` and add what comes next.
-5. Build, test, look, commit.
+4. **Have the claims checked.** Every sentence about a person must rest on something we hold. Give new and changed text to a fresh helper with `.claude/agents/claim-checker.md`. Above all, don't turn "during" into "because of": a man who died in 1641 died during the Thirty Years' War, not of it.
+5. Add a dated note to the plan. Cross the item off `ancestry-research-instructions.md` and add what comes next.
+6. Build, test, look, commit.
 
 Stories: `<article id="story-1903">` in date order. Link records and people through `data/app.json` and `ST`.
 Book: `# Title | years` starts a chapter, `% key | Title | subtitle` a family. `[[32|John]]` links a person, `[^x]` is a footnote, `!record-id|Region|Caption` shows a record or one marked part of it. Figures need a blank line before and after.

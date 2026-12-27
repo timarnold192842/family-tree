@@ -1136,7 +1136,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - What would settle it: The will, AP/O/367, at Kresen Kernow in Cornwall.
   - Tree entries (unchecked): BIRT 1667 St Enoder, Cornwall, England.; DEAT 1705
   - Sources: Cornwall OPC Database, transcripts of parish registers <https://www.cornwall-opc-database.org/>; Wills at St Dennis, St Enoder and St Stephen, 1707 to 1829: summaries <https://www.cornwall-opc-database.org/search-database/wills-transcriptions/>
-- **3072. Simon Undeutsch** (Tim's 9x great-grandfather; 1623–1683; partly documented; LINK PROBABLE). A miller at Unterreichenau, named as the mill's owner in 1681 and 1683. A local historian gives his death as March 29, 1683. He was very likely the Simon who as a boy had a guardian, after his father, Gall, died in the war. In 1653 he bought out his nephew's share of a small family field.
+- **3072. Simon Undeutsch** (Tim's 9x great-grandfather; 1623–1683; partly documented; LINK PROBABLE). A miller at Unterreichenau, named as the mill's owner in 1681 and 1683. A local historian gives his death as March 29, 1683. He was very likely the Simon who as a boy had a guardian, after his father, Gall, died, about 1641. In 1653 he bought out his nephew's share of a small family field.
   - Why that grade: Caspar's deed says he bought the mill from his brother Simon, and that their father had owned it before. It doesn't give the father's first name. Tax records name a Simon as owner in 1681 and 1683, and he was very likely Gall's son. The only other Undeutsch miller there, a Caspar, had died by 1678 and had no son Simon. In 1660 Simon was a miller, and Hans Undeutsch, the town miller, was his brother.
   - What would settle it: Caspar's baptism at Pausa, March 8, 1662, naming both parents.
   - Tree entries (unchecked): BIRT 12.05.1623 Pausa-Unterreichenau, Vogtland, Sachsen; DEAT 29.03.1682
@@ -1162,7 +1162,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 
 ### Tim's side, generation 12
 
-- **6144. Gallus Undeutsch** (Tim's 10x great-grandfather; 1584–1641; partly documented; LINK PROVEN (not yet checked by a person)). He ran a mill at Unterreichenau while his father was still alive, and in 1619 he split the family mill at Wallengrün with his younger brother, Thomas. He died in the Thirty Years' War, deep in debt. In 1643 his widow, Anna, and the children couldn't work the land or pay what he owed. He married Anna Hase about 1612.
+- **6144. Gallus Undeutsch** (Tim's 10x great-grandfather; 1584–1641; partly documented; LINK PROVEN (not yet checked by a person)). He ran a mill at Unterreichenau while his father was still alive, and in 1619 he split the family mill at Wallengrün with his younger brother, Thomas. He died about 1641, by a local historian's reading of the court books. That was during the Thirty Years' War, but nothing we've read says how he died. He left debts. In 1643 his widow, Anna, told the court that in the "hard run of war" she and the children could neither work the land nor pay. He married Anna Hase about 1612.
   - Why that grade: The 1643 court book lists "the son Simon" among the children of the late Gall Undeutsch. In 1653 the Pausa book has Gallus Undeutsch and "his son Simon." The second page is blotted, but the first is clear.
   - What would settle it: 
   - Tree entries (unchecked): BIRT 05.05.1584 Pausa-Unterreichenau, Vogtland, Sachsen; DEAT 1641 Pausa-Unterreichenau, Vogtland, Sachsen
@@ -2252,7 +2252,7 @@ Anna Hase lost her father, Michael, when she was young. Guardians looked after w
 
 In 1612 the guardian paid for black and yellow cloth for her. He gave ten schock to "her bridegroom, Gall Undeutsch," for the wedding, and paid for a barrel of beer.
 
-Gall was a miller. He died in the Thirty Years' War and left her with children and heavy debts. In 1643 she told a court they could neither work the land nor pay.
+Gall was a miller. He died about 1641 and left her with children and heavy debts. We don't know what he died of. It was the middle of the Thirty Years' War, and in 1643 she told a court that in the "hard run of war" they could neither work the land nor pay.
 
 She got through it. In 1653 the work had got too hard for her, and she sold her land to her five children. Instead of interest, they were to bring her grain every St. Martin's Day. She lent her son Gall 50 gulden to build a house, and in 1658 he had paid back half. In 1665 she came to the town hall to say she wanted something extra to go to three grandchildren. Their late father, her son-in-law, had been good to her.
 
