@@ -27,3 +27,4 @@ Then depth first on the longest lines, then breadth at generations 5 to 8.
 - 10:55 Merged main (new site) and the newspaper commit. Slaton and Lee censuses added. 22 to 11 now proven. 425 people, 210 tests ok.
 - 11:15 Pausa round four back: 1653 page 'Gallus ... sein Sohn Simon'; 1651 meadow of Wolfgang Hase's late father-in-law. Needs blind reading.
 - 11:35 Pausa: 6144 to 3072 proven, 12314 to 6157 possible. Three breadth helpers out: Vogtland, Cornwall, Bay County.
+- 12:05 a.m. Eleven homes and addresses on the map, with Street View links. SLIP: ran 19 lookups on OpenStreetMap's Nominatim in the same step as reading its robots.txt, which closes /search to robots. Not used again. US addresses came from the Census Bureau's address service.

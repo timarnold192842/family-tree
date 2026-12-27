@@ -1,0 +1,515 @@
+[
+ {
+  "id": "new-1967k",
+  "year": "1898 to 1967",
+  "title": "The last week of December",
+  "text": "Homer Lee was born on December 27, 1898. His mother, Celia, died on December 26, 1901, the day before he turned three.\n\nOn December 26, 1923, his wife's brother, Coley Countryman, died at 40 of kidney disease after a cold. Homer gave the details for the death certificate.\n\nOn December 27, 1936, at half past ten in the morning, his wife, Mary Lou, died at Rising Fawn, Georgia. She was about 38. The doctor had been seeing her for two weeks, but he left the space for the cause empty. Homer gave the details again. It was his 38th birthday.\n\nHe never seems to have married again. On December 30, 1967, his son Robert, 50, died by suicide in the Chattanooga jail. Homer was 69, and the paper listed him among the people Robert left.\n\nHe lived to 86, and died in January.",
+  "people": [
+   "k24",
+   "k49",
+   "k25",
+   "k12",
+   "k50",
+   "k51"
+  ],
+  "sources": [
+   "capture/records/1918-09-12-draft-card-homer-lee.jpg (his birthday)",
+   "Source card 'Find a Grave index: Celia Ann Lee' (key Љ in family.json) for her death date",
+   "capture/records/1923-12-26-death-coley-countryman.jpg",
+   "capture/records/1936-12-27-death-mary-lou-lee.jpg",
+   "capture/records/1967-12-30-death-robert-owen-lee.jpg",
+   "capture/records/1968-01-02-obituary-robert-lee.jpg",
+   "capture/records/1985-01-20-obituary-homer-lee.jpg",
+   "capture/records/1940-census-homer-lee-dade.jpg (widowed)"
+  ],
+  "link_grades": {
+   "k24 is father of k12": "proven",
+   "k49 is mother of k24": "probable",
+   "k25 is mother of k12": "probable (Robert's 1967 certificate says Mary Farr)"
+  },
+  "doubts": [
+   "Celia's date rests only on a volunteer gravestone listing. We have no certificate or photograph of the stone.",
+   "Find a Grave gives December 26 for Mary Lou. The certificate says 27 twice, and it wins.",
+   "Homer could not write, so the 'signed' lines on both certificates are probably in someone else's hand.",
+   "'Never seems to have married again' rests on 1940 (widowed), a probable 1950 page, and an obituary naming only Mary Lou.",
+   "It is a coincidence. The story shouldn't hint that it means anything.",
+   "Mary Lou's birth year is given as 1889, 1898 and 1899. The certificate makes her 37."
+  ],
+  "picture_wanted": "Homer's 1918 draft card, cropped to 'Dec 27 1898' (ours). A photograph of Homer, if the family has one.",
+  "already_told_nearby": "Book, 'The State of Dade': gives Celia's date and Mary Lou's date separately. Nobody has put the five together, and Coley's is in no story.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1880k",
+  "year": "1880",
+  "title": "Two houses from George",
+  "text": "In November 1857 four neighbors put prices on the people Henry Yarborough had enslaved. The second line says \"Jerry, a boy,\" $800. The ninth says \"Boy Oliver,\" $1,000.\n\nIn June 1880 a census taker came to the farm of Henry's son George. Two houses on he found Oliver Yarborough, a Black laborer of 33, born in South Carolina. One person lived with him, his son. The boy was nine, and his name was Jerry.\n\nWe think this is the Oliver on the list, 23 years later and free. If so, he may have named his son for the Jerry on the second line. Was that Jerry his father, his brother or a friend? No page we've seen says.\n\nGeorge was 66 that summer and still farming. Oliver had the family's surname and lived close by. We haven't looked for his family after that, and we should. Someone alive today may be looking for him.",
+  "people": [
+   "k102",
+   "k204",
+   "k51"
+  ],
+  "sources": [
+   "capture/records/1857-11-06-inventory-henry-yarborough.jpg (lines 2 and 9)",
+   "capture/records/1880-06-22-census-bartow-yarbrough.jpg (lines 32 to 48, dwellings 209 and 211)",
+   "capture/records/1860-06-11-slave-schedule-cass-yarbrough.jpg"
+  ],
+  "link_grades": {
+   "k204 is father of k102": "proven",
+   "k102 is father of k51": "probable",
+   "Oliver of 1880 is Oliver of 1857": "possible, close to probable. No page says so"
+  },
+  "doubts": [
+   "Age. If he was 33 in 1880 he was about 10 in 1857. $1,000 was as much as Bob, who was about 22, so the Oliver of the list may have been older. Census ages are often wrong, but this is the real weak point.",
+   "'Two houses on' is the order of visits, not a map.",
+   "Oliver in 1870 hasn't been looked for. That is the next search, with Jerry of any age beside him.",
+   "Hard thing, said plainly: our family owned these people and their children."
+  ],
+  "picture_wanted": "The two lines side by side: 'Boy Oliver' in 1857 and 'Oliver' with 'Jerry, son' in 1880. Both scans are ours.",
+  "already_told_nearby": "Story 1857k and the book name all 23 people and follow Lewis and Robert Yarber to 1870. Oliver and Jerry are mentioned only in the caption of the 1880 record, which doesn't say that both names are on the 1857 list.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1883f",
+  "year": "1883 to 1884",
+  "title": "Sixteen weeks in Fulda",
+  "text": "At the end of 1883 Adolph and Maria Anna Fischer rented rooms at number 928 in Fulda. He minded machines and stoked boilers. On November 30 they had a baby, Anna Maria Theresia.\n\nMaria Anna died on December 18, of meningitis. She was 36, and the baby was not three weeks old. On March 5, at two in the afternoon, Adolph died of tuberculosis. He was 38. On April 7, at four in the morning, the baby died after convulsions.\n\nAll three are in the same parish book, with the same house number each time. It had taken sixteen weeks.\n\nTheir son Alexander was 15. He'd had a sister named Lioba, who would have been ten. We don't know who took the children in. Their grandmother on the Fischer side had died that May. Eight years later Alexander was an assistant brakeman in Frankfurt, and he signed his name in the marriage book. He was Jossy's grandfather.",
+  "people": [
+   "56",
+   "57",
+   "28",
+   "113",
+   "14",
+   "7"
+  ],
+  "sources": [
+   "capture/sources/1883-12-18-death-maria-anna-reiz-fischer-fulda.jpg",
+   "capture/sources/1884-03-05-death-adolph-fischer-fulda.jpg",
+   "capture/sources/1884-04-07-death-anna-maria-theresia-fischer-fulda.jpg",
+   "capture/records/1868-09-02-baptism-alexander-fischer.jpg",
+   "capture/records/1892-08-05-marriage-fischer-daube.jpg",
+   "capture/records/1854-family-book-fischer-house-661.jpg (the grandmother, died May 10, 1883)",
+   "research/img/1873-06-01-baptism-907-lioba-bonifazia-fischer-fulda-dom-parents.jpg"
+  ],
+  "link_grades": {
+   "56 and 57 are parents of 28": "proven",
+   "28 is father of 14": "probable",
+   "14 is father of 7": "probable"
+  },
+  "doubts": [
+   "December 18 to April 7 is 111 days, one short of sixteen weeks.",
+   "Another sister, Barbara Therese, was baptized in April 1875. We don't know if she was living in 1883, so the story leaves her out.",
+   "The third entry looks like 'D. XVII' where the others have 'D. XVIII', but the house number, 928, and the street are the same.",
+   "The other grandparents, Simon Reiz and Maria Anna Ulmicher, may have been living. We haven't found their deaths."
+  ],
+  "picture_wanted": "The three death entries stacked, each with '928' marked (ours). An old view of Fulda's Altenhof or the station, from the 1880s, to be found.",
+  "already_told_nearby": "Book, 'The man in the shako': four sentences on the same deaths. No story has it, and the house number, the hours and Lioba are new.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1831f",
+  "year": "1831",
+  "title": "Franz Ulmicher's year",
+  "text": "Franz Ulmicher was a carpenter in Fulda. In January 1831 he had a wife, Margaretha, a daughter of nine and a baby of one and a half, at least one more child, and a father still living.\n\nMargaretha died on February 26. The baby, Elisabeth, died on April 12. His father, Johann Adam, died on June 12. On July 5 Franz married again.\n\nThe parish family book sets it all out on one page in a small, even hand. It gives no causes. His new wife was Maria Barbara Schad. They had three children, and the first came the next June.\n\nIt may look quick. Franz had a trade to work at and children at home, and nobody left to mind them that we know of.\n\nThe nine-year-old was Maria Anna. Fifteen years later, when she married a day laborer named Simon Reiz, Franz stood beside her as a witness. He died in August 1860.",
+  "people": [
+   "230",
+   "231",
+   "115",
+   "460",
+   "114"
+  ],
+  "sources": [
+   "capture/records/1854-family-book-ulmicher-fulda.jpg (entries III and IV)",
+   "capture/records/1820-01-22-marriage-ulmicher-haendler.png",
+   "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg"
+  ],
+  "link_grades": {
+   "230 and 231 are parents of 115": "proven",
+   "460 is father of 230": "proven",
+   "115 is mother of 57": "proven"
+  },
+  "doubts": [
+   "The family book was begun in 1854, so these dates were copied from older registers. The 1831 death entries themselves haven't been opened.",
+   "The baby was born June 10, 1829, so she was 22 months old when she died and about a year and a half in January.",
+   "Two other daughters were born in 1823 and 1825 and an older son in 1819. The page suggests they lived, but we say only 'at least one more child'.",
+   "'Nobody left to mind them that we know of' is our comment, marked as such. His mother had died in February 1829."
+  ],
+  "picture_wanted": "The family book page, cropped to entry IV with the four dates of 1831 marked (ours).",
+  "already_told_nearby": "Not told. The note for Franz says he married twice and had eight children. The dates of 1831 have never been put in a row.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1612u",
+  "year": "1605 to 1665",
+  "title": "Anna Hase and her money",
+  "text": "Anna Hase lost her father, Michael, when she was young. Guardians looked after what he left her, and their accounts survive in Pausa's town book. In 1605 she boarded with her stepfather and had 171 old schock out at interest.\n\nIn 1612 the guardian paid for black and yellow cloth for her. He gave ten schock to \"her bridegroom, Gall Undeutsch,\" for the wedding, and paid for a barrel of beer.\n\nGall was a miller. He died in the Thirty Years' War and left her with children and heavy debts. In 1643 she told a court they could neither work the land nor pay.\n\nShe got through it. In 1653 she sold her land to her children. She lent her son Gall 50 gulden to build a house, and in 1658 he had paid back half. In 1665 she came to the town hall to say she wanted something extra to go to three grandchildren. Their late father, her son-in-law, had been good to her.",
+  "people": [
+   "6145",
+   "6144",
+   "12290",
+   "3072"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-deeper-lines/saxony2/1605-pausa-anna-daughter-of-michael-hase.jpg",
+   "research/runs/2026-12-26-deeper-lines/saxony2/1612-pausa-anna-hase-wedding-costs.jpg",
+   "research/runs/2026-12-26-deeper-lines/saxony2/1613-pausa-anna-hase-wife-of-gall-undeutsch.jpg",
+   "research/runs/2026-12-26-deeper-lines/saxony/1643-wallengruen-gall-undeutsch-heirs.jpg",
+   "research/runs/2026-12-26-keystones/saxony/1653-pausa-gall-undeutsch-widow-and-children.jpg",
+   "research/runs/2026-12-26-keystones/saxony/1658-pausa-gallus-undeutsch-and-mother-anna.jpg",
+   "research/runs/2026-12-26-keystones/saxony/1665-pausa-will-of-anna-undeutsch.jpg",
+   "research/runs/2026-12-26-deeper-lines/blind-readings/pausa-town-books.md (p2, p3)",
+   "research/runs/2026-12-26-keystones/blind-readings/pausa-1651-1678.md (r2)",
+   "Source cards ᑇ, ᐻ and ᒧ"
+  ],
+  "link_grades": {
+   "12290 is father of 6145": "proven",
+   "6145 is mother of 3072": "probable",
+   "3072 is father of 1536": "probable"
+  },
+  "doubts": [
+   "The 1612 and 1658 pages have two readings. The 1605, 1653 and 1665 pages have one helper's reading. I checked the 1605 heading and sum and the first page of 1665 on the scan myself.",
+   "The first helper read 'black cloth'. The blind reader read 'black and yellow'. The words for the beer, 'as she drove out', are doubtful, so they are left out.",
+   "No page says in words that the Anna of 1665 is Anna Hase. She is 'Anna, late Gall Undeutsch's widow', and only one wife of Gall is known.",
+   "The later pages of the will (a ducat for the mayor, a grandson away on his journeyman travels) are one reading and are left out."
+  ],
+  "picture_wanted": "A card with the 1612 lines, 'ten schock to her bridegroom', in German and English. The Saxon archive's scans may not be shown until Tim has its answer, so use a card with the link.",
+  "already_told_nearby": "Book, 'The mill on the little river': the ten schock, the stepfather's seven, and 1643. Not told anywhere: her money out at interest, the cloth and beer, the sale of 1653, the loan of 1658 and the grandchildren of 1665.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1698u",
+  "year": "1698",
+  "title": "Hay for one goat",
+  "text": "Johann Frotzscher, a town councilman in Pausa, died in 1698. Eleven weeks later his widow, Catharina, and their five grown children sat down to divide what he left. It came to 1,226 gulden.\n\nA third was hers. She said 350 gulden would do, and gave the other 58 back to the children. They accepted it \"with due thanks,\" and the clerk wrote down what their dear mother would get for it, every year, for life.\n\nEach child would bring her half a bushel measure of good grain, starting at Martinmas. They'd take turns sowing her a patch of flax and planting her a patch of cabbage. Each would bring a wheelbarrow of hay, \"for the keeping of a goat.\" And each would bring carp: four pounds from the big pond and two from the small one.\n\nOne of the five was Anna Catharina, a widow herself. She's our ancestor. By the tree's dates, her mother lived 13 more years.",
+  "people": [
+   "6159",
+   "6158",
+   "3079"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-deeper-lines/saxony3/1698-pausa-johann-frotzscher-estate.jpg",
+   "research/runs/2026-12-26-deeper-lines/saxony3/1698-pausa-johann-frotzscher-estate-2-mother-and-lots-crop-mother.jpg",
+   "research/runs/2026-12-26-deeper-lines/blind-readings/pausa-zisch-hase-frotzscher.md (q9, q10)",
+   "Source card ᑏ"
+  ],
+  "link_grades": {
+   "6158 and 6159 are parents of 3079": "proven",
+   "3079 is mother of 1539": "proven"
+  },
+  "doubts": [
+   "Two readers agree on this page, and I read it on the scan as well. The goat, the flax, the cabbage and the carp are clear.",
+   "A Scheffel is a dry measure and its size varied from town to town. 'Bushel measure' is a rough stand-in.",
+   "The carp could mean four and two pounds from each child, or in all. The sentence runs on from 'each child', so 'each' is the plain reading.",
+   "Her death in 1711 is from the online tree only.",
+   "No date is on the page. The year comes from its place in the book."
+  ],
+  "picture_wanted": "A card with the goat sentence in German and English. The Saxon archive's scans may not be shown until Tim has its answer, so use a card with the link. Or a period print of a village carp pond or a woman with a goat, to be found.",
+  "already_told_nearby": "Not told. Her note says each child promised half a measure of grain. The goat, cabbage, flax and carp are only in the helper's notes.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1783u",
+  "year": "1783",
+  "title": "Rosina keeps the mill",
+  "text": "Karl Heinrich Undeutsch, miller and cabinetmaker, died at Oberreichenau on July 4, 1783. He left no will, a daughter of 18 from his first marriage, and four sons with his second wife, Rosina: 12, nine, five and two. Rosina had already been widowed once before she married him.\n\nThe court listed what he owned, down to his planes and his glue pot. Leasing out the mill was talked about and turned down. Rosina was allowed to run it herself, under the guardians' eyes. She had to pay the taxes and make no new debts.\n\nThe property was split so that each child was owed the same: 61 taler, 7 groschen and 4 pfennigs. The boys would get interest on theirs from the age of 14. Until then Rosina promised to raise them for nothing, with food, drink, clothes and washing, and to have them taught their religion.\n\nThe two-year-old was Johann Gottlob. He became a miller too, and all the later Undeutsches in this family come from him.",
+  "people": [
+   "385",
+   "384",
+   "192",
+   "770"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-deeper-lines/saxony/1783-oberreichenau-undeutsch-estate-1.jpg",
+   "research/runs/2026-12-26-deeper-lines/saxony/1783-oberreichenau-undeutsch-estate-shares.jpg",
+   "research/runs/2026-12-26-deeper-lines/saxony/notes.md (the tools)",
+   "research/runs/2026-12-26-deeper-lines/blind-readings/saxon-court-books.md",
+   "research/runs/2026-12-26-deeper-lines/saxony/1770-pausa-rosina-eisenschmidt-and-father.jpg",
+   "Source cards ᐶ and ᐷ"
+  ],
+  "link_grades": {
+   "384 and 385 are parents of 192": "proven",
+   "192 is father of 96": "proven"
+  },
+  "doubts": [
+   "I read both 1783 scans myself for the ages, the shares and Rosina's promise. The list of tools and the final price of the mill (750, coin uncertain) are one helper's reading of pages we didn't keep, so the price is left out.",
+   "The blind reader read his second trade as 'Richter' (village judge), not 'Tischler' (cabinetmaker). Two other records call him a cabinetmaker, so I kept that.",
+   "The coin sign could be taler or gulden. 'Taler' is my reading of the abbreviation.",
+   "'All the later Undeutsches in this family' means Tim's line. Karl's other sons may have descendants."
+  ],
+  "picture_wanted": "A card with the five equal shares in a column. The Saxon archive's scans may not be shown until Tim has its answer, so use a card with the link. Or an 18th-century print of a joiner's bench with planes and a glue pot, to be found.",
+  "already_told_nearby": "Story 1810 and the book say only that Gottlob's father died when he was two. Rosina, the terms and the shares aren't told.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1827a",
+  "year": "1827 to 1853",
+  "title": "House 28",
+  "text": "John G. Arnold was very probably born in another man's house. House 28 in Neuendettelsau had been Conrad Maurer's, and then his widow's. Her name was Kunigunda, and the tree gives her four Maurer children.\n\nOn May 9, 1827, Georg Leonhard Arnold took over the holding. Seven weeks later he married the widow. He was 46. John was born the next summer. Another boy came in January 1832 and lived less than a week.\n\nIn 1834 people still called it the Maurer farm.\n\nKunigunda died in April 1840, and Georg Leonhard in July. John was 11. By February the house had a new owner, Georg Michael Schwab. So within a year the boy had lost his mother, his father and his home. We don't know who raised him. A list of emigrants calls a Georg Arnold, very likely John, a farm servant.\n\nSchwab left for America in 1852. John went the year after.",
+  "people": [
+   "32",
+   "64",
+   "65"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-deeper-lines/franconia/1827-neuendettelsau-house28-maurer-arnold-crop.jpg (Kessler, house history, 1998, p. 240)",
+   "research/runs/2026-12-26-deeper-lines/franconia/1853-neuendettelsau-emigrants-georg-arnold-crop.jpg",
+   "capture/records/1827-07-01-marriage-arnold-church-book.jpg",
+   "capture/records/1827-07-01-marriage-card-arnold-maurer.jpg",
+   "capture/records/1828-08-21-birth-card-john-george-arnold.jpg",
+   "Source card ᑂ"
+  ],
+  "link_grades": {
+   "64 and 65 are parents of 32": "probable"
+  },
+  "doubts": [
+   "The house history is a modern printed book, not the original land register. It doesn't say who lived there, only who held it.",
+   "The link from John of Michigan to these parents is probable, not proven.",
+   "The Maurer children are from the online tree. It says three of them died in Frankenlust, Michigan.",
+   "'Lost his home' means the house changed hands. He could have stayed on as a servant.",
+   "The passenger list of the Celle has an Andr. Schwab, 31, three lines above Georg Arnold. We don't know if he was related to the man who bought the house. Not used in the story."
+  ],
+  "picture_wanted": "The house history entry, small and credited, since the book is in copyright, or a photograph of Hauptstrasse 13 today (rebuilt in 1928). The 1827 marriage entry is ours.",
+  "already_told_nearby": "Story 1853 says he had been an orphan since he was 11. The book has the wedding and the deaths. The house, the new owner and the farm's name are only in a source card.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1868f",
+  "year": "1819 to 1868",
+  "title": "After the baby",
+  "text": "Three couples in a row on one side of Jossy's family, all in Fulda, had a child before they had a wedding.\n\nFranz Ulmicher, a carpenter, and Margaretha Händler had a son, Valentin, in September 1819. They married in January.\n\nTheir daughter, Maria Anna, had a son in the early 1840s. She married Simon Reiz, a day laborer, in September 1846, and a note in the margin says the marriage made the boy legitimate. Her father was a witness.\n\nTheir daughter, another Maria Anna, had a son on September 2, 1868. She married Adolph Fischer, a dyer's helper, on September 22. The boy was Alexander. The priest had written that he was his mother's second child and his father's first. So there had been an earlier baby, and a different father. We don't know what became of that child.\n\nNone of the records we've read scolds anyone. None says why they waited, either.",
+  "people": [
+   "230",
+   "231",
+   "114",
+   "115",
+   "56",
+   "57",
+   "28"
+  ],
+  "sources": [
+   "capture/records/1854-family-book-ulmicher-fulda.jpg",
+   "capture/records/1846-09-08-marriage-reiz-ulmicher.jpg",
+   "capture/records/1868-09-02-baptism-alexander-fischer.jpg",
+   "capture/records/1868-09-22-marriage-fischer-reiz.jpg"
+  ],
+  "link_grades": {
+   "230 and 231 are parents of 115": "proven",
+   "114 and 115 are parents of 57": "proven",
+   "56 and 57 are parents of 28": "proven"
+  },
+  "doubts": [
+   "The year of Valentin Joseph Reiz's birth runs off the edge of our copy: 'October 28, 184-'. Opening the page again on Matricula would give it.",
+   "The 1846 note says the marriage made the child legitimate, which points to Simon as the father. It doesn't quite say so.",
+   "'Second child of the mother, first of the father' is clear on the scan. 'A different father' is what those words mean if the priest counted correctly.",
+   "Some German states made poor couples get leave to marry. We have no source for Fulda in our files, so the story doesn't use it. Worth a look."
+  ],
+  "picture_wanted": "Alexander's baptism, cropped to '2 K. der Mutter 1. des Vaters' (ours).",
+  "already_told_nearby": "The book says Alexander was born twenty days before the wedding. Captions mention the other two. Nobody has put the three generations together, or said plainly that his mother had an earlier child.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1850k",
+  "year": "1830 to 1860",
+  "title": "Mary, who couldn't hear",
+  "text": "Mary Countryman was deaf and didn't speak. Almost all we know of her comes from census takers, who had a column for it.\n\nIn 1830 Andrew Countryman was living in the hills of Habersham County, Georgia. An index to that census says someone aged 14 to 24 in his house was deaf. By 1840 he had moved more than 70 miles, to Cass County, and a woman in her twenties was with him.\n\nIn 1850 she has a name: Mary, 35, born in South Carolina, living with Andrew and Polly, who were in their sixties. The clerk wrote \"Deaf & Dumb\" at the edge of the page. In 1860 Polly is gone. Andrew, 74, was still farming, and a deaf woman of 47 was still with him.\n\nShe was very likely their daughter. In 1850 a boy of 17 lived there as well. That was John F. Countryman, an ancestor of Kelly's. Mary was his aunt or his sister, and he would have grown up knowing how to talk with her.",
+  "people": [
+   "k100"
+  ],
+  "sources": [
+   "capture/records/1830-census-habersham-countryman.jpg",
+   "capture/records/1840-census-cass-andrew-countryman.jpg",
+   "capture/records/1850-08-13-census-cass-countryman.jpg",
+   "capture/records/1860-07-23-census-cass-andrew-countryman.jpg"
+  ],
+  "link_grades": {
+   "k100 is father of k50": "probable",
+   "Andrew is grandfather or father of k100": "unresolved, not on the tree"
+  },
+  "doubts": [
+   "The 1830 deaf column is on the facing page, which we don't hold. We have only Ancestry's index.",
+   "In 1860 her initial is written 'P', not M. Polly was a nickname for Mary, and the age and the note fit.",
+   "The 1850 and 1860 forms don't say how people were related.",
+   "'He would have grown up knowing how to talk with her' is a guess. He was there at 17, and we can't show he grew up there. Tim may want to cut it.",
+   "We lose her after 1860. The 1870 census has a deaf column and hasn't been searched for her."
+  ],
+  "picture_wanted": "The 1850 lines with 'Deaf & Dumb' at the right edge (ours).",
+  "already_told_nearby": "A caption mentions her. Story 1619 has Thomas, the deaf miller's son. Hers would be the companion to it, on Kelly's side.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1900d",
+  "year": "1900",
+  "title": "Head of the house",
+  "text": "When the census taker reached the Krafts' farm in Beaver Township, Michigan, in 1900, he put Caroline first. She was 56 and came from Germany. In the box for her work he wrote \"Farmer.\" Below her came Edward Kraft, her husband of two years, down as a farm hand.\n\nThen he thought better of it. He struck out \"Farmer\" and wrote over other boxes, and the farm went onto Edward's line.\n\nHis first try may have been nearer the truth. Caroline had been married before, to August Draves. By the family tree he died in 1895, and she'd had eight children. A daughter named Draves was still at home. It could well have been her farm that Edward married into, though we haven't seen a deed.\n\nIn 1910 Edward is the head, and the next farm is her son Herman's. She died there in 1914, of pneumonia. Herman gave the details, and her name is written Kraft. For a while we thought that was a mistake.",
+  "people": [
+   "37",
+   "36",
+   "18",
+   "9"
+  ],
+  "sources": [
+   "research/runs/2026-12-26-keystones/michigan/1900-beaver-kraft-caroline-draves-daughter-crop.jpg",
+   "research/runs/2026-12-26-keystones/michigan/1900-beaver-kraft-caroline-draves-daughter.jpg",
+   "capture/records/1910-census-draves-kraft-beaver.jpg",
+   "capture/records/1914-03-27-death-caroline-rezek-draves.jpg"
+  ],
+  "link_grades": {
+   "37 is mother of 18": "probable",
+   "18 is father of 9": "proven"
+  },
+  "doubts": [
+   "The page is very dark. My reading of the corrections is new: 'Farmer' is struck on her line, the farm columns there are struck, and both relationship boxes look written over. The helper's notes give only 'Head' and 'Husband'. It needs a blind second reading before use.",
+   "No record says outright that Caroline Kraft was Herman's mother before 1914. Her certificate, his name on it, the next-door farms and the daughter named Draves all agree.",
+   "August's death in 1895 is from the tree only. Beaver Township deeds or a probate file would show whose farm it was.",
+   "She came in 1887 by one census and 1885 by the other."
+  ],
+  "picture_wanted": "The 1900 lines, brightened, with the struck 'Farmer' marked (in the Michigan folder, a U.S. government record, may be shown).",
+  "already_told_nearby": "Her note says she very probably married again. Nobody has told it, or noticed the corrections.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1910g",
+  "year": "1908 to 1920",
+  "title": "Mabel at the farm",
+  "text": "Emma Grigg died in Bay City in April 1908, after six months of tuberculosis. She was 26 and left three children. Her husband, Ernest, gave the details for the certificate. One of the three was very probably Mabel, who was three or four.\n\nTwo years later Ernest was back on his parents' farm in Merritt Township. He was 34, a widower, and worked for his father. His son Harold, seven, and Mabel, five, were there with him, and both were in school. The third child wasn't in the house. We don't know where that one was.\n\nBy the tree, Ernest married again in 1912. But in 1920 Mabel was still with her grandparents, William and Martha. They were in their seventies, and she was the only other person in the house. She was down as 16, and out of school.\n\nShe married Arthur Arndt in 1930. Janet was their daughter, and Ernest, who lived to 103, outlived Mabel by seven years.",
+  "people": [
+   "11",
+   "22",
+   "23",
+   "44",
+   "45",
+   "10",
+   "5"
+  ],
+  "sources": [
+   "capture/records/1908-04-15-death-emma-kleinert-grigg.jpg",
+   "research/runs/2026-12-26-keystones/michigan/1910-merritt-grigg-william-ernest-crop.jpg",
+   "research/runs/2026-12-26-keystones/michigan/1910-merritt-grigg-harold-mable-crop.jpg",
+   "research/runs/2026-12-26-keystones/michigan/1920-merritt-grigg-mable.jpg",
+   "capture/records/1972-05-09-obituary-mabel-arndt.jpg",
+   "capture/records/1979-08-04-obituary-ernest-grigg.jpg"
+  ],
+  "link_grades": {
+   "22 is father of 11": "proven",
+   "23 is mother of 11": "probable",
+   "44 is father of 22": "proven"
+  },
+  "doubts": [
+   "The census calls Harold and Mabel grandchildren of William. It doesn't say Ernest was their father. Her 1972 obituary does.",
+   "Mabel's age wanders: 5 in 1910, 16 in 1920, so born 1904 or 1905.",
+   "Martha's 1920 age is written 78. By her birthday she was 73.",
+   "The second marriage date is from the tree. We don't know why Mabel stayed at the farm, and the story doesn't guess."
+  ],
+  "picture_wanted": "The 1920 lines: William, Martha and 'granddaughter' (U.S. record, may be shown). Best of all, a photograph of Mabel as a girl, if Tim's family has one.",
+  "already_told_nearby": "Story 1979 is about Ernest. The book says Emma died and names Mabel. That she grew up at her grandparents' farm isn't told.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1929g",
+  "year": "1929",
+  "title": "What the son didn't know",
+  "text": "William Grigg died at 308 Fraser Street, Bay City, on January 21, 1929, at 87. It was influenza, then pneumonia. His son Will gave the details. Father's first name: he left it blank. Mother's name: unknown. Birthplace: Canada.\n\nBut four censuses in a row say England, and it was very probably Cornwall. Will was 54, and he had farmed beside his father for years. It looks as if nobody had told him, or he'd forgotten.\n\nNine months later Will went through the same form for his mother, Martha, who died at the same address. This time he knew both names, George Erwin and Jane McIntyre.\n\nThere may be a reason. Martha's sister Matilda had married Robert Grigg, very probably William's brother, and the two couples farmed near each other. So Will had heard about the Erwins from two houses. Of the Griggs across the water, all that got through to him was \"England,\" as the place his grandfather came from.",
+  "people": [
+   "44",
+   "45",
+   "88",
+   "89",
+   "90",
+   "91",
+   "22"
+  ],
+  "sources": [
+   "capture/records/1929-01-21-death-william-m-grigg.jpg",
+   "capture/records/1929-10-14-death-martha-erwin-grigg.jpg",
+   "capture/records/1921-08-26-death-robert-grigg-brother.jpg",
+   "capture/records/1880-06-17-census-grigg-family.jpg",
+   "research/runs/2026-12-26-keystones/ontario/1900-merritt-william-grigg-ernest-nephew-hawes-crop.jpg",
+   "research/runs/2026-12-26-keystones/michigan/1910-merritt-grigg-william-ernest-crop.jpg",
+   "research/runs/2026-12-26-keystones/michigan/1920-merritt-grigg-mable.jpg",
+   "capture/records/1896-map-merritt-grigg-section-3.jpg"
+  ],
+  "link_grades": {
+   "44 and 45 are parents of 22": "proven and probable",
+   "88 and 89 are parents of 44": "probable",
+   "90 and 91 are parents of 45": "probable"
+  },
+  "doubts": [
+   "The 'reason' paragraph is a guess and says 'may'. It's the part to cut if Tim wants it plainer.",
+   "Will also got Martha's father's birthplace as England, where the censuses mostly say Ireland. So he wasn't a perfect witness for that side either.",
+   "The certificate calls William widowed, though Martha was alive.",
+   "'Farmed beside his father': the 1916 atlas and the 1920 census put William J. next to him.",
+   "The two certificates are signed W. J. and Wm. J. Grigg of Munger. We take them as one man."
+  ],
+  "picture_wanted": "The two certificates side by side, cropped to the parents' boxes: 'Unknown' and 'Jane McIntyre' (both ours).",
+  "already_told_nearby": "The note for William mentions that the son didn't know. No story has the two forms together, or the two brothers who married two sisters.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1819j",
+  "year": "1819",
+  "title": "Five shillings for Joseph",
+  "text": "Robert Grigg of St Dennis, in Cornwall, made his will on February 27, 1819. He had four sons. Robert and Isaac were to share two leased farms. Robert and Jacob were to share what was left. Joseph was \"now in America,\" and he got five shillings, to be paid when he came back to England.\n\nA month later Robert was dying. On March 27 he put his name to a second paper from his bed. In this one Joseph gets £50, at £10 a year for five years. His brother Robert was to pay £40 of it, and Jacob £10. Coming home isn't mentioned any more.\n\nSomething had changed, but the papers don't say what. Robert died four days later.\n\nWe don't know where in America Joseph was, or whether he ever saw the money. Our line comes from the brother who had to pay the £40. About 30 years later, that Robert's own son left for Canada.",
+  "people": [
+   "352",
+   "176",
+   "88"
+  ],
+  "sources": [
+   "capture/records/1819-02-27-will-robert-grigg.jpg",
+   "research/grigg/grigg-wills-1755-1819-update-2026-12-23.md"
+  ],
+  "link_grades": {
+   "352 is father of 176": "probable",
+   "176 is father of 88": "probable",
+   "88 is father of 44": "probable"
+  },
+  "doubts": [
+   "We have a typed transcript made for the Victoria County History, not the original will (AP/G/7582).",
+   "The transcript says £10 a year 'if he should so long live'. That could mean Joseph or, less likely, someone else.",
+   "The second paper may be an addition to the will, so he could in theory have had the five shillings too.",
+   "When the younger Robert left: the book says around 1850. The newest notes say about 1845 to 1847. 'About 30 years' covers both.",
+   "Joseph in America hasn't been searched for. A Joseph Grigg, born St Dennis before 1800, is worth a look."
+  ],
+  "picture_wanted": "The transcript, cropped to both sums. A photograph of the original will from Kresen Kernow would be far better.",
+  "already_told_nearby": "Story 1819 tells of the bed and the hymn and says only that Joseph 'was already in America'. The five shillings and the £50 are in a caption.",
+  "status": "draft, not checked by Tim"
+ },
+ {
+  "id": "new-1988p",
+  "year": "1888 to 1988",
+  "title": "A hundred years, to the day",
+  "text": "Callie Slaton was born at Rising Fawn, Georgia, on November 26, 1888. She died on November 26, 1988, a Saturday. The paper said it in one line: \"died Saturday on her 100th birthday.\"\n\nFor much of that time her mother was close by. In 1910, just married, Callie and Edward Powell lived next door to her parents. In 1920 and 1940 they were two doors apart. In 1950 Callie was a widow of 61, and her mother, Laura, was next door again, at 89.\n\nIt wasn't an easy hundred years. Edward died in April 1941. Her oldest daughter, Maude, died in June 1942, at 32, and left three children. When Callie died, two of her six children had gone before her.\n\nShe left 23 grandchildren, 57 great-grandchildren and 26 great-great-grandchildren. That's 106 people. One of her daughters was Lucille Lee of Chattanooga. We know her as Mallie, Bob Lee's mother.",
+  "people": [
+   "k27",
+   "k26",
+   "k55",
+   "k54",
+   "k13",
+   "k6"
+  ],
+  "sources": [
+   "capture/records/1988-11-28-obituary-callie-powell.jpg",
+   "capture/records/1900-06-07-census-dade-slaton.jpg",
+   "capture/records/1910-04-29-census-powell-slaton-dade-county.jpg",
+   "capture/records/1920-02-06-census-dade-powell.jpg",
+   "capture/records/1940-04-20-census-dade-powell.jpg",
+   "capture/records/1950-04-11-census-dade-powell.jpg",
+   "capture/records/1941-04-22-obituary-edward-powell.jpg",
+   "capture/records/1942-06-14-death-notice-maude-stalvey.jpg",
+   "Source card ў (Georgia death index)"
+  ],
+  "link_grades": {
+   "k27 is mother of k13": "proven",
+   "k54 and k55 are parents of k27": "probable in family.json, though the 1900 record caption says proven",
+   "k13 is mother of k6": "proven"
+  },
+  "doubts": [
+   "The exact birthday comes from the obituary and a gravestone listing. The 1900 census gives only November 1888, which agrees.",
+   "'Two doors' and 'next door' are the order the census taker called. 1920 and 1940 are from our notes. I didn't re-read those two pages.",
+   "106 counts only the descendants the paper lists, without her children."
+  ],
+  "picture_wanted": "Her photograph from the obituary (ours). It is grainy but she is smiling.",
+  "already_told_nearby": "The book gives the hundredth birthday and the numbers in one paragraph. No story, and her mother next door for forty years is only in Laura's note.",
+  "status": "draft, not checked by Tim"
+ }
+]

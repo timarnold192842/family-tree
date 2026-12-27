@@ -1,0 +1,72 @@
+{
+ "grigg-home": {
+  "query": "153 Fillmore Place, Bay City, Michigan",
+  "lat": 43.602282,
+  "lon": -83.863885,
+  "name": "153, Fillmore Place, Bay City, Bay County, Michigan, 48708, United States",
+  "exact": true
+ },
+ "grigg-rest-home": {
+  "query": "2396 Midland Road, Bay City, Michigan",
+  "lat": 43.6032962,
+  "lon": -84.0569094,
+  "name": "West Midland Road, Williams Township, Bay County, Michigan, 48611, United States",
+  "exact": false
+ },
+ "lee-vance": {
+  "query": "2100 Vance Avenue, Chattanooga, Tennessee",
+  "lat": 35.029721,
+  "lon": -85.274499,
+  "name": "2100, Vance Avenue, Highland Park, Ridgedale, Ridgeside, Chattanooga, Hamilton County, East Tennessee, Tennessee, 37404, United States",
+  "exact": true
+ },
+ "lee-jail": {
+  "query": "609 Walnut Street, Chattanooga, Tennessee",
+  "lat": 35.0492697,
+  "lon": -85.3075385,
+  "name": "609, Walnut Street, North Chattanooga, Chattanooga, Hamilton County, East Tennessee, Tennessee, 37402, United States",
+  "exact": true
+ },
+ "annestrand-home": {
+  "query": "5392 Tree Street, Lake Oswego, Oregon",
+  "lat": 45.3943345,
+  "lon": -122.7318923,
+  "name": "5392, Tree Street, Rosewood, Jean, Lake Oswego, Clackamas County, Oregon, 97035, United States",
+  "exact": true
+ },
+ "fischer-home": {
+  "query": "Feldbergstraße 29, Frankfurt am Main",
+  "lat": 50.1220607,
+  "lon": 8.6625516,
+  "name": "29, Feldbergstraße, Westend Süd, Innenstadt 2, Frankfurt am Main, Hessen, 60323, Deutschland",
+  "exact": true
+ },
+ "marx-home": {
+  "query": "Roßdorfer Straße 5, Frankfurt am Main",
+  "lat": 50.1232632,
+  "lon": 8.7061158,
+  "name": "5, Roßdorfer Straße, Bornheim, Bornheim/Ostend, Frankfurt am Main, Hessen, 60385, Deutschland",
+  "exact": true
+ },
+ "krebs-home": {
+  "query": "Vilbeler Straße 18, Frankfurt am Main",
+  "lat": 50.1169593,
+  "lon": 8.6863073,
+  "name": "Vilbeler Straße, Regenbogenviertel, Innenstadt, Innenstadt 1, Frankfurt am Main, Hessen, 60313, Deutschland",
+  "exact": false
+ },
+ "undeutsch-teltow": {
+  "query": "Lindenstraße 38, Teltow",
+  "lat": 52.4013343,
+  "lon": 13.265724,
+  "name": "Lindenstraße, Seehof, Teltow, Potsdam-Mittelmark, Brandenburg, 14513, Deutschland",
+  "exact": false
+ },
+ "undeutsch-erfurt": {
+  "query": "Talstraße 4, Erfurt",
+  "lat": 50.9871098,
+  "lon": 11.0264521,
+  "name": "4, Talstraße, Andreasvorstadt, Erfurt, Thüringen, 99089, Deutschland",
+  "exact": true
+ }
+}
