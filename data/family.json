@@ -1,6 +1,14 @@
 {
  "P": [
   [
+   1,
+   "Tim",
+   "Tim Arnold",
+   "",
+   "The son of Kevin Arnold and Barbara Undeutsch, and Kelly's husband. Simon and Ruth are his children with Elizabeth Camber.",
+   1
+  ],
+  [
    2,
    "Kevin",
    "Kevin Arnold",
@@ -1954,6 +1962,14 @@
   ]
  ],
  "KP": [
+  [
+   "k1",
+   "Kelly",
+   "Kelly Annestrand",
+   "",
+   "Tim's wife, and the daughter of Peter Annestrand and Sharon Lee.",
+   1
+  ],
   [
    "k2",
    "Peter",
@@ -4075,6 +4091,10 @@
   "ᑑ": [
    "Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685",
    "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
+  ],
+  "ᑒ": [
+   "Told by Tim, December 26, 2026",
+   ""
   ]
  },
  "REC": {
@@ -8245,7 +8265,7 @@
   ],
   "h1": [
    1,
-   "x"
+   "xᑒ"
   ],
   "h2": [
    2,
@@ -8890,6 +8910,22 @@
   "6157": [
    3,
    "ᑑ"
+  ],
+  "1": [
+   1,
+   "xᑒ"
+  ],
+  "k1": [
+   1,
+   "xᑒ"
+  ],
+  "s1": [
+   1,
+   "xᑒ"
+  ],
+  "r1": [
+   1,
+   "xᑒ"
   ]
  },
  "FD": {
@@ -9451,6 +9487,18 @@
   ],
   "453": [
    "Dec 5, 1751",
+   ""
+  ],
+  "h1": [
+   "Oct 27, 1985",
+   ""
+  ],
+  "s1": [
+   "Oct 21, 2013",
+   ""
+  ],
+  "r1": [
+   "Sep 30, 2015",
    ""
   ]
  },
@@ -14508,9 +14556,9 @@
   [
    "h1",
    "Elizabeth",
-   "Elizabeth Hillman",
-   "",
-   "The mother of Tim's children, Simon and Ruth. Her parents are Bradley Hillman and Valerie Werstler of Tucson. Jimmye and Helen Hillman's obituaries name her among their three grandchildren.",
+   "Elizabeth Camber",
+   "born 1985",
+   "Born Elizabeth Hillman, the daughter of Bradley Hillman and Valerie Werstler. She is the mother of Simon and Ruth.",
    1
   ],
   [
@@ -15455,5 +15503,33 @@
   "24586": "24582",
   "2832": "2818",
   "2833": "2819"
+ },
+ "CP": [
+  [
+   "s1",
+   "Simon",
+   "Simon Camber",
+   "born 2013",
+   "The child of Tim Arnold and Elizabeth Camber.",
+   1
+  ],
+  [
+   "r1",
+   "Ruth",
+   "Ruth Camber",
+   "born 2015",
+   "The child of Tim Arnold and Elizabeth Camber.",
+   1
+  ]
+ ],
+ "KD": {
+  "s1": [
+   "1",
+   "h1"
+  ],
+  "r1": [
+   "1",
+   "h1"
+  ]
  }
 }

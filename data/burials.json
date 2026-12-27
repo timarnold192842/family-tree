@@ -1,0 +1,371 @@
+{
+ "k6": {
+  "cemetery": "Fort Sam Houston National Cemetery",
+  "place": "San Antonio, Texas, United States",
+  "lat": 29.47306,
+  "lon": -98.41788,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "К",
+  "note": "Section C3, row W2, site D134."
+ },
+ "k12": {
+  "cemetery": "Sulphur Springs Cemetery",
+  "place": "Sulphur Springs, Alabama, United States",
+  "lat": 34.69845,
+  "lon": -85.57001,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "Э",
+  "note": "They share a stone."
+ },
+ "k13": {
+  "cemetery": "Sulphur Springs Cemetery",
+  "place": "Sulphur Springs, Alabama, United States",
+  "lat": 34.69845,
+  "lon": -85.57001,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "Э",
+  "note": "They share a stone."
+ },
+ "k24": {
+  "cemetery": "Sulphur Springs Cemetery",
+  "place": "Sulphur Springs, Alabama, United States",
+  "lat": 34.69845,
+  "lon": -85.57001,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "Л"
+ },
+ "k25": {
+  "cemetery": "Sulphur Springs Cemetery",
+  "place": "Sulphur Springs, Alabama, United States",
+  "lat": 34.69845,
+  "lon": -85.57001,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "М"
+ },
+ "k50": {
+  "cemetery": "Live Oak Cemetery",
+  "place": "Aragon, Georgia, United States",
+  "lat": 34.08201,
+  "lon": -85.0955,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "Є"
+ },
+ "k51": {
+  "cemetery": "Live Oak Cemetery",
+  "place": "Aragon, Georgia, United States",
+  "lat": 34.08201,
+  "lon": -85.0955,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "Ы"
+ },
+ "k48": {
+  "cemetery": "Wofford Crossroads Baptist Church Cemetery",
+  "place": "White, Georgia, United States",
+  "lat": 34.28287,
+  "lon": -84.74521,
+  "precision": "town",
+  "sure": "probable",
+  "source": "Ђ",
+  "note": "His death certificate says Cross Roads Cemetery, July 30, 1922."
+ },
+ "k49": {
+  "cemetery": "Wofford Crossroads Baptist Church Cemetery",
+  "place": "White, Georgia, United States",
+  "lat": 34.28287,
+  "lon": -84.74521,
+  "precision": "town",
+  "sure": "probable",
+  "source": "Љ"
+ },
+ "k27": {
+  "cemetery": "Miller Cemetery",
+  "place": "Rising Fawn, Georgia, United States",
+  "lat": 34.73215,
+  "lon": -85.51159,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ў"
+ },
+ "44": {
+  "cemetery": "Pine Ridge Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.58882,
+  "lon": -83.86371,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "l",
+  "note": "Their stones say Father and Mother."
+ },
+ "45": {
+  "cemetery": "Pine Ridge Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.58882,
+  "lon": -83.86371,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "l",
+  "note": "Their stones say Father and Mother."
+ },
+ "90": {
+  "cemetery": "Oakland Cemetery",
+  "place": "Delaware, Ontario, Canada",
+  "lat": 42.913,
+  "lon": -81.415,
+  "precision": "town",
+  "sure": "probable",
+  "source": "7"
+ },
+ "27": {
+  "cemetery": "St. Stephen's Cemetery",
+  "place": "Hamilton, Ohio, United States",
+  "lat": 39.4074,
+  "lon": -84.54151,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "B",
+  "note": "Very probably her. The list says Theresa Boehm of Deutschkreutz, 1874 to 1962."
+ },
+ "352": {
+  "cemetery": "St Dennis churchyard",
+  "place": "St Dennis, Cornwall, England",
+  "lat": 50.38883,
+  "lon": -4.88434,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "C",
+  "note": "His headstone still stands, with a verse by Isaac Watts on it. Kevin has a photo of it in his tree."
+ },
+ "177": {
+  "cemetery": "St Dennis churchyard",
+  "place": "St Dennis, Cornwall, England",
+  "lat": 50.38883,
+  "lon": -4.88434,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "C",
+  "note": "Her headstone says she died on March 26, 1856, aged 67."
+ },
+ "353": {
+  "cemetery": "St Dennis churchyard",
+  "place": "St Dennis, Cornwall, England",
+  "lat": 50.38883,
+  "lon": -4.88434,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "C",
+  "note": "Buried in July 1835, aged 80."
+ },
+ "716": {
+  "cemetery": "St Columb Major churchyard",
+  "place": "St Columb Major, Cornwall, England",
+  "lat": 50.432,
+  "lon": -4.942,
+  "precision": "town",
+  "sure": "possible",
+  "source": "C",
+  "note": "A Richard Hawken of Ruthoes was buried here on September 6, 1820, aged 84. He may be ours."
+ },
+ "2821": {
+  "cemetery": "St Enoder churchyard",
+  "place": "St Enoder, Cornwall, England",
+  "lat": 50.37477,
+  "lon": -4.96527,
+  "precision": "cemetery",
+  "sure": "possible",
+  "source": "C",
+  "note": "A Beatrice Osborn was buried here on August 1, 1726. She may be ours."
+ },
+ "h4": {
+  "cemetery": "",
+  "place": "Tucson, Arizona, United States",
+  "lat": 32.2226,
+  "lon": -110.9747,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ტ",
+  "note": "His wife's obituary says he is buried in Tucson, but not in which cemetery."
+ },
+ "h8": {
+  "cemetery": "Neely Cemetery, also called Washington",
+  "place": "Neely, Mississippi, United States",
+  "lat": 31.16491,
+  "lon": -88.75475,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑕ"
+ },
+ "h9": {
+  "cemetery": "Neely Cemetery, also called Washington",
+  "place": "Neely, Mississippi, United States",
+  "lat": 31.16491,
+  "lon": -88.75475,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑕ"
+ },
+ "h16": {
+  "cemetery": "Neely Cemetery, also called Washington",
+  "place": "Neely, Mississippi, United States",
+  "lat": 31.16491,
+  "lon": -88.75475,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑕ"
+ },
+ "h17": {
+  "cemetery": "Neely Cemetery, also called Washington",
+  "place": "Neely, Mississippi, United States",
+  "lat": 31.16491,
+  "lon": -88.75475,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑕ"
+ },
+ "h32": {
+  "cemetery": "Neely Cemetery, also called Washington",
+  "place": "Neely, Mississippi, United States",
+  "lat": 31.16491,
+  "lon": -88.75475,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑕ"
+ },
+ "h33": {
+  "cemetery": "Neely Cemetery, also called Washington",
+  "place": "Neely, Mississippi, United States",
+  "lat": 31.16491,
+  "lon": -88.75475,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑕ"
+ },
+ "h10": {
+  "cemetery": "Oakwood Cemetery",
+  "place": "Waco, Texas, United States",
+  "lat": 31.53476,
+  "lon": -97.10749,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "ჹ"
+ },
+ "h13": {
+  "cemetery": "Roselawn Cemetery",
+  "place": "Champaign, Illinois, United States",
+  "lat": 40.0991,
+  "lon": -88.23212,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᑾ"
+ },
+ "h20": {
+  "cemetery": "East Mount Cemetery",
+  "place": "Greenville, Texas, United States",
+  "lat": 33.1358,
+  "lon": -96.09931,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "ᐊ",
+  "note": "They share a stone that says Dad and Mother."
+ },
+ "h21": {
+  "cemetery": "East Mount Cemetery",
+  "place": "Greenville, Texas, United States",
+  "lat": 33.1358,
+  "lon": -96.09931,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "ᐊ",
+  "note": "They share a stone that says Dad and Mother."
+ },
+ "h22": {
+  "cemetery": "Igreja Batista cemetery",
+  "place": "Porto Alegre, Brazil",
+  "lat": -30.05898,
+  "lon": -51.2096,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ჭ"
+ },
+ "h42": {
+  "cemetery": "Evergreen Cemetery",
+  "place": "Devine, Texas, United States",
+  "lat": 29.15409,
+  "lon": -98.89813,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "ᐜ",
+  "note": "They share a stone that says Father and Mother."
+ },
+ "h43": {
+  "cemetery": "Evergreen Cemetery",
+  "place": "Devine, Texas, United States",
+  "lat": 29.15409,
+  "lon": -98.89813,
+  "precision": "cemetery",
+  "sure": "proven",
+  "source": "ᐜ",
+  "note": "They share a stone that says Father and Mother."
+ },
+ "h168": {
+  "cemetery": "College Mound Cemetery",
+  "place": "Terrell, Texas, United States",
+  "lat": 32.67389,
+  "lon": -96.18599,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᐎ"
+ },
+ "h171": {
+  "cemetery": "Fox Cemetery",
+  "place": "Kaufman County, Texas, United States",
+  "lat": 32.53988,
+  "lon": -96.16966,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᑊ"
+ },
+ "h36": {
+  "cemetery": "Popes Chapel Cemetery",
+  "place": "Tignall, Georgia, United States",
+  "lat": 33.86774,
+  "lon": -82.74084,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑞ"
+ },
+ "h38": {
+  "cemetery": "Standard family cemetery",
+  "place": "Floral Hill, Georgia, United States",
+  "lat": 33.83401,
+  "lon": -82.62514,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑠ"
+ },
+ "h39": {
+  "cemetery": "Standard family cemetery",
+  "place": "Floral Hill, Georgia, United States",
+  "lat": 33.83401,
+  "lon": -82.62514,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᑠ"
+ },
+ "h64": {
+  "cemetery": "Camden Cemetery",
+  "place": "Camden, Alabama, United States",
+  "lat": 31.99553,
+  "lon": -87.2929,
+  "precision": "cemetery",
+  "sure": "possible",
+  "source": "ᑚ",
+  "note": "His broken stone was found under an oak in a field and set up again at Camden, so his grave may not be here."
+ }
+}

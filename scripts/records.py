@@ -48,7 +48,7 @@ def person(id,short,full,dates,note,level,sources,grade,why,settle='',born='',wo
     """Add or replace a person. level 1 to 3 is how well documented the person is.
     grade is the link to their CHILD: 4 proven, 3 probable, 2 possible, 1 unresolved, 0 disproven. Everyone needs why; below 4 needs settle."""
     id=str(id);side='KP' if id[0]=='k' else 'HP' if id[0]=='h' else 'P';num=id if side!='P' else int(id)
-    F[side]=[x for x in F[side] if str(x[0])!=id]+[[num,short,full,dates,note,1]];F[side].sort(key=lambda x:int(str(x[0]).lstrip('kh')))
+    F[side]=[x for x in F[side] if str(x[0])!=id]+[[num,short,full,dates,note,1]];F[side].sort(key=lambda x:int(str(x[0]).lstrip('khsr')))
     for c in sources:assert c in F['Q'],f'no source {c}'
     F['E'][id]=[level,sources];F['GR'][id]=[grade,why,settle];t=F['TR'].setdefault(id,{})
     if born:t['b']=born

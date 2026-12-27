@@ -1,4 +1,4 @@
-# Arnold and Undeutsch family tree
+# Arnold Family Trees
 
 The website is in `site/`. Open `site/index.html` in any browser. Keep the folder together. It works offline; with internet the maps show finer detail.
 

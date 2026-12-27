@@ -8,22 +8,21 @@ def tx(e):
         if a['href'].startswith('http') and not a.get('done'): a['done']=1;a.append(f" <{a['href']}>")
     return re.sub(r'\s+',' ',e.get_text(' ')).replace(' .','.').replace(' ,',',').strip()
 P=F['P']+F['KP']+F.get('HP',[]);name={str(p[0]):p[2] for p in P};LV={3:'documented',2:'partly documented',1:'tree only'}
-sid=lambda k:k[0] if k[0].isalpha() else '';num=lambda k:int(k.lstrip('kh'))
+sid=lambda k:k[0] if k[0].isalpha() else '';num=lambda k:int(k.lstrip('khsr'));BU=json.load(open('data/burials.json'))
 WHO={'':"Tim's ",'k':"Kelly's ",'h':"Elizabeth's "}
 def rel(k):
-    if k=='h1':return "the mother of Tim's children"
     v=num(k);g=int(math.log2(v));w='mother' if v%2 else 'father'
     return WHO[sid(k)]+(w if g<2 else f'{g-2}x great-grand{w}' if g>5 else 'great-'*(g-2)+'grand'+w)
 live={str(p[0]) for p in P if num(str(p[0])) in(1,2,3)}
 o=[];w=o.append
-w(f"""# Arnold and Undeutsch family history: working summary
+w(f"""# Arnold Family Trees: working summary
 
 Generated {datetime.date.today():%B %d, %Y} from the project files by scripts/export_llm.py. Give this file to any AI assistant, or read it yourself.
 
 ## How to read this
 
-- The tree belongs to Tim (child of Kevin and Barbara Arnold) and his wife Kelly (daughter of Peter Annestrand and Sharon Lee). It also holds the family of Elizabeth Hillman, the mother of Tim's children, whose ids start with h: she is h1, her father h2, her mother h3, and so on.
-- Numbers are ahnentafel numbers. Tim is 1. For any person n, the father is 2n and the mother is 2n+1. Kelly's ancestors count the same way with a k in front, and Kelly is k1; Elizabeth Hillman's count the same way with an h, and she is h1.
+- The tree belongs to Tim (child of Kevin and Barbara Arnold) and his wife Kelly (daughter of Peter Annestrand and Sharon Lee). It also holds the family of Elizabeth Camber, born Hillman, the mother of Tim's children, Simon and Ruth, whose ids start with h: she is h1, her father h2, her mother h3, and so on.
+- Numbers are ahnentafel numbers. Tim is 1. For any person n, the father is 2n and the mother is 2n+1. Kelly's ancestors count the same way with a k in front, and Kelly is k1; Elizabeth's count the same way with an h, and she is h1.
 - **Every link is graded** for how well proved it is: PROVEN, PROBABLE, POSSIBLE or UNRESOLVED. The grade is for the link from that person to their child, not for the person. It is given in each entry, with the reason. A grade of PROVEN also says whether a human has checked the proof; until Tim has, it says *unchecked*.
 - **Confidence levels.** *documented*: found in a source we read. *partly documented*: some details confirmed, or records cited on Ancestry that we haven't read. *tree only*: from the family's online tree, not matched to another record.
 - The grades mean: *PROVEN*, a record we have read names both people and states the relationship, or two independent later records agree. *PROBABLE*, strong evidence but no record states the relationship. *POSSIBLE*, one weak source or somebody else's tree. *UNRESOLVED*, nothing names a parent, or the evidence disagrees with itself.
@@ -41,21 +40,26 @@ Generated {datetime.date.today():%B %d, %Y} from the project files by scripts/ex
 
 ## People
 """)
+w('\n### Tim, Kelly, Elizabeth and the children\n\nAll living. Told by Tim, December 26, 2026. Nothing about them is to be looked up.\n')
+for p in [p for p in P if num(str(p[0]))==1]+F.get('CP',[]):w(f"- **{p[0]}. {p[2]}** ({p[3] or 'living'}). {p[4]}")
 gens={}
 for p in P:
-    k=str(p[0]);gens.setdefault((sid(k),int(math.log2(num(k)))),[]).append(p)
+    k=str(p[0])
+    if num(k)==1:continue
+    gens.setdefault((sid(k),int(math.log2(num(k)))),[]).append(p)
 for (kk,g),ps in sorted(gens.items()):
     side={'':'Tim','k':'Kelly','h':'Elizabeth'}[kk]
     w(f"\n### {side}'s side, generation {g}\n")
     for p in sorted(ps,key=lambda p:num(str(p[0]))):
         k=str(p[0]);e=F['E'].get(k) or ([2,'R'] if k in F['REC'] else [1,'t']);fd=F['FD'].get(k) or []
-        lv='told to us by the family' if e[1]=='x' else LV[e[0]]
+        lv='told to us by the family' if (e[0]==1 and e[1][:1]=='x') else LV[e[0]]
         gr=F.get('GR',{}).get(k) or []
         gt=''
         if gr:
             gt=f"; LINK {['DISPROVEN','UNRESOLVED','POSSIBLE','PROBABLE','PROVEN'][gr[0]]}"
             if gr[0]==4:gt+=' (checked by a person)' if k in set(F.get('CK',[])) else ' (not yet checked by a person)'
         w(f"- **{k}. {p[2]}** ({rel(k)}; {'living' if k in live else p[3] or 'dates not recorded'}; {lv}{gt}). {p[4]}")
+        if k in BU:w(f"  - Buried ({BU[k]['sure']}): {', '.join(x for x in(BU[k]['cemetery'],BU[k]['place']) if x)}. Source: {F['Q'][BU[k]['source']][0]}")
         if gr:
             w(f"  - Why that grade: {gr[1]}")
             if len(gr)>2:w(f"  - What would settle it: {gr[2]}")

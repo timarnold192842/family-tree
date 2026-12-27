@@ -2,21 +2,24 @@
 (()=>{
 const F=window.FAMILY,C=window.CONTENT,cv=document.getElementById('ring'),X=cv.getContext('2d'),tip=document.getElementById('tip');
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// one circle for every side: Tim's ancestors keep their numbers, Kelly's start with k, and Elizabeth's with h (she is h1)
-const by=Object.fromEntries([...F.P,...F.KP,...(F.HP||[])].map(p=>[String(p[0]),p])),key=(s,n)=>s+n,num=k=>+String(k).replace(/^[a-z]/,''),side=k=>/^[a-z]/.test(k)?String(k)[0]:'',gen=k=>Math.floor(Math.log2(num(k)));
-const kids=k=>[2*num(k),2*num(k)+1].map(n=>side(k)+n).filter(q=>by[q]);
+// one circle for every side: Tim's ancestors keep their numbers, Kelly's start with k, and Elizabeth's with h (she is h1).
+// Tim, Kelly, Elizabeth, Simon (s1) and Ruth (r1) are the core: number 1 of their own side. KD says who the children's parents are
+const by=Object.fromEntries([...F.P,...F.KP,...(F.HP||[]),...(F.CP||[])].map(p=>[String(p[0]),p])),key=(s,n)=>s+n,num=k=>+String(k).replace(/^[a-z]/,''),side=k=>/^[a-z]/.test(k)?String(k)[0]:'',gen=k=>Math.floor(Math.log2(num(k)));
+const KD=F.KD||{},core=k=>num(k)===1,parents=k=>KD[k]||[2*num(k),2*num(k)+1].map(n=>side(k)+n),kids=k=>parents(k).filter(q=>by[q]);
 const LN=[['arnold','Arnold','#ee8a60'],['undeutsch','Undeutsch','#d5cf5c'],['annestrand','Annestrand','#7fb4f7'],['lee','Lee','#3fb79a'],['hillman','Hillman','#f08fb8'],['werstler','Werstler','#b99af0']];
 const branch=k=>{const s=side(k);let n=num(k);while(n>3)n>>=1;return s==='h'?(n===3?'werstler':'hillman'):s==='k'?(n===3?'lee':'annestrand'):n===3?'undeutsch':'arnold'};
-// families the reader has switched off. At least one always stays on
-const TOP={'':['h2','h3','k2','k3','2','3'],h1:['h2','h3'],k1:['k2','k3'],1:['2','3']};let HF=new Set();try{HF=new Set((JSON.parse(localStorage.getItem('tree-hidden')||'[]')||[]).filter(f=>LN.some(l=>l[0]===f)));if(HF.size>=LN.length)HF.clear()}catch(e){}
+// families the reader has switched off. At least one always stays on. A first visit starts without Elizabeth's side
+const HK='tree-hidden-2',TOP={'':['h2','h3','k2','k3','2','3'],h1:['h2','h3'],k1:['k2','k3'],1:['2','3']};let HF=new Set(['hillman','werstler']);try{HF=new Set((JSON.parse(localStorage.getItem(HK)||'null')||[...HF]).filter(f=>LN.some(l=>l[0]===f)));if(HF.size>=LN.length)HF.clear()}catch(e){}
 const tops=r=>{const all=TOP[r].filter(k=>by[k]),on=all.filter(k=>!HF.has(branch(k)));return on.length?on:all};
+// one rule for every view: show a thing if anybody it is about belongs to a family that is on
+const fams=k=>k==='1'?['arnold','undeutsch']:k==='k1'?['annestrand','lee']:k==='h1'?['hillman','werstler']:core(k)?['arnold','undeutsch','hillman','werstler']:[branch(k)],shows=ps=>ps.some(k=>fams(String(k)).some(f=>!HF.has(f)));
 // ---- the layout. Everyone in a ring gets the same width. root is '' for Tim and Kelly together, '1' or 'k1' for one of them, or anybody's number
-const R0=132,RT=[0,118,112,104,100,96,92,90,88,86,86,84,84,82,82,82,82],rad=g=>{let r=R0;for(let i=1;i<g;i++)r+=RT[i];return r};
+const R0=132,RT=[0,118,112,104,100,96,92,90,88,86,86,84,84,82,82,82,82,82],rad=g=>{let r=R0;for(let i=1;i<g;i++)r+=RT[i];return r};
 const T=Math.PI*2,CH=36,STEM=24,MINW=25,cell={},cells=[],MV=F.MV||{};
 let mid=-Math.PI/2,root='',RMAX=0,RUN=[],OUT=[],BB=[0,0,0,0];const LB=30;
 // someone already on the tree in another place: the second spot points back to the first
 const SM=F.SAME||{};
-const real=k=>!!by[k],parents=k=>[2*num(k),2*num(k)+1].map(n=>side(k)+n);
+const real=k=>!!by[k];
 function build(){mid=root&&innerWidth>820?-Math.PI:-Math.PI/2;cells.length=0;for(const k in cell)delete cell[k];
   let row=[],slots,strict=true,g=1;
   const add=(k,a0,a1,sh,from)=>{const q=!real(k),mv=q?0:MV[k]?CH:0,r=rad(g)+sh+mv,c={k:q?'?'+k:k,q,same:q&&SM[k]||'',g,a0,a1,sh:sh+mv,r0:r,r1:r+RT[g],am:(a0+a1)/2,from};cells.push(c);cell[c.k]=c;if(!q)row.push(c)};
@@ -40,6 +43,8 @@ build();
 const FT='"Libre Caslon Text",Georgia,serif',mw={},ms=(t,w=400)=>mw[w+t]??=(X.font=`${w} 100px ${FT}`,X.measureText(t).width/100);
 const short=p=>{const w=p[2].replace(/ (Jr|Sr)\./,'\u00a0$1.').split(' '),s=w.pop();let g='';const v=/^(von|van|de)$/i.test(w[w.length-1]||'')?w.pop()+' ':'';g=w[0]||'';if((w[1]||'').length+g.length<10&&w[1]&&w.length===2)g+=' '+w[1];return[g,v+s]};
 const NMX={2:['Kevin','Arnold'],3:['Barbara','Undeutsch']};const CTR={'1':'Tim',k1:'Kelly',h1:'Elizabeth'};
+// the middle: each name there opens its own card. The children sit under Tim or Elizabeth, never under Kelly
+const CO={},chips=()=>{const c=Object.keys(KD).map((k,i,a)=>({k,x:(i-(a.length-1)/2)*58,y:46,w:52,h:25,t:by[k][1]}));if(root==='')return[{k:'1',x:-60,y:-26,t:'Tim',f:31},{k:'k1',x:62,y:-26,t:'Kelly',f:31},...c.map(q=>({...q,x:q.x-61,y:34,cap:1})),...(HF.has('hillman')&&HF.has('werstler')?[]:[{k:'h1',x:-54,y:64,w:84,h:25,t:'Elizabeth'}])];return root==='1'||root==='h1'?[{k:root,x:0,y:-26,t:CTR[root],f:31},...c]:[]};
 const nm=c=>{const p=by[c.k];if(['2','3','k2','k3'].includes(c.k))return[c.k==='3'?'Barbara':c.k==='2'?'Kevin':p[2].split(' ')[0],c.k==='3'?'Undeutsch':p[2].split(' ').pop()];return short(p)};
 const yrs=p=>p[3].replace(/^born about /,'b. c. ').replace(/^about /,'c. ').replace(/^born /,'b. ').replace(/^died /,'d. ').replace(/, died.*$/,'');
 const fit=()=>{for(const c of cells){if(c.q){c.rm=(c.r0+c.r1)/2;c.arc=(c.a1-c.a0)*c.rm;c.tx={f:Math.min(46,c.arc*.55,(c.r1-c.r0)*.5),mode:c.arc>c.r1-c.r0?'t':'r',l:['?']};if(c.same){const l=[by[c.same][2].split(' ')[0],'again'],t=c.tx.mode==='t',m=Math.max(...l.map(q=>ms(q)));c.tx.l=l;c.tx.f=Math.min(15,(t?c.arc:c.r1-c.r0)*.8/m,(t?c.r1-c.r0:c.arc)*.82/2.36)}continue}const[g,s]=nm(c),y=yrs(by[c.k]),am=(c.a0+c.a1)/2,rm=(c.r0+c.r1)/2,arc=(c.a1-c.a0)*rm,th=c.r1-c.r0,cap=c.g<2?31:c.g<3?27:c.g<5?19:15,best={f:0};
@@ -49,7 +54,7 @@ const fit=()=>{for(const c of cells){if(c.q){c.rm=(c.r0+c.r1)/2;c.arc=(c.a1-c.a0
 let cam={x:0,y:0,s:.2},goal=null,sel=null,hov=null,mode='fam',dpr=1,w=0,h=0,vel=null,shown=0;const seen=new Set();
 const view=()=>{const p=document.body.classList.contains('open')&&innerWidth>820;return{l:0,t:innerWidth>820?(root?128:66):(root?166:56),r:p?460:0,b:innerWidth>820?72:(document.body.classList.contains('open')?h*.5:70)}};
 const whole=()=>{const v=view(),aw=w-v.l-v.r,ah=h-v.t-v.b,s=Math.max(.03,Math.min(1.15,(aw-30)/(BB[2]-BB[0]),(ah-(w>820?40:60))/(BB[3]-BB[1])));return{x:(BB[0]+BB[2])/2-((v.l-v.r)/2)/s,y:(BB[1]+BB[3])/2-((v.t-v.b)/2)/s,s}};
-const home=()=>{if(w>820)return whole();const s=Math.min(w/(2*Math.min(rad(4),RMAX)+30),.62);return{x:0,y:10/s,s}};
+const home=()=>{if(w>820){const a=whole();if(!KD[root])return a;const v=view(),s=Math.max(a.s,Math.min(w-v.r,h-v.t-v.b)/(2*rad(7)));return{x:v.r/2/s,y:(v.b-v.t)/2/s,s}}const s=Math.min(w/(2*Math.min(rad(4),RMAX)+30),.62);return{x:0,y:10/s,s}};
 let raf=0,t0=0;const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
 const fly=(to,ms=750)=>{if(calm||document.hidden){cam={...to};goal=null;return kick()}goal={a:{...cam},b:to,t:performance.now(),ms};vel=null;kick()};
 const ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2;
@@ -69,7 +74,7 @@ const grade=k=>GR[k]?GR[k][0]:null;
 let CKD=new Set();try{CKD=new Set(JSON.parse(localStorage.getItem('tree-checked')||'null')||F.CK||[])}catch(e){CKD=new Set(F.CK||[])}
 const setCk=(k,on)=>{on?CKD.add(k):CKD.delete(k);try{localStorage.setItem('tree-checked',JSON.stringify([...CKD]))}catch(e){}};
 const fill=c=>tint(c.k);
-const line=()=>{const s=new Set();if(sel){let k=sel;while(num(k)>1&&k!==root){if(cell[k])s.add(k);k=side(k)+(num(k)>>1)}}return s};
+const line=()=>{const s=new Set();if(sel){let k=sel;while(k!==root){if(cell[k])s.add(k);if(core(k))break;k=side(k)+(num(k)>>1)}}return s};
 const nrec=k=>C.docs.filter(d=>d.g!=='The places'&&d.g!=='Sources'&&d.p.includes(k)).length,NR=Object.fromEntries(Object.keys(by).map(k=>[k,nrec(k)])),HD=new Set(Object.keys(by).filter(k=>NR[k]));
 // ---- what the colours can mean
 const TR=F.TR||{},SEQ=['#fdf0cd','#f8d592','#f0b465','#e2914f','#c97348'],bin=(v,...e)=>v==null?null:String(e.filter(x=>v>=x).length);
@@ -126,29 +131,32 @@ function draw(){
   // a small pale mark on people whose records we hold
   for(const c of vis)if(HD.has(c.k)&&c.arc*s>7){const near=c.arc<40?3.6:0,a=c.a1-(near?near/c.r1:Math.min(.35*(c.a1-c.a0),9/c.r1/Math.max(.55,Math.min(1,s)))),r=c.r1-(near||8/Math.max(.55,Math.min(1,s)));X.globalAlpha=dim&&!on.has(c.k)?.4:1;X.beginPath();X.arc(Math.cos(a)*r,Math.sin(a)*r,near?Math.min(1.5,2.6/s):Math.max(1.9/s,Math.min(3.4,2.6/s)),0,7);X.fillStyle='#fffdf4';X.fill();X.globalAlpha=1}
   if(sel){const k=[...on];X.strokeStyle='#fff6df';X.lineWidth=2.4/s;k.forEach(q=>{const c=cell[q];X.beginPath();X.arc(0,0,Math.max(0,c.r1-gap),c.a0,c.a1);X.arc(0,0,Math.max(0,c.r0),c.a1,c.a0,true);X.closePath();X.stroke()})}
-  // Tim and Kelly
-  X.beginPath();X.arc(0,0,R0-gap,0,7);X.fillStyle='#f6ecd2';X.fill();X.fillStyle='#24170c';X.font=`31px ${FT}`;const one=(CTR[root]?[CTR[root]]:root?[...(NMX[root]||short(by[root])),yrs(by[root])].filter(Boolean):null);if(one){const f=Math.min(31,R0*1.62/Math.max(...one.slice(0,2).map(t=>ms(t)))),H=one.length*f*1.12;one.forEach((t,i)=>{const y=i===2||/\d{4}/.test(t);X.font=`${y?18:f}px ${FT}`;X.fillText(t,0,-H/2+f*.56+i*f*1.1)})}else{X.fillText('Tim',0,-26);X.font=`italic 21px ${FT}`;X.fillText('and',0,2);X.font=`31px ${FT}`;X.fillText('Kelly',0,30)}
+  // the middle
+  X.beginPath();X.arc(0,0,R0-gap,0,7);X.fillStyle='#f6ecd2';X.fill();X.fillStyle='#24170c';X.font=`31px ${FT}`;const mc=chips(),one=(mc.length?null:CTR[root]?[CTR[root]]:root?[...(NMX[root]||short(by[root])),yrs(by[root])].filter(Boolean):null);if(one){const f=Math.min(31,R0*1.62/Math.max(...one.slice(0,2).map(t=>ms(t)))),H=one.length*f*1.12;one.forEach((t,i)=>{const y=i===2||/\d{4}/.test(t);X.font=`${y?18:f}px ${FT}`;X.fillText(t,0,-H/2+f*.56+i*f*1.1)})}
+  if(root===''){X.strokeStyle='#cdb98c';X.lineWidth=1;X.beginPath();X.moveTo(0,-64);X.lineTo(0,64);X.stroke()}
+  for(const q of mc){const h=hov&&hov.core===q.k||sel===q.k;if(q.f){X.fillStyle=h?'#a63a22':'#24170c';X.font=`${q.f}px ${FT}`;X.fillText(q.t,q.x,q.y)}else if(q.h*s>7){X.fillStyle=h?'#e9b85c':'#e6d7af';X.beginPath();X.roundRect(q.x-q.w/2,q.y-q.h/2,q.w,q.h,q.h/2);X.fill();X.fillStyle='#24170c';X.font=`15px ${FT}`;X.fillText(q.t,q.x,q.y+.5)}}
+  if(mc.some(q=>q.cap)&&s>.42){X.fillStyle='#6b5636';X.font=`italic 12.5px ${FT}`;X.fillText("Tim's children",-61,10)}else if((root==='1'||root==='h1')&&s>.42){X.fillStyle='#6b5636';X.font=`italic 12.5px ${FT}`;X.fillText('children',0,20)}
   document.getElementById('zl').textContent=Math.round(cam.s*100)+'%'}
-const at=(px,py)=>{const x=cam.x+(px-w/2)/cam.s,y=cam.y+(py-h/2)/cam.s,r=Math.hypot(x,y);if(r<R0)return'me';let a=Math.atan2(y,x);while(a<mid)a+=T;while(a>=mid+T)a-=T;if(r>RMAX)return;const rn=RUN.find(q=>r>q.r-CH&&r<q.r&&a>=q.a0&&a<q.a1);if(rn)return{run:rn};return cells.find(c=>r>=c.r0&&r<c.r1&&a>=c.a0&&a<c.a1)};
-const focus=(k,ms)=>{let c=cell[k];if(!c&&k===root)return fly(home());if(!c&&by[k]){if(HF.has(branch(k)))setHid(branch(k),false);if(!cell[k])setRoot('',1);c=cell[k]}if(!c)return;const v=view(),aw=w-v.l-v.r,ah=h-v.t-v.b,need=Math.max(17/Math.max(.5,c.tx.f),.5),s=Math.max(smin(),Math.min(4.5,Math.max(need,Math.min(cam.s,need*1.6)),Math.min(aw,ah)/(c.r1-c.r0)/1.3));const x=Math.cos(c.am)*c.rm,y=Math.sin(c.am)*c.rm;fly({x:x-(v.l-v.r)/2/s,y:y-(v.t-v.b)/2/s,s},ms||900)};
-const say=n=>{if(n.run)return n.run.t;if(n.same){return`${by[n.same][2]} again, already on the tree. Tap to see`}if(n.q){const x=n.k.slice(1),ch=side(x)+(num(x)>>1);return`${by[ch][2]}'s ${num(x)%2?'mother':'father'}: not found yet`}const p=by[n.k],x=word(n.k),t=p[2]+(p[3]?', '+p[3]:'')+(x?' · '+x:'');return n.tx.f*cam.s<11||x?t:''};
-let onroot=()=>{};const setRoot=(k,quiet)=>{k=k&&(k==='1'||k==='k1'||by[k])?k:'';if(k===root)return;root=k;hov=null;build();fit();if(!quiet){shown=0;t0=performance.now();cam=home();goal=null;vel=null}onroot(root);kick()};
+const at=(px,py)=>{const x=cam.x+(px-w/2)/cam.s,y=cam.y+(py-h/2)/cam.s,r=Math.hypot(x,y);if(r<R0){const q=chips().find(q=>q.w&&q.h*cam.s>13&&Math.abs(x-q.x)<q.w/2+3&&Math.abs(y-q.y)<q.h/2+3),k=q?q.k:root||(x<0?'1':'k1');return CO[k]??={core:k}}let a=Math.atan2(y,x);while(a<mid)a+=T;while(a>=mid+T)a-=T;if(r>RMAX)return;const rn=RUN.find(q=>r>q.r-CH&&r<q.r&&a>=q.a0&&a<q.a1);if(rn)return{run:rn};return cells.find(c=>r>=c.r0&&r<c.r1&&a>=c.a0&&a<c.a1)};
+const focus=(k,ms)=>{let c=cell[k];if(!c&&(k===root||core(k)))return fly(home());if(!c&&by[k]){if(HF.has(branch(k)))setHid(branch(k),false);if(!cell[k])setRoot('',1);c=cell[k]}if(!c)return;const v=view(),aw=w-v.l-v.r,ah=h-v.t-v.b,need=Math.max(17/Math.max(.5,c.tx.f),.5),s=Math.max(smin(),Math.min(4.5,Math.max(need,Math.min(cam.s,need*1.6)),Math.min(aw,ah)/(c.r1-c.r0)/1.3));const x=Math.cos(c.am)*c.rm,y=Math.sin(c.am)*c.rm;fly({x:x-(v.l-v.r)/2/s,y:y-(v.t-v.b)/2/s,s},ms||900)};
+const say=n=>{if(n.core){const p=by[n.core];return p[2]+(p[3]?', '+p[3]:'')}if(n.run)return n.run.t;if(n.same){return`${by[n.same][2]} again, already on the tree. Tap to see`}if(n.q){const x=n.k.slice(1),ch=side(x)+(num(x)>>1);return`${by[ch][2]}'s ${num(x)%2?'mother':'father'}: not found yet`}const p=by[n.k],x=word(n.k),t=p[2]+(p[3]?', '+p[3]:'')+(x?' · '+x:'');return n.tx.f*cam.s<11||x?t:''};
+let onroot=()=>{};const setRoot=(k,quiet)=>{k=k&&by[k]?k:'';if(k===root)return;root=k;hov=null;build();fit();if(!quiet){shown=0;t0=performance.now();cam=home();goal=null;vel=null}onroot(root);kick()};
 // switch a family off or on
-let onhide=()=>{};const setHid=(f,off)=>{if(f===null)HF.clear();else if(Array.isArray(f)){HF=new Set(f)}else if(off){if(HF.size<LN.length-1)HF.add(f)}else HF.delete(f);try{localStorage.setItem('tree-hidden',JSON.stringify([...HF]))}catch(e){}hov=null;build();fit();cam=home();goal=null;vel=null;shown=1;onhide();kick()};
+let onhide=()=>{};const setHid=(f,off)=>{if(f===null)HF.clear();else if(Array.isArray(f)){HF=new Set(f)}else if(off){if(HF.size<LN.length-1)HF.add(f)}else HF.delete(f);try{localStorage.setItem(HK,JSON.stringify([...HF]))}catch(e){}hov=null;build();fit();cam=home();goal=null;vel=null;shown=1;onhide();kick()};
 const size=()=>{const r=cv.parentNode.getBoundingClientRect();if(!r.width)return;const first=!w;w=r.width;h=r.height;dpr=Math.min(2.5,devicePixelRatio||1);cv.width=w*dpr;cv.height=h*dpr;cv.style.width=w+'px';cv.style.height=h+'px';if(first){cam=home();t0=performance.now()}kick()};
 // ---- hands
 const pts=new Map();let moved=0,pin=0,lastT=0,lt=0;
 cv.addEventListener('pointerdown',e=>{document.getElementById('hint').style.opacity=0;cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===1)moved=0;pin=0;vel=null;goal=null;tip.hidden=true});
 cv.addEventListener('pointermove',e=>{const p=pts.get(e.pointerId),b=cv.getBoundingClientRect(),q=[e.clientX,e.clientY];
-  if(!p){if(e.pointerType==='touch')return;const c=at(q[0]-b.left,q[1]-b.top),n=c&&c!=='me'?c:null,x=n&&say(n);if(n!==hov&&!(n&&n.run&&hov&&hov.run===n.run)){hov=n;kick()}cv.style.cursor=c?'pointer':'grab';if(x){tip.hidden=false;tip.textContent=x;tip.style.transform=`translate(${Math.min(q[0]-b.left,w-150)}px,${q[1]-b.top-44}px) translateX(-50%)`}else tip.hidden=true;return}
+  if(!p){if(e.pointerType==='touch')return;const c=at(q[0]-b.left,q[1]-b.top),n=c||null,x=n&&say(n);if(n!==hov&&!(n&&n.run&&hov&&hov.run===n.run)){hov=n;kick()}cv.style.cursor=c?'pointer':'grab';if(x){tip.hidden=false;tip.textContent=x;tip.style.transform=`translate(${Math.min(q[0]-b.left,w-150)}px,${q[1]-b.top-44}px) translateX(-50%)`}else tip.hidden=true;return}
   if(pts.size===2){moved=99;pts.set(e.pointerId,q);const[a,c]=[...pts.values()],d=Math.hypot(a[0]-c[0],a[1]-c[1]),m=[(a[0]+c[0])/2-b.left,(a[1]+c[1])/2-b.top];if(pin)zoom(d/pin,m[0],m[1]);pin=d;return}
   const dx=q[0]-p[0],dy=q[1]-p[1];moved+=Math.hypot(dx,dy);pts.set(e.pointerId,q);if(moved>6){cam.x-=dx/cam.s;cam.y-=dy/cam.s;cl();vel=null;lastT=performance.now();cv._v={x:dx,y:dy};kick()}});
 const up=e=>{const was=pts.delete(e.pointerId);pin=0;if(!was||pts.size)return;if(moved>6){if(!calm&&moved<99999&&performance.now()-lastT<40&&cv._v&&Math.hypot(cv._v.x,cv._v.y)>2){vel=cv._v;kick()}return}
-  if(e.type!=='pointerup')return;const b=cv.getBoundingClientRect(),c=at(e.clientX-b.left,e.clientY-b.top);if(!c){if(performance.now()-lt<320)zoom(2,e.clientX-b.left,e.clientY-b.top,1);lt=performance.now();if(sel)window.App.close();return}if(c==='me'){window.App.middle(root);return}if(c.same){tip.hidden=true;return window.App.person(c.same)}if(c.run||c.q){tip.hidden=false;tip.textContent=say(c);tip.style.transform=`translate(${Math.max(90,Math.min(e.clientX-b.left,w-150))}px,${e.clientY-b.top-44}px) translateX(-50%)`;return}window.App.person(c.k)};
+  if(e.type!=='pointerup')return;const b=cv.getBoundingClientRect(),c=at(e.clientX-b.left,e.clientY-b.top);if(!c){if(performance.now()-lt<320)zoom(2,e.clientX-b.left,e.clientY-b.top,1);lt=performance.now();if(sel)window.App.close();return}if(c.core)return window.App.person(c.core);if(c.same){tip.hidden=true;return window.App.person(c.same)}if(c.run||c.q){tip.hidden=false;tip.textContent=say(c);tip.style.transform=`translate(${Math.max(90,Math.min(e.clientX-b.left,w-150))}px,${e.clientY-b.top-44}px) translateX(-50%)`;return}window.App.person(c.k)};
 cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);cv.addEventListener('pointerleave',()=>{if(hov){hov=null;kick()}tip.hidden=true});
 cv.addEventListener('wheel',e=>{e.preventDefault();document.getElementById('hint').style.opacity=0;const b=cv.getBoundingClientRect(),d=e.deltaMode?e.deltaY*18:e.deltaY;zoom(Math.exp(-Math.max(-140,Math.min(140,d))*(e.ctrlKey?.012:.0026)),e.clientX-b.left,e.clientY-b.top)},{passive:false});
 cv.addEventListener('keydown',e=>{const m={ArrowLeft:[-80,0],ArrowRight:[80,0],ArrowUp:[0,-80],ArrowDown:[0,80]}[e.key];if(m){e.preventDefault();fly({...cam,x:cam.x+m[0]/cam.s,y:cam.y+m[1]/cam.s},200)}else if(e.key==='+'||e.key==='=')zoom(1.5,w/2,h/2,1);else if(e.key==='-')zoom(1/1.5,w/2,h/2,1);else if(e.key==='0')fly(whole())});
 new ResizeObserver(size).observe(cv.parentNode);
 (document.fonts?.load?Promise.all([document.fonts.load(`20px ${FT}`,'Undeutsch'),document.fonts.load(`italic 20px ${FT}`,'and')]):Promise.resolve()).catch(()=>{}).then(()=>{for(const k in mw)delete mw[k];fit();size();kick()});fit();
-window.Tree={MB,GR,GN,PC,grade,get checked(){return CKD},isCk:k=>CKD.has(k),setCk,by,num,side,gen,kids,LN,MODES,branch,ev,NK,hue,setHue,tint,hid:HF_=>HF.has(HF_),hide:setHid,get hidden(){return[...HF]},set onhide(f){onhide=f},root:setRoot,get center(){return root},set onroot(f){onroot=f},select:(k,go)=>{sel=k;kick();if(k&&go!==false)setTimeout(()=>focus(k),20)},focus,whole:()=>fly(whole()),home:()=>fly(home()),zoom:k=>zoom(k,w/2,h/2,1),mode:m=>{mode=m;kick()},get now(){return mode},get cam(){return cam},cell,size,LVC};
+window.Tree={core,KD,parents,fams,shows,MB,GR,GN,PC,grade,get checked(){return CKD},isCk:k=>CKD.has(k),setCk,by,num,side,gen,kids,LN,MODES,branch,ev,NK,hue,setHue,tint,hid:HF_=>HF.has(HF_),hide:setHid,get hidden(){return[...HF]},set onhide(f){onhide=f},root:setRoot,get center(){return root},set onroot(f){onroot=f},select:(k,go)=>{sel=k;kick();if(k&&go!==false)setTimeout(()=>focus(k),20)},focus,whole:()=>fly(whole()),home:()=>fly(home()),zoom:k=>zoom(k,w/2,h/2,1),mode:m=>{mode=m;kick()},get now(){return mode},get cam(){return cam},cell,size,LVC};
 })();
