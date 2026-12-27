@@ -35,3 +35,18 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 - [ ] **Q19. Löhe's Kirchliche Mittheilungen, 1851 to 1853,** page images on the Internet Archive, for the home villages of the Frankenlust settlers.
 - [ ] **Q20. Oelsnitz book no. 397 (Raschau, 1683 to 1732)** for an Abraham Eisenschmidt at the Steinmühle. Saxon State Archive, slowly.
 - [ ] **Q21. The Klan case, United States against Tatum, 1872:** how did it end? The Atlanta Constitution on the Internet Archive.
+
+## Queued December 27, in this order (run `2026-12-27-open-ends`)
+
+Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 and 1880, seven stories (six are up). Q14 follows Q20, because both use the Saxon archive.
+
+- [ ] **Q22. Second look at last night's work.** Every link, caption and story added on December 26 and 27, against its scan, by a reader who didn't write it. No websites.
+- [ ] **Q23. Bay County arrivals.** August Draves (36), Caroline Rezek (37), Michael Zoellman and Susanna Maschke (42, 43), Frederick Kleinert (46), Sophia Arndt (41). The 1870 to 1910 censuses on film: arrival years, parents or in-laws in the house, neighbors from the same village. Who were Matilda's people, if not the Pomerenings?
+- [ ] **Q24. The Countrymans, Crows and Poseys.** John F. Countryman (k100) in 1880: alive elsewhere? Peter Crow's house in Rabun County, 1850. Posey, Yarbrough and Crow in Cass County, 1840. John T. Posey (k98) before Georgia.
+- [ ] **Q25. The Slatons and Powells.** Benjamin Slaton's neighbors Stephen and William, and Elisha Slaton in 1820 and 1830. Lewis Powell in 1830 and 1840. Newton Powell, who lived two doors from Sevier in 1870, as a boy. Jackson County, Alabama, 1850.
+- [ ] **Q26. Undeutsch in old print.** Raab's Regesten, volume 2, and "Das Amt Plauen" (1506), if a free copy is open to us: Veit, Hans of Dröswein, Jobst.
+- [ ] **Q27. The Erwins and McIntyres (180 to 183),** and Robert Grigg in Ontario: printed county histories and directories on the Internet Archive.
+- [ ] **Q28. More pictures of places.** The Cartersville mines (U.S. Geological Survey, Professional Paper 224), the 1940 census maps of Bartow and Chattanooga, Bay City directories page by page for addresses.
+- [ ] **Q29. Stories, third batch.** What the settlers found at Frankenlust (from the 1852 and 1853 newsletters), how the Klan case ended, Mallie's 34 years at the Rebel Drive-In (22), the granddaughters go to law (23).
+- [ ] **Q30. The Griggs before St Dennis.** St Austell registers in print, and the Osborne and Law marriage licence of July 27, 1721.
+- Every hour: Q12, Sweden. If the images come back, it goes to the front.

@@ -8,3 +8,5 @@ Branch run/2026-12-27-open-ends, from main at 5ca8201. Tim said yes to six jobs:
 - 08:50 Stories helper done: seven drafts, five corrections. Blind reader started on 1678, 1685, 1687, 1715 and the 1880 census tick.
 - 08:56 Blind reading back. 6157 stays probable. Six stories and the corrections applied and built; no. 20 waits for johnlee.
 - 09:01 Tests ran on the six-story build.
+- 09:12 Tim saved the 1852 and 1853 Löhe volumes in the inbox. Handed to the bavarians helper.
+- 09:19 Tim asked for several more hours of queued work. Q22 to Q30 added to queue.md. Started Q22 and Q23. Ran Tesseract (Fraktur file downloaded with Tim's OK) over both Löhe volumes: 132 pages, none of our settlers by name in a first search.
