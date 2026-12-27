@@ -17,13 +17,20 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 - [ ] **Q13. Pausa town book no. 008 (1692 to 1694),** page by page, for Wolfgang Hase's estate. Then no. 005, folios 100 and 104. Saxon State Archive, slowly.
 - [ ] **Q14. Mühltroff books nos. 058 and 059,** page by page, for the father of Gall and Jacob Undeutsch.
 - [ ] **Q15. Census film on the Internet Archive:** John Lee, about 9, in 1870; Pete Powell as a boy, 1850 and 1860, Walker County; Benjamin Slaton, 1850 and 1860, DeKalb County, Alabama.
-- [ ] **Q16. Hans Zisch's will of 1687** (Pausa no. 006, folio 383) needs a blind second reading. It could prove 6152.
+- [x] **Q16. (Done December 26. 6152 is proven, by an agreement of 1696.) Hans Zisch's will of 1687** (Pausa no. 006, folio 383) needs a blind second reading. It could prove 6152.
 
 ## Leads found along the way
 
 - [x] **Q6. Finish Q2.** Done for every family record. 22 maps, photographs and views were left out.
 - [x] **Q7. Crop the 1910 Smith census again** so that Lee, the youngest, is in the picture. Full scan: `research/helen-smith-round1/h10_1910_census_brown-tx_ancestry.jpg`.
-- [ ] **Q8. Did Caroline Rezek Draves (37) marry again?** Her 1914 certificate says Caroline Kraft, married. Look for a Kraft marriage in Bay County, 1895 to 1914.
+- [x] **Q8. (Yes, about 1898, to Edward Kraft. The 1900 and 1910 censuses.) Did Caroline Rezek Draves (37) marry again?** Her 1914 certificate says Caroline Kraft, married. Look for a Kraft marriage in Bay County, 1895 to 1914.
 - [x] **Q9. Crop the 1868 Crow receipts again** to show the Griffin signatures. Scans in `research/bartow-round3/01-william-crow-returns-m/`.
 - [ ] **Q10. Anthony Trabue's sons.** An old list dated about 1714 gives him three already, so was John James (h362) born before 1714 and not in 1722?
 - [ ] **Q11. The Mühltroff settlement of 1523** as background for Jobst Undeutsch: millers owed 14 days on new buildings, with food. Pages in `research/runs/2026-12-26-proven-links/undeutsch/`. Needs a second reading and an English version first. It does not name Wallengrün as a party.
+
+## From the keystone run
+
+- [ ] **Q17. Pausa town book no. 004, folio 193, October 1, 1656:** a Caspar Undeutsch lends 6 thaler to Maria, Michael Lahren's daughter, of Elsterberg. Seen only through the back of the page. Who was he? Our Caspar was baptized in 1662.
+- [ ] **Q18. Kochville, 1880 census:** Andreas Gerhäuser's house, which states how people were related.
+- [ ] **Q19. Löhe's Kirchliche Mittheilungen, 1851 to 1853,** page images on the Internet Archive, for the home villages of the Frankenlust settlers.
+- [ ] **Q20. Oelsnitz book no. 397 (Raschau, 1683 to 1732)** for an Abraham Eisenschmidt at the Steinmühle. Saxon State Archive, slowly.

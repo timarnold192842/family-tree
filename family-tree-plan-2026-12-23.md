@@ -1,6 +1,16 @@
 # Family tree: status and plan
 
 
+## December 26, night: the keystone run
+
+Report: `research/runs/2026-12-26-keystones/report.md`. What only Tim can open: `needs-tim.md`, beside it.
+
+- **Now proven:** 18, 19, 20, 22, 44, 6144, 6152, and a new man, Matthes Frotzscher (12316).
+- **Weaker:** August and Wilhelmine Pomerening (38, 39) were probably not Matilda's parents. The Draves marriage, about 1894, would settle it.
+- **Still the biggest question:** Karl Undeutsch's baptism at Teltow, 1875. Everyone behind Friedrich (48) rests on it.
+- **New on the site:** photos of Norman, Janet, William and Callie, 72 place pictures, twelve homes, 16 stories and 69 burials.
+- **Not done:** the Bischoff line, stopped by a safety filter. Sweden, because its image server was down.
+
 ## December 26, late: sixteen newspaper pages from GenealogyBank
 
 Tim's searches. Notes and full words: `research/newspapers/2026-12-26-genealogybank/`. The page PDFs are in `private/originals/genealogybank-newspapers-2026-12-26.zip`. Fourteen new records. Papers from the same day mostly print the same funeral home text, so each death counts as one witness.

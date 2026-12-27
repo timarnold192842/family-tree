@@ -842,7 +842,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: Marriage register, Abtlöbnitz and Mollschütz, 1810, no. 3: Johann Gottlob Undeutsch and Dorothea… names him as Johann's father.
   - Tree entries (unchecked): BIRT 5 Aug 1740 Unterreichenau, Vogtlandkreis, Saxony, Germany; DEAT 4 JUL 1783
   - Sources: Marriage register, Abtlöbnitz and Mollschütz, 1810, no. 3: Johann Gottlob Undeutsch and Dorothea Henrietta Förster <https://www.ancestry.com/search/collections/61132/records/1538103>; Pausa court book no. 046: Karl Heinrich Undeutsch's estate, 1783 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=ee7616c4-3cc7-4f0f-b476-7312d3723224#digitalisat>; Pausa court book no. 045: Rosina Eisenschmidt and her father, 1770 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9034882a-0521-408f-b6c4-5963b766a2eb#digitalisat>; Pausa court book no. 045: Simon's eldest son buys the Oberreichenau mill, 1763 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=9034882a-0521-408f-b6c4-5963b766a2eb#digitalisat>; Pausa town book no. 015: Simon Undeutsch and his children, 1762, and the mill land, 1763 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=0139f9bd-c163-4055-a2ca-da6dfc98471e#digitalisat>
-- **385. Rosina Eisenschmidt** (Tim's 6x great-grandmother; born about 1750, died 1802; documented; LINK PROVEN (not yet checked by a person)). Karl's second wife, and the widow of a man named Freund. She came from a family of millers. Karl died in 1783 and left her with four children of their own, from 2 to 12, and she kept the mill. The tree says they married in 1770 and that she lived until 1802, and Johann Gottlob was her youngest. His first wife, Anna Picker, had died in 1765.
+- **385. Rosina Eisenschmidt** (Tim's 6x great-grandmother; born about 1750, died 1802; documented; LINK PROVEN (not yet checked by a person)). Karl's second wife, and the widow of a man named Freund. He was probably Johann Christoph Freund, who owned the mill at Strassberg until he died in 1768 or before. His two young children had it after him, and Karl was its tenant in 1770. She came from a family of millers. Karl died in 1783 and left her with four children of their own, from 2 to 12, and she kept the mill. The tree says they married in 1770 and that she lived until 1802, and Johann Gottlob was her youngest. His first wife, Anna Picker, had died in 1765.
   - Why that grade: Karl Heinrich's estate papers of 1783 name his wife, Rosina, born Eisenschmidt, and list Johann Gottlob, 2, among the children of that second marriage.
   - What would settle it: 
   - Tree entries (unchecked): BIRT ABT 1750 Straßberg; DEAT 14 MAR 1802
@@ -1148,7 +1148,7 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
 - **3076. Johann Zisch** (Tim's 9x great-grandfather; living 1715; documented; LINK PROVEN (not yet checked by a person)). Father of Johann Georg. A shoemaker in Pausa. In February 1715 he divided his land among his three children.
   - Why that grade: The Pausa court book of 1715 names Hans Georg Zisch, shoemaker, as one of Johann Zisch's three children.
   - What would settle it: 
-  - Sources: Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>
+  - Sources: Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>; Pausa town book no. 009: Johann Zisch and his son Johann, 1696 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>; Pausa town book no. 006: the will of Hans Zisch the elder, 1687 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
 - **3078. Hans Georg Hase** (Tim's 9x great-grandfather; died 1684; documented; LINK PROBABLE). Probably the father of Anna Margaretha. He died before December 5, 1684, and left a widow and five children. His father was still living.
   - Why that grade: In 1684 his widow, Catharina, had five children. In 1721 the late Anna Catharina Hase had five heirs, and Anna Margaretha was one. No page names father and daughter together.
   - What would settle it: The children's names in the 1684 inventory.
@@ -1180,10 +1180,14 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Margaretha's mother.
   - Tree entries (unchecked): BIRT 1600 Tanna, Schleiz, Thüringen; DEAT 30.04.1664
-- **6152. Hans Zisch** (Tim's 10x great-grandfather; living 1674; documented; LINK PROBABLE). Probably the father of Johann. By 1674 his first wife had died and he had married again. He promised half a field to his little grandson, Hans Georg.
-  - Why that grade: In 1674 Hans Zisch settled with his son and left land to a grandson, Hans Georg. The son isn't named on that page, but Johann had a son Hans Georg of about the right age.
-  - What would settle it: Hans Zisch's will of January 10, 1687, in Pausa town book no. 006, with a second reading.
-  - Sources: Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>
+- **6152. Hans Zisch** (Tim's 10x great-grandfather; living 1696; documented; LINK PROVEN (not yet checked by a person)). Father of Johann. His first wife was very probably a daughter of Lorenz Hase, and he took in her old mother in 1651. He married again, to Catharina, and had a daughter, Maria, who was 9 in 1687. He set down his will that year, and in 1696 he was still living and agreeing with his son what each would get. He had also promised half a field to his little grandson, Hans Georg.
+  - Why that grade: In 1696 Johann Zisch the elder makes an agreement with his son Johann Zisch the younger, a shoemaker in Pausa, from his first marriage.
+  - What would settle it: 
+  - Sources: Pausa town books nos. 005 and 011: three generations of Zisch, 1674 and 1715 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=248c9972-9b84-4728-ab09-070c7a372f6a#digitalisat>; Pausa town book no. 009: Johann Zisch and his son Johann, 1696 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>; Pausa town book no. 006: the will of Hans Zisch the elder, 1687 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>; Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
+- **6153. ? Hase** (Tim's 10x great-grandmother; dates not recorded; partly documented; LINK PROBABLE). Hans Zisch's first wife, and very probably the mother of his son Johann. We don't know her first name. She was the daughter of Lorenz and Maria Hase. She had died before her husband married again.
+  - Why that grade: Hans Zisch was the son-in-law of Lorenz Hase's widow, who gave him a field behind the well. In 1687 Hans the elder left a field behind the well to his daughter, so he was the same man. The papers know of only one wife before Catharina. But he says he held his son's share from his mother for close to 30 years, which could put her death before the Hase papers.
+  - What would settle it: Johann Zisch's baptism at Pausa, about 1640 to 1650, on Archion.
+  - Sources: Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>; Pausa town book no. 006: the will of Hans Zisch the elder, 1687 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>
 - **6156. Wolfgang Hase** (Tim's 10x great-grandfather; 1616–1691; documented; LINK PROVEN (not yet checked by a person)). Father of Hans Georg. He was probably mayor of Pausa for a time. In 1678 he wrote down what he wanted for his children. His late wife had begged him in her illness not to forsake the two youngest, who had had less from their mother than the others. So he left the boy the house at a fixed price and the girl 20 gulden, in memory of her mother. He had eight children in all.
   - Why that grade: In 1685 Heinrich and Anna Maria Hase, children of Wolff Hase, call Hans Georg Hase their brother. His will of 1678 names the two of them.
   - What would settle it: 
@@ -1194,11 +1198,11 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - What would settle it: A page that calls Rebecca Hans Georg's mother.
   - Tree entries (unchecked): BIRT 25.08.1621 Pausa, Vogtland, Sachsen; DEAT 24.03.1673 Pausa, Vogtland, Sachsen
   - Sources: Pausa town book no. 006: Wolfgang Hase's will, 1678, and his children, 1685 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat>; Pausa town book no. 004: Wolfgang Hase's meadows, 1651 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
-- **6158. Johann Frotzscher** (Tim's 10x great-grandfather; died 1698; documented; LINK PROVEN (not yet checked by a person)). Father of Anna Catharina. He was a town councilman in Pausa. He left a widow and five children.
+- **6158. Johann Frotzscher** (Tim's 10x great-grandfather; died 1698; documented; LINK PROVEN (not yet checked by a person)). Father of Anna Catharina. He was a tanner and a town councilman in Pausa. In 1658, as Hans Frotzscher, he bought the family tan house from his brothers and sisters. He left a widow and five children.
   - Why that grade: The division of his estate in 1698 lists the widow Catharina Hase as one of his five children.
   - What would settle it: 
   - Tree entries (unchecked): BIRT 20 OCT 1620 Pausa, Saxony, Prussia; DEAT 19 JUN 1698 Pausa, Saxony, Prussia
-  - Sources: Pausa town book no. 009: Johann Frotzscher's estate, 1698 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>
+  - Sources: Pausa town book no. 009: Johann Frotzscher's estate, 1698 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat>; Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
 - **6159. Catharina Frotzscher** (Tim's 10x great-grandmother; 1625–1711; documented; LINK PROVEN (not yet checked by a person)). Mother of Anna Catharina. When her husband died in 1698 she gave the children some of her share. Each of them promised her half a measure of grain a year for life. The family tree gives her maiden name as Steinmüller, but no page we've read does.
   - Why that grade: The 1698 division calls the widow "their dear mother," and Catharina Hase was one of the five children. This proves her first name only.
   - What would settle it: 
@@ -1233,6 +1237,14 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Simon's mother.
   - Tree entries (unchecked): BIRT 1564 Pausa, Vogtland, Sachsen; DEAT 1630
+- **12306. Lorenz Hase** (Tim's 11x great-grandfather; died before December 1651; partly documented; LINK PROBABLE). Father of Hans Zisch's first wife. He left a debt of 30 gulden, and his son-in-law paid the widow's half of it. We don't know if he was related to Wolfgang Hase, who lived in Pausa at the same time.
+  - Why that grade: In 1651 and 1654 his widow deals with her son-in-law, Hans Zisch, and the 1654 page mentions the daughter. Her name isn't given.
+  - What would settle it: A marriage record for Hans Zisch and a daughter of Lorenz Hase.
+  - Sources: Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
+- **12307. Maria Hase** (Tim's 11x great-grandmother; living 1654; partly documented; LINK PROBABLE). Mother of Hans Zisch's first wife. Hase was her married name, and we don't know the one she was born with. In 1651 she was too old to manage, and gave her son-in-law all she had in return for her keep. Three years later she had decided she would rather keep her own table.
+  - Why that grade: In 1651 and 1654 she deals with her son-in-law, Hans Zisch, and the 1654 page mentions the daughter. It doesn't say outright that the daughter was hers as well as Lorenz's.
+  - What would settle it: A marriage record for Hans Zisch and a daughter of Lorenz Hase.
+  - Sources: Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
 - **12312. Wolf Hase** (Tim's 11x great-grandfather; 1585–1641; tree only; LINK UNRESOLVED). Father of Wolfgang. The tree gives his birthplace as Greiz, Thuringia.
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Wolfgang's father.
@@ -1250,6 +1262,10 @@ All living. Told by Tim, December 26, 2026. Nothing about them is to be looked u
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Rebecca's mother.
   - Tree entries (unchecked): BIRT 10.05.1600; BAPM 1 Mertzen  1629 Mietersheim, Preußen, Baden; DEAT 1633
+- **12316. Matthes Frotzscher** (Tim's 11x great-grandfather; died before July 1658; documented; LINK PROVEN (not yet checked by a person)). Father of Johann, who is called Hans in the older pages. He had a tan house in Pausa, and children from two marriages. Five of them were still young enough to need guardians when their brother Hans bought the tan house in 1658. Johann was from the first marriage. We don't know his mother's name.
+  - Why that grade: The Pausa town book of July 21, 1658 has Hans buying the tan house from his brothers and sisters, the children of the late Matthes Frotzscher. He is our Johann: both had a tan house and the house below the parsonage.
+  - What would settle it: 
+  - Sources: Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat>
 - **12318. Georg Steinmüller** (Tim's 11x great-grandfather; 1572–1640; tree only; LINK UNRESOLVED). Father of Catharina. The tree gives his birthplace as Zeulenroda, Thuringia.
   - Why that grade: Nothing we have read names a parent, and the family's online tree gives no source for this one.
   - What would settle it: A record that names Catharina's father.
@@ -2192,6 +2208,17 @@ When the miller Gall Undeutsch died at Wallengrün early in 1619, he left no wil
 Gall offered to buy the family mill. Thomas claimed it as the youngest son. The local lord doubted that Thomas could manage alone, so the family split it down the middle, half a mill each. Thomas also got 200 gulden, two cows and a young ox. Our line runs through Gall.
 
 Source: Kai Hering in the Erdachsenkurier <https://ol.wittich.de/titel/2902/ausgabe/8/2025/artikel/00000000000048975600-OL-2902-2025-32-8-0>, the Pausa town paper, 2025, from court records in Dresden (in German). See Wallengrün on the map
+
+
+### 1654: The field behind the well
+
+In December 1651 an old widow in Pausa, Maria Hase, gave everything she had left to her son-in-law, Hans Zisch. In return he promised to feed and clothe her, care for her, and give her a thaler a year for as long as she lived.
+
+It didn't suit her. Three years later the town clerk wrote that the widow had thought better of it and would rather keep her own table. So Hans agreed to bring her grain, cheese, eggs and two measures of butter every year. He had also paid off her half of an old debt, and for that she gave him a field behind the well.
+
+In 1687 Hans was old himself. He had a second wife and a little girl of 9, and he said they looked after him faithfully. In his will he left the girl half a house and "the small field behind the well."
+
+Source: Pausa town books no. 004 and no. 006, Saxon State Archive, Dresden. The archive doesn't allow the pages to be shown
 
 
 ### 1688: The millers of the Weida
@@ -3956,6 +3983,10 @@ Some of those answers are in archives. The best ones are probably in a drawer at
 - `documents/c-598dad.jpg` (Archive card, no date; people 180, 181): **Erwin family page: burials at Tiffany Cemetery, Delaware, Ontario**.  Source: Erwin family page: burials at Tiffany Cemetery, Delaware, Ontario, Compiled by James Cobban, No date <https://www.jamescobban.net/FamilyTree/Person.php?idir=8670&lang=en-US> 
 - `documents/c-a1d743.jpg` (Archive card, no date; people k6): **Nationwide Gravesite Locator: Robert Owen Lee**.  Source: Nationwide Gravesite Locator: Robert Owen Lee, U.S. Department of Veterans Affairs, 2020 <https://gravelocator.cem.va.gov/> 
 - `documents/c-ecfe6d.jpg` (Archive card, no date; people h84): **Bellevue Cemetery, Clay County, Texas: list of stones**.  Source: Bellevue Cemetery, Clay County, Texas: list of stones, TXGenWeb, No date <https://www.txgenwebcounties.org/clay/cemeteries/Bellevue.html> 
+- `documents/c-f09efa.jpg` (Archive card, no date; people 6158, 12316): **Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658**.  Source: Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folios 144 and 174, 1656 to 1659 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat> 
+- `documents/c-7dffc9.jpg` (Archive card, no date; people 3076, 6152): **Pausa town book no. 009: Johann Zisch and his son Johann, 1696**.  Source: Pausa town book no. 009: Johann Zisch and his son Johann, 1696, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 009, folio 61, 1696 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat> 
+- `documents/c-ad5ea7.jpg` (Archive card, no date; people 6152, 6153, 12306, 12307): **Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654**.  Source: Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 004, folios 47 and 114, 1651 to 1654 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat> 
+- `documents/c-b49c00.jpg` (Archive card, no date; people 3076, 6152, 6153): **Pausa town book no. 006: the will of Hans Zisch the elder, 1687**.  Source: Pausa town book no. 006: the will of Hans Zisch the elder, 1687, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 006, folio 383, January 1687 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat> 
 - `documents/c-905223.jpg` (Archive card, no date; people ): **The Great Revival of 1814, by Bernard Deacon**.  Source: The Great Revival of 1814, by Bernard Deacon, Cornish studies resources (from his book The Real World of Poldark), 2021-05-23 <https://bernarddeacon.com/2021/05/23/the-great-revival-of-1814/> 
 - `documents/c-377446.jpg` (Archive card, no date; people ): **James Polkinghorne**.  Source: James Polkinghorne, Wikipedia, read Dec 2026 <https://en.wikipedia.org/wiki/James_Polkinghorne> 
 - `documents/c-baa082.jpg` (Archive card, no date; people ): **Wrestling Between Devon and Cornwall, 1826**.  Source: Wrestling Between Devon and Cornwall, 1826, Cornish wrestling history site <https://www.cornishwrestling.co.uk/?p=76> 

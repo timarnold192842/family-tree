@@ -1133,7 +1133,7 @@
    "",
    "Rosina Eisenschmidt",
    "born about 1750, died 1802",
-   "Karl's second wife, and the widow of a man named Freund. She came from a family of millers. Karl died in 1783 and left her with four children of their own, from 2 to 12, and she kept the mill. The tree says they married in 1770 and that she lived until 1802, and Johann Gottlob was her youngest. His first wife, Anna Picker, had died in 1765.",
+   "Karl's second wife, and the widow of a man named Freund. He was probably Johann Christoph Freund, who owned the mill at Strassberg until he died in 1768 or before. His two young children had it after him, and Karl was its tenant in 1770. She came from a family of millers. Karl died in 1783 and left her with four children of their own, from 2 to 12, and she kept the mill. The tree says they married in 1770 and that she lived until 1802, and Johann Gottlob was her youngest. His first wife, Anna Picker, had died in 1765.",
    0
   ],
   [
@@ -1724,8 +1724,16 @@
    6152,
    "Zisch",
    "Hans Zisch",
-   "living 1674",
-   "Probably the father of Johann. By 1674 his first wife had died and he had married again. He promised half a field to his little grandson, Hans Georg.",
+   "living 1696",
+   "Father of Johann. His first wife was very probably a daughter of Lorenz Hase, and he took in her old mother in 1651. He married again, to Catharina, and had a daughter, Maria, who was 9 in 1687. He set down his will that year, and in 1696 he was still living and agreeing with his son what each would get. He had also promised half a field to his little grandson, Hans Georg.",
+   1
+  ],
+  [
+   6153,
+   "? Hase",
+   "? Hase",
+   "",
+   "Hans Zisch's first wife, and very probably the mother of his son Johann. We don't know her first name. She was the daughter of Lorenz and Maria Hase. She had died before her husband married again.",
    1
   ],
   [
@@ -1749,7 +1757,7 @@
    "",
    "Johann Frotzscher",
    "died 1698",
-   "Father of Anna Catharina. He was a town councilman in Pausa. He left a widow and five children.",
+   "Father of Anna Catharina. He was a tanner and a town councilman in Pausa. In 1658, as Hans Frotzscher, he bought the family tan house from his brothers and sisters. He left a widow and five children.",
    0
   ],
   [
@@ -1809,6 +1817,22 @@
    0
   ],
   [
+   12306,
+   "",
+   "Lorenz Hase",
+   "died before December 1651",
+   "Father of Hans Zisch's first wife. He left a debt of 30 gulden, and his son-in-law paid the widow's half of it. We don't know if he was related to Wolfgang Hase, who lived in Pausa at the same time.",
+   1
+  ],
+  [
+   12307,
+   "",
+   "Maria Hase",
+   "living 1654",
+   "Mother of Hans Zisch's first wife. Hase was her married name, and we don't know the one she was born with. In 1651 she was too old to manage, and gave her son-in-law all she had in return for her keep. Three years later she had decided she would rather keep her own table.",
+   1
+  ],
+  [
    12312,
    "",
    "Wolf Hase",
@@ -1839,6 +1863,14 @@
    "1600–1633",
    "",
    0
+  ],
+  [
+   12316,
+   "",
+   "Matthes Frotzscher",
+   "died before July 1658",
+   "Father of Johann, who is called Hans in the older pages. He had a tan house in Pausa, and children from two marriages. Five of them were still young enough to need guardians when their brother Hans bought the tan house in 1658. Johann was from the first marriage. We don't know his mother's name.",
+   1
   ],
   [
    12318,
@@ -4299,6 +4331,22 @@
   "ᒽ": [
    "1900 U.S. census, Beaver Township, Bay County, Michigan, family 152 (T623)",
    "https://archive.org/details/12thcensusofpopu701unit/page/n620/mode/1up"
+  ],
+  "ᒾ": [
+   "Pausa town book no. 004: Hans Frotzscher buys the family tan house, 1658",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat"
+  ],
+  "ᒿ": [
+   "Pausa town book no. 009: Johann Zisch and his son Johann, 1696",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=75b4f0bd-bea5-4541-901d-f64cc02b7f19#digitalisat"
+  ],
+  "ᓀ": [
+   "Pausa town book no. 004: Lorenz Hase's widow and her son-in-law, 1651 and 1654",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=572a560f-5e28-41ca-9341-48bbc7af7cf9#digitalisat"
+  ],
+  "ᓁ": [
+   "Pausa town book no. 006: the will of Hans Zisch the elder, 1687",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=909e9242-78c9-4cde-abeb-56cee135793e#digitalisat"
   ]
  },
  "REC": {
@@ -9089,11 +9137,11 @@
   ],
   "3076": [
    3,
-   "ᑋ"
+   "ᑋᒿᓁ"
   ],
   "6152": [
    3,
-   "ᑋ"
+   "ᑋᒿᓁᓀ"
   ],
   "769": [
    3,
@@ -9117,7 +9165,7 @@
   ],
   "6158": [
    3,
-   "ᑏ"
+   "ᑏᒾ"
   ],
   "6159": [
    3,
@@ -9158,6 +9206,22 @@
   "140": [
    1,
    "ᒹ"
+  ],
+  "12316": [
+   3,
+   "ᒾ"
+  ],
+  "6153": [
+   2,
+   "ᓀᓁ"
+  ],
+  "12306": [
+   2,
+   "ᓀ"
+  ],
+  "12307": [
+   2,
+   "ᓀ"
   ]
  },
  "FD": {
@@ -10342,6 +10406,18 @@
   ],
   "18": [
    "1900d"
+  ],
+  "6152": [
+   1654
+  ],
+  "6153": [
+   1654
+  ],
+  "12306": [
+   1654
+  ],
+  "12307": [
+   1654
   ]
  },
  "DC": {
@@ -12899,6 +12975,19 @@
   },
   "140": {
    "b": "Germany"
+  },
+  "12316": {
+   "b": "Germany",
+   "w": "Trades and crafts"
+  },
+  "6153": {
+   "b": "Germany"
+  },
+  "12306": {
+   "b": "Germany"
+  },
+  "12307": {
+   "b": "Germany"
   }
  },
  "GR": {
@@ -14897,9 +14986,9 @@
    ""
   ],
   "6152": [
-   3,
-   "In 1674 Hans Zisch settled with his son and left land to a grandson, Hans Georg. The son isn't named on that page, but Johann had a son Hans Georg of about the right age.",
-   "Hans Zisch's will of January 10, 1687, in Pausa town book no. 006, with a second reading."
+   4,
+   "In 1696 Johann Zisch the elder makes an agreement with his son Johann Zisch the younger, a shoemaker in Pausa, from his first marriage.",
+   ""
   ],
   "k217": [
    3,
@@ -14910,6 +14999,26 @@
    2,
    "John Gerhauser's 1921 death certificate names his father as Andrew. John and Georg Andreas seem to have come on the same ship, and they farmed near each other. Nothing says they were brothers.",
    "The baptisms of Georg Andreas, about 1826, and Johann Georg, March 21, 1836, in the Ansbach church registers on Ancestry."
+  ],
+  "12316": [
+   4,
+   "The Pausa town book of July 21, 1658 has Hans buying the tan house from his brothers and sisters, the children of the late Matthes Frotzscher. He is our Johann: both had a tan house and the house below the parsonage.",
+   ""
+  ],
+  "6153": [
+   3,
+   "Hans Zisch was the son-in-law of Lorenz Hase's widow, who gave him a field behind the well. In 1687 Hans the elder left a field behind the well to his daughter, so he was the same man. The papers know of only one wife before Catharina. But he says he held his son's share from his mother for close to 30 years, which could put her death before the Hase papers.",
+   "Johann Zisch's baptism at Pausa, about 1640 to 1650, on Archion."
+  ],
+  "12306": [
+   3,
+   "In 1651 and 1654 his widow deals with her son-in-law, Hans Zisch, and the 1654 page mentions the daughter. Her name isn't given.",
+   "A marriage record for Hans Zisch and a daughter of Lorenz Hase."
+  ],
+  "12307": [
+   3,
+   "In 1651 and 1654 she deals with her son-in-law, Hans Zisch, and the 1654 page mentions the daughter. It doesn't say outright that the daughter was hers as well as Lorenz's.",
+   "A marriage record for Hans Zisch and a daughter of Lorenz Hase."
   ]
  },
  "CK": [
