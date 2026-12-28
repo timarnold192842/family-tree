@@ -122,6 +122,13 @@ for g in LD['groups']:
 for s in LD['spots']:
     for m in [x[0] for x in s.get('maps',[])]+[s[a] for a in ['air'] if a in s]:
         if m not in OM or not glob.glob(f'static/maps/{m}.*'):print('NO PICTURE',m)
+# houses: every one is somebody's, and rests on a record or source we hold
+DI={d['id'] for d in json.load(open('data/documents.json'))}
+for s in LD['spots']:
+    assert s['near'] in(0,1,2) and (s['k']!='House' or s.get('src') and s.get('adr') and ', ' in s['n']),('house needs a town in its name, src and adr',s['id'])
+    for q in s.get('src',[]):assert q in DI or q in FM['Q'],('NO SOURCE for the house',s['id'],q)
+    for k in s['p']:assert k in P,('nobody we know',s['id'],k)
+for l in LD['lost']:assert l['k'] in('House','Farm','Land') and all(k in P for k in l['p']) and all(d in DI or d in FM['Q'] for d in ([l['d']] if isinstance(l['d'],str) and l['d'] else l['d'])),('check this one',l['n'])
 # do the journeys agree with the lives?
 for j in J:
     for k in j['p']:

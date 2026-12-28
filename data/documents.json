@@ -5253,6 +5253,31 @@
   "u": ""
  },
  {
+  "id": "c-263632",
+  "f": "documents/c-263632.jpg",
+  "t": "documents/c-263632.jpg",
+  "w": 1260,
+  "h": 1022,
+  "d": "",
+  "y": 0,
+  "title": "Bay City directories, 1929 to 1946: Arthur W. Arndt",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "10",
+   "11"
+  ],
+  "place": "",
+  "src": "Bay City directories, 1929 to 1946: Arthur W. Arndt, R. L. Polk and Company, on the Internet Archive, 1929, 1931, 1937, 1940, 1942 and 1946",
+  "url": "https://archive.org/details/bay-city-directory-1931/page/n67/mode/1up",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
   "id": "c-905223",
   "f": "documents/c-905223.jpg",
   "t": "documents/c-905223.jpg",
@@ -24038,7 +24063,7 @@
   "title": "Ernest Grigg on Fillmore",
   "kind": "City directory",
   "g": "Records",
-  "text": "The Bay City directory lists \"Grigg Ernest E lab r153 Filmore\": a laborer, living at 153 Fillmore. Emma Grigg, at the same address, was a finisher at the Wolverine Knitting Mills. Ernest still had this address when he died, 50 years later.",
+  "text": "The Bay City directory lists \"Grigg Ernest E lab r153 Filmore\": a laborer, living at 153 Fillmore. Emma Grigg, at the same address, was a finisher at the Wolverine Knitting Mills. His obituary, 50 years later, says he used to live at 153 Fillmore.",
   "p": [
    "22"
   ],
@@ -24062,7 +24087,7 @@
   "title": "The tire shop where Arthur worked",
   "kind": "Photograph",
   "g": "The places",
-  "text": "An advertisement for Schmidt Tire Shop, 913 N. Water Street, Bay City. By a typed copy of the same directory, Arthur W. Arndt was a serviceman there.",
+  "text": "An advertisement for Schmidt Tire Shop, 913 N. Water Street, Bay City. The same directory lists Arthur W. Arndt as a serviceman there.",
   "p": [
    "10",
    "11"

@@ -25,3 +25,5 @@ Branch run/2026-12-27-near-links, from run/2026-12-27-open-ends at a618ae7. Tim 
 - 19:16 Parish data corrected from the checker (apply11): 71 parishes, 164 people. Tests before that: 252 ok. Last research job out: the unread Mühltroff books (saxony2), until about 20:45.
 
 - 20:26 Mühltroff 060, 062, 063 and Borna 097 done (saxony2/). No father named for 12288; the grade stays probable. Main session read two pages. Nothing added to the site.
+
+- Late evening: Houses tab in Places (33 addresses with pins; `lost` has 21 more farms, houses and lots we cannot place yet). apply13 to 15. A checker read each address against its record. Six city directory pages for Arthur Arndt are in directories/. Slip: 15 lookups at photon.komoot.io, whose robots.txt bars all robots; results thrown away.

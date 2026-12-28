@@ -112,5 +112,10 @@ for r in R:
 A=json.loads(re.search(r'=\s*(\{.*\})',open('site/atlas-data.js').read(),re.S)[1])
 w('\n## Places\n\nLatitude and longitude are for the village or town centre unless noted.\n')
 for q in A['places'].values(): w(f"- {q[0]}: {q[1]}, {q[2]}{'. '+q[3] if q[3] else ''}")
+yr=lambda y:str(y) if not isinstance(y,list) else str(y[0]) if y[0]==y[1] else f'{y[0]} to {y[1]}'
+w('\n## Houses and addresses\n')
+for q in A['land']['spots']:
+    if q['k']=='House': w(f"- {q['n']}, {yr(q['y'])}: {who(q['p'])}. {q['x']}")
+for q in A['land']['lost']: w(f"- Not on the map: {q['n']}, {yr(q['y'])}: {who(q['p'])}. {q['x']}")
 s='\n'.join(o)+'\n';assert not re.search(r'\b\d{3}-\d{2}-\d{4}\b',s)
 open('FAMILY-HISTORY-FOR-LLM.md','w').write(s.replace('2. Same name is not same person.','2. Some people are ancestors twice, and are listed once. The second position points back: '+', '.join(f'{a} is {b} ({name[b]})' for a,b in F['SAME'].items())+'. Same name is not same person.',1));print('export',len(s)//1000,'KB,',len(P),'people')
