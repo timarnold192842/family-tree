@@ -3643,7 +3643,7 @@
   "f": "documents/c-72b666.jpg",
   "t": "documents/c-72b666.jpg",
   "w": 1260,
-  "h": 784,
+  "h": 862,
   "d": "",
   "y": 0,
   "title": "Heads of house in Deutschkreutz, 1858",
@@ -5521,6 +5521,134 @@
   "place": "",
   "src": "1820 census, Buncombe County, North Carolina: Benjamin Posey, National Archives film, on the Internet Archive, 1820",
   "url": "https://archive.org/details/populationsc18200080unit/page/n69/mode/1up",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-e0540a",
+  "f": "documents/c-e0540a.jpg",
+  "t": "documents/c-e0540a.jpg",
+  "w": 1260,
+  "h": 862,
+  "d": "",
+  "y": 0,
+  "title": "Frankfurt address books, 1898 to 1943: Fischer",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "28",
+   "14"
+  ],
+  "place": "",
+  "src": "Frankfurt address books, 1898 to 1943: Fischer, University Library J. C. Senckenberg, Frankfurt am Main, 1898 to 1943",
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8742781",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-de6a38",
+  "f": "documents/c-de6a38.jpg",
+  "t": "documents/c-de6a38.jpg",
+  "w": 1260,
+  "h": 994,
+  "d": "",
+  "y": 0,
+  "title": "Frankfurt address books, 1873 to 1926: Marx",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "60",
+   "61",
+   "30",
+   "31"
+  ],
+  "place": "",
+  "src": "Frankfurt address books, 1873 to 1926: Marx, University Library J. C. Senckenberg, Frankfurt am Main, 1873 to 1926",
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8694758",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-a1b680",
+  "f": "documents/c-a1b680.jpg",
+  "t": "documents/c-a1b680.jpg",
+  "w": 1260,
+  "h": 1126,
+  "d": "",
+  "y": 0,
+  "title": "Frankfurt address books, 1870 to 1926: Krebs",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "124",
+   "125",
+   "62"
+  ],
+  "place": "",
+  "src": "Frankfurt address books, 1870 to 1926: Krebs, University Library J. C. Senckenberg, Frankfurt am Main, 1870 to 1926",
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8656962",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-c134f5",
+  "f": "documents/c-c134f5.jpg",
+  "t": "documents/c-c134f5.jpg",
+  "w": 1260,
+  "h": 1086,
+  "d": "",
+  "y": 0,
+  "title": "The names Israel and Sara, 1939, and the deportations from Frankfurt",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "14"
+  ],
+  "place": "",
+  "src": "The names Israel and Sara, 1939, and the deportations from Frankfurt, German Wikipedia, \"Namensänderungsverordnung,\" and English Wikipedia, \"Memorial at the Frankfurt Grossmarkthalle\", 1938 to 1945",
+  "url": "https://de.wikipedia.org/wiki/Namensänderungsverordnung",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-6ec5bd",
+  "f": "documents/c-6ec5bd.jpg",
+  "t": "documents/c-6ec5bd.jpg",
+  "w": 1260,
+  "h": 972,
+  "d": "",
+  "y": 0,
+  "title": "Protestant marriages at Gollub, 1827 to 1842: Peter Zoellmann's daughters",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "84",
+   "42",
+   "43"
+  ],
+  "place": "",
+  "src": "Protestant marriages at Gollub, 1827 to 1842: Peter Zoellmann's daughters, Geneteka, an index made by volunteers from the church books, 1827 to 1842",
+  "url": "https://geneteka.genealodzy.pl/",
   "lic": "",
   "r": [],
   "o": "",
@@ -14155,6 +14283,41 @@
   "u": ""
  },
  {
+  "id": "rudskoga-map-guttebol",
+  "f": "documents/rudskoga-map-guttebol.jpg",
+  "t": "thumbs/rudskoga-map-guttebol.webp",
+  "w": 1760,
+  "h": 1692,
+  "d": "1864 to 1867",
+  "y": 1864,
+  "title": "Östra Guttebol, by the lake",
+  "kind": "Map",
+  "g": "Records",
+  "text": "Ö. Guttebol on the right is Östra (East) Guttebol. Olof Hildebrand Olsson was a tenant farmer there in 1900 and owned a farm there by 1910. His daughter Elin was Nils Olsson's mother. The water is lake Skagern. The letter G stands beside farms.",
+  "p": [
+   "k42",
+   "k43",
+   "k21"
+  ],
+  "place": "Rudskoga, Sweden",
+  "src": "District economic map (Häradsekonomiska kartan), Rudskoga sheet",
+  "url": "https://archive.org/details/arkivkopia.se-harad-J112-64-11",
+  "lic": "Old official map. Scan from Arkivkopia, on the Internet Archive, which gives no licence line.",
+  "r": [
+   [
+    "Östra Guttebol",
+    "Several farms.",
+    0.75,
+    0.27,
+    0.24,
+    0.15
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "The archive dates the sheet 1864 to 1867, but it shows a railway station, so it may be later. We don't know which of the farms was Olof's. That G means a farm is our reading."
+ },
+ {
   "id": "1870-bahia-harbor-brazil",
   "f": "documents/1870-bahia-harbor-brazil.jpg",
   "t": "thumbs/1870-bahia-harbor-brazil.webp",
@@ -16894,6 +17057,40 @@
   "u": ""
  },
  {
+  "id": "1883-map-vaglosa-rudskoga",
+  "f": "documents/1883-map-vaglosa-rudskoga.jpg",
+  "t": "thumbs/1883-map-vaglosa-rudskoga.webp",
+  "w": 1760,
+  "h": 1411,
+  "d": "1883 to 1895",
+  "y": 1883,
+  "title": "The village of Väglösa",
+  "kind": "Map",
+  "g": "Records",
+  "text": "Johan Gustaf Andersson owned a farm at Väglösa in 1880, when his daughter Kristina Albertina was ten. The map was made within the next fifteen years. It has a cluster of farms along the road, and three more to the south.",
+  "p": [
+   "k86",
+   "k43"
+  ],
+  "place": "Rudskoga, Sweden",
+  "src": "District economic map (Häradsekonomiska kartan), Visnum sheet",
+  "url": "https://archive.org/details/arkivkopia.se-harad-J112-64-6",
+  "lic": "Old official map. Scan from Arkivkopia, on the Internet Archive, which gives no licence line.",
+  "r": [
+   [
+    "Väglösa",
+    "The farms along the road.",
+    0.27,
+    0.25,
+    0.28,
+    0.37
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "We don't know which farm was his. The dates are the archive's."
+ },
+ {
   "id": "1883-07-17-death-friedrich-undeutsch-berlin-2243",
   "f": "documents/1883-07-17-death-friedrich-undeutsch-berlin-2243.jpg",
   "t": "thumbs/1883-07-17-death-friedrich-undeutsch-berlin-2243.webp",
@@ -18425,6 +18622,68 @@
   "u": ""
  },
  {
+  "id": "1898-map-hedemora-annestrand-farms",
+  "f": "documents/1898-map-hedemora-annestrand-farms.jpg",
+  "t": "thumbs/1898-map-hedemora-annestrand-farms.webp",
+  "w": 1760,
+  "h": 1840,
+  "d": "1898",
+  "y": 1898,
+  "title": "Four Annestrand farms on one map",
+  "kind": "Map",
+  "g": "Records",
+  "text": "This is the country between Husby and Hedemora, surveyed in 1894. Erik August Johansson was born four years later. Örängarna, where he lived when he married, is left of the river. Frida grew up at Ytternora, two miles north of it on the same side. The farm they owned by 1930 was at Bergsgärde, just above Öfvernora. Vibberbo, where his parents were farming in 1900, is at the lower right.",
+  "p": [
+   "k8",
+   "k9",
+   "k16",
+   "k17",
+   "k18",
+   "k36"
+  ],
+  "place": "Husby and Hedemora, Sweden",
+  "src": "General Staff map of Sweden, sheet 90, Hedemora (1898; surveyed 1894, main roads updated 1934)",
+  "url": "https://archive.org/details/arkivkopia.se-general-J243-90-5",
+  "lic": "Old official map. Scan from Arkivkopia, on the Internet Archive, which gives no licence line.",
+  "r": [
+   [
+    "Örängarna",
+    "Erik August's home when he married in 1924.",
+    0.095,
+    0.535,
+    0.155,
+    0.05
+   ],
+   [
+    "Ytternora",
+    "Frida's parents' farm.",
+    0.14,
+    0.38,
+    0.145,
+    0.04
+   ],
+   [
+    "Bergsgärde",
+    "The farm Erik August owned by 1930. Stig was born while they lived here.",
+    0.1,
+    0.225,
+    0.12,
+    0.03
+   ],
+   [
+    "Vibberbo",
+    "Erik August's parents were here in 1900.",
+    0.57,
+    0.78,
+    0.13,
+    0.045
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "The map marks villages, not whose farm is whose."
+ },
+ {
   "id": "1898-01-03-birth-maria-boehm",
   "f": "documents/1898-01-03-birth-maria-boehm.jpg",
   "t": "thumbs/1898-01-03-birth-maria-boehm.webp",
@@ -19241,6 +19500,48 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "nysund-map-billinge",
+  "f": "documents/nysund-map-billinge.jpg",
+  "t": "thumbs/nysund-map-billinge.webp",
+  "w": 1760,
+  "h": 1440,
+  "d": "about 1900",
+  "y": 1900,
+  "title": "Billinge, where Rut worked as a maid",
+  "kind": "Map",
+  "g": "Records",
+  "text": "Rut Byfelt was 20 and living at Billinge in 1930, down as a maid. Her stepfather, Karl Johan Byfelt, was a tenant farmer there. This older map shows one big house at the end of a straight tree-lined road, with a garden, barns, and a dairy across the field. We don't know which of the buildings they lived in.",
+  "p": [
+   "k11",
+   "k23"
+  ],
+  "place": "Nysund, Sweden",
+  "src": "District economic map (Häradsekonomiska kartan), Nysund sheet",
+  "url": "https://archive.org/details/arkivkopia.se-harad-J112-64-7",
+  "lic": "Old official map. Scan from Arkivkopia, on the Internet Archive, which gives no licence line.",
+  "r": [
+   [
+    "Billinge",
+    "The main house and its garden.",
+    0.44,
+    0.31,
+    0.26,
+    0.13
+   ],
+   [
+    "Mejeri",
+    "The dairy.",
+    0.1,
+    0.36,
+    0.15,
+    0.07
+   ]
+  ],
+  "o": "",
+  "e": "",
+  "u": "The archive gives no date for the sheet. The date here is a guess."
  },
  {
   "id": "1900-bremerhaven-kaiserhafen-entrance",
@@ -25692,6 +25993,72 @@
   "o": "MICHIGAN DEPARTMENT OF HEALTH, Bureau of Records and Statistics. CERTIFICATE OF DEATH. State Office No. 109 11404. Register No. 696.\nPlace of death: County, Bay. City, Bay City. (No. Samaritan Hospt.)\nFull name: George Gerhauser. Residence: So Euclid.\nSex, Male. Color, W. Widowed. Date of birth: Aug 6 1857. Age: 81 years 4 months 4 days. Occupation: Retired farmer. Birthplace: Frankenlust Twp.\nFather: Andrew Gerhauser, born Germany. Mother, maiden name: — Roedel, born Germany.\nInformant: Mrs Geo Gerhauser, Saginaw R 7.\nBurial: Monitor Luthern, 12/13, 1938. Undertaker: Ivan [?] E. Loose, Auburn.\nFiled Dec 12 1938, G. W. Moore M.D. [?], Registrar.\nDate of death: Dec 10 1938. I attended deceased from Nov. 22 -, 1938, to Dec. 10, 1938. I last saw him alive on Dec. 10, 1938; death is said to have occurred at 11 - A. m. The principal cause of death: Prostatic obstruction, 6 mons. If operation, date of: Nov. 23, Nov. 29, 1938. Condition for which performed: Benign prostatic hypertrophy. Organ or part affected: Prostate. Was there laboratory test? Yes. Autopsy? No. Was disease or injury related to occupation of deceased? No.\nSigned Kent Alcorn M D, 900 N. Jackson St., Bay City, Mich.\n[At the foot:] 137",
   "e": "",
   "u": "He is down as widowed, but the informant is Mrs. Geo. Gerhauser of Saginaw. She may be the wife of a son with the same name."
+ },
+ {
+  "id": "1943-frankfurt-feldbergstrasse-29-tenants",
+  "f": "documents/1943-frankfurt-feldbergstrasse-29-tenants.jpg",
+  "t": "thumbs/1943-frankfurt-feldbergstrasse-29-tenants.webp",
+  "w": 456,
+  "h": 2200,
+  "d": "1939 to 1943",
+  "y": 1939,
+  "title": "Who lived at Feldbergstrasse 29",
+  "kind": "Address book",
+  "g": "Records",
+  "text": "These are the tenants of Feldbergstrasse 29 in five Frankfurt address books. Friedrich Fischer is first listed there in the 1943 book, on the ground floor. The year before he was still in Rödelheim, across town. In 1940 all seven tenants have an S. or a J. after the first initial. Five of them were in the 1939 book too, without it. From January 1939 the Nazi state forced Jewish women to add the name Sara and Jewish men the name Israel, and these letters fit that. The 1941 book lists five people with the J.: three from the year before, and two new names. The 1942 book lists none. The owner in all five years was an A. Kahn, a manufacturer, by then in Switzerland. The mass deportations of Jews from Frankfurt began in October 1941. We don't know what happened to the tenants with an S. or a J. In 1940 one of them, a widow named O. S. Levi, was on the ground floor. The year before, two widows had been on that floor, so it may have had two flats, and we can't say the Fischers had hers. We also don't know how the Fischers came to live there, or what they knew. Jossy turned 15 in September 1943.",
+  "p": [
+   "14",
+   "15"
+  ],
+  "place": "Frankfurt am Main, Germany",
+  "src": "Frankfurt am Main address books, 1939 to 1943, house lists, Feldbergstrasse 29. University Library J. C. Senckenberg, Frankfurt am Main",
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8743521",
+  "lic": "Public domain scan. University Library J. C. Senckenberg, Frankfurt am Main.",
+  "r": [
+   [
+    "1939",
+    "Eckmann, Levi, Metzger, Nachmann, M. Kahn, L. Kahn, Blum, Mayer, E. Kahn, Morgenstern.",
+    0.0,
+    0.0018,
+    1.0,
+    0.233
+   ],
+   [
+    "1940",
+    "Seven tenants. Every one has an S. or a J.",
+    0.0,
+    0.2369,
+    1.0,
+    0.1988
+   ],
+   [
+    "1941",
+    "Strauss, Kuhn, Blum, Kahn and Morgenstern have the J. Nebelung and Neuberger are new, without it.",
+    0.0,
+    0.4379,
+    1.0,
+    0.1957
+   ],
+   [
+    "1942",
+    "Only Nebelung and Neuberger are left.",
+    0.0,
+    0.6358,
+    1.0,
+    0.118
+   ],
+   [
+    "1943",
+    "F. Fischer, ground floor, and eight others.",
+    0.0,
+    0.756,
+    1.0,
+    0.2413
+   ]
+  ],
+  "o": "29 E. [owner] Kahn, A., Fabrkt. (Schweiz). V. [manager] Faßbender, Th., Ww. [The same people in all five years. The manager's address is Humboldt-Str. 12 in 1939 to 1941 and Wolfsgang-Str. 89 in 1942 and 1943. A T. after a name means a telephone. We leave those out below.]\n\n1939: Eckmann, B., Ww. Erdg. Levi, B., Ww. Erdg. Metzger, C., Schneiderin. Nachmann, L., Kfm. 1. Kahn, M., Kfm. 3. — L., Kfm. Blum, A., Kfm. 2. Mayer, M., Kfm. 2. Kahn, E., Kfm. 3. Morgenstern, S., Privat. 3.\n\n1940: Levi, O. S., Ww. Erdg. Metzger, C. S., Schneiderin. Nachmann, L. J., Kfm. 1. Kahn, L. J., Kfm. 3. Blum, A. J., Kfm. 2. Küchler, L. J., Kfm. 3. Morgenstern, S. J., Privat.\n\n1941: Strauß, S. J., Arb. Kuhn, H. J., Kfm. Blum, A. J., 2. Kahn, L. J., Kfm. 3. Morgenstern, S. J., Kfm. Nebelung, L., Frau. Neuberger, E., Schaffner.\n\n1942: Nebelung, L., Frau. Neuberger, E., Schaffner.\n\n1943: Fischer, F., Kfm. Erdg. Augstein, R., Angest. 1. Betz, G., Pol. Wachtmstr. 1. Nebelung, L., Frau. 1. Hain, H., Ingen. 2. Burk, H., Mechanik. 3. Neuberger, E., Schaffner. Schimmel, G., Kfm. 3. Herber, R., Frau. 4.",
+  "e": "29. Owner: A. Kahn, manufacturer (Switzerland). Manager: Mrs. Th. Fassbender, widow.\n\n1939: B. Eckmann, widow, ground floor. B. Levi, widow, ground floor. C. Metzger, dressmaker. L. Nachmann, merchant, 1st floor. M. Kahn, merchant, 3rd. L. Kahn, merchant. A. Blum, merchant, 2nd. M. Mayer, merchant, 2nd. E. Kahn, merchant, 3rd. S. Morgenstern, living on private means, 3rd.\n\n1940: O. S. Levi, widow, ground floor. C. S. Metzger, dressmaker. L. J. Nachmann, merchant, 1st. L. J. Kahn, merchant, 3rd. A. J. Blum, merchant, 2nd. L. J. Küchler, merchant, 3rd. S. J. Morgenstern, private means.\n\n1941: S. J. Strauss, worker. H. J. Kuhn, merchant. A. J. Blum, 2nd. L. J. Kahn, merchant, 3rd. S. J. Morgenstern, merchant. Mrs. L. Nebelung. E. Neuberger, conductor.\n\n1942: Mrs. L. Nebelung. E. Neuberger, conductor.\n\n1943: F. Fischer, merchant, ground floor. R. Augstein, employee, 1st. G. Betz, police sergeant, 1st. Mrs. L. Nebelung, 1st. H. Hain, engineer, 2nd. H. Burk, mechanic, 3rd. E. Neuberger, conductor. G. Schimmel, merchant, 3rd. Mrs. R. Herber, 4th.",
+  "u": "The books print surnames and one initial, so we can't be sure who each person was. The letters S. and J. aren't explained on these pages. A year's book was probably put together before that year began, so people may have left earlier than it seems. For the history, see \"The names Israel and Sara\" among the sources."
  },
  {
   "id": "1939-04-21-death-certificate-florence-amanda-lindsey",

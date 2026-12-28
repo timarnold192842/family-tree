@@ -8699,6 +8699,7 @@
   "facts": [
    "The land register of 1858 lists nine householders named Böhm or Behm: Johann (35), Michael (51), Magdalena (99), Josef the elder (142), Magdalena (145), Josef (381), Johann (383), Stefan (403) and Magdalena (421).",
    "A Leopold Pulz was at house 395.",
+   "He is the only Pulz on the list. It covers 449 house numbers, and 270, 433 and 443 are missing.",
    "The spelling follows the old register, which wasn't always careful."
   ],
   "people": [
@@ -12446,11 +12447,11 @@
   "file": "",
   "card": true,
   "facts": [
-   "In 1809 the pastor of Vandsburg, West Prussia, listed the Protestants in his villages, house by house. It was printed in 1934.",
+   "In 1809 the pastor of Vandsburg listed the Protestants in his villages, house by house. It was printed in 1934.",
    "It has three Schauer households: the farmer Daniel at Mühlenkabel, and Michael, an innkeeper, and Jakob, a miller, at Pempersin.",
    "At Grünlinde was the farmer Johann Schliep, 38, with his wife, Barbara, and their son Georg, 7.",
    "No George Schauer or Louise Schliep is on it. It leaves out the town of Vandsburg itself.",
-   "It shows that both rare names lived in one small parish. It doesn't show that any of these people are ours."
+   "It shows that both surnames lived in one small parish. It doesn't show that any of these people are ours."
   ],
   "people": [
    "94",
@@ -12504,6 +12505,232 @@
    "k98"
   ],
   "url": "https://archive.org/details/populationsc18200080unit/page/n69/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔐ",
+  "name": "General Staff map of Sweden, sheet 90, Hedemora (1898; surveyed 1894, main roads updated 1934)",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1898",
+  "viewed": "December 28, 2026",
+  "doc": "1898-map-hedemora-annestrand-farms",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k8",
+   "k9",
+   "k16",
+   "k17",
+   "k18",
+   "k36"
+  ],
+  "url": "https://archive.org/details/arkivkopia.se-general-J243-90-5",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔑ",
+  "name": "District economic map (Häradsekonomiska kartan), Rudskoga sheet",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1864 to 1867",
+  "viewed": "December 28, 2026",
+  "doc": "rudskoga-map-guttebol",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k42",
+   "k43",
+   "k21"
+  ],
+  "url": "https://archive.org/details/arkivkopia.se-harad-J112-64-11",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔒ",
+  "name": "District economic map (Häradsekonomiska kartan), Visnum sheet",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1883 to 1895",
+  "viewed": "December 28, 2026",
+  "doc": "1883-map-vaglosa-rudskoga",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k86",
+   "k43"
+  ],
+  "url": "https://archive.org/details/arkivkopia.se-harad-J112-64-6",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔓ",
+  "name": "District economic map (Häradsekonomiska kartan), Nysund sheet",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "about 1900",
+  "viewed": "December 28, 2026",
+  "doc": "nysund-map-billinge",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k11",
+   "k23"
+  ],
+  "url": "https://archive.org/details/arkivkopia.se-harad-J112-64-7",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔔ",
+  "name": "Frankfurt am Main address books, 1939 to 1943, house lists, Feldbergstrasse 29. University Library J. C. Senckenberg, Frankfurt am Main",
+  "kind": "record",
+  "publisher": "University Library J. C. Senckenberg, Frankfurt am Main",
+  "date": "1939 to 1943",
+  "viewed": "December 28, 2026",
+  "doc": "1943-frankfurt-feldbergstrasse-29-tenants",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "14",
+   "15"
+  ],
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8743521",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔕ",
+  "name": "Frankfurt address books, 1898 to 1943: Fischer",
+  "kind": "source",
+  "publisher": "University Library J. C. Senckenberg, Frankfurt am Main",
+  "date": "1898 to 1943",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "1898: \"Alex Wilh.,\" brakeman, Rödelheimer Landstrasse 58. In 1902 he was at number 92.",
+   "A railway conductor named Wilhelm Fischer at number 60 in 1904 and 1906 was probably the same man.",
+   "1932: Friedrich Fischer, merchant, Breitlacher Strasse 55, Rödelheim. In 1940 and 1942 he is there as a bank clerk.",
+   "1943: Friedrich Fischer, bank clerk, Feldbergstrasse 29."
+  ],
+  "people": [
+   "28",
+   "14"
+  ],
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8742781",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔖ",
+  "name": "Frankfurt address books, 1873 to 1926: Marx",
+  "kind": "source",
+  "publisher": "University Library J. C. Senckenberg, Frankfurt am Main",
+  "date": "1873 to 1926",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "1889: Heinrich Jacob Marx, haulage contractor, Weidenbornstrasse 35, Bornheim. By 1891 he was an innkeeper there too.",
+   "1909: Jakob, innkeeper, at the same house, which he owned. 1910: \"Jakob, Ww., Wirtin,\" his widow, now the innkeeper.",
+   "1916: \"Margarete, geb. Becker,\" widow, owner of the house. She isn't in the 1917 book. In 1920 it belonged to the Marx brothers and sisters.",
+   "1904 to 1909: Jacob Marx, merchant, Rossdorfer Strasse 5. 1916 and 1917: Jakob Marx, merchant, Breitlacher Strasse 99, Rödelheim, probably the same man.",
+   "1918: Ernestine, widow, Breitlacher Strasse 58, Rödelheim. In 1922 and 1926 she was at two other addresses there."
+  ],
+  "people": [
+   "60",
+   "61",
+   "30",
+   "31"
+  ],
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8694758",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔗ",
+  "name": "Frankfurt address books, 1870 to 1926: Krebs",
+  "kind": "source",
+  "publisher": "University Library J. C. Senckenberg, Frankfurt am Main",
+  "date": "1870 to 1926",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "1870: Friedrich Krebs, butcher, owned Gelnhäuser Strasse 55 in Bornheim. By 1874 he had retired.",
+   "By the 1879 book the street had become part of Berger Strasse, and the house was number 213. The owners on either side, Ripps and Rühl, are the same in both lists.",
+   "1879 to 1894: Louise, \"geb. Volz,\" widow, Berger Strasse 213.",
+   "Hermann: butcher at Vilbeler Strasse 18 in 1877, and at Berger Strasse 213 by 1882. In 1884 he sold coal and wood there.",
+   "1901: Friedrich Krebs made machines for printers in the rear building, and Hermann could sign for the firm together with a Ph. Reuss. In 1908 he still could, and the firm had moved to Steinmetzstrasse 8. Friedrich may have been his brother.",
+   "1914 to 1926: Hermann in Breitlacher Strasse, Rödelheim."
+  ],
+  "people": [
+   "124",
+   "125",
+   "62"
+  ],
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8656962",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔘ",
+  "name": "The names Israel and Sara, 1939, and the deportations from Frankfurt",
+  "kind": "source",
+  "publisher": "German Wikipedia, \"Namensänderungsverordnung,\" and English Wikipedia, \"Memorial at the Frankfurt Grossmarkthalle\"",
+  "date": "1938 to 1945",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "A Nazi decree of August 1938 made Jews in Germany add a second first name from January 1939: Israel for men, Sara for women, unless they already had a name on an official list.",
+   "From October 1941 to September 1942 about 10,050 people were deported from the wholesale market hall in Frankfurt. As far as is known, 179 of all those deported lived through the war.",
+   "The memorial's page is at https://en.wikipedia.org/wiki/Memorial_at_the_Frankfurt_Grossmarkthalle",
+   "It's history around the house on Feldbergstrasse. Neither page names the house or its tenants."
+  ],
+  "people": [
+   "14"
+  ],
+  "url": "https://de.wikipedia.org/wiki/Namensänderungsverordnung",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔙ",
+  "name": "Protestant marriages at Gollub, 1827 to 1842: Peter Zoellmann's daughters",
+  "kind": "source",
+  "publisher": "Geneteka, an index made by volunteers from the church books",
+  "date": "1827 to 1842",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Four brides named Zoellmann, all of Klein Radowisk, are indexed as daughters of Peter Zoellmann and Anna Klietz: Anna (1827), Eva (1832), Luise (1840) and Gottliebe (1842).",
+   "By their ages they were born from about 1808 to 1823. A Michael born in 1826 could be the next child, but no row names one.",
+   "People named Maschke lived in the same village.",
+   "To find them, choose Kujawsko-pomorskie, then the parish Golub (ewang.). We've read the index, not the church book."
+  ],
+  "people": [
+   "84",
+   "42",
+   "43"
+  ],
+  "url": "https://geneteka.genealodzy.pl/",
   "note": "",
   "covers": []
  }

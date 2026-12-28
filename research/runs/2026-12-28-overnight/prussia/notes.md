@@ -35,10 +35,22 @@ Every Zoellmann marriage indexed for Gollub (4 of 4):
 
 The index gives first names in Polish: Gotfryd, Krystian, Jakub, Michał, Piotr, Ewa, Luiza, Gotliba. The village is written Małe Radowiska.
 
-Maschkes in the same book: **Ferdinand Maschke, 26, and Eva Templin, 21, 1844, no. 14, Klein Radowisk.** Also Gottfried, 26, and Sara Schilke, 1843, Michałki; Andreas, 26, and Helene Schwarz, 1844, Selnowo; Christine, 30, a widow, 1843.
+Maschkes of Klein Radowisk in the same book:
+
+| Year, no. | Groom, his parents | Bride | Her parents | Ages |
+|---|---|---|---|---|
+| 1830, 10 | Paul Bonk, of Paul and Anna Liedtkin | Euphrosine Maschke | Paul, Marianna Laskowska | 27, 21 |
+| 1842, 21 | Michael Timm, of Christian and Sara Klietz | Luise Maschke | **Paul, Euphrosine Bunk** | 24, 20 |
+| 1844, 14 | Ferdinand Maschke | Eva Templin | not given | 26, 21 |
+
+So there was a Paul Maschke with a daughter born about 1809 and, with Euphrosine Bunk, one born about 1822. That could be one man married twice, or a father and son. The tree has Susanna born October 9, 1828. **Paul Maschke and Euphrosine Bunk are the couple to look for as her parents.** That is a guess from surname, village and years. No record here names Susanna. Rival parents: the Maschkes of Michałki and Selnowo, and of Groß Leistenau.
+
+Elsewhere in the parish: Gottfried, 26, and Sara Schilke, 1843, Michałki; Andreas, 26, and Helene Schwarz, 1844, Selnowo; Christine, 30, a widow, 1843.
+
+The rows are saved in `geneteka-gollub-leistenau-marriages.txt`. The site shows only part of the matches: 4 of 8 for Maschke, 8 of 14 for Bunk. All 4 of 4 for Zoellmann. The rows I saw run from 1822 to 1844. I saw nothing as late as 1851.
 
 **What this does for us**
-- The tree's Peter Zoellmann of Klein Radowisk (84) was a real man. His wife was Anna Klietz. Our tree has no wife for him.
+- There was a Peter Zoellmann at Klein Radowisk, as the tree says (84), and his wife was Anna Klietz. Our tree has no wife for him.
 - His daughters' ages put their births about 1808, 1812, 1821 and 1823. Michael, born in April 1826, would fit as the next child. **That takes away most of our reason for calling Peter the wrong family.**
 - Michael's wife was a Maschke, and a Maschke of the right age to be her brother lived in that same village.
 - The Protestants of Klein Radowisk used Gollub's church in these years. The tree has Michael and Susanna marrying at Gollub in 1851. That fits too.
@@ -129,7 +141,9 @@ The 1850s land survey map: Deutschkreutz is not among the maps that came up on t
 - One Otto Resech, farmer, is in the *Pommersches Güter-Adressbuch* of 1939, near a Raddatz and a Schacht. I couldn't open the page, so the village is unknown.
 - **Eight other volumes of the same Polish-German journal**, 1931 to 1936: no Kleinert, Schauer, Schliep or Zoellmann list.
 - **Geneteka** (volunteer index), one request every two minutes. Control: Nowak with Kowalski, 182 marriages in the Kujawy-Pomerania province.
-  - Kujawy-Pomerania marriages: Kleinert 10, Schliep 8, Schauer 80, Zellmann 9, Zollmann 1. The rows I was shown are Catholic parishes or after 1874, and none is ours. The site sent only the first few rows of each.
+  - Kujawy-Pomerania marriages: Kleinert 10, Schliep 8, Schauer 80, Zellmann 9, Zollmann 1. Zillmann, 14, has three at Gollub, of Krukoczyn and Lisewo, another family as far as we know. The other rows I was shown are Catholic parishes or after 1874, and none is ours. The site sent only the first few rows of each.
+  - Zoellmann and Maschke as a couple: 0. Zoellmann deaths: 0. Zoellmann births: 8, the three I saw from 1898 to 1911 near Wądzyn.
+  - Kleinert with Schauer in Greater Poland: 0.
   - Kujawy-Pomerania births: Kleinert 25, first six seen, none ours.
   - West Pomerania marriages: Resech 0, Rezech 0. Its Protestant parishes are hardly indexed, so this means little.
 - **Pommerscher Greif**, site search: Resech, Kasimirshof, Stepen, Beduhn, Pommerening. Only the 1717 list and journal indexes, which we have.
@@ -139,7 +153,10 @@ The 1850s land survey map: Deutschkreutz is not among the maps that came up on t
 Tim's Archion pass runs to January 22, 2027. The volumes below come from search results that list Archion's pages. I did not open Archion.
 
 1. **Briesen, baptisms 1854 to 1869. Florentine Zoellman (21), born August 13, baptized August 21, 1859.** Archion, Evangelisches Zentralarchiv in Berlin, Kreis Briesen: https://www.archion.de/en/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-briesen-provinz-westpreussen/briesen . Read father, mother's maiden name and **home village**. If it says Michael Zoellmann and Susanna Maschke, that proves the link from 21 to 42 and 43, if the other facts fit. The dates are the tree's.
-2. **Gollub, marriages 1843 to 1875. Michael Zoellmann and Susanna Maschke, 1851.** Same archive: https://www.archion.de/de/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-briesen-provinz-westpreussen/gollub-stadtgemeinde/14048 . There's a name index to marriages, 1800 to 1875, so start with that. It may name both fathers, and settle whether Peter (84) stands.
+2. **Gollub, one parish, three entries.** Same archive: https://www.archion.de/de/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-briesen-provinz-westpreussen/gollub-stadtgemeinde/14048 . It has name indexes: baptisms 1800 to 1846, marriages 1800 to 1875. Start with those.
+   - **Baptisms 1825 to 1829: Michael Zoellmann, April 14, 1826.** Are the parents Peter Zoellmann and Anna Klietz, Klein Radowisk?
+   - **The same book: Susanna Maschke, October 9, 1828.** Are the parents Paul Maschke and Euphrosine Bunk?
+   - **Marriages 1843 to 1875: the two of them, 1851.** Fathers, ages and village.
 3. **Vandsburg, marriages 1852 to 1874: Friedrich Kleinert and Rosine Schauer, about 1859 to 1861. Then baptisms 1838 to 1845: Rosine, October 17, 1839.** https://www.archion.de/de/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-flatow-provinz-westpreussen/vandsburg . Look for "Georg Schauer", "Louise Schliep", and villages Grünlinde, Mühlenkabel and Pempersin.
 4. **Ancestry, the two baptism records attached to Johanne Charlotte Tennius (97)**: "Germany, Select Births and Baptisms" and "Germany, Lutheran Baptisms". They could give her father's first name, which we don't have, and her mother.
 5. **Ancestry, "Brandenburg, Prussia Emigration Records"**, attached to Carl Arndt (20). What birthplace and birth date? It could settle Wolfshagen against Alt Ruppin.
@@ -152,7 +169,7 @@ Tim's Archion pass runs to January 22, 2027. The volumes below come from search 
 | archives.hungaricana.hu, maps.hungaricana.hu | robots.txt bars nothing we needed | Pages and previews, slowly. Its page viewer scrambles the addresses of the full-size images, and I didn't try to undo that. An ordinary automated browser got 403, so I stopped. **Closed to us now** |
 | the-burgenland-bunch.org | Bars some bots and folders, not this page | One page |
 | pommerscher-greif.de | Bars only its admin pages | Yes, slowly |
-| geneteka.genealodzy.pl | 120 seconds between requests; bars /cgi-bin/ | Yes, 121 seconds apart |
+| geneteka.genealodzy.pl | 120 seconds between requests; bars /cgi-bin/ | Yes, 121 seconds apart. Two or three waits fell a few seconds short when I changed the list |
 | gedbas.genealogy.net | robots.txt is open, but there's now a bot check | Six requests, all met by the check. **Closed** |
 | wiki.genealogy.net, maps.arcanum.com, adatbazisokonline.mnl.gov.hu | Bot check | No |
 | adatbazisokonline.hu | 503, no answer | No |
@@ -173,3 +190,5 @@ No new American address. House 395 and house 403 in Deutschkreutz were known. A 
 - The Hungarian lists of 1715, 1720 and 1828: the national archive's site has a bot check.
 - "Goldnitz" and "Schoenan", the tree's birthplaces for Herman (18) and Matilda (19). There is a Schönau in Kreis Schlochau near Baldenburg, close to the Resech villages, but there are many Schönaus.
 - Drews in the Baltimore name index (code D620), for August, Caroline and Henry in 1887.
+
+Finished December 28, 2026, 12:45 a.m.

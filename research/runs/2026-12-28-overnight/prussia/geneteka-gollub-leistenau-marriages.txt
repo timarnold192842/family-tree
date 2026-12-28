@@ -1,0 +1,24 @@
+Rows from the volunteer index geneteka.genealodzy.pl, marriages, province kujawsko-pomorskie, seen December 27 and 28, 2026.
+Year | no. | groom | his parents | bride | her parents | parish | remarks
+
+1769 | 4 | Christian Maschke |  | Maria Lubenau |  | Lisnowo-Groß Leistenau (ewang.) | M 29, K 18  Place: Płowęż, Lisnowo (Gross Leistenau) 
+1774 | 4 | Martin Maschke |  | Gottliebe Schachtschnneider |  | Lisnowo-Groß Leistenau (ewang.) | M 51, K 21  Place: Partęczyny (Partenschin), Lisnówko (Klei 
+1789 | 10 | Johann Fanselau |  | Eva Maschke |  | Lisnowo-Groß Leistenau (ewang.) | M 27, K 17  Place: Rychnowo (Richnow) 
+1799 | 22 | Martin Maschke |  | Marianna Leffelbein |  | Lisnowo-Groß Leistenau (ewang.) | M 32, K 32  Place: Adamowo (Adamsdorf) 
+1826 | 2 | Andrzej Gogolin | Michał, Regina Engel | Luiza Garbrecht | Andrzej, Katarzyna Bunk | Golub (ewang.) | 23, 22  Place: Sierakowo 
+1827 | 11 | Gotfryd Hapke | Jakub, Eufrozyna Labs | Anna Zoellmann | Piotr, Anna Klietz | Golub (ewang.) | 24, 19  Place: Małe Radowiska 
+1828 | 2 | Jan Bonk | Jan, Eufrozyna Gusin | Krystyna Klinge | Andrzej, Krystyna Holz | Golub (ewang.) | 27, 17  Place: Pływaczewo 
+1829 | 6 | Jerzy Stanke |  | Elżbieta Strohschein | Maciej, Dorota Bunk | Golub (ewang.) | 33 wd, 22  Place: Bielsk 
+1830 | 10 | Paweł Bonk | Paweł, Anna Liedtkin | Eufrozyna Maschke | Paweł, Marianna Laskowska | Golub (ewang.) | 27, 21  Place: Małe Radowiska 
+1832 | 10 | Krystian Dobrzyński | Michał, Katarzyna Templin | Ewa Zoellmann | Piotr, Anna Klitz | Golub (ewang.) | 25, 20  Place: Małe Radowiska 
+1834 | 7 | Jakub Krystian Kleinfeldt | Henryk, Elżbieta Bunk | Anna Garbrecht |  | Golub (ewang.) | 27, 36 wd - ur. Garbrecht, pv. Garbrecht  Place: Sierakowo 
+1837 | 27 | Michał Bunck | Paweł, Anna Liedtkin | Katarzyna Morczyk | Jan, Szarlota Holstein | Golub (ewang.) | 28, 19  Place: Lipnica 
+1840 | 18 | Jakub Dąbrowski |  | Luiza Zoellmann | Piotr, Anna Klietz | Golub (ewang.) | 27, 19  Place: Małe Radowiska 
+1840 | 3 | Jerzy Kuehn | Jerzy, Maria Klietz | Sara Timm | Krystian, Sara Klietz | Golub (ewang.) | 22, 17  Place: Małe Radowiska 
+1842 | 2 | Andrzej Bunk | Paweł, Anna Liedtke | Krystyna Woyke |  | Golub (ewang.) | 30, 26 wd  Place: Marianki 
+1842 | 2 | Michał Brock | Jan, Anna Hoffmann | Gotliba Zoellmann | Piotr, Anna Klietz | Golub (ewang.) | 26, 19  Place: Małe Radowiska 
+1842 | 21 | Michał Timm | Krystian, Sara Klietz | Luiza Maschke | Paweł, Eufrozyna Bunk | Golub (ewang.) | 24, 20  Place: Małe Radowiska 
+1843 |  | Gotfryd Maschke |  | Sara Schilke |  | Golub (ewang.) | 26, 18  Place: Michałki 
+1843 |  | Gotlib Schwenk |  | Krystyna Maschke |  | Golub (ewang.) | 21, 30 wd 
+1844 |  | Andrzej Maschke |  | Helena Schwarz |  | Golub (ewang.) | 26, 17  Place: Selnowo 
+1844 | 14 | Ferdynand Maschke |  | Ewa Templin |  | Golub (ewang.) | 26, 21  Place: Małe Radowiska 

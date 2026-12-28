@@ -28,3 +28,7 @@
 - 00:20 Southern lines reported: Henry Yarbrough very probably in Abbeville in 1830 and 1840 (I read the rows: James Powell next door, 11 people enslaved in 1840). Covington Guinn postmaster 1843. Applied (apply12). The helper goes on to James M. Yarborough, Guinn, Powell, Slaton, Lee and Crow.
 - 00:29 Third claim check: 14 of about 120 flagged, all fixed (apply14). Prussia applied (apply13). needs-tim.md rewritten with the Archion pages near the top. Final test before the commit is running.
 - 00:30 Saxony reported: no father for Gall. It goes on with Borna 096, Mühltroff 059 and Adam Hase.
+- 00:35 Committed 3f824f5. 258 ok. Next: Swedish farm villages on the map.
+- 00:39 Swedish farms and maps on the site (apply15). Frankfurt address books read by me and applied (apply16). **For Tim: Feldbergstrasse 29 had Jewish tenants until 1941; the Fischers are there from the 1943 book.** Build and claim check next.
+- 00:45 Prussia reported. Peter Zoellmann (84) from unresolved to possible, on an index (apply18). 16 fixes from claims-4 (apply17). Final build; test running.
+- 00:46 Sent a helper to Elizabeth's lines (elizabeth/): Luther, Jaudon, Polhill, Bagby. Still out: south/, saxony/.

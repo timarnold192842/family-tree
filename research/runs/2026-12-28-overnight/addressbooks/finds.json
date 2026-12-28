@@ -1,0 +1,44 @@
+[
+ {
+  "child": "62",
+  "parent": "Louise Volz (125)",
+  "role": "mother",
+  "dates": "1879-1894",
+  "place": "Frankfurt-Bornheim",
+  "source": "Address book of Frankfurt am Main, 1884, pp. 280-281, University Library J. C. Senckenberg",
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8662528",
+  "image": "1884-frankfurt-krebs-hermann-coal.jpg",
+  "crop": "",
+  "words": "Louise, gb. Volz, Wwe, Priv., Bergerstrasse 213. / Hermann, Steinkohlen- u. Holzhndlr, Bergerstr. 213.",
+  "translation": "Louise, born Volz, widow, at the same house as Hermann, coal and wood dealer",
+  "matches": [
+   "maiden name",
+   "same house",
+   "trade butcher in 1882"
+  ],
+  "rival": "",
+  "grade_suggested": "no change (already proven)",
+  "why": "Supports the link; the book does not state the relationship"
+ },
+ {
+  "child": "60",
+  "parent": "Heinrich Jacob Marx (120)",
+  "role": "father",
+  "dates": "about 1882",
+  "place": "Frankfurt-Bornheim",
+  "source": "Address book of Frankfurt am Main, 1881, p. 320, University Library J. C. Senckenberg",
+  "url": "https://sammlungen.ub.uni-frankfurt.de/periodika/periodical/pageview/8659193",
+  "image": "1881-frankfurt-marx-two-jacobs.jpg",
+  "crop": "",
+  "words": "Jacob, Oeconom, Weidenbornstr. 21s. / Jacob, 2r, Oeconom, Weidenbornstrasse 4hp.",
+  "translation": "Jacob, farmer, no. 21; Jacob the second, farmer, no. 4",
+  "matches": [
+   "name",
+   "street",
+   "the younger moves to no. 21 by 1883"
+  ],
+  "rival": "Two unrelated Jacob Marxes in one street",
+  "grade_suggested": "no change (already proven)",
+  "why": "Possible lead for the death of 120, about 1882"
+ }
+]
