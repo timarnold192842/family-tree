@@ -1,5 +1,14 @@
 # Family tree: status and plan
 
+## December 28, 2026, morning: 29 more newspaper pages
+
+Tim's GenealogyBank searches. Notes: `research/runs/2026-12-28-genealogybank/notes.md`. Nine new records, no new ancestors, no grade changed.
+
+- **Matilda Draves (19):** her 1963 obituaries give her maiden name, Pommerening, and her wedding day, March 10, 1895. They put her here by about 1884, so the ship of 1890 is less likely hers.
+- **Herman Draves (18)** had a sister, Mrs. Michael Landowsky, living in 1955.
+- **Taken back the same day:** Mary Standard (h19) was raised to proven, then put back to probable. The 1936 obituary says "Mrs. J. L. Hillman, Avera," not Agnes, and reads like Avera, Georgia.
+- **Next:** the 1895 marriage record, Bay County. Then Archion, before January 22, 2027.
+
 
 ## December 26, night: the keystone run
 

@@ -673,5 +673,45 @@
   "sure": "probable",
   "source": "ტ",
   "note": "Her obituary says she would be laid beside Jimmye in Tucson. It does not name the cemetery."
+ },
+ "9": {
+  "cemetery": "Oak Ridge Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.61946,
+  "lon": -83.89719,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᔷ",
+  "note": "Her obituary says she would be buried here, where John is."
+ },
+ "10": {
+  "cemetery": "Green Ridge Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.58828,
+  "lon": -83.86491,
+  "precision": "cemetery",
+  "sure": "probable",
+  "source": "ᔶ",
+  "note": "His obituary says he would be buried here."
+ },
+ "18": {
+  "cemetery": "Floral Gardens Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.5945,
+  "lon": -83.8889,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᔴ",
+  "note": "The obituary gives the cemetery. The pin is on the town."
+ },
+ "19": {
+  "cemetery": "Floral Gardens Cemetery",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.5945,
+  "lon": -83.8889,
+  "precision": "town",
+  "sure": "probable",
+  "source": "ᔵ",
+  "note": "The obituary gives the cemetery. The pin is on the town."
  }
 }

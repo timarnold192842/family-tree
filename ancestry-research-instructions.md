@@ -111,6 +111,8 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 
 ## New on December 28, 2026: read this first
 
+**Added that morning, now first:** the marriage of Herman Draves and Matilda Pommerening, Bay County, March 10, 1895 (18, 19). Copy both sets of parents. Then Mrs. Michael Landowsky, born Draves, of Beaver Township, living in 1955: her marriage and death, for the same parents (36, 37).
+
 The ten best pages from the overnight run, with links, are in `research/runs/2026-12-28-overnight/needs-tim.md`. More, line by line, are at the end of each helper's `notes.md` in that folder. In short:
 
 - **Archion, before the pass ends on January 22, 2027:** Briesen (Florentine Zoellman, 1859), Gollub (Michael Zoellmann, 1826; Susanna Maschke, 1828; their marriage, 1851), Vandsburg (Kleinert and Schauer), and Pausa: the marriage of Lorenz Hase and Maria Düntzsch, before 1618 (12306, 12307).

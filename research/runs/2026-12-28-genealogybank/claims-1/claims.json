@@ -1,0 +1,114 @@
+[
+ {
+  "where": "family.json P 19, note",
+  "kind": "wrong",
+  "now": "Her obituaries say she came to America at 16, about 1884.",
+  "source_says": "Only the Saginaw News gives the age of 16. The Bay City Times says she had lived in Bay County for 79 years. The Midland paper gives neither.",
+  "source": "capture/records/1963-03-26-obituary-matilda-draves.jpg",
+  "replace_with": "One obituary says she came to America at 16, and another that she'd lived in Bay County for 79 years. Both point to about 1884."
+ },
+ {
+  "where": "family.json GR 38, reason",
+  "kind": "wrong",
+  "now": "may be a better guess, but her obituaries say she came at 16, about 1884.",
+  "source_says": "Only the Saginaw News says 16. The Bay City Times gives 79 years in Bay County.",
+  "source": "capture/records/1963-03-26-obituary-matilda-draves.jpg",
+  "replace_with": "may be a better guess, but her obituaries put her here by about 1884."
+ },
+ {
+  "where": "family.json GR 39, reason",
+  "kind": "wrong",
+  "now": "may be a better guess, but her obituaries say she came at 16, about 1884.",
+  "source_says": "Only the Saginaw News says 16. The Bay City Times gives 79 years in Bay County.",
+  "source": "capture/records/1963-03-26-obituary-matilda-draves.jpg",
+  "replace_with": "may be a better guess, but her obituaries put her here by about 1884."
+ },
+ {
+  "where": "record 1800-07-31-death-benjamin-polhill, original",
+  "kind": "wrong",
+  "now": "A gentle waiting to the bliss above.",
+  "source_says": "The print has \"wafting\". The f is broken: its hook leans right over the t, while the real i after the t has a round dot.",
+  "source": "capture/records/1800-07-31-death-benjamin-polhill.jpg",
+  "replace_with": "A gentle wafting to the bliss above."
+ },
+ {
+  "where": "family.json HP h380, note",
+  "kind": "too sure",
+  "now": "But there were more. In 1800 the paper reported the death of Benjamin, 4, \"the fifth son of major Thomas Polhill.\"",
+  "source_says": "The notice doesn't say this Major Polhill is the preacher. The record's own 'unsure' says so. Name, rank and district fit (Benedict 1813, page 185: \"Major now Elder Thomas Polhill\").",
+  "source": "capture/records/1800-07-31-death-benjamin-polhill.jpg; research/runs/2026-12-28-overnight/elizabeth/1813-benedict-baptists-v2-p185-thomas-polhill-newington.jpg",
+  "replace_with": "But there were probably more. In 1800 a Savannah paper reported the death of Benjamin, 4, \"the fifth son of major Thomas Polhill,\" who is very likely the same man."
+ },
+ {
+  "where": "family.json GR h380, reason",
+  "kind": "too sure",
+  "now": "A Savannah paper of 1800 calls a boy of 4 the fifth son of Major Thomas Polhill, so the book left some out.",
+  "source_says": "Same point: it holds only if the major is the preacher.",
+  "source": "capture/records/1800-07-31-death-benjamin-polhill.jpg",
+  "replace_with": "A Savannah paper of 1800 calls a boy of 4 the fifth son of Major Thomas Polhill. If that's the preacher, as it very likely is, the book left some out."
+ },
+ {
+  "where": "family.json P 10, note",
+  "kind": "too sure",
+  "now": "After Mabel died in 1972 he moved to Baltimore.",
+  "source_says": "The notice says he lived in Bay City \"until the past seven years, when he moved to Baltimore.\" That is about 1972. It gives no month and doesn't mention Mabel, who died on May 8, 1972.",
+  "source": "capture/records/1979-12-31-obituary-arthur-arndt.jpg; capture/records/1972-05-09-obituary-mabel-arndt.jpg",
+  "replace_with": "Mabel died in May 1972, and he moved to Baltimore at about that time."
+ },
+ {
+  "where": "family.json P 10, note",
+  "kind": "unsupported",
+  "now": "(cut from the old note) His middle name and dates come from the tree.",
+  "source_says": "The obituary now covers the dates, but it gives only \"Arthur W.\" So do the 1972 notice and the directories. No record we hold spells out Walter, which the page shows as his full name. Looked in records.json, sources.json and research/.",
+  "source": "capture/records/1979-12-31-obituary-arthur-arndt.jpg",
+  "replace_with": "(put back) His middle name, Walter, comes from the tree. The papers give only the W."
+ },
+ {
+  "where": "record 1936-06-06-obituary-mary-standard-butler, unsure",
+  "kind": "too sure",
+  "now": "It doesn't say which Avera. There is one in Georgia too, but Joseph Hillman had been principal at Avera, Mississippi.",
+  "source_says": "The paper is from Georgia. It gives the state for every relative outside Georgia (Memphis, Tenn.; Sumter, S. C.; Indian Head, Md.; St. Louis, Mo.) and none for Avera, just as for Lincolnton, Danburg and Tignall. Read plainly, it means Avera, Georgia. That is a point against, and we should say so.",
+  "source": "capture/records/1936-06-06-obituary-mary-standard-butler.jpg",
+  "replace_with": "It doesn't say which Avera. The paper names the state for the other relatives outside Georgia, but not here, so it reads like the Avera in Georgia. Joseph Hillman had been principal at Avera, Mississippi, though, so the paper may have left the state out."
+ },
+ {
+  "where": "family.json GR h19, grade 4 and reason",
+  "kind": "too sure",
+  "now": "4 ... Her 1936 obituary names Mrs. J. L. Hillman as her daughter.",
+  "source_says": "The obituary never says Agnes, and its Avera reads like Georgia. The marriage is a line in an index (AGENTS.md: probable at best until we see the page). The memorial and Geni page for Eric Butler were only read as search results. By the project's rules that's an obituary plus an index and a tree. The case is strong, but it isn't two records we've read that name her.",
+  "source": "capture/records/1936-06-06-obituary-mary-standard-butler.jpg; capture/sources/sources.json keys ჲ and ᑛ",
+  "replace_with": "Grade 3, and keep something in \"what would settle it\": The 1922 marriage record of J. L. Hillman and Agnes Butler, Wilkes County, or Agnes in the 1910 census with her parents."
+ },
+ {
+  "where": "family.json GR h19, reason",
+  "kind": "unsupported",
+  "now": "The marriage index for the same county has J. L. Hillman marrying Agnes Butler in 1922.",
+  "source_says": "No county is named before this. The index is for Wilkes County. The obituary gives only Lovelace, Ga., with no county.",
+  "source": "capture/sources/sources.json key ჲ; capture/records/1936-06-06-obituary-mary-standard-butler.jpg",
+  "replace_with": "The marriage index for Wilkes County, Georgia, has J. L. Hillman marrying Agnes Butler in 1922."
+ },
+ {
+  "where": "record 1948-03-18-phi-beta-kappa-william-undeutsch, text",
+  "kind": "too sure",
+  "now": "He was 22, and home from the Navy.",
+  "source_says": "The paper says nothing about the Navy. His 2008 obituary says he served in the Pacific in World War II. Nothing we hold says when he came home, and he was already a senior.",
+  "source": "capture/records/1948-03-18-phi-beta-kappa-william-undeutsch.jpg; capture/sources/sources.json key w",
+  "replace_with": "He was 22, and had served in the Navy."
+ },
+ {
+  "where": "record 1938-12-11-obituary-george-gerhauser, unsure",
+  "kind": "source missing",
+  "now": "It doesn't name his parents.",
+  "source_says": "True, but his death certificate, which we hold, does: father Andrew Gerhauser, mother born Roedel, and the same birth date. That is what the \"probably the brother\" rests on.",
+  "source": "capture/sources/sources.json key ф, 1938-12-10-death-george-gerhauser.jpg",
+  "replace_with": "It doesn't name his parents. His death certificate does: Andrew Gerhauser and a mother born Roedel, the same as Maria's."
+ },
+ {
+  "where": "story 1890a, first paragraph (old text)",
+  "kind": "too sure",
+  "now": "Every ten years a census taker came to the Draves farm in Beaver Township, Michigan, and asked Matilda when she had come to America.",
+  "source_says": "We hold three censuses, and none says who answered. The story's own last paragraph says it could have been her husband or a child.",
+  "source": "capture/records/1900-census-draves-beaver.jpg; 1910-census-draves-kraft-beaver.jpg; 1920-census-draves-matilda.jpg",
+  "replace_with": "In 1900, 1910 and 1920 a census taker came to the Draves farm in Beaver Township, Michigan, and wrote down when Matilda had come to America."
+ }
+]
