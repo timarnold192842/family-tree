@@ -23,3 +23,5 @@ Branch run/2026-12-27-near-links, from run/2026-12-27-open-ends at a618ae7. Tim 
 - 18:57 Borna 1617 read blind and agreed: Christoph, late town judge, was Jacob's brother; Jacob's son is Joseph there, Jobst in 1630. apply7.py written, waiting on the tests. Last ten story pictures looked at, all taken.
 - 19:04 Parishes: data in (72 parishes, 168 people), view built on its own branch. Second checker reading every line. Both wait for the story-picture tests.
 - 19:16 Parish data corrected from the checker (apply11): 71 parishes, 164 people. Tests before that: 252 ok. Last research job out: the unread Mühltroff books (saxony2), until about 20:45.
+
+- 20:26 Mühltroff 060, 062, 063 and Borna 097 done (saxony2/). No father named for 12288; the grade stays probable. Main session read two pages. Nothing added to the site.

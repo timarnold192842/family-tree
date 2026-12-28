@@ -1,0 +1,100 @@
+[
+ {
+  "child": "12288 Gall Undeutsch the elder",
+  "parent": "24576 Jobst Undeutsch",
+  "role": "father",
+  "dates": "March 17, 1625",
+  "place": "Wallengrün",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 063, scans 58 and 59",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fba4b485-cd3c-4596-b497-2a96a660fc39#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1625-wallengruen-gall-and-thomas-account-with-their-sisters-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1625-wallengruen-gall-and-thomas-account-with-their-sisters-1-crop-right.jpg",
+  "words": "bey lebzeitten des Vatters 200 fl",
+  "translation": "in the father's lifetime, 200 gulden (said of the younger Gall and his father, the elder Gall)",
+  "matches": [
+   "No page read names the elder Gall's father"
+  ],
+  "rival": "Simon Undeutsch of Wallengrün, a witness in 1556 and 1569",
+  "grade_suggested": "probable",
+  "why": "Grade unchanged. This page is about the elder Gall's children and says nothing of his own father. Listed so the search is on record."
+ },
+ {
+  "child": "Christoph Undeutsch of Borna, brother of Jacob",
+  "parent": "not named",
+  "role": "father",
+  "dates": "1567 or early 1568",
+  "place": "Borna",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Borna Nr. 097, scan 107, left page",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=bea55f65-af82-47ad-96bb-c7a8d8366bc7#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1567-borna-christoph-undeutsch-struck-heading.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1567-borna-christoph-undeutsch-struck-heading-crop-heading.jpg",
+  "words": "Christof Undeutzsch und Heinrich Spindeler belangende",
+  "translation": "Concerning Christoph Undeutsch and Heinrich Spindler",
+  "matches": [
+   "Same name and town as the later town judge"
+  ],
+  "rival": "Another man of the same name; none is known at Borna",
+  "grade_suggested": "unresolved",
+  "why": "Struck heading with no text of its own. Dated by the entries around it. It gives no father and no home. It only shows him at Borna earlier than 1574."
+ },
+ {
+  "child": "wife of 6144's brother Thomas Undeutsch (Catharina Pöner in 1630)",
+  "parent": "Simon Pöner",
+  "role": "father",
+  "dates": "March 1625",
+  "place": "Wallengrün",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 063, scan 43",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fba4b485-cd3c-4596-b497-2a96a660fc39#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1625-wallengruen-gall-leases-half-mill-to-his-speechless-brother.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1625-wallengruen-gall-leases-half-mill-to-his-speechless-brother-crop-right.jpg",
+  "words": "sein Schweiger vatter Simon Pöner",
+  "translation": "his father-in-law Simon Pöner",
+  "matches": [
+   "Thomas is called the speechless brother of Gall",
+   "Guardians Paul Nagler and Jacob Kemnitz",
+   "Surname Pöner in 1630"
+  ],
+  "rival": "",
+  "grade_suggested": "probable",
+  "why": "The page states father-in-law. The first name Catharina comes from 1630 only. Needs a second reading."
+ },
+ {
+  "child": "Martin (Merten) Barth, brother of Hans, and Orthei(?) Barth",
+  "parent": "wife of Thomas Barth of Wallengrün, perhaps a sister of Gall and Ursula",
+  "role": "mother",
+  "dates": "February 1626",
+  "place": "Wallengrün",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 063, scan 135; also Nr. 060, scan 175, and Nr. 063, scan 155",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fba4b485-cd3c-4596-b497-2a96a660fc39#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1626-wallengruen-martin-barth-and-sister-orthei-prager-inheritance.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1626-wallengruen-martin-barth-and-sister-orthei-prager-inheritance-crop-left.jpg",
+  "words": "Barth undt seiner schwester Orthei(?) wegen der Pragerischen Erbschafft schuldig verbliebenn",
+  "translation": "owed to Barth and his sister Orthei(?) from the Prager inheritance",
+  "matches": [
+   "Hans Barth is Martin's brother in 1613",
+   "Anna Frantz is Hans Barth's sister in 1624"
+  ],
+  "rival": "",
+  "grade_suggested": "possible",
+  "why": "The page states only brother and sister and a claim on the estate. That their mother was an Undeutsch is our guess from Ursula's heirs."
+ },
+ {
+  "child": "Margretha, wife of Thomas Örtel, and Nicol Schimmel",
+  "parent": "Hans Schimmel, son-in-law of 12288 Gall",
+  "role": "father",
+  "dates": "February 3, 1627",
+  "place": "Wallengrün",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 063, scans 208 and 209",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=fba4b485-cd3c-4596-b497-2a96a660fc39#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1627-wallengruen-heirs-of-hans-schimmel-quit-gall-undeutsch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony2/1627-wallengruen-heirs-of-hans-schimmel-quit-gall-undeutsch-crop-right.jpg",
+  "words": "Hansen Schimmelß zum Wolffsam(?) nachgelaßener Erben, nemlich der Tochter Margrethen ... und des Sohns",
+  "translation": "the heirs left by Hans Schimmel of Wolffsam(?), namely the daughter Margretha ... and the son",
+  "matches": [
+   "Hans Schimmel is named among Gall's sons-in-law in 1619"
+  ],
+  "rival": "",
+  "grade_suggested": "probable",
+  "why": "The page states daughter and son. Read once, on a page with ink bled through."
+ }
+]

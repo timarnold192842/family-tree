@@ -655,3 +655,15 @@ Everything is in `research/runs/2026-12-27-open-ends/`. Start with `report.md`. 
 - **Ruled out:** Veit Undeutsch as Jobst's father. The John Lee, 14, of Oconee County, South Carolina, in 1870. John T. Countryman of St. Clair County, Alabama, isn't our John F.
 - **A new tool:** the census name indexes for 1880 to 1920 are on the Internet Archive.
 - **Closed to us now:** the Cornwall parish database.
+
+### December 27, 2026: near links, pictures and parishes
+
+Everything is in `research/runs/2026-12-27-near-links/`. Start with `report.md`; pages only Tim can open are in `needs-tim.md`.
+
+- **Parishes:** a new tab in Places with 71 parishes, and Color by Faith in the circle.
+- **Every story has a picture,** and eight with many names have a small family tree.
+- **Proven:** Wilhelm (12) as William's father and Alma (9) as Norman's mother.
+- **Christoph Undeutsch, town judge of Borna,** was Jacob of Borna's brother, and so very likely old Gall's (12288). Not an ancestor.
+- **Still not found:** old Gall's father, in Mühltroff 060, 062 and 063 or Borna 097. Best next step: the 1583 tax register in Dresden, which Kai Hering has read.
+- **Checking claims is now a standing step** for anything we write about a person.
+- **Stopped:** Barbara Bischoff (k7), by a safety filter. Swedish church books, because the image server is down.

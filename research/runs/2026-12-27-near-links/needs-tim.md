@@ -16,6 +16,6 @@ Start with `../2026-12-27-open-ends/needs-tim-top.md`. New ones go here.
 
 - **The 1583 tax register entry for the Wallengrün mill.** It names the brothers Gall and Jacob Undeutsch as owners. Does it also say whose sons they were? Kai Hering, who wrote about it in the Erdachsenkurier, has read it. A short letter in German could ask for the exact words. I'll draft one if Tim says yes.
 - **Borna burials on Archion:** Christoph Undeutsch, town judge, before May 1617, and Jacob Undeutsch, 1614 to 1617. A burial or a funeral sermon could say where they were born and who their father was.
-- **Staatsarchiv Leipzig, 20598 Stadt Borna:** Christoph Undeutsch's will.
+- **Staatsarchiv Leipzig, 20598 Stadt Borna:** Christoph Undeutsch's will, and a citizens' book of about 1560 to 1570. He was at Borna by 1567 or 1568, and a citizens' book may say where he came from.
 - **Barbara Bischoff (k7):** a safety filter stopped the helper again. Tim's own request is still the best route.
 - **Pictures to save by hand from Wikimedia Commons** (it refused our helpers on December 27): the parish church at Deutschkreutz, for story 1903; the Trenton, Georgia, courthouse, for story 1945; Brueghel's painting of villagers at a lawyer's office, for story 1630. Links are in the notes in `story-pics/`.
