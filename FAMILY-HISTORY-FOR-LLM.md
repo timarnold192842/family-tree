@@ -3488,9 +3488,11 @@ Source: Obituaries of Josiah and Rittie Lindsey <https://www.lauderdalealgenweb.
 
 William Buck Bagby was born in Coryell County when it was still frontier Texas, and Anne Luther was the daughter of a Baptist minister who ran colleges. They married in October 1880, were appointed missionaries that December, and sailed in January. Southern Baptists had sent one man before them, about 1860, but his health failed. The Bagbys stayed.
 
+Slavery was still legal in Brazil when they landed. It didn't end until May 13, 1888, seven years later.
+
 In October 1882, at Salvador, five people formed the first Baptist church for Brazilians: the Bagbys, Zachary Taylor and his wife, and a Brazilian named Antonio Teixeira. A second followed in Rio in 1884. The family moved to São Paulo in 1901, where Anne took over a girls' school, and ended their lives in Porto Alegre. Of their nine children, five grew up, and all five became missionaries. William died of pneumonia in 1939. Anne died three years later on an airplane over Brazil.
 
-Source: Southern Baptist Historical Library and Archives <https://sbhla.org/biographies/william-buck-bagby/> ; Handbook of Texas <https://www.tshaonline.org/handbook/entries/bagby-william-buck> ; Anne Luther Bagby, English Wikipedia <https://en.wikipedia.org/wiki/Anne_Luther_Bagby>
+Source: Southern Baptist Historical Library and Archives <https://sbhla.org/biographies/william-buck-bagby/> ; Handbook of Texas <https://www.tshaonline.org/handbook/entries/bagby-william-buck> ; Anne Luther Bagby, English Wikipedia <https://en.wikipedia.org/wiki/Anne_Luther_Bagby> ; the law of 1888, English Wikipedia <https://en.wikipedia.org/wiki/Lei_%C3%81urea>
 
 
 ### 1922: Alice goes back
@@ -4736,6 +4738,7 @@ Some of those answers are in archives. The best ones are probably in a drawer at
 - `documents/c-3ae4ee.jpg` (Archive card, no date; people 9): **1950 U.S. census, 506 South Euclid, Bangor Township, Michigan**.  Source: 1950 U.S. census, 506 South Euclid, Bangor Township, Michigan, U.S. National Archives, April 1950  
 - `documents/c-40d7c8.jpg` (Archive card, no date; people 46): **1920 U.S. census, Merritt Township, Bay County, Michigan: William and August Kleinert**.  Source: 1920 U.S. census, Merritt Township, Bay County, Michigan: William and August Kleinert, National Archives film T625, reel 754, on the Internet Archive, 1920  
 - `documents/c-a02462.jpg` (Archive card, no date; people 12288, 24576): **Borna town book no. 101: Christoph Undeutsch, town judge, and his brother Jacob, 1617**.  Source: Borna town book no. 101: Christoph Undeutsch, town judge, and his brother Jacob, 1617, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Borna Nr. 101, May 21, 1617 <https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=36c420de-e760-46eb-a1fa-179ce6590c57#digitalisat> 
+- `documents/c-a52e4e.jpg` (Archive card, no date; people h22, h23): **"Lei Áurea" (the Golden Law of 1888), English Wikipedia**.  Source: "Lei Áurea" (the Golden Law of 1888), English Wikipedia, Wikipedia, May 13, 1888 <https://en.wikipedia.org/wiki/Lei_%C3%81urea> 
 - `documents/c-905223.jpg` (Archive card, no date; people ): **The Great Revival of 1814, by Bernard Deacon**.  Source: The Great Revival of 1814, by Bernard Deacon, Cornish studies resources (from his book The Real World of Poldark), 2021-05-23 <https://bernarddeacon.com/2021/05/23/the-great-revival-of-1814/> 
 - `documents/c-377446.jpg` (Archive card, no date; people ): **James Polkinghorne**.  Source: James Polkinghorne, Wikipedia, read Dec 2026 <https://en.wikipedia.org/wiki/James_Polkinghorne> 
 - `documents/c-baa082.jpg` (Archive card, no date; people ): **Wrestling Between Devon and Cornwall, 1826**.  Source: Wrestling Between Devon and Cornwall, 1826, Cornish wrestling history site <https://www.cornishwrestling.co.uk/?p=76> 

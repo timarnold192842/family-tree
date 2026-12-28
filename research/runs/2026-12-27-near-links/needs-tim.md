@@ -14,7 +14,7 @@ Start with `../2026-12-27-open-ends/needs-tim-top.md`. New ones go here.
 
 - **Dade County, Georgia, marriages, about 1878 to 1880 (Ancestry collection 4766): John Slaton, Slayton or Slatin and Laura Guinn, Gwinn or Guin.** It would show whether she was born a Guinn. Her death certificate, after April 1950, should name her father.
 
-- **The 1583 tax register entry for the Wallengrün mill.** It names the brothers Gall and Jacob Undeutsch as owners. Does it also say whose sons they were? Kai Hering, who wrote about it in the Erdachsenkurier, has read it. A short letter in German could ask for the exact words. I'll draft one if Tim says yes.
+- **The 1583 tax register entry for the Wallengrün mill.** It names the brothers Gall and Jacob Undeutsch as owners. Does it also say whose sons they were? Kai Hering, who wrote about it in the Erdachsenkurier, has read it. A short letter in German could ask for the exact words. A draft is ready for Tim to send: `letter-kai-hering.md`.
 - **Borna burials on Archion:** Christoph Undeutsch, town judge, before May 1617, and Jacob Undeutsch, 1614 to 1617. A burial or a funeral sermon could say where they were born and who their father was.
 - **Staatsarchiv Leipzig, 20598 Stadt Borna:** Christoph Undeutsch's will, and a citizens' book of about 1560 to 1570. He was at Borna by 1567 or 1568, and a citizens' book may say where he came from.
 - **Barbara Bischoff (k7):** a safety filter stopped the helper again. Tim's own request is still the best route.
