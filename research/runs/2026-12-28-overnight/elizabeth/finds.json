@@ -1,0 +1,323 @@
+[
+ {
+  "child": "h23",
+  "parent": "h47 Matilda Anne Jaudon",
+  "role": "mother",
+  "dates": "born South Carolina, 42 in 1880",
+  "place": "Independence, Washington County, Texas",
+  "source": "1880 U.S. census, Independence, Washington County, Texas, enumeration district 151, page 3, dwelling 27, lines 46 to 50",
+  "url": "https://archive.org/details/10thcensus1332unit/page/n215",
+  "image": "1880-independence-tx-census-john-luther-annie.jpg",
+  "crop": "1880-independence-tx-census-john-luther-annie-crop.jpg",
+  "words": "Luther, John W M 53 President of Colege Rhodeisland R.I. R.I. / Anne M. W F 42 Wife Keeping house S Carolina S.C. S.C. / Anne W F 21 Daughter Teacher Missouri R.I. S.C.",
+  "translation": "",
+  "matches": [
+   "president of the college",
+   "his birth in Rhode Island",
+   "wife Anne M., born South Carolina",
+   "Anne 21, a teacher, born Missouri",
+   "mother of Anne born South Carolina"
+  ],
+  "rival": "An earlier wife from South Carolina. John Luther wrote that he married in 1854, before Anne was born in 1859, and his wife died in 1894.",
+  "grade_suggested": "proven",
+  "why": "Relation to the head is stated. With the 1920 college history that names his wife Annie Jaudon Luther."
+ },
+ {
+  "child": "h23",
+  "parent": "h46 John Hill Luther",
+  "role": "father",
+  "dates": "53 in 1880",
+  "place": "Independence, Washington County, Texas",
+  "source": "the same 1880 census page",
+  "url": "https://archive.org/details/10thcensus1332unit/page/n215",
+  "image": "1880-independence-tx-census-john-luther-annie.jpg",
+  "crop": "1880-independence-tx-census-john-luther-annie-crop.jpg",
+  "words": "Anne W F 21 Daughter",
+  "translation": "",
+  "matches": [
+   "same as above"
+  ],
+  "rival": "none",
+  "grade_suggested": "proven",
+  "why": "A record of the time, on top of the printed sources of 1902 and 1920."
+ },
+ {
+  "child": "h46",
+  "parent": "h92 Joseph Hill Luther",
+  "role": "father",
+  "dates": "born about 1799, died between about 1854 and June 1860",
+  "place": "Warren, Bristol County, Rhode Island",
+  "source": "1850 U.S. census, Warren, Bristol County, Rhode Island, July 31, 1850, dwelling 279, family 406, lines 24 to 29; 1860 U.S. census, Warren, dwelling 372",
+  "url": "https://archive.org/details/populationschedu0841unix/page/n182",
+  "image": "1850-warren-ri-census-joseph-h-luther.jpg",
+  "crop": "1850-warren-ri-census-joseph-h-luther-crop.jpg",
+  "words": "Joseph H Luther 51 M Undertaker 600 / Catherine 33 / John H 24 M Student / Frances 7 / Joseph H 2 / Sally C 54",
+  "translation": "",
+  "matches": [
+   "town",
+   "full initials of father and son",
+   "student, the year he finished at Newton",
+   "Catherine is the wife of the 1839 marriage",
+   "biographies name his father Joseph Hill Luther of Warren"
+  ],
+  "rival": "Every other name in Warren in 1850 was read: no other Joseph H. or John H. Luther. The Joseph H. who died at Troy in 1828 is out.",
+  "grade_suggested": "probable",
+  "why": "1850 does not state relationships, and John is a year or two too young. Up from possible."
+ },
+ {
+  "child": "h46",
+  "parent": "h93 Nancy Marvell",
+  "role": "mother",
+  "dates": "dead or gone by November 1839",
+  "place": "Warren, Rhode Island",
+  "source": "1850 U.S. census as above, with the 1839 marriage in Arnold, Vital Record of Rhode Island 6 (1894): 29",
+  "url": "https://archive.org/details/populationschedu0841unix/page/n182",
+  "image": "1850-warren-ri-census-joseph-h-luther.jpg",
+  "crop": "1850-warren-ri-census-joseph-h-luther-crop.jpg",
+  "words": "None. She is not in the house.",
+  "translation": "",
+  "matches": [
+   "Catherine, 33, is too young to be the mother of a man of 24"
+  ],
+  "rival": "unknown",
+  "grade_suggested": "possible",
+  "why": "No record of the time names her. No change."
+ },
+ {
+  "child": "h190",
+  "parent": "Rev. Thomas Polhill",
+  "role": "father",
+  "dates": "January 12, 1760 to November 24, 1814",
+  "place": "Newington, Effingham County, Georgia; died Burke County",
+  "source": "Annie E. Miller, Our Family Circle (1931), pages 153 and 155. Not shown: 1931.",
+  "url": "https://archive.org/details/ourfamilycirclec00mill",
+  "image": "",
+  "crop": "",
+  "words": "See notes.md, find 1. Compiled genealogy, no record cited.",
+  "translation": "",
+  "matches": [
+   "name",
+   "Black Swamp Baptists on both sides",
+   "printed family record \"Thomas Polhill, only son of Thomas and Rachel Polhill\" in the 1943 Stafford book, seen as a search excerpt only"
+  ],
+  "rival": "Another Thomas Polhill. None seen in Georgia or Beaufort District.",
+  "grade_suggested": "probable",
+  "why": "Leans on compilers. Campbell (1874) gives the preacher two wives and does not mention this son."
+ },
+ {
+  "child": "h190",
+  "parent": "Rachel Patton",
+  "role": "mother",
+  "dates": "married June 13, 1782, died March 29, 1783",
+  "place": "Savannah, Georgia",
+  "source": "Annie E. Miller, Our Family Circle (1931), page 153",
+  "url": "https://archive.org/details/ourfamilycirclec00mill",
+  "image": "",
+  "crop": "",
+  "words": "Compiled genealogy only.",
+  "translation": "",
+  "matches": [
+   "excerpt from the 1943 Stafford book names Thomas and Rachel"
+  ],
+  "rival": "Mary Anderson, his next wife (married 1785)",
+  "grade_suggested": "possible",
+  "why": "No record opened."
+ },
+ {
+  "child": "Rev. Thomas Polhill (1760 to 1814)",
+  "parent": "Nathaniel Polhill",
+  "role": "father",
+  "dates": "died in the first half of 1761, by drowning in Charleston harbor",
+  "place": "Bethesda and Savannah, Georgia",
+  "source": "David Benedict, A General History of the Baptist Denomination in America, vol. 2 (1813), pages 183 and 184; Colonial Records of the State of Georgia, vol. 8, pages 446, 455, 549, 550",
+  "url": "https://archive.org/details/generalhistoryof02bene",
+  "image": "1813-benedict-baptists-v2-p183-hannah-barksdale-polhill.jpg",
+  "crop": "",
+  "words": "married for his second the widow of Nathaniel and the mother of the present Thomas Polhill",
+  "translation": "",
+  "matches": [
+   "widow Hannah in both sources",
+   "alive January 6 and dead by August 1761 in both",
+   "a plantation near Ebenezer and Goshen in both"
+  ],
+  "rival": "none seen",
+  "grade_suggested": "probable",
+  "why": "Two independent printed sources, one from the council books of the time and one from Thomas himself. A case for proven."
+ },
+ {
+  "child": "Rev. Thomas Polhill (1760 to 1814)",
+  "parent": "Hannah Barksdale",
+  "role": "mother",
+  "dates": "born 1732 in South Carolina, died March 10, 1780",
+  "place": "Newington, Georgia",
+  "source": "Benedict, vol. 2 (1813), pages 183 and 184",
+  "url": "https://archive.org/details/generalhistoryof02bene",
+  "image": "1813-benedict-baptists-v2-p184-nathaniel-polhill-drowned-1761.jpg",
+  "crop": "",
+  "words": "Rev. Thomas Polhill, the only surviving child of this venerable woman",
+  "translation": "",
+  "matches": [
+   "four husbands named in order",
+   "Hannah Polhill, widow, in the council books in 1761 and 1766"
+  ],
+  "rival": "none",
+  "grade_suggested": "probable",
+  "why": "Printed while Thomas was alive and writing to the author. Maiden name printed as Barkersdale."
+ },
+ {
+  "child": "Nathaniel Polhill (died 1761)",
+  "parent": "Nathaniel Polhill, upholsterer",
+  "role": "father",
+  "dates": "of Southwark in 1733, sailed 1735, buried Savannah by August 1737",
+  "place": "Southwark, London, then Savannah, Georgia",
+  "source": "Colonial Records of the State of Georgia, vol. 21, pages 93 and 94 (letter of February 12, 1735/6); vol. 2, page 47 (grant, 1733); vol. 8, page 446 (petition, 1760); Benedict, vol. 2, page 172",
+  "url": "https://archive.org/details/colonial-records-georgia_1735-1737_21",
+  "image": "1736-savannah-nathaniel-polhill-letter-crg21-p93.jpg",
+  "crop": "1760-savannah-council-nathaniel-polhill-petition-crg8-p446.jpg",
+  "words": "I humbly beg of my Honble Patrons a Town Lott for my Younger son Nathaniel. [1760:] the Petitioner's Father had formerly one hundred and fifty Acres of Land allotted him in the Province ... in Favour of the Petitioner his Son and Heir",
+  "translation": "",
+  "matches": [
+   "son named Nathaniel in the father's own letter",
+   "150 acres in 1733 and in 1760",
+   "grandfather stated by Thomas Polhill in Benedict"
+  ],
+  "rival": "none seen",
+  "grade_suggested": "probable",
+  "why": "A letter and an official petition lock together. A case for proven; seen only in print."
+ },
+ {
+  "child": "Nathaniel Polhill (died 1761)",
+  "parent": "Grace, later Redford",
+  "role": "mother",
+  "dates": "living 1738",
+  "place": "Savannah, Georgia",
+  "source": "Colonial Records of the State of Georgia, vol. 2, page 250",
+  "url": "https://archive.org/details/colonial-records-georgia_1970_2",
+  "image": "1738-trustees-grace-redford-widow-of-nathaniel-polhill-crg2-p250.jpg",
+  "crop": "",
+  "words": "Grace Redford the Widow of Nath. Polhill",
+  "translation": "",
+  "matches": [
+   "he had a daughter Grace Mary, by Miller 1931"
+  ],
+  "rival": "An earlier wife of the upholsterer",
+  "grade_suggested": "possible",
+  "why": "She was the widow. Nothing calls her the mother."
+ },
+ {
+  "child": "h94",
+  "parent": "James Jaudon",
+  "role": "father",
+  "dates": "January 17, 1745 to December 8, 1807",
+  "place": "Santee, then Beaufort District, South Carolina",
+  "source": "Annie E. Miller, Our Family Circle (1931), page 201",
+  "url": "https://archive.org/details/ourfamilycirclec00mill",
+  "image": "",
+  "crop": "",
+  "words": "Compiled genealogy only.",
+  "translation": "",
+  "matches": [
+   "name",
+   "place"
+  ],
+  "rival": "A James Jaudon who married Mary Pedriau in 1769, in St. James Santee in 1790",
+  "grade_suggested": "possible",
+  "why": "No record opened. Mother Sarah Eleanor Anderson, the same."
+ },
+ {
+  "child": "Elias Jaudon (born August 21, 1715)",
+  "parent": "Daniel Jaudon",
+  "role": "father",
+  "dates": "born on the Ile de Re, France; living 1724",
+  "place": "St. Thomas and St. Denis Parish, South Carolina",
+  "source": "Annals and Parish Register of St. Thomas and St. Denis Parish (1884), page 67",
+  "url": "https://archive.org/details/annalsparishregi00sttho",
+  "image": "1884-clute-st-thomas-parish-p67-jaudon-births-1709-1724.jpg",
+  "crop": "",
+  "words": "Jaudon, 1 - Parents - Daniel and ----. Elias . . born Aug. 21, 1715",
+  "translation": "",
+  "matches": [
+   "name",
+   "French Santee families"
+  ],
+  "rival": "none",
+  "grade_suggested": "probable",
+  "why": "Printed register. But the link from this Elias down to h94 is only possible, so do not draw it yet."
+ },
+ {
+  "child": "Daniel Jaudon",
+  "parent": "Elie Jodon and Sara Bertonneau",
+  "role": "father and mother",
+  "dates": "he died before about 1695; she was then the wife of Pierre Michaud",
+  "place": "Ile de Re, France, then Carolina",
+  "source": "Liste des Francois et Suisses, made about 1695, printed 1868, page 28, no. 89",
+  "url": "https://archive.org/details/listedesfranoi01rave",
+  "image": "1690s-liste-des-francois-et-suisses-p28-daniel-jodon.jpg",
+  "crop": "",
+  "words": "Daniel Jodan, fils d'Elie Jodon et Sara Jodon, ne en l'Isle de Re",
+  "translation": "Daniel Jodan, son of Elie Jodon and Sara Jodon, born on the Isle of Re",
+  "matches": [
+   "mother's and stepfather's names"
+  ],
+  "rival": "none",
+  "grade_suggested": "probable",
+  "why": "A list of the time, in print. Same warning: the middle of the line is not shown."
+ },
+ {
+  "child": "h362",
+  "parent": "h724 Anthony Trabue",
+  "role": "father",
+  "dates": "died January 1724",
+  "place": "King William Parish, Virginia",
+  "source": "Vestry book tax lists, 1720 to 1738, Virginia Magazine of History and Biography 12: 245, 252; 13: 68, 75, 76, 180, 182",
+  "url": "https://archive.org/details/jstor-4242726",
+  "image": "1733-king-william-parish-tithables-vmhb13-p75.jpg",
+  "crop": "1731-king-william-parish-tithables-vmhb13-p68.jpg",
+  "words": "None. Jacob Trabu and Antoine Trabu are named; no John.",
+  "translation": "",
+  "matches": [
+   "first seen as a godfather in August 1740"
+  ],
+  "rival": "A son John, if the mother's will names both",
+  "grade_suggested": "probable",
+  "why": "No change. The lists fit a birth about 1722 better than one before 1714."
+ },
+ {
+  "child": "h44",
+  "parent": "",
+  "role": "",
+  "dates": "",
+  "place": "King and Queen County, Virginia",
+  "source": "George F. Dudley, letter of November 7, 1904, in Alfred Bagby, King and Queen County, Virginia (1908), pages 373 to 375; Bagby family, pages 322 and 323",
+  "url": "https://archive.org/details/kingqueencountyv00bagb",
+  "image": "1908-bagby-king-and-queen-p374-dudley-letter.jpg",
+  "crop": "1908-bagby-king-and-queen-p322-bagby-family.jpg",
+  "words": "his daughter, Frances Dudley (the grandmother of Miss Ann Eliza George)",
+  "translation": "",
+  "matches": [],
+  "rival": "three different couples are claimed",
+  "grade_suggested": "unresolved",
+  "why": "The letter does not name a Bagby. Alfred Bagby's tree has no Henry and no James Henry, and lists the children of Richard Bagby and his Fleet wife without a James Henry.",
+  "kind": "check on a claim, not a parent link"
+ },
+ {
+  "child": "h168",
+  "parent": "a woman of 70 to 80 in Hilliard Lindsey's house",
+  "role": "mother",
+  "dates": "born 1760 to 1770",
+  "place": "Itawamba County, Mississippi",
+  "source": "1840 U.S. census, Itawamba County, Mississippi",
+  "url": "https://archive.org/details/populationsc18400215unit/page/n288",
+  "image": "1840-itawamba-ms-census-harder-lindsey.jpg",
+  "crop": "1840-itawamba-ms-census-harder-lindsey-crop.jpg",
+  "words": "None. Hilliard Lindsey and Josiah Lindsey are on lines one after the other.",
+  "translation": "",
+  "matches": [
+   "next door",
+   "right age"
+  ],
+  "rival": "The mother of Hilliard's wife",
+  "grade_suggested": "unresolved",
+  "why": "A lead only."
+ }
+]

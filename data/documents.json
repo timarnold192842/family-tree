@@ -3689,14 +3689,14 @@
   "u": ""
  },
  {
-  "id": "c-9b4891",
-  "f": "documents/c-9b4891.jpg",
-  "t": "documents/c-9b4891.jpg",
+  "id": "c-cd8fc0",
+  "f": "documents/c-cd8fc0.jpg",
+  "t": "documents/c-cd8fc0.jpg",
   "w": 1260,
-  "h": 941,
+  "h": 1072,
   "d": "",
   "y": 0,
-  "title": "Annie Elizabeth Miller, Our Family Circle (1931), pages 155, 156 and 201",
+  "title": "Annie Elizabeth Miller, Our Family Circle (1931), pages 153, 155, 156 and 201",
   "kind": "Archive card",
   "g": "Sources",
   "text": "",
@@ -3707,7 +3707,7 @@
    "h191"
   ],
   "place": "",
-  "src": "Annie Elizabeth Miller, Our Family Circle (1931), pages 155, 156 and 201, Internet Archive, 1931",
+  "src": "Annie Elizabeth Miller, Our Family Circle (1931), pages 153, 155, 156 and 201, Internet Archive, 1931",
   "url": "https://archive.org/details/ourfamilycirclec00mill",
   "lic": "",
   "r": [],
@@ -5649,6 +5649,83 @@
   "place": "",
   "src": "Protestant marriages at Gollub, 1827 to 1842: Peter Zoellmann's daughters, Geneteka, an index made by volunteers from the church books, 1827 to 1842",
   "url": "https://geneteka.genealodzy.pl/",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-6fb2a7",
+  "f": "documents/c-6fb2a7.jpg",
+  "t": "documents/c-6fb2a7.jpg",
+  "w": 1260,
+  "h": 1091,
+  "d": "",
+  "y": 0,
+  "title": "Jesse H. Campbell, Georgia Baptists: Historical and Biographical (1874), page 184: Thomas Polhill",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "h380",
+   "h760"
+  ],
+  "place": "",
+  "src": "Jesse H. Campbell, Georgia Baptists: Historical and Biographical (1874), page 184: Thomas Polhill, Internet Archive, 1874",
+  "url": "https://archive.org/search?query=campbell+georgia+baptists+historical+biographical",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-fffbc8",
+  "f": "documents/c-fffbc8.jpg",
+  "t": "documents/c-fffbc8.jpg",
+  "w": 1260,
+  "h": 1194,
+  "d": "",
+  "y": 0,
+  "title": "The Colonial Records of the State of Georgia, volumes 2, 8 and 9: the Polhills",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "h760",
+   "h761",
+   "h1520",
+   "h1521"
+  ],
+  "place": "",
+  "src": "The Colonial Records of the State of Georgia, volumes 2, 8 and 9: the Polhills, Internet Archive, 1733 to 1766",
+  "url": "https://archive.org/details/colonial-records-georgia_1970_2",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-2ada8b",
+  "f": "documents/c-2ada8b.jpg",
+  "t": "documents/c-2ada8b.jpg",
+  "w": 1260,
+  "h": 784,
+  "d": "",
+  "y": 0,
+  "title": "James N. Arnold, Vital Record of Rhode Island, volume 6, Warren, page 29: marriages, Luther",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "h92",
+   "h93"
+  ],
+  "place": "",
+  "src": "James N. Arnold, Vital Record of Rhode Island, volume 6, Warren, page 29: marriages, Luther, Internet Archive, 1839",
+  "url": "https://archive.org/search?query=arnold+vital+record+of+rhode+island+bristol+county",
   "lic": "",
   "r": [],
   "o": "",
@@ -8457,6 +8534,79 @@
   "u": "The spelling suggests this copy was a reprint made in southern Germany. That it explains the surname is a theory."
  },
  {
+  "id": "1523-03-ruling-muehltroff-millers",
+  "f": "documents/1523-03-ruling-muehltroff-millers.jpg",
+  "t": "thumbs/1523-03-ruling-muehltroff-millers.webp",
+  "w": 322,
+  "h": 2200,
+  "d": "1523",
+  "y": 1523,
+  "title": "What a miller owed the lord of the castle",
+  "kind": "Book",
+  "g": "Records",
+  "text": "These two rulings say what people around Mühltroff owed the Sack family, who held the castle. The first is from 1499. Hans Sack wanted a tax for his daughters' dowries, by old custom. The villagers said they'd only ever paid it out of good will, because he asked nicely. The dukes of Saxony had them pay once more: 400 gulden for two daughters who were already married, and 200 when Eufemia married. After that, never again. Between them they were also to pay 50 gulden a year on top of their rents. Wallengrün is on the list of villages. The second is from March 1523. Each miller had to patch the Sacks' old buildings, work up to 14 days on a new one, with food and drink, and saw nine logs a year. Jobst Undeutsch had the mill at Wallengrün by 1542. No Undeutsch is named here.",
+  "p": [
+   "24576"
+  ],
+  "place": "Mühltroff, Saxony",
+  "src": "Carl Hermann Richter, Die Herrschaft Mühltroff und ihre Besitzer, Leipzig, 1857, pages 148 to 152 (in German)",
+  "url": "https://archive.org/details/bub_gb_QHwAAAAAcAAJ_2/page/n166",
+  "lic": "Published 1857. Public domain. Scan by Google, on the Internet Archive.",
+  "r": [
+   [
+    "A friendly request",
+    "The villagers had paid only \"out of good free will.\"",
+    0.0595,
+    0.0504,
+    0.9405,
+    0.0165
+   ],
+   [
+    "Wallengrün, 1499",
+    "One of the villages that had to pay, as \"Walgengrun.\"",
+    0.0238,
+    0.1795,
+    0.9286,
+    0.008
+   ],
+   [
+    "Dowries for two daughters",
+    "400 gulden, in 1500 and 1501.",
+    0.0238,
+    0.2264,
+    0.9286,
+    0.0215
+   ],
+   [
+    "Labor money at Wallengrün",
+    "The lords may go on taking money there.",
+    0.0595,
+    0.5179,
+    0.9405,
+    0.0405
+   ],
+   [
+    "The millers",
+    "Repairs, up to 14 days of building work, and the grain toll.",
+    0.0238,
+    0.8449,
+    0.9286,
+    0.0402
+   ],
+   [
+    "Nine logs a year",
+    "For the lord, without refusing.",
+    0.0595,
+    0.9028,
+    0.9405,
+    0.0085
+   ]
+  ],
+  "o": "[Page 148, lower part: the start of document V. The book's footnote: 1499.]\nV*).\nWir vonn Gots gnadenn Friderich des heiligenn Romischenn Reichs Ertzmarschalh Churfurst und Johanns Gebrudere, Herzogenn zu Sachssn lantgraven in Doringenn und Marggrauen zu Meissen Bekennen und thun kunt gegen allermenniglichen mit diesem briue Nachdem sich Irrungen und gebrechenn zewuschen vnsern liebenn getrawen hansen Sack zu Mulndorf an eynen, vnd seiner mennerr vnd vndersassen andernteils haben gehaltenn, steuer halben, die hans Sack vermeynt seyn menner Ime zu awßstattung seiner tochter noch altem herkommen schuldig seyn solltenn mit anzeige. Das sie seynem vater seligen vnd ym das offtmals getan vnd vnwidersatzt gegeben hetten, Dagegen aber die menner furbrachtenn Das sie sollich steuer In keynem rechten zu thun pflichtig. Und was sie des bey seynen eldern Oder ym getan, Were awß gutem freyen willen auff betlichs ansuchen vnd awß keynem rechten bescheen, Wann aber sollich zeweytracht langwirig gestanden vnd zwuschen der parthen vil tage bey Zeiten des hochgebornen Fursten Hrn Ernsten Weylend Herzogen zu Sachssenn Churfürstenn vnd vnnserm lieben herren und vater seligs vnd lobelichs gedechtnus Auch vns vnd vnsern Rethenn mit mancherhant gehapter handelung furgenommen vnd gehaltenn, Aber bißher vnuorfenglich gewest, Vnd ist von vns bewegenn, Wo die länger in Irrung vngeendet stehen solltenn, wurde beidenteiln merglichen vnwillenn, muhe, vnkost vnd vorsewmpnus vnd als zu besorgen stehet, genzlich verterben Innfuren vnd geberen, Das abzuwenden als wir awß furstlicher gute vnd milde neygung tragenn, haben wir hewte datl. vnsers furbeschieds nach gnugsamer verhorung der parth furbringens handelung zwuschen yn furgewanth. Und wiewol Wir als Landesfursten Ire ordentlich richter wären So haben Wir doch doch [sic] die scherffe der recht, den parthen zu gute, vnd ablehnung merglicher muhe vnd dorlegung zu gebrauchenn mit Irem wissen abgewandt Also das die parthen von allen teilen mechtiglich in uns als gewilligte schieds Richter die der sachen zu entscheiden gestalt gewilligt und ganz macht gegebenn, zugesagt vnd globt habenn vnsern spruch vnd entschiedt vngeweigert anzunemen zuhaltenn vnd dem nachzukomen. Auf sollich machtgebung vnd bewilligung der parth, wie berurt, haben wir samt vnsern Rethen nach gnugsamer bewegung vnsern spruch vnd entscheidt zwuschen Inen gethan. Thun vnd sprechenn In nachfolgender forme vnd Inn krafft dieß briues. Zum Ersten das alle vnd Igliche Hansen Sacks menner vnd vnder-\n\n[Page 149]\nsassen im Stetleyn vnd dorffern zum Slos Mulddorf gehorend Nemelich Mulndorff, langenbach, langenbuch Tierbach Ransbach Walgengrun vnd Droßwen die sind dieser Irrung vorwanth vnd anhengig gewest Oder nicht, Ire erben vnd nachkomen Aller nv hinfur auff ewickeit dem gñten [genannten] hansen sack seynen erben vnd Innhãbern des Sloszs Mulndorff vber alle Jerlich Renthen zinse und pflicht Waran oder wie die geheyßen sind alle Jar Jerlichenn Funffzig Rinischl. gulden Oder souil der gulden ye zu Zeiten nach lantlaufftiger weise gelten wirdet rechts erbzinßs das dann nach anzal vnd wirderunge der guter gesazt vnd aufgelegt werden soll auff zwu tagezeit, Nemelich Funff vnd Zwentzig gulden auf Sanckt Walpurgen Tag, vnd Funff und Zwentzig gulden auf Sanckt Michels tag vnd mit bezahlung der ersten Funff und Zwentzig gulden auf Sanckt Walpurgen tag schirst anhebend vngeweigert vnd vnwidersatzt gebn bezalenn vnd awßrichtenn. Zum andern Sprechen wir das die gñten [genannten] hansen Sacks Menner alle wie obberurt ym vnd seynen erben vierhundert Rinischl. gulden In Dreyen Jaren den nechsten nach Eynander volgend zu awßstattung zweyer seyner tochter die vormaln verheyrat vnd vergeben seyn awßrichten, geben vnd bezalen sollen Bescheidenlich zwey hundert gulden auf Walpurgis so man schreibt tawsent vnd fünffhundert Jar vnd die andern zwey hundert gulden auf Sanckt Michels tag so man schreibt tawsent fünffhundert vnd eyn Jar, alle schirst nacheynander komend vnd zu Iglichem Zale vnd bezale Zeit an alle seynen vnd seyner erben schaden. Zum dritten Sprechenn wir So hans Sack seyn tochter Junckfraw Eufemien verelichen vnd verheyratenn wirdet So sollen die gñten [genannten] seyn menner alle insampt vnuorschiedenlich wie obgedacht ym zu awsstattung derselbenn seiner tochter Zwey hundert gulden Reinischl. In Jars Frist nach Yren elichen beilager geben awsrichten vnd vergnugen. Vnd die obbestympte Sum geldes sollen auch nach wirderung vnd anzall der guter wie obberurt gesatzt werden, Vnd sollen hinfur nvmer auff ewickeit Ime seynen erbenn noch Innhaber des Sloßzs Mulndorff keyn steuer zu awßstattung Irer tochter Oder andern sachen zu geben verpflichtet, noch darvmb angesonnen werden, Sondern der gentzlich gefreyet seyn vnd bleiben, vnd hiermit der angezeygten Irrungen mit allen vmbstenden vnd allen darvnter verlouffen hendeln, wie sich die darunter mit Worten oder im Ander Wege begeben haben, In vorberurtter weiße gentzlich vnd gruntlich gericht vnd entscheiden seyn, In vngut arge oder Rachsal nvmer mer zu gedenckenn Oder furzuziehen in kheyn weise, wie ymands erdencken mocht, alles angeuorde. Vnd des zu waren vrkunde Ist dießer vnßer Spruch vnd Schied gezweifacht gleichs lauts vnd Idemteil eyner mit vnßerm Herzogen Friderichs fur vns beide hirangehangenen Insiegel versigelt übergebenn Den auch ydes parth also angenommen habenn. Gescheen zu Wymar Dornstags nach Reminiscere, Anno Domini Millesimo quadringentesimo nonogesimo nono.\n\nVI*).\n\nVon Gottes Gnaden wir Johannes Herzog zu Sachsen, Landgraf zu\nDoring und Marggraf zu Meißen bekennen für den hochgebornen Fursten,\nHerrn Friedrichen Herzogen zu Sachsen, Churfursten etc. unsern lieben Bruder\nund uns gegen allermänniglich. Nachdem sich Irrunge und Gebrechen zwischen\nHansen und Caspar Sack zu Mühldrof Gebrüdern eines, und ihren Leuten,\nals zu Mühldroff, Dirbach und Ramsbach, Langenbach und Langenbuch an-\nders theils zwiespältig und irrig gehalten, und alle Parteien solch Zwiespälte\nauf uns Dinstag sanct Catharina tagk Anno Domini funffzehenhundert und\n\n[Footnote on page 149:]\n*) 1523.\n\n[Page 150. Scan muehltroff-1857-pdf169.jpg]\n\nzwey und zwanzig endlich uns mechtiglichen zu versprechen bewilliget haben.\nDemnach sprechen, weisen und entscheiden wir sie, ihrer gethanen mechtigen\nhinstellunge nach, wie folget.\n\nAnfänglich als sich die von Mühldorf beklagt, wie ihnen von ihren Jun-\nckern nit wolle vergunt werden einer dem andern etwas von seinen liegenden\nund unbeweglichen Gütern daselbst zu verkauffen, es geschehe denn mit ihren\nWissen und Gunst, des sich die Menner beschweret achten, so weissen wir sie,\ndes Stucks halben, daß solch kaufen und verkaufen, wechßeln oder verpfänden\nder unbeweglichen und liegenden Güter mit Gunst und Zulassung der Säcke,\nals der Lehnherren beschehen, und anders nit fürgenommen werden soll.\n\nZum andern als sich die Menner beklagt, wie ihre Juncker jezo zwu\nSchäfereien hätten, do ihr Vater nur eine gehabt, dadurch sie mit Schafen\nmercklichen überlegt würden ihrem Viehe zum Abbruch: So sollen die Säcke\nund ihr jeder auf seiner Schäfereyen nicht mehr denn Fünffhundert Schaafe\nmit der Knechthaltung ins Gemenge über Winter schlagen, damit die Leute in\ndem nicht weiter überlegt werden. Begäb sichs aber, daß Hannß Sack aus\nden neuen Schaafstall, aus Nothdurfft der Ubertreib, jemands seiner Leute\nWiesen darzu gebrauchen muste, denen soll er, nach ziemlich und billiger Wie-\nderunge[?], Vergleichung darumb thun.\n\nWürden auch die Schäfer obgemeldeter Säcke den armen Leuten an ihren\nWiesen oder Geträide schaden thun, die sollen sie zu pfänden Macht haben,\naber sich mit den Pfänden zu Gerichte wenden. Es soll sich auch kein Schä-\nfer ziemlicher Pfändung nit wegern, und der Schade soll besichtiget, und\nziemlicher Weise dem beschädigten erstattet werden. Darob die Säcke auch\nfleißig halten sollen.\n\nDas Frohngeld zu Wallengrün betreffende, derhalber die Menner fürge-\nwandt, als ob dieselben von Wallengrün hievor neben und mit ihnen gefröh-\nnet, aber in neulichkeit durch die Junckern Frohngeld von ihnen genommen\nund die Frohn auf sie allein gedrungen wär worden; dieweil von den Leuten\nnit genugsam angezeigt oder vorgelegt ist worden, daß die von Wallengrün\nje in vorzeiten samt und mit ihnen zum Rittergute zu Mühldorf gefrohnet;\nso haben sie sich auch deshalb, daß die Säcke von den Leuten zu Wallengrun\nFrohngeld genommen, oder künfftiger Zeit förder nehmen werden, nicht zu\nbeklagen. Und die Säcke sollen solch Frohngeld hinfürder zu nehmen Fug\nund Macht haben.\n\nDer Frohnfuhren halber sollen die Leute ihrer Junckern _Weiber_ und\n_Frauenzimmer_ zu Ehren und der Nothdurft auf derselbigen Ansuchen,\ndoch auf der Junckern cost, zu führen schuldig seyn. Auch wenn sie Wolle\noder Fische verkaufen, die sollen sie, so die im Fürstenthum verkaufft, dahin\nauch führen. Item ob die Säcke Getraide, das ihnen selbst erwachßen wäre,\ndergleichen Käse oder Butter verkauffen, oder zu Markte wollten führen las-\nsen, das sollen die Leute thun, doch nicht weiters noch anderswo, denn gen\nSchlaiz, Plauen und Hof, und ihnen zur Kost auf ein Tag und Nacht, auf\njedes Geschirr, so es Tag und Nacht aussen bleiben muß, fünff gl. gegeben\nwerden. Fiel auch für, daß die Säcke Getraidigs für ihre Behausung noth-\ndürfftig, das sollen ihnen die Leut, doch auf der Säcke Kost, immassen vor\nangezeigt, holen, und darzu jährlich beyden eine Fuhre nach Salz, auf ihr\neigen Kost und Zehrung, thun, dieweil es also Herkommen ist. Und zu dem\nallen ob die Säcke Heu kauffen würden, ausserhalb, oder in ihren Gütern\nund Gerichten, das sollen sie auch führen. Desgl. ob sie bauen würden, sol-\nlen sie auch Frohn zu ihren Gebäuden führen, und sollen sonst mit allen\nauswendigen Fuhren ausserhalb ihrer Güter und Gerichte gantz und gar un-\nbeladen seyn und bleiben.\n\nEs sollen auch ihre Leuth über drei Meilweges von Mühldorf aus Bot-\nschafft zu laufen nicht schuldig seyn, und jeder nicht mehr, denn des Jahrs,\nob es zur Nothdurfft fürfällt, das einsmahls zu thun, an Lohn verpflicht seyn.\n\n[Page 151. Scan muehltroff-1857-pdf170.jpg]\n\nSo sie aber die Säcke weiter verschicken wollten, so sollen sie ihnen von jeder\nMeile Sechs neue Pfennig zu geben verpflichtet seyn.\n\nZum Jagen sollen die Säcke ihre Leut im Winter, wenn es im Schnee,\nda die Leute auch sonst nicht viel versäumen, zu gebrauchen haben, doch also,\ndaß solches die Wochen aufs meiste nit mehr denn einmahl an einen komme,\nund über ihren guten Willen sie desfalß darzu nicht weiter nöthigen. Wenn\nes aber im Herbst und sonst durchs Jahr fürfällt, es sey zum Abschrecken\noder jagen, sollen ihnen die Leut zu Zeiten auch helfen, doch nicht so offt\nals im Winter, da sie sonst nicht viel versäumen, sondern nach Gelegenheit\nderselben Zeit mit der Jagd gemacht werden, domit die armen Leute in ihren\nNothsachen und Nahrung nicht sonderlich verhindert, und soll in dem mit dem\nFlecken uud [sic] Dörfern allenthalben Gleichheit gehalten werden. Die Säcke\nsollen auch ihre armen Leute, wieder ihren guten Willen zu frohnen oder zu\njagen gar nicht verleihen. Ob aber die Leut sich ungehorsamlich gegen ihren\nHerrn den Sack oder sonst sich mit fast höchlichen auch grossen und ausserhalb\npeinlicher Sachen, die zu Haut und Haar sträflich, verbrechen würden, soll\nman sie darum nicht gefänglich sezen, sondern mit ziemlicher Pfändung oder\nrechtmässiger Klage derhalben fürnehmen, damit sie bey gleich und Recht\nbleiben und ausserhalb rechtliches Erkänntniß nicht beschweret werden.\n\nDes Heisch-Geldes halben als sich die Leute beklagt, daß ihnen selbiges\nerhöhet und nun einen gl. geben müsten, da sie vormalen nur 3. alte Pfen-\nnige gegeben hätten, wollen wir daß hinfürder von einem vor gebot oder hei-\nschen nicht mehr als Sechs neue Pfennig gefordert und gegeben sollen wer-\nden. Mit den Rügengerichten soll es hinfort, wie es vor Alters herkommen,\ngehalten werden. Aber die Leute sollen andere bußwürdige oder sträfliche\nFälle denn die öffentlich seyn, oder davon eine gemeine Sage und Gerichte[?],\noder Anzeigunge in der Sack Gerichten bey den Einwohnern ist, zu rügen\nnicht verpflichtet seyn.\n\nDie erkaufte Forwergk, so die Leute befrohnen, betreffend, dieweil das\nwenig und geringschäzig, von dem Vorwerck auch ein Stück verkaufft und\nFrohngut daraus gemacht, welches denn den Leuten mit zu gut gehet, und\ndie Leute solches in der Theilung gewust, und nicht angefochten: so sollen\nsie sich solcher Befrohnung hinfürder auch nicht wegern, sondern dieselben\nVorwercke, wie ein Zeither geschehen, hinfürder befrohnen, dieweil ihrer eine\ngute Menge ist, die solches thun. etc. etc.\n\nNachdem die Leute geklagt, wenn einer ihr Unterthan stürbe, daß die\nSäcke von der nachgelassenen Witbe einen Scheffel Habern fordern, dargegen\naber die Säcke bericht gethan, daß sie den Habern nicht von der Witben, son-\ndern von denen, so wieder in die verstorbenen Güter ziehen, oder Antheil\ndaran bekommen, und von denen, so Haußgenössen seyn, und sich in ihren\nGerichten unter ihren Schuz und Schirm aufhalten, gefordert werde: So\nnehmen sie ihren Bericht nach den Scheffel Habern hinfürder nicht unbillig,\ndoch mit diesem Unterscheid: ob jemands von ihren Unterthanen seinen Vater,\nEltervater, Mutter oder Eltermutter oder andere gefreundte und auch elende\narme Personen Alters, Schwachheit oder Unvermögens halben, um Gotts und\nchristlicher Gütigkeit willen bei ihme hätte, oder hinfürder haben würde, von\ndenselben Personen soll nichts genommen auch nichts gegeben werden. etc. etc.\n\nDie Müller sollen den Säcken an ihren Selbstgebäuden zu Besserung\nund Flickwerk der alten Gebäude zu frohnen schuldig seyn. Aber an neuen\nGebäuden, wo die zur Nothdurfft gemacht werden, soll jeder Müller 14. Tag\naufs längste, doch daß ihnen von denen Säcken ziemlich und nothdürfftiger\nWeise essen und trinken gegeben werde, zu frohnen verpflichtet seyn, es wäre\ndenn, das Gott verhüte, daß sie an ihren Gebäuden Brand-Schaden näh-\nmen, so sollen alsdann die Müller zu Wiederbauunge derselben Gebäude nach\nihrem Vermögen und abermahls bei der Säcke Speise behelfen seyn. Die\nMezen von Mahlen sollen die Müller, wie sie es zuvorn gethan, den Sack[?]\nin ihre Mühle reichen vnd geben unabbringlichen, es werde gemahlen, wo es\n\n[Page 152, upper part. Scan muehltroff-1857-pdf171.jpg]\n\nwolle. Schneid-Klözer sollen die Müller, jeglicher des Jahres _ueune_ [sic] und\nnicht mehr ihrem Herrn an weigerunge zu schneiden verpflichtet seyn.\n\nEs sollen auch die Säcke ihre Leute auf einen Tag nicht zu zweyen Froh-\nnen brauchen, auch welche gefrohnet haben am Tage, dieselben zur Haasen-\nJagd oder sonst bei der Nacht nicht erfordern lassen.\n\nUnd die Frohnen sollen die Menner den Säcken, als ihren Erbherrn\nauf ihr Rittergut und Vorwerck, es sey mit den Pferden oder mit der Hand,\ntreulich, fleißig und unwiedersezeln. thun, auch zu rechter Zeit anfahren,\nund Mittags und Abends zu rechter Zeit wieder ausspannen. Es sollen aber\ndie Säcke ihre Leute wiederum treulich und in ihren billigen und rechtmäßigen\nSachen nach ihren besten Vermögen handhaben, ihnen behelfen, retig und\nbeyständig seyn und also von beyden Theilen solcher ihrer Irrunge, und Zwie-\nspalte gänzlich vertragen seyn und bleiben.\n\nDie Bussen auch und Straffen, so den Sacken bereits an[?] entricht, und sie\nvon[?] obberührter Hinstellunge empfangen, ihnen bleiben. Was aber an solchen\nangezeigten Bussen oder Pfanden von Sachen, so sich vor oder nach der Hin-\nstellunge begeben, noch außenstünden, sollen hiermit aufgehoben seyn, und\naller Ungunst, ob die Säcke einige zu und wider ihre Unterthanen sammt und\nsonderl. gefaßt und alle Unwille und Irrthum hiermit beygelegt und abgethan\nseyn, der Sachen auch fört mehr in argen oder unguten nicht gedacht werden.\nTreulich und ungefährde. Zu Urkund haben wir diese Schied zwiefachen und\nitzlichen Theile einem unter unsern hier anhangenden Innsiegel geben lassen.\nGeschehen zu Weymar am Donnerstage nach dem Sonntage Oculi, Anno\nDomini Funfzehnhundert und im drey und zwanzigsten Jahre.",
+  "e": "[Page 148, lower part: the start of document V. The book's footnote: 1499.]\nWe, by God's grace, Friedrich, Archmarshal of the Holy Roman Empire and Elector, and Johann, brothers, Dukes of Saxony, Landgraves in Thuringia and Margraves of Meissen, declare and make known to everyone by this letter: Quarrels and grievances have arisen between our dear and faithful Hans Sack of Mühltroff on the one side, and his men and tenants on the other, over the tax that Hans Sack holds his men owe him by old custom toward his daughters' dowries. He pointed out that they had often done this for his late father and for him, and had given it without resisting. Against this the men put forward that no law bound them to pay such a tax, and that what they had done in it for his parents or for him had been done out of good free will, on a friendly request, and not by any right.\nThis discord has lasted a long time. Many days were held between the parties, with dealings of many kinds, in the time of the high-born prince, Lord Ernst, late Duke of Saxony and Elector, our dear lord and father of blessed and praiseworthy memory, and also before us and our councillors, but until now without result. We have considered that if they stayed in this unsettled quarrel any longer, it would bring both sides great ill will, trouble, cost and lost time and, it is to be feared, complete ruin. To turn that aside, as princely goodness and mercy incline us to do, we have today, the day we summoned them for, dealt between them after a sufficient hearing of what the parties brought forward.\nAnd although we, as princes of the land, would be their regular judges, we have, with their knowledge, set aside the full rigor of the law, for the good of the parties and to spare them great trouble and expense. So the parties on all sides have agreed to give us full power, as arbitrators they have accepted, to decide the matter, and have promised and vowed to accept our ruling and decision without refusing, to keep it and to follow it. On this grant of power and consent of the parties we, together with our councillors, after sufficient thought, have made our ruling and decision between them. We make it and pronounce it in the following form, and by the force of this letter.\nFirst, that all and every one of Hans Sack's men and tenants\n\n[Page 149]\nsettled in the little town and the villages that belong to the castle of Mühltroff, namely Mühltroff, Langenbach, Langenbuch, Thierbach, Ranspach, Wallengrün and Drösswein, whether or not they were concerned in this quarrel, and all their heirs and descendants, shall from now on and for ever give, pay and deliver to the said Hans Sack, his heirs and the holders of the castle of Mühltroff, over and above all yearly rents, dues and duties, whatever they are or are called, fifty Rhenish gulden every year, or as much as the gulden is worth at the time in the common way of the land, as a true hereditary rent. It is to be set and laid on them by the number and value of their properties, on two days: twenty-five gulden on St. Walpurga's day and twenty-five gulden on St. Michael's day, starting with the first twenty-five on the next St. Walpurga's day, without refusing and without resisting.\nSecond, we rule that the said men of Hans Sack, all as above, shall within the next three years give and pay to him and his heirs four hundred Rhenish gulden toward the dowries of two of his daughters who were married and given away before this: two hundred gulden on St. Walpurga's day of the year fifteen hundred, and the other two hundred on St. Michael's day of the year fifteen hundred and one, one after the other, and at each time of payment without any loss to him or his heirs.\nThird, we rule that when Hans Sack marries off his daughter, the maiden Eufemia, his said men, all together and without distinction, as above, shall give and pay him two hundred Rhenish gulden toward this daughter's dowry, within a year after the wedding night. These sums too shall be set by the value and number of the properties, as above. And from then on they shall never again, for ever, be bound to give him, his heirs or the holder of the castle of Mühltroff any tax for the dowry of their daughters or for other things, nor be asked for it, but shall be and remain entirely free of it. And with this the quarrels set out here, with all their circumstances and everything done in them, by words or in any other way, shall be wholly and thoroughly settled and decided, and never again be remembered or brought up in ill will, anger or revenge, in any way that anyone might think of, all without deceit. As a true record of this, our ruling has been made out twice in the same words, and one handed to each side, sealed with the seal of us, Duke Friedrich, hanging here for us both. Each side has accepted it. Done at Weimar on the Thursday after Reminiscere, in the year of our Lord 1499.\n\nVI [the book's footnote: 1523]\n\nBy God's grace we, Johannes, Duke of Saxony, Landgrave of Thuringia and Margrave of Meissen, declare to everyone, for the high-born prince, Lord Friedrich, Duke of Saxony, Elector, etc., our dear brother, and for ourselves: Disputes and grievances have arisen between Hans and Caspar Sack of Mühltroff, brothers, on the one side, and their people at Mühltroff, Thierbach and Ranspach, Langenbach and Langenbuch on the other side, and they have been at odds. On Tuesday, Saint Catherine's day, in the year of our Lord fifteen hundred and twenty-two, all the parties at last agreed to leave these quarrels to us, with full power to decide them. So we pronounce, direct and decide between them, according to the full power they placed in our hands [Hinstellung], as follows.\n\nFirst, the people of Mühltroff complained that their squires [Juncker] would not allow one of them to sell another any of his land and fixed property there unless it was done with the squires' knowledge and consent, and the men felt burdened by this. On this point we direct them that such buying and selling, exchanging or pledging of fixed property and land shall be done with the consent and permission of the Sacks, as the feudal lords, and shall not be undertaken in any other way.\n\nSecond, the men complained that their squires now had two sheep farms, where their father had had only one, so that they were noticeably overburdened with sheep, to the harm of their own cattle. So the Sacks, each of them on his own sheep farm, shall put no more than five hundred sheep, counting those the shepherds' servants keep [mit der Knechthaltung], into the common flock [Gemenge] over winter, so that the people are not overburdened further in this. But if it should happen that Hans Sack, coming out of the new sheep barn, had to use meadows belonging to any of his people because he needed a way to drive the sheep across [Ubertreib], he shall settle with them for it, at a fair and reasonable valuation [Wiederunge].\n\nAnd if the shepherds of these same Sacks do damage to the poor people's meadows or grain, the people shall have the power to seize a pledge from them, but must take the pledges to the court. And no shepherd shall refuse a reasonable seizure, and the damage shall be inspected and reasonably made good to the person harmed. The Sacks too shall see to this carefully.\n\nAs to the labor money [Frohngeld] at Wallengrün: the men put forward that the people of Wallengrün used to do labor service [Frohn] beside them and with them, but that lately the squires had taken labor money from those people, and the labor service had been pushed onto the men alone. Because the people have not sufficiently shown or presented that those of Wallengrün ever in former times did labor service together with them for the manor at Mühltroff, they have no cause to complain that the Sacks have taken labor money from the people at Wallengrün, or will go on taking it in time to come. And the Sacks shall have the right and power to take this labor money from now on.\n\nAs to cartage service [Frohnfuhren]: the people shall be bound to drive their squires' wives and womenfolk, for honor's sake and as need requires, when these ask for it, but at the squires' expense. Also when they [the squires] sell wool or fish, the people shall cart it to where it is sold, if it is sold within the principality. Likewise, if the Sacks sell grain that they have grown themselves, or cheese or butter, or want to have it taken to market, the people shall do that, but no farther and nowhere else than to Schleiz, Plauen and Hof. And for their food for a day and a night, five groschen [gl.] shall be given for each team [Geschirr] that has to stay out a day and a night. And if it happens that the Sacks need grain for their household, the people shall fetch it for them, but at the Sacks' expense, as set out above. And besides this they shall make one trip a year for salt for the two of them, at their own expense for food and keep, because that is the custom. And on top of all this, if the Sacks buy hay, outside or within their estates and courts, the people shall cart that too. In the same way, if they build, the people shall also do cartage service for their buildings. Otherwise they shall be and remain wholly and entirely free of all outside cartage beyond the Sacks' estates and courts.\n\nNor shall their people be bound to run with messages farther than three miles [Meilweges: German miles, much longer than ours] from Mühltroff, and each shall be bound to do so without pay no more than once a year, if the need arises. But if the Sacks want to send them farther, they shall be bound to give them six new pennies for each mile.\n\nFor hunting, the Sacks may use their people in winter, when there is snow and the people do not lose much by it anyway, but in such a way that it falls to any one person no more than once a week at the most, and they shall not press them to it further against their will. But when it comes up in the autumn or at other times of the year, whether to scare off game or to hunt, the people shall sometimes help them then too, though not as often as in winter, when they do not lose much anyway. The hunting shall be fitted to the season, so that the poor people are not greatly hindered in their needful business and their living. And in this the market town [Flecken] and the villages shall be treated alike everywhere. Nor shall the Sacks lend out their poor people at all, against their will, for labor service or hunting. But if the people should be disobedient to their lord Sack, or otherwise do wrong in very serious or grave matters, other than criminal matters that are punished on skin and hair [that is, on the body], they shall not be put in prison for it, but dealt with by reasonable seizure of goods or a lawful complaint, so that they keep to fairness and law and are not burdened without a court's finding.\n\nAs to the summons fee [Heisch-Geld]: the people complained that it had been raised, and that they now had to give one groschen, where before they had given only 3 old pennies. We will that from now on no more than six new pennies shall be asked and given for one summons or call [vor gebot oder heischen]. The reporting courts [Rügengerichte, where villagers had to report offenses] shall be held from now on as has been the custom from of old. But the people shall not be bound to report any finable or punishable cases other than those that are public, or of which there is common talk and rumor [Gerichte], or some sign, among the inhabitants in the Sacks' courts.\n\nAs to the outlying farm that was bought [Forwergk], where the people do labor service: because it is small and of little worth, and also a piece of the farm was sold and made into land that owes labor service, which works to the people's good as well, and the people knew of this at the division and did not contest it, they shall not refuse this labor service from now on either. They shall go on serving those farms as has been done for some time, because there are a good many of them who do it. Etc., etc.\n\nThe people complained that when one of their subjects died, the Sacks demanded a bushel [Scheffel: a large grain measure whose size varied from place to place] of oats from the widow left behind. Against this the Sacks reported that the oats were asked not of the widow but of those who move into the dead people's property or get a share in it, and of those who are lodgers [Haußgenössen] and stay within their courts under their protection. So, according to their report, it is not unfair for them to take the bushel of oats from now on, but with this difference: if any of their subjects has living with him, or later comes to have, his father, grandfather, mother or grandmother, or other kin, or wretched poor people, because of age, weakness or want, for the sake of God and Christian kindness, then for those people nothing shall be taken and nothing given. Etc., etc.\n\nThe millers shall be bound to do labor service for the Sacks on the Sacks' own buildings [Selbstgebäuden], improving and patching the old buildings. But on new buildings, where these are put up out of need, each miller shall be bound to serve 14 days at the longest, provided that the Sacks give them reasonable and sufficient food and drink. But if, which God forbid, the Sacks should suffer fire damage to their buildings, then the millers shall help rebuild those buildings as they are able, and again with the Sacks' food. The grain toll for milling [Mezen von Mahlen: the measured share of grain kept as payment for grinding] the millers shall hand over and give to the Sacks in their mill, as they have done before, without fail, no matter where the grain is ground. Saw logs [Schneid-Klözer] the millers shall be bound to saw for their lord without refusing, each of them nine a year and no more.\n\nNor shall the Sacks use their people for two labor services on one day, and those who have done labor service by day they shall not have called out at night for the hare hunt or anything else.\n\nAnd the men shall do the labor services for the Sacks, as their hereditary lords, on their manor and outlying farm, whether with horses or by hand, faithfully, diligently and without resistance, and shall start at the right time, and at noon and evening unhitch again at the right time. The Sacks in turn shall faithfully uphold their people in their fair and lawful affairs as best they can, and help, advise and stand by them. And so both sides shall be and remain wholly reconciled in these disputes and quarrels of theirs.\n\nThe fines and penalties already paid to the Sacks, which they received before [von] the submission mentioned above, shall stay with them. But whatever is still owing of these fines or pledges, from matters that arose before or after the submission, shall hereby be cancelled. And all ill favor that the Sacks may have taken against their subjects, together or singly, and all ill will and error shall hereby be laid aside and done away with, and the matter shall not be remembered in anger or unkindness any more. Faithfully and without deceit. As proof we have had this ruling made out twice, and one given to each side under our seal hanging here. Done at Weimar on the Thursday after the Sunday Oculi, in the year of our Lord fifteen hundred and twenty-three.",
+  "u": "The people who complained in 1523 were from Mühltroff, Thierbach, Ranspach, Langenbach and Langenbuch. Wallengrün wasn't one of them, so we can't say the rules for millers covered a mill there, or that there was one yet. The book prints older papers and isn't the papers themselves. It misprints \"nine\" as \"ueune.\" Whose mill the grain toll was handed over in isn't clear."
+ },
+ {
   "id": "1533-urban-hadlach-pausa",
   "f": "documents/1533-urban-hadlach-pausa.jpg",
   "t": "thumbs/1533-urban-hadlach-pausa.webp",
@@ -9211,6 +9361,55 @@
   "u": "A printed copy of the register. We haven't seen the register itself. The first line is cut off at the top of the picture. The strip doesn't show the parish or the year. Those come from our note of the book page."
  },
  {
+  "id": "1725-1754-register-dupuy-enslaved",
+  "f": "documents/1725-1754-register-dupuy-enslaved.jpg",
+  "t": "thumbs/1725-1754-register-dupuy-enslaved.webp",
+  "w": 1600,
+  "h": 1360,
+  "d": "1725",
+  "y": 1725,
+  "title": "Eight children, and whose house they were born into",
+  "kind": "Book",
+  "g": "Records",
+  "text": "The clerks of King William Parish wrote down Black children in the same register as the French ones, but as born \"to\" the person who held them. No mother is named. These eight entries are for the houses of Bartholomew Dupuy and his son John James: Marie, who died in February 1725, Jack, another Marie, Dick, Hannah, Lousi, Jo and Simon. A ninth, Jak, has his own page here. These entries don't use the word enslaved. On another page the clerk wrote that a Black girl \"belongs to\" a man, and that's very probably what \"to\" means here.",
+  "p": [
+   "h1452",
+   "h726"
+  ],
+  "place": "King William Parish, Virginia",
+  "src": "R. A. Brock, Documents, Chiefly Unpublished, Relating to the Huguenot Emigration to Virginia (Richmond, 1886), pages 79, 102, 106 and 108 to 111",
+  "url": "https://archive.org/details/documentschief00socigoog",
+  "lic": "Public domain. Scan from the Internet Archive.",
+  "r": [],
+  "o": "The 6th Feb., 1724 [1725], died Marie, daughter of a black woman of Barthelemis Dupuy. J. Soblet, Clerk.\nThe 21 April, 1727, was born Jack, a black, to Mr. Barthelemy Dupuy.\nThe 21st August, 1742, was born a black to Jean Jaque Dupuy; her name is Marie.\nThe 22d January, 1747, was born a black to Jean Jaque Dupuy; his name is Dick.\nThe 28th April, 1750, was born a black girl to Jean Jaque Dupuy; her name is Hannah.\nThe 28th March, 1752, was born to Jean Jaque Dupuy a black girl; her name is Lousi. John Chastain.\nThe 20th November, ——, was born to Jean Jaque Dupuy a black; his name is Jo. Jean Chastain.\nThe 12th September, 1754, was born to Jean Jaque Dupuy a black; his name is Simon. Jean Chastain.",
+  "e": "",
+  "u": "Jo's year is blank. Most entries around it are from 1750 to 1753. Dick's January 1747 is probably 1748 by our calendar, because the entries before it are from November 1747. The book is a translation from the French, printed in 1886. Dick, Hannah, Lousi and Jo have names like four in John James Dupuy's will of 1775, but the names were common, so they may be other people."
+ },
+ {
+  "id": "1727-1742-register-levilain-enslaved",
+  "f": "documents/1727-1742-register-levilain-enslaved.jpg",
+  "t": "thumbs/1727-1742-register-levilain-enslaved.webp",
+  "w": 1600,
+  "h": 1969,
+  "d": "1727",
+  "y": 1727,
+  "title": "Born \"to Jean Levilain\"",
+  "kind": "Book",
+  "g": "Records",
+  "text": "Eleven Black children were entered in the parish register between 1727 and 1742 as born \"to\" Jean Levilain: Guillaume, Ollive, Julienne, Agar, Gedeon, Estiene, Pegg, Pedro, Jo, William and Moll. There were two men of that name, father and son. Only the entries for Estiene, William and Moll say \"Sr.,\" which is our ancestor. No mother is named.",
+  "p": [
+   "h1454"
+  ],
+  "place": "King William Parish, Virginia",
+  "src": "R. A. Brock, Documents, Chiefly Unpublished, Relating to the Huguenot Emigration to Virginia (Richmond, 1886), pages 80, 82, 85, 89 to 91, 93, 96, 99 and 103",
+  "url": "https://archive.org/details/documentschief00socigoog",
+  "lic": "Public domain. Scan from the Internet Archive.",
+  "r": [],
+  "o": "The 23d December, 1727, was born to Mr. Jean Villain a negro named guillaume\nThe 11th July, 1729, was born a black girl to Jean Levillain, named Ollive.\nThe 28th July, 1731, was born to Jean Levilain a black girl named Julienne.\nThe 7th August, 1733, was born a black girl to Jean Levilain, named Agar.\nThe 29th July, 1734, was born a black to Jean Levilain, named Gedeon.\n22d 7ber, 1735, was born to Jean Levilain, Sr., a black named Estiene.\nThe 28th July, 1736, was born to Jean Vilain a black girl named Pegg.\nThe 27th March, 1738, was born to Jean Levilian a black named Pedro.\nThe 14th April, 1738, was born to Jean Levilian a black named Jo.\nThe 29th May, 1740, was born to Jean Levilain, Sr., a black named William.\nThe 2d 9ber, 1742, was born a black girl to Jean Vilain, Sr.; her name is Moll.",
+  "e": "",
+  "u": "\"7ber\" is September and \"9ber\" is November. Another girl, Judith, was born and died in 1740 in the son's house. The elder Jean Levilain died in 1746, and later entries under that name aren't shown here."
+ },
+ {
   "id": "1729-11-12-birth-olympia-dupuy",
   "f": "documents/1729-11-12-birth-olympia-dupuy.jpg",
   "t": "thumbs/1729-11-12-birth-olympia-dupuy.webp",
@@ -9312,6 +9511,55 @@
   "o": "84 HUGUENOT EMIGRATION TO VIRGINIA.\nThe 1st March, 1729, was born Jean Girodan, son of Thommas Girodan and of Judith, his wife; was baptized the 12th of April following by Mr. Massom; had for godfather, Guillaume Salle and Jaque Martain; for godmother, Md. Martain. The parties have declared that he was born the day and year above. Jean Chastain, Clerk.\nThe 8 March, 1730, was born Marie Mallet, daughter of Etiene Mallet and of Olive Mallet, her father and mother; was baptized the 20th of May, 1730, by Mr. Marie;97 had for godfather, Guillaume Salle; for godmother, Elizabeth Salle and Susane Billiebo. The parties have declared that she was born the day and year above mentioned.\nThe 2d July, 1730, was born Jean Pierre Martain, son of Jaque Martain and of Janne Martain; was baptized the 20th of the same month by Mr. Marie, minister of St. Jams;98 had for godfather, Jean Martain and Pierre Sabatie; for godmother, Md. Martain. The parties have declared that he was born the day and year above. Jean Chastain.\nJuly 17th, 1730, was born to Barthelemi dupui a black named Jak.\nJune 30th, 1730, was born Jaque Billiebo,99 son of Jean Billiebo and of Susane, his wife; was baptized the 16th of August by Mr. Marye; had for godfather, Antoine Rapine and Estiene Mallet; for godmother, Olive Mallet. The parties have declared that he was born the day and year above named. Jean Chastain, Clerk.\n[The numbers 97, 98 and 99 are footnote marks. The notes aren't on this picture.]",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1736-02-12-letter-nathaniel-polhill",
+  "f": "documents/1736-02-12-letter-nathaniel-polhill.jpg",
+  "t": "thumbs/1736-02-12-letter-nathaniel-polhill.webp",
+  "w": 1078,
+  "h": 2200,
+  "d": "1736",
+  "y": 1736,
+  "title": "So good a country as I am now in",
+  "kind": "Book",
+  "g": "Records",
+  "text": "Nathaniel Polhill, an upholsterer from Southwark, wrote home from Savannah to one of the men who ran the colony. He liked his land, though the road to it was bad. He wanted a town lot for \"my Younger son Nathaniel,\" and he approved of the ban on strong drink. He'd put off coming, and hoped his \"former Timorousness\" would be overlooked. By September 1737 he was dead.",
+  "p": [
+   "h1520",
+   "h760"
+  ],
+  "place": "Savannah, Georgia",
+  "src": "The Colonial Records of the State of Georgia, volume 21 (Atlanta, 1910), pages 93 and 94",
+  "url": "https://archive.org/details/colonial-records-georgia_1735-1737_21",
+  "lic": "Public domain. Scan from the Internet Archive.",
+  "r": [],
+  "o": "(From B. P. R. O.—B. of T., Georgia, Vol. 19.)\nSavannah Feb: 12th 1735.\nMay it please Yr Honour\nffrom a true sense of the great Benefit I have Receiv'd from the Honble Trustees by the Influence of Sir John Lade, I Humbly beg the Acceptance of my thanks to the Board in general, and to yr Honour in Particular and hope my former Timorousness may be overlook'd. My Land that was surveying about the 5th Instant (in which time Mr Oglethorpe landed) I like very well; and as soon as so bad a road which leads to it can be mended (persuant to Yr Honours Orders) I shall settle intirely upon it, so good a Country as I am now in, obliges me to a desire of settling my posterity in it, and for which reason I humbly beg of my Honble Patrons a Town Lott for my Younger son Nathaniel: but in no wise without the approbation and Intercession of my great and Worthy ffriend, Sir John Lade whom I have writ to, and I would duly see to the performance of all conditions requir'd from holding such a Lott I have procur'd a new servant since my Arrival, and hope to procure as many as my Circumstances will admit. I have at present as I hope I shall retain the Intire good will of every worthy person among us, and in particular of those Honest Gentlemen Mr Vanderplank, & Mr ffallowfield: who show in every of their Actions a due regard to our Happy Establishment and Thriving Colony. The Honble Mr Oglethorpe has given due satisfaction to every Honest ffreeholder among us by declaring in open Court, Your Honours constitutions for our Common preservation: and in particular the prohibition of strong Liquors engages my good liking, in as much as it hinders a plurality of Vices we had like to have fallen into. I remain respecting Yr Honours one of Yr Most Obliged Sons\nAnd Am Yr Honours\nMost obedient servant Nath Polhill\n[To Thomas Towers Esqr to be left at the Office of the Honble Trustees for Georgia: In Old Pallace Yard Westminster.]\nP S\nThe 5 Instant arrived Under Tybee the Honble James Oglethorpe Esqr with Capt Cornish & Capt Thomas, the same Day Capt Gascoign was Seen in ye Offing.",
+  "e": "",
+  "u": "The letter is dated 1735. The year began in March then, so it's 1736 by our calendar. This is a printed copy of the letter, not the letter."
+ },
+ {
+  "id": "1737-09-01-wesley-polhill-burial",
+  "f": "documents/1737-09-01-wesley-polhill-burial.jpg",
+  "t": "thumbs/1737-09-01-wesley-polhill-burial.webp",
+  "w": 1670,
+  "h": 2200,
+  "d": "1737",
+  "y": 1737,
+  "title": "The seventh charge against John Wesley",
+  "kind": "Book",
+  "g": "Records",
+  "text": "On September 1, 1737, the grand jury at Savannah brought ten charges against the minister, John Wesley, who later founded Methodism. The seventh was \"refusing to read the Burial service over the body of Nathaniel Polhill.\" Some of the jurors disagreed. Polhill was an Anabaptist, they wrote, and had asked not to be buried by the rites of the Church of England. And they had good reason to think Wesley was away at the time.",
+  "p": [
+   "h1520"
+  ],
+  "place": "Savannah, Georgia",
+  "src": "The Colonial Records of the State of Georgia, volume 4 (Atlanta, 1906), page 19, note; and the Journal of John Wesley, volume 1, page 55",
+  "url": "https://archive.org/details/colonial-records-georgia_1737-1740_4",
+  "lic": "Public domain. Scan from the Internet Archive.",
+  "r": [],
+  "o": "[Note to page 19:] To this grand jury on Monday, the 22nd, Mr. Causton gave a long and earnest charge \"to beware of spiritual tyranny, and to oppose the new, illegal authority which was usurped over their consciences.\"\nMrs. Williamson's affidavit was read, after which Mr. Causton delivered to the grand jury a paper entitled: \"A list of grievances, presented by the Grand Jury for Savannah this —— day of August, 1737.\" This the majority of the grand jury altered in some particulars, and on Thursday, September 1, delivered it again to the Court, under the form of two presentments, containing ten bills which were read to the people.\nHerein they asserted, upon oath, \"That John Wesley, clerk, had broken the laws of the realm, contrary to the peace of our sovereign lord the King, his crown and dignity:\n1. By speaking and writing to Mrs. Williamson against her husband's consent.\n2. By repelling her from the holy communion.\n3. By not declaring his adherence to the Church of England.\n4. By dividing the Morning service on Sunday.\n5. By refusing to baptize Mr. Parker's child otherwise than by dipping, except the parents would certify it was weak and not able to bear it.\n6. By expelling William Gough from the holy communion.\n7. By refusing to read the Burial service over the body of Nathaniel Polhill.\n8. By calling himself Ordinary of Savannah.\n9. By refusing to receive William Anglionby as a godfather, only because he was not a communicant.\n10. By refusing Jacob Matthews for the same reason, and baptizing an Indian trader's child with only two sponsors. (This I own was wrong; for I ought at all hazards to have refused baptizing it till he had produced a third.)\n\n[Wesley's Journal, page 55, the jurors who disagreed:] \"The seventh we do not apprehend to be a true bill; for Nathaniel Polhill was an Anabaptist, and desired in his life-time that he might not be interred with the office of the Church of England. And farther, we have good reason to believe, that Mr. Wesley was at Frederica, or on his return thence, when Polhill was buried.\"",
+  "e": "",
+  "u": "Anabaptist was the word for a Baptist then. Polhill's grandson wrote that he doubted his grandfather was one. The burial date isn't given."
  },
  {
   "id": "1740-05-17-marriage-barth-jul",
@@ -9509,6 +9757,40 @@
   "o": "20. Christophorus fil. leg. Nicolai Kircher et Annae Mariae conj. in Steinhaus, pat. Christophorus Streng ibidem.",
   "e": "The 20th. Christoph, legitimate son of the married couple Nikolaus Kircher and Anna Maria in Steinhaus. Godfather Christoph Streng of the same place.",
   "u": "The same book has three more children of Nikolaus: Johann in 1747, Johann Valentin in 1750 and Anna Elisabeth in 1753. In 1750 the priest calls the mother Margaretha. That is either a slip or another wife."
+ },
+ {
+  "id": "1760-12-02-petition-nathaniel-polhill",
+  "f": "documents/1760-12-02-petition-nathaniel-polhill.jpg",
+  "t": "thumbs/1760-12-02-petition-nathaniel-polhill.webp",
+  "w": 1800,
+  "h": 1296,
+  "d": "1760",
+  "y": 1760,
+  "title": "His father's hundred and fifty acres",
+  "kind": "Book",
+  "g": "Records",
+  "text": "Nathaniel Polhill asked the governor and council of Georgia for a thousand acres near Ebenezer. He had a wife, three children and four enslaved people. His father, he said, had once been given 150 acres in the province. The trustees in London had granted exactly that to Nathaniel Polhill of Southwark in 1733. Settlers were given land by the number of people in the house, and enslaved people counted. A month later he asked again and said there were twelve.",
+  "p": [
+   "h760",
+   "h1520"
+  ],
+  "place": "Savannah, Georgia",
+  "src": "The Colonial Records of the State of Georgia, volume 8 (Atlanta, 1907), page 446",
+  "url": "https://archive.org/details/colonial-records-georgia_1759-1762_8",
+  "lic": "Public domain. Scan from the Internet Archive.",
+  "r": [
+   [
+    "Son and heir",
+    "The 150 acres his father had been allotted.",
+    0.1529,
+    0.1842,
+    0.8353,
+    0.3026
+   ]
+  ],
+  "o": "Petition of Nath: Polhill for 1000 Acres read—\nRead a Petition of Nathaniel Polhill setting forth that he was settled in the Province and was desirous to obtain Lands therein having a Family consisting of a Wife three Children and four Negroes And that the Petitioner's Father had formerly one hundred and fifty Acres of Land allotted him in the Province which Land had never been certified so that his Majesty's Grant might be obtained for the same in Favour of the Petitioner his Son and Heir Therefore praying for a thousand Acres of Land lying near Miln Creek Ebenezer (being Pine Land) and bounding East and North East on Lands of John and George Sneider and North East on Lands of the Revd Mr Rabenhurst for which he engaged to produce full Family Right in two Months.\nORDERED That the further Consideration of the said Petition be postponed—",
+  "e": "",
+  "u": "The father isn't named here. The four people, and the twelve, aren't named in anything we've found. The date comes from an earlier page of the same meeting."
  },
  {
   "id": "1769-encyclopedie-joiners-planes",
@@ -10414,6 +10696,32 @@
   "o": "Robert Grigg, of Dennis, & Ann Coad ... 27 July 1811",
   "e": "",
   "u": "This is a printed copy of the register, made about 1900, not the page they signed."
+ },
+ {
+  "id": "1813-benedict-baptists-polhill",
+  "f": "documents/1813-benedict-baptists-polhill.jpg",
+  "t": "thumbs/1813-benedict-baptists-polhill.webp",
+  "w": 1682,
+  "h": 2200,
+  "d": "1813",
+  "y": 1813,
+  "title": "Four husbands, and a whirlwind",
+  "kind": "Book",
+  "g": "Records",
+  "text": "Hannah Barksdale was born in South Carolina in 1732 and married four times. Her second husband was a preacher named Polhill, one of George Whitefield's people. In 1761 he took ship for England to be ordained. Before it left Charleston harbor a whirlwind \"divided the river so that the channel was seen,\" and the ship went down with everyone on board. By the time this was printed, Rev. Thomas Polhill was her only living child. He had written to the author.",
+  "p": [
+   "h380",
+   "h760",
+   "h761"
+  ],
+  "place": "Georgia and South Carolina",
+  "src": "David Benedict, A General History of the Baptist Denomination in America, volume 2 (Boston, 1813), pages 183 and 184",
+  "url": "https://archive.org/details/generalhistoryof02bene",
+  "lic": "Public domain. Scan from the Internet Archive.",
+  "r": [],
+  "o": "[Page 183] As Mr. Stirk's second wife was a woman honourable and eminent in her day among the few Baptists who were then scattered in this part of Georgia, it may be proper to give a short account of her.\nThis lady is remarkable for having been the wife of two Baptist ministers, and the mother of a third. She was born in South-Carolina, in 1732, of pious and reputable parents, of the Presbyterian persuasion. Her name at first was Hannah Barkersdale. She was four times married. Her husbands' names were Miller, Polhill, Stirk, and Scott. The first was a merchant of Charleston, with whom she lived but about a year. The second was a preacher in Mr. Whitefield's connexion, a pious and worthy man. He embarked for England in 1761, to ob-\n[Page 184] tain Episcopal ordination. But before he left Charleston harbour, a violent whirlwind divided the river so that the channel was seen, and the ship and all on board were swallowed up by the returning waves. Mr. Stirk has been mentioned. Her fourth and last husband was Rev. Alexander Scott, for many years pastor of the church at Black Swamp, in South-Carolina. With him she lived about seven years; and then, after lingering some time, died in peace, March 10, 1780, in the 48th year of her age. Mr. Scott, about three years ago, removed to the Missisippi country, where he died shortly after.\nRev. Thomas Polhill, the only surviving child of this venerable woman, is of opinion that she was the first person who was baptized in Georgia. While the Baptists were but few in the parts where she lived, her house was a home for preachers, and her active benevolence was extended to all around her.",
+  "e": "",
+  "u": "The book prints her name as Barkersdale. It doesn't give the preacher's first name here, but earlier on the page it calls her \"the widow of Nathaniel and the mother of the present Thomas Polhill.\" The river parting is probably Thomas's story, or his mother's. He was a baby then."
  },
  {
   "id": "1814-07-12-marriage-reiz-merz",
@@ -11620,7 +11928,7 @@
   ],
   "o": "[Sheet 34, left-hand page:] H Yarbrough. Free white males: 1 of 10 to 15; 2 of 15 to 20; 1 of 50 to 60. Females: 1 of 15 to 20; 1 of 50 to 60.\n[Facing page:] SLAVES. Males: under 10, 3; 10 to 24, 1; 24 to 36, 1. Females: under 10, 4; 24 to 36, 2. TOTAL 17. Employed in agriculture 8.\n\n[Sheet 32, last line:] J M Yarbrough. Males: 1 of 20 to 30. Females: 2 under 5; 1 of 20 to 30.\n\nNeighbors of H Yarbrough, in order: Jno Kennedy, Jas Lesley, Jno Wideman, [H Yarbrough], L Fulton, D Stoddes [?], H Spence.",
   "e": "",
-  "u": "Only heads of houses are named. The top picture joins two facing pages, and the rows slant, so we matched them by the total: 6 and 11 make 17. Some things don't fit. George, about 24, isn't there, and a boy of 10 to 14 and a young woman match nobody we know. We also thought the Elizabeth of 18 at Henry's in 1850 might be J. M.'s daughter, and she'd have been 8 here."
+  "u": "Only heads of houses are named. The top picture joins two facing pages, and the rows slant, so we matched them by the total: 6 and 11 make 17. Some things don't fit. George, about 24, isn't there, and a boy of 10 to 14 and a young woman match nobody we know. The Elizabeth of 18 at Henry's in 1850 probably wasn't J. M.'s daughter. A younger Elizabeth was with a James M. Yarborough in Abbeville that year."
  },
  {
   "id": "heppenheim-1847",
@@ -12288,6 +12596,97 @@
   "o": "[1850 CENSUS, SLAVE SCHEDULE. DeKalb County, Alabama. Our picture is a strip of four lines. The heading, date and census taker's name aren't in it.]\n\n[The columns on this form:] Names of slave owners. Number of slaves. Age. Sex. Color. Fugitives from the State. Number manumitted. Deaf & dumb, blind, insane, or idiotic.\n\nOUR LINE\n27. Benj. F. Slaton. 1 | 27 | F | B [black]. [Nothing in the last three columns. Her name isn't given.]\n\nNEIGHBORS\n25. John S. White. 1 | 55 | F | B.\n26. Jacob Putmon. 1 | 37 | M | B.\n28. William O. Winston. 1 | 60 | M | M [mulatto]. [A check mark in the next column.]",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1850-census-abbeville-james-yarborough",
+  "f": "documents/1850-census-abbeville-james-yarborough.jpg",
+  "t": "thumbs/1850-census-abbeville-james-yarborough.webp",
+  "w": 1900,
+  "h": 758,
+  "d": "1850",
+  "y": 1850,
+  "title": "Probably the two granddaughters, with their father",
+  "kind": "Census",
+  "g": "Records",
+  "text": "James M. Yarborough was a miller of 34 in Abbeville District, South Carolina. Elizabeth, 13 or 15, and Angelina, 11, are in his house. In his will of 1852 our Henry names a son-in-law, James Madison Yarborough, and his girls, Angeline and Elizabeth, so this is probably that family. Mary A., 22, is too young to be their mother. Henry's daughter Mary had died by 1852, and this was probably a second wife. The three youngest children are all 2.",
+  "p": [
+   "k204"
+  ],
+  "place": "Abbeville District, South Carolina",
+  "src": "1850 U.S. census, Abbeville District, South Carolina, dwelling 165. National Archives",
+  "url": "https://archive.org/details/populationschedu0848unix/page/n25",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "James M. Yarborough",
+    "34, a miller.",
+    0.17,
+    0.01,
+    0.82,
+    0.12
+   ],
+   [
+    "Elizabeth and Angelina",
+    "13 or 15, and 11.",
+    0.17,
+    0.27,
+    0.55,
+    0.27
+   ]
+  ],
+  "o": "165 | James M Yarborough | 34 | M | Miller\nMary A Yarborough | 22 | F\nElizabeth \" | 13 [or 15] | F\nAngelina \" | 11 | F\nMartha | 2 | F\nJohn M [?] | 2 | M\nSarah S [?] | 2 | F\n[A bracket joins the last two.]",
+  "e": "",
+  "u": "The 1850 census doesn't say how people were related. The will does that. Elizabeth's age could be 13 or 15, and the last two names are hard to read."
+ },
+ {
+  "id": "1850-07-31-census-warren-luther",
+  "f": "documents/1850-07-31-census-warren-luther.jpg",
+  "t": "thumbs/1850-07-31-census-warren-luther.webp",
+  "w": 2200,
+  "h": 709,
+  "d": "1850",
+  "y": 1850,
+  "title": "An undertaker and his student son",
+  "kind": "Census",
+  "g": "Records",
+  "text": "Joseph H. Luther, 51, was an undertaker in Warren, Rhode Island. John H., 24, a student, is in his house. That fits John Hill Luther, who studied for the ministry about then and whose father was Joseph Hill Luther of Warren. Catherine, 33, is too young to be John's mother. She's probably the Catherine Barton who married a Joseph H. Luther there in 1839. Ten years later a Catherine Munro, 44, probably the same woman, was in the house of a fisherman, Nathan Munro, with three Luther children, two of them named Frances and Joseph H. So Joseph had probably died by June 1860.",
+  "p": [
+   "h92",
+   "h46"
+  ],
+  "place": "Warren, Rhode Island",
+  "src": "1850 U.S. census, Warren, Bristol County, Rhode Island, dwelling 279, family 406; 1860 U.S. census, Warren, dwelling 372. National Archives",
+  "url": "https://archive.org/details/populationschedu0841unix/page/n182",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Joseph H. Luther",
+    "51, undertaker.",
+    0.0309,
+    0.0192,
+    0.7113,
+    0.0831
+   ],
+   [
+    "John H.",
+    "24, student.",
+    0.0309,
+    0.211,
+    0.7113,
+    0.0831
+   ],
+   [
+    "1860",
+    "Catherine Munro with Frances M., Joseph H. and Sarah B. Luther.",
+    0.0706,
+    0.6118,
+    0.8941,
+    0.3735
+   ]
+  ],
+  "o": "[1850, July 31] Dwelling 279, family 406\nJoseph H Luther | 51 | M | Undertaker | 600 [?] | \"\nCatherine \" | 33 | F\nJohn H \" | 24 | M | Student\nFrances \" | 7 | F\nJoseph H \" | 2 | M\nSally C \" | 54 | F\n[The ditto marks for birthplace go back to R I.]\n\n[1860, June 21] Dwelling 372, family 493\nNathan Munro | 63 | M | Fisherman | R I\nCatherine \" | 44 | F | 1000\nFrances M Luther | 17 | F | Tailoress\nJoseph H \" | 14 | M\nSarah B \" | 5 | F",
+  "e": "",
+  "u": "Neither census says how people were related. John Hill Luther was 26 in July 1850 if he was born in June 1824, not 24. Joseph H. is 2 in 1850 and 14 in 1860, two years too many. The film of 1850 is faint. We looked at every page of Warren for another Joseph H. or John H. Luther and saw none, but only at a small size."
  },
  {
   "id": "1850-emigrant-ship-roll-call",
@@ -16222,6 +16621,49 @@
   "u": "The page doesn't say how Solen was related. Elizabeth's surname may be McKaig, a family of the same county."
  },
  {
+  "id": "1880-06-01-census-independence-luther",
+  "f": "documents/1880-06-01-census-independence-luther.jpg",
+  "t": "thumbs/1880-06-01-census-independence-luther.webp",
+  "w": 2200,
+  "h": 244,
+  "d": "1880",
+  "y": 1880,
+  "title": "Anne Luther, 21, with both her parents",
+  "kind": "Census",
+  "g": "Records",
+  "text": "John Luther was president of a college at Independence, Texas. With him are his wife, Anne M., from South Carolina, their daughters Anne, 21, a teacher, and A. Zolly, 15, and a son, John, 6. It's the first record we've found that puts mother and daughter in one house and says what they were. He gave his age as 53. He was nearly 56.",
+  "p": [
+   "h46",
+   "h47",
+   "h23"
+  ],
+  "place": "Independence, Washington County, Texas",
+  "src": "1880 U.S. census, Independence, Washington County, Texas, enumeration district 151, page 3, dwelling 27. National Archives",
+  "url": "https://archive.org/details/10thcensus1332unit/page/n215",
+  "lic": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "r": [
+   [
+    "Anne",
+    "Daughter, 21, teacher. Born in Missouri, her father in Rhode Island and her mother in South Carolina.",
+    0.1011,
+    0.4545,
+    0.8883,
+    0.1591
+   ],
+   [
+    "Anne M.",
+    "Wife, 42, born in South Carolina.",
+    0.1011,
+    0.2727,
+    0.8883,
+    0.1818
+   ]
+  ],
+  "o": "Dwelling 27, family 27\nLuther, John | W | M | 53 | [married] | President of Colege | Rhodeisland | R.I. | R.I.\n—— Anne M. | W | F | 42 | Wife | [married] | Keeping house | S Carolina | S.C. | S.C.\n—— Anne | W | F | 21 | Daughter | [single] | Teacher | Missouri | R.I. | S.C.\n—— A. Zolly | W | F | 15 | Daughter | [single] | Student | Missouri | R.I. | S.C.\n—— John | W | M | 6 | Son | [single] | Missouri | R.I. | S.C.",
+  "e": "",
+  "u": "The wife's name is squeezed in and could be Ann, Anne or Annie. These are the last lines on the page, so the family may go on overleaf."
+ },
+ {
   "id": "1880-01-14-settlement-andrew-w-countryman",
   "f": "documents/1880-01-14-settlement-andrew-w-countryman.jpg",
   "t": "thumbs/1880-01-14-settlement-andrew-w-countryman.webp",
@@ -18629,7 +19071,7 @@
   "h": 1840,
   "d": "1898",
   "y": 1898,
-  "title": "Four Annestrand farms on one map",
+  "title": "Four family farms on one map",
   "kind": "Map",
   "g": "Records",
   "text": "This is the country between Husby and Hedemora, surveyed in 1894. Erik August Johansson was born four years later. Örängarna, where he lived when he married, is left of the river. Frida grew up at Ytternora, two miles north of it on the same side. The farm they owned by 1930 was at Bergsgärde, just above Öfvernora. Vibberbo, where his parents were farming in 1900, is at the lower right.",

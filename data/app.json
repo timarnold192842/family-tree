@@ -42,6 +42,11 @@
   }
  },
  "story": {
+  "1523": {
+   "docs": [
+    "1523-03-ruling-muehltroff-millers"
+   ]
+  },
   "1539": {
    "docs": [
     "1522-luther-new-testament-undeutsch",
@@ -520,6 +525,14 @@
     "1510-lucas-van-leyden-milkmaid-cows"
    ]
   },
+  "1737": {
+   "docs": [
+    "1737-09-01-wesley-polhill-burial",
+    "1736-02-12-letter-nathaniel-polhill",
+    "1813-benedict-baptists-polhill",
+    "1760-12-02-petition-nathaniel-polhill"
+   ]
+  },
   "1751": {
    "docs": [
     "1650-strasbourg-girl-carrying-child-to-baptism",
@@ -533,6 +546,7 @@
    "docs": [
     "1860-02-06-caveat-yarborough-will",
     "1860-01-09-guardian-angeline-yarborough",
+    "1850-census-abbeville-james-yarborough",
     "1852-05-10-will-henry-yarborough",
     "1857-11-06-inventory-henry-yarborough"
    ]
@@ -666,6 +680,8 @@
   "1730n": {
    "docs": [
     "1775-02-09-will-john-james-dupuy-names",
+    "1725-1754-register-dupuy-enslaved",
+    "1727-1742-register-levilain-enslaved",
     "1730-07-17-birth-jak",
     "1744-06-list-of-king-william-parish",
     "1857-11-06-inventory-henry-yarborough",

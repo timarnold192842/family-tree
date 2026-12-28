@@ -8976,7 +8976,7 @@
  },
  {
   "key": "ᐫ",
-  "name": "Annie Elizabeth Miller, Our Family Circle (1931), pages 155, 156 and 201",
+  "name": "Annie Elizabeth Miller, Our Family Circle (1931), pages 153, 155, 156 and 201",
   "kind": "source",
   "publisher": "Internet Archive",
   "date": "1931",
@@ -8989,7 +8989,8 @@
    "Their second child, Sarah Judith, was born on August 2, 1809.",
    "Thirza died on December 3, 1811, aged 24. He married Matilda Rebecca Jaudon in 1813.",
    "Benjamin Jaudon, 1795 to 1870, married Sarah Thirza Polhill on May 18, 1826.",
-   "A late family history. It cites no records for these lines."
+   "A late family history. It cites no records for these lines.",
+   "Rev. Thomas Polhill married Rachel Patton on June 13, 1782. Their son Thomas was born in Savannah on March 17, 1783, and she died on March 29. He married three times in all."
   ],
   "people": [
    "h94",
@@ -12731,6 +12732,269 @@
    "43"
   ],
   "url": "https://geneteka.genealodzy.pl/",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔚ",
+  "name": "1850 U.S. census, Abbeville District, South Carolina, dwelling 165. National Archives",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1850",
+  "viewed": "December 28, 2026",
+  "doc": "1850-census-abbeville-james-yarborough",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k204"
+  ],
+  "url": "https://archive.org/details/populationschedu0848unix/page/n25",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔛ",
+  "name": "Carl Hermann Richter, Die Herrschaft Mühltroff und ihre Besitzer, Leipzig, 1857, pages 148 to 152 (in German)",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1523",
+  "viewed": "December 28, 2026",
+  "doc": "1523-03-ruling-muehltroff-millers",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "24576"
+  ],
+  "url": "https://archive.org/details/bub_gb_QHwAAAAAcAAJ_2/page/n166",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔜ",
+  "name": "1880 U.S. census, Independence, Washington County, Texas, enumeration district 151, page 3, dwelling 27. National Archives",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1880",
+  "viewed": "December 28, 2026",
+  "doc": "1880-06-01-census-independence-luther",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h46",
+   "h47",
+   "h23"
+  ],
+  "url": "https://archive.org/details/10thcensus1332unit/page/n215",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔝ",
+  "name": "1850 U.S. census, Warren, Bristol County, Rhode Island, dwelling 279, family 406; 1860 U.S. census, Warren, dwelling 372. National Archives",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1850",
+  "viewed": "December 28, 2026",
+  "doc": "1850-07-31-census-warren-luther",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h92",
+   "h46"
+  ],
+  "url": "https://archive.org/details/populationschedu0841unix/page/n182",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔞ",
+  "name": "David Benedict, A General History of the Baptist Denomination in America, volume 2 (Boston, 1813), pages 172 and 183 to 185",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1813",
+  "viewed": "December 28, 2026",
+  "doc": "1813-benedict-baptists-polhill",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h380",
+   "h760",
+   "h761"
+  ],
+  "url": "https://archive.org/details/generalhistoryof02bene",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔟ",
+  "name": "The Colonial Records of the State of Georgia, volume 21 (Atlanta, 1910), pages 93 and 94",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1736",
+  "viewed": "December 28, 2026",
+  "doc": "1736-02-12-letter-nathaniel-polhill",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h1520",
+   "h760"
+  ],
+  "url": "https://archive.org/details/colonial-records-georgia_1735-1737_21",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔠ",
+  "name": "The Colonial Records of the State of Georgia, volume 8 (Atlanta, 1907), page 446",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1760",
+  "viewed": "December 28, 2026",
+  "doc": "1760-12-02-petition-nathaniel-polhill",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h760",
+   "h1520"
+  ],
+  "url": "https://archive.org/details/colonial-records-georgia_1759-1762_8",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔡ",
+  "name": "The Colonial Records of the State of Georgia, volume 4 (Atlanta, 1906), page 19, note; and the Journal of John Wesley, volume 1, page 55",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1737",
+  "viewed": "December 28, 2026",
+  "doc": "1737-09-01-wesley-polhill-burial",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h1520"
+  ],
+  "url": "https://archive.org/details/colonial-records-georgia_1737-1740_4",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔢ",
+  "name": "R. A. Brock, Documents, Chiefly Unpublished, Relating to the Huguenot Emigration to Virginia (Richmond, 1886), pages 79, 102, 106 and 108 to 111",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1725",
+  "viewed": "December 28, 2026",
+  "doc": "1725-1754-register-dupuy-enslaved",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h1452",
+   "h726"
+  ],
+  "url": "https://archive.org/details/documentschief00socigoog",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔣ",
+  "name": "R. A. Brock, Documents, Chiefly Unpublished, Relating to the Huguenot Emigration to Virginia (Richmond, 1886), pages 80, 82, 85, 89 to 91, 93, 96, 99 and 103",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1727",
+  "viewed": "December 28, 2026",
+  "doc": "1727-1742-register-levilain-enslaved",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h1454"
+  ],
+  "url": "https://archive.org/details/documentschief00socigoog",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔤ",
+  "name": "Jesse H. Campbell, Georgia Baptists: Historical and Biographical (1874), page 184: Thomas Polhill",
+  "kind": "source",
+  "publisher": "Internet Archive",
+  "date": "1874",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Born in Chatham County, Georgia, January 12, 1760; died in Burke County, November 24, 1814.",
+   "In 1789 the preaching of a Black man brought him to religion. The book doesn't give the man's name.",
+   "Baptized at Black Swamp by his stepfather, Alexander Scott; ordained on his own plantation, December 9, 1805.",
+   "His father embarked for England to be ordained, and the ship was lost in a whirlwind in Charleston harbor.",
+   "Two wives. Sons James, John G. and Joseph are named. A son Thomas isn't."
+  ],
+  "people": [
+   "h380",
+   "h760"
+  ],
+  "url": "https://archive.org/search?query=campbell+georgia+baptists+historical+biographical",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔥ",
+  "name": "The Colonial Records of the State of Georgia, volumes 2, 8 and 9: the Polhills",
+  "kind": "source",
+  "publisher": "Internet Archive",
+  "date": "1733 to 1766",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "November 21, 1733: grant of 150 acres to \"Nathaniel Polhill of Southwark Upholsterer\" (volume 2, page 47).",
+   "July 1735: leave for Nathaniel Polhill to stay six months longer in England (volume 2, page 109). In August 1735 he was on board ship for Savannah (volume 29, page 80).",
+   "1738: \"Grace Redford the Widow of Nath. Polhill\" (volume 2, page 250).",
+   "January 6, 1761: Nathaniel Polhill has a wife, four children and \"twelve Slaves\" (volume 8, page 455).",
+   "August 1761: Hannah Polhill, widow. Land that had been granted to her late husband goes to her for life, then to Nathaniel, her eldest son (volume 8, pages 549 and 550).",
+   "June 1766: Hannah Polhill, widow, has four children and \"seventeen Negroes\" (volume 9, page 514)."
+  ],
+  "people": [
+   "h760",
+   "h761",
+   "h1520",
+   "h1521"
+  ],
+  "url": "https://archive.org/details/colonial-records-georgia_1970_2",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔦ",
+  "name": "James N. Arnold, Vital Record of Rhode Island, volume 6, Warren, page 29: marriages, Luther",
+  "kind": "source",
+  "publisher": "Internet Archive",
+  "date": "1839",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Joseph H. Luther and Catherine Barton were married at Warren on November 3, 1839.",
+   "Printed in 1894 from the town records."
+  ],
+  "people": [
+   "h92",
+   "h93"
+  ],
+  "url": "https://archive.org/search?query=arnold+vital+record+of+rhode+island+bristol+county",
   "note": "",
   "covers": []
  }

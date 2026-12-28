@@ -25,8 +25,8 @@ Jobs that need Tim's sign-in stay in `ancestry-research-instructions.md`.
 - [x] **Q7. Crop the 1910 Smith census again** so that Lee, the youngest, is in the picture. Full scan: `research/helen-smith-round1/h10_1910_census_brown-tx_ancestry.jpg`.
 - [x] **Q8. (Yes, about 1898, to Edward Kraft. The 1900 and 1910 censuses.) Did Caroline Rezek Draves (37) marry again?** Her 1914 certificate says Caroline Kraft, married. Look for a Kraft marriage in Bay County, 1895 to 1914.
 - [x] **Q9. Crop the 1868 Crow receipts again** to show the Griffin signatures. Scans in `research/bartow-round3/01-william-crow-returns-m/`.
-- [ ] **Q10. Anthony Trabue's sons.** An old list dated about 1714 gives him three already, so was John James (h362) born before 1714 and not in 1722?
-- [ ] **Q11. The Mühltroff settlement of 1523** as background for Jobst Undeutsch: millers owed 14 days on new buildings, with food. Pages in `research/runs/2026-12-26-proven-links/undeutsch/`. Needs a second reading and an English version first. It does not name Wallengrün as a party.
+- [x] **Q10. (Done December 28: the tax lists fit about 1722 better. Not settled.) Anthony Trabue's sons.** An old list dated about 1714 gives him three already, so was John James (h362) born before 1714 and not in 1722?
+- [x] **Q11. (Done December 28: read in full, with an English version and a story, 1523. Page 148, the start of the ruling of 1499, is still to fetch.) The Mühltroff settlement of 1523** as background for Jobst Undeutsch: millers owed 14 days on new buildings, with food. Pages in `research/runs/2026-12-26-proven-links/undeutsch/`. Needs a second reading and an English version first. It does not name Wallengrün as a party.
 
 ## From the keystone run
 
@@ -51,7 +51,7 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - [x] **Q30. (Done: no earlier generation.) The Griggs before St Dennis.** St Austell registers in print, and the Osborne and Law marriage licence of July 27, 1721.
 - Every hour: Q12, Sweden. If the images come back, it goes to the front.
 - [ ] **Q31. Mühltroff no. 061, scans 130 to 170,** for Christoph Hadlich, and Borna's court books, about 1606 to 1630, for Christoph Undeutsch, town judge. His heirs may name his father.
-- [ ] **Q32. The census name indexes** (`soundex1880..` to `soundex1920..` on the Internet Archive) for every southern and Michigan family still missing a census.
+- [ ] **Q32. (Southern families running December 28.) The census name indexes** (`soundex1880..` to `soundex1920..` on the Internet Archive) for every southern and Michigan family still missing a census.
 - [x] **Q33. (Done: Homer not found in Bartow.) The rest of Bartow County, 1910,** for Homer Lee, 11, and Albert, about 1. Wolf Pen and Pine Log are read.
 
 ## Round three, December 27, afternoon (run `2026-12-27-near-links`), most ancestors first

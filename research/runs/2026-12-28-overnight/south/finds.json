@@ -81,5 +81,67 @@
   "rival": "none known",
   "grade_suggested": "",
   "why": "Shows him in Dade County by 1843. Names no parent."
+ },
+ {
+  "child": "Angeline and Elizabeth Yarborough (granddaughters of k204)",
+  "parent": "James Madison Yarborough",
+  "role": "father",
+  "dates": "born about 1816, living 1860",
+  "place": "Abbeville District, South Carolina",
+  "source": "1850 U.S. census, Abbeville District, South Carolina, dwelling 165",
+  "url": "https://archive.org/details/populationschedu0848unix/page/n25",
+  "image": "1850-abbeville-sc-census-james-m-yarborough-angelina.jpg",
+  "crop": "1850-abbeville-sc-census-james-m-yarborough-angelina-crop.jpg",
+  "words": "James M Yarborough 34 Miller; Mary A 22; Elizabeth 13 or 15; Angelina 11",
+  "translation": "",
+  "matches": [
+   "his name and middle initial",
+   "both girls named in Henry's will of 1852",
+   "J. M. Yarbrough with two girls under 5 in 1840, same district",
+   "Henry lived in the same district in 1830 and 1840"
+  ],
+  "rival": "none seen",
+  "grade_suggested": "probable",
+  "why": "The 1850 census gives no relationships. The will names the father and both girls."
+ },
+ {
+  "child": "k48",
+  "parent": "Bell Hughes",
+  "role": "mother",
+  "dates": "born about 1828",
+  "place": "Pickens District, South Carolina",
+  "source": "1860 U.S. census, Pickens District, South Carolina, dwelling 431",
+  "url": "https://archive.org/details/populationschedu1225unix/page/n58",
+  "image": "1860-pickens-sc-census-john-lee-bell-hughes.jpg",
+  "crop": "1860-pickens-sc-census-john-lee-bell-hughes-crop.jpg",
+  "words": "Bell Hughes 32; Margarett 5; John Lee, under one year. Next door: John Lee 50, Farm Laborer",
+  "translation": "",
+  "matches": [
+   "name John Lee",
+   "district and state of the gravestone listing"
+  ],
+  "rival": "Any other John Lee; our John's records say June 1861, 1855 and about 1857",
+  "grade_suggested": "unresolved",
+  "why": "Nothing ties this baby to Georgia. Not for the tree."
+ },
+ {
+  "child": "k202",
+  "parent": "William Crow",
+  "role": "father",
+  "dates": "born about 1780 to 1790",
+  "place": "Habersham County, Georgia",
+  "source": "1830 U.S. census, Habersham County, Georgia, sheet 57",
+  "url": "https://archive.org/details/populationsc18300018unit/page/n113",
+  "image": "1830-habersham-ga-census-william-crow-andrew-countryman.jpg",
+  "crop": "1830-habersham-ga-census-william-crow-andrew-countryman-crop.jpg",
+  "words": "None. A man of 20 to 30 in his house isn't named.",
+  "translation": "",
+  "matches": [
+   "four lines from Andrew Countryman",
+   "same county and year as Peter's marriage to Nancy Countryman"
+  ],
+  "rival": "James Crow of Rabun County, 1830, and Habersham County, 1840",
+  "grade_suggested": "unresolved",
+  "why": "Place and age only."
  }
 ]
