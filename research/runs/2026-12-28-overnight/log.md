@@ -32,3 +32,6 @@
 - 00:39 Swedish farms and maps on the site (apply15). Frankfurt address books read by me and applied (apply16). **For Tim: Feldbergstrasse 29 had Jewish tenants until 1941; the Fischers are there from the 1943 book.** Build and claim check next.
 - 00:45 Prussia reported. Peter Zoellmann (84) from unresolved to possible, on an index (apply18). 16 fixes from claims-4 (apply17). Final build; test running.
 - 00:46 Sent a helper to Elizabeth's lines (elizabeth/): Luther, Jaudon, Polhill, Bagby. Still out: south/, saxony/.
+- 00:52 Committed 75fb63d. Peter Zoellmann (84) put back to unresolved: an index alone, no page and no second reading, doesn't pass our own check (apply19). The note keeps the find.
+- 01:53 Southern helper finished. **Found: James M. Yarborough, miller, with Elizabeth and Angelina, Abbeville, 1850,** the family in Henry's will. I read the rows for him, William Crow (1830), James Crow (1840) and the baby John Lee (1860). No new parent. apply20 is written, to run after the current test. The baby John Lee stays in the notes only.
+- 01:56 Two more helpers sent: `soundex/` (Q32, southern families) and `1523/` (Q11, the settlement at Mühltroff, from scans we hold). Still out: saxony/, elizabeth/.
