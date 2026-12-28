@@ -11167,7 +11167,7 @@
   "date": "1873-03-03",
   "title": "Michael Zoellmann and Andres, 16",
   "kind": "Passenger list",
-  "text": "The bark Marco Polo reached New York from Bremen on March 3, 1873. Michael Zoellmann, 47, a laborer, was in steerage with Andres, 16. No wife or daughters are with them. By the family tree, Florentine left Hamburg that August.",
+  "text": "The bark Marco Polo reached New York from Bremen on March 1, 1873. This is her passenger list, dated March 3. Michael Zoellmann, 47, a laborer, was in steerage with Andres, 16. No wife or daughters are with them. By the family tree, Florentine left Hamburg that August.",
   "people": [
    42
   ],
@@ -12612,5 +12612,230 @@
   "original": "[The line for this couple:] 4-24 LUTHER Joseph H., and Catherine Barton; m. by Rev. John C. Welch, Nov. 3, 1839.",
   "english": "",
   "unsure": "The page doesn't give anybody's age or parents, or say if either had been married before. This is a printed list made from the town's books."
+ },
+ {
+  "file": "1860-census-st-clair-james-f-countryman.jpg",
+  "date": "1860",
+  "title": "James F. Countryman and his neighbor John T.",
+  "kind": "Census",
+  "text": "James F. Countryman, 58, and John T. Countryman, 29, were next-door neighbors in St. Clair County, Alabama. John was probably James's son. He had a wife, Mahala, and three small children, so he isn't the John F. who married Margaret Crow in Georgia. James F. is probably the man of that name who was near Andrew Countryman in Habersham County, Georgia, in 1830. Could he be our John's father? If he already had a John, almost the same age, that isn't likely.",
+  "people": [
+   "k100"
+  ],
+  "place": "St. Clair County, Alabama",
+  "source": "1860 U.S. census, St. Clair County, Alabama, dwellings 175 and 176. National Archives",
+  "url": "https://archive.org/details/populationschedu023unit/page/n123",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "James F.",
+    "note": "58, farmer, born in South Carolina.",
+    "x": 0.017,
+    "y": 0.0208,
+    "w": 0.7898,
+    "h": 0.125
+   },
+   {
+    "label": "John T.",
+    "note": "29, farmer, born in Georgia, with Mahala, 24.",
+    "x": 0.017,
+    "y": 0.4653,
+    "w": 0.7898,
+    "h": 0.2292
+   }
+  ],
+  "original": "175 | 173 | James F. Countryman | 58 | M | Farmer | 335 | South Carolina\nNacissa \" | 52 | F | Housewife | \"\nMartha \" | 18 | F | Housekeeper | Alabama\nHenry \" | 14 | M | \"\n176 | 174 | John T. Countryman | 29 | M | Farmer | 100 | Georgia\nMahala \" | 24 | F | Housewife | Alabama\nJohn T. \" | 4 | M | \"\nMartha \" | 2 | F | \"\nSarah P. \" | 11/12 | F | \"",
+  "english": "",
+  "unsure": "The 1860 census doesn't say how people were related. We first read John's initial as F. Enlarged, it's a T."
+ },
+ {
+  "file": "1860-census-independence-massey-countryman.jpg",
+  "date": "1860",
+  "title": "Old neighbors in Arkansas",
+  "kind": "Census",
+  "text": "Anderson Massey had lived next door to Andrew Countryman in Georgia in 1830 and again in 1840. In 1860 an Anderson Massey, very probably the same man, was in Independence County, Arkansas, with Margaret, probably his wife. A. W. Countryman was 31 houses away on the census taker's round, with Jane, probably his wife, and seven children, all born in Georgia. He was very probably the Andrew W. Countryman whose estate was settled in 1880.",
+  "people": [
+   "k100"
+  ],
+  "place": "Pleasant Plains, Independence County, Arkansas",
+  "source": "1860 U.S. census, Independence County, Arkansas, post office Pleasant Plains, dwellings 1670 and 1701. National Archives",
+  "url": "https://archive.org/details/populationschedu043unit/page/n253",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "A. W. Countryman",
+    "note": "42 or 45, farmer, born in South Carolina.",
+    "x": 0.0185,
+    "y": 0.0257,
+    "w": 0.7963,
+    "h": 0.0772
+   },
+   {
+    "label": "Anderson Massey",
+    "note": "60, farmer, born in South Carolina, with Margaret.",
+    "x": 0.0244,
+    "y": 0.8529,
+    "w": 0.9634,
+    "h": 0.1391
+   }
+  ],
+  "original": "1701 | 1690 | A W Countryman | 42 [or 45] | m | Farmer | 1200 | 350 | S. Carolina\nJane Countryman | 38 | f | Ala.\nJohn | 16 | m | Farmer | Georgia\nMartha | 14 | f | Georgia\nIndependence [?] | 12 | m | Georgia\n[Next page] Mary J | 10 | f | Georgia\nMelvis [?] | 8 | f | Georgia\nWilliam | 6 | m | Georgia\nSamuel | 2 | m | Georgia\n\n1670 | 1659 | Anderson Massey | 60 | m | Farmer | 80 | 600 | S Carolina\nMargaret Massey | 56 [or 50] | f | S. Carolina",
+  "english": "",
+  "unsure": "The 1860 census doesn't say how people were related. The faint first names are read with doubt."
+ },
+ {
+  "file": "1853-06-new-york-herald-celle-harburg.jpg",
+  "date": "1853",
+  "title": "Thirty-nine days, and thirty-five",
+  "kind": "Newspaper",
+  "text": "The New York papers printed lists of the ships that came in. On June 14, 1853 the Herald had the bark Celle, Captain Pay, 39 days from Hamburg with 181 passengers. John G. Arnold and the Gerhäusers were on board. On June 23 it had the Harburg, 35 days out with 188 passengers, and the Zills were among them. A week before that, another ship had met the Harburg at sea and passed on her position: about 190 miles off Cape Cod.",
+  "people": [
+   "32",
+   "70",
+   "71",
+   "66",
+   "67"
+  ],
+  "place": "New York",
+  "source": "New York Herald, June 14, 22 and 23, 1853, page 8",
+  "url": "https://www.loc.gov/resource/sn83030313/1853-06-14/ed-1/?sp=8",
+  "licence": "Public domain. Library of Congress, Chronicling America.",
+  "regions": [],
+  "original": "[June 14, page 8:] Bark Celle (Han), Pay, Hamburg, 39 days, with 181 passengers, to Winterhoff, Piper & Karck.\n[June 23, page 8:] Bark Harburg (Han), Meyer, Harburg, 35 days, with 188 passengers, to Winterhoff, Piper & Karet.\n[June 22, page 8:] Ship Republic (Brem), Wenke, Bremen, 30 days, with 298 passengers, to Henschen & Kunhart. June 4, lat 44 50, lon 40 24, spoke Brem bark Diamant, from Hamburg for New York; 16th, lat 40 40, lon 66 35, spoke Han bark Harburg, from Harburg for New York; 17th, lat 40 41, lon 67 10, spoke Ham bark Theresa, hence for Hamburg; same date, lat 40 44, lon 67 40, spoke Brem bark Coriolan, hence for Bremen.",
+  "english": "",
+  "unsure": "The county history of 1905 says the ship was on the ocean for nine weeks. The papers were printed at the time. The Herald has the Celle coming from Hamburg. The Tribune of the same day also says 39 days, and has Harburg, as the passenger list does. \"Spoke\" means the two ships passed close enough to trade news. Some of the small figures are worn, and the Tribune's longitude for the Harburg is hard to read."
+ },
+ {
+  "file": "1873-03-marco-polo-103-days.jpg",
+  "date": "1873",
+  "title": "Eine schreckliche Fahrt",
+  "kind": "Newspaper",
+  "text": "The bark Marco Polo left Bremen on November 19, 1872 and reached New York on March 1, 1873. Gales drove her far to the south, and she put in at Fayal, in the Azores, for food and water. It was 43 more days from there. Twenty-nine of the passengers died on the way, seven adults and 22 children, and two babies were born. A Michael Zoellmann, very probably ours, was on that ship. The list makes him 47, and ours was a month or so short of that. Andres, 16, is next to him. A German paper in Ohio called it \"a terrible voyage.\"",
+  "people": [
+   "42"
+  ],
+  "place": "New York",
+  "source": "New York Herald, March 2, 1873, page 13; Der Westbote, Columbus, Ohio, March 13, 1873, page 4",
+  "url": "https://www.loc.gov/resource/sn83030313/1873-03-02/ed-1/?sp=13",
+  "licence": "Public domain. Library of Congress, Chronicling America.",
+  "regions": [],
+  "original": "[New York Herald, March 2, 1873:] Bark Marco Polo (Ger), Minssen, Bremen Nov 19, via Fayal 43 days, with mdse and 364 passengers to H Koop & Co. First part made the northern passage, and experienced strong W and NW gales; thence was driven south as far as lat 34, and had a succession of SW and NW gales; had 2 births and 29 deaths among the passengers (7 adults and 22 children); was 11 days west of Bermuda. The M C [so printed] put into Fayal for provisions and water.\n\n[Der Westbote, March 13, 1873:] Eine schreckliche Fahrt hatten die Auswanderer zu bestehen, welche sich der Bremer Barke „Marco Polo“ anvertraut hatten. Dieses Fahrzeug ging bereits am 19. November von Bremen ab, wurde aber gegen Süden bis nach Fayal getrieben und langte erst am 1. März, also nach einer Reise von 103 Tagen, in New York, an. Unterwegs starben 29 Passagiere, darunter 7 Erwachsene. Zwei Kinder wurden geboren.",
+  "english": "[Der Westbote:] The emigrants who had trusted themselves to the Bremen bark \"Marco Polo\" had a terrible voyage to get through. This vessel left Bremen as early as November 19, but was driven south as far as Fayal, and only reached New York on March 1, that is, after a voyage of 103 days. On the way 29 passengers died, 7 of them adults. Two children were born.",
+  "unsure": "Neither paper says what they died of. The passenger list was sworn on March 3, two days after she came in."
+ },
+ {
+  "file": "1943-12-17-liberty-home-william-undeutsch.jpg",
+  "date": "1943",
+  "title": "Vice president of the Liberty Home",
+  "kind": "Newspaper",
+  "text": "By December 17, 1943 the Liberty Home association in Hamilton, Ohio, had elected William Undeutsch its vice president. It was at Seventh and Walnut streets. The members voted money to the Salvation Army and the Victory Canteen, and voted to buy $300 in war bonds. This was very probably Wilhelm, who was 43. His son William had just turned 18.",
+  "people": [
+   "12"
+  ],
+  "place": "Hamilton, Ohio",
+  "source": "The Butler County Press, Hamilton, Ohio, December 17, 1943, page 3",
+  "url": "https://www.loc.gov/resource/sn83045012/1943-12-17/ed-1/?sp=3",
+  "licence": "Library of Congress, Chronicling America. No known copyright.",
+  "regions": [],
+  "original": "OFFICERS ELECTED AT LIBERTY HOME\nOfficers for the Liberty Home association, Seventh and Walnut streets, were elected by acclamation as follows: President, Joe Lang; vice-president, William Undeutsch; recording secretary, F. E. Just; financial secretary, Gerhard Holstein; treasurer, Franz Klaber; trustee for three years, Phillip Burkhardt; two years, Bill Pisky; one year, Andy Schuber.\nThe organization voted monetary gifts to the Salvation Army and the Victory Canteen, and also voted to purchase $300 worth of war bonds. Mr. and Mrs. F. E. Just were appointed to arrange for the dedication of an Honor roll at the Liberty Home.\nA social hour followed the meeting, and refreshments were served.",
+  "english": "",
+  "unsure": "The notice gives no age. It doesn't say what kind of club this was."
+ },
+ {
+  "file": "1846-05-27-sheriff-sale-james-m-yarbrough.jpg",
+  "date": "1846",
+  "title": "A sideboard, a table and a cupboard",
+  "kind": "Newspaper",
+  "text": "In June 1846 the sheriff of Abbeville District was going to sell James M. Yarbrough's sideboard, table and cupboard for a debt to R. B. Smith. He was probably the husband of Henry Yarbrough's daughter Mary. Six years later Henry's will said that son-in-law, James Madison Yarborough, was to have no further part in the estate. The same list has six people for sale, held by three other men. It calls them only \"1 Negro,\" \"4 Negroes\" and \"1 Negro.\"",
+  "people": [
+   "k204"
+  ],
+  "place": "Abbeville, South Carolina",
+  "source": "The Banner, Abbeville, South Carolina, May 27, 1846, page 4",
+  "url": "https://www.loc.gov/resource/sn85026944/1846-05-27/ed-1/?sp=4",
+  "licence": "Public domain. Library of Congress, Chronicling America.",
+  "regions": [
+   {
+    "label": "James M. Yarbrough",
+    "note": "His furniture, to be sold at his house on June 2.",
+    "x": 0.0135,
+    "y": 0.8131,
+    "w": 0.9595,
+    "h": 0.1111
+   }
+  ],
+  "original": "JUNE.\nBy virtue of sundry Writs of Fieri Facias to me directed, will be sold, at Abbeville Court House, on the first Monday in June next, the following property.—\n100 Acres of land more or less, levied on as the property of Wm Campbell, ads Wm Romans.\n170 Acres of land more or less, bounded by Nath McCants and others, levied on as the property of John M Golding, ads F G Thomas.\n120 Acres of Land, more or less, levied on as the property of Jno Douglass ads A R Ramey.\n1 Lot in Greenwood, containing two acres more or less, bounded by J H Giles and others, levied on as the property of Wm Lewis, ads Whitlock Sullivan & Waller & others.\n1 Negro, levied on as the property of Sanders Williamson ads William C Hill, by next friend.\n4 Negroes levied on as the property of Jonathan W Cheatham, ads Stanmore Brooks and others.\n1 Negro levied on as the property of Hugh Robertson, ads Richard Watson bearer.\n1 Pony, levied on as the property of Davis Barksdale ads the state.\n1 pair Saddle Bags, 1 lot Jugs, Bottles, Decanters and Flasks, one Fiddle, one steel Trap, one Finger Ring, one Breast Pin, &c &c, sold as the property of Wm L Richardson ads the state.\nAt the residence of James M Yarbrough, on Tuesday the 2d day of June next, 1 Sideboard, 1 Table and 1 Cupboard, levied on as the property of James M Yarbrough, ads R B Smith.\nTerms Cash. J. RAMEY, Sheriff. May 11, 1846",
+  "english": "",
+  "unsure": "The notice names no wife. \"Ads\" is short for a Latin phrase, at the suit of."
+ },
+ {
+  "file": "1880-census-van-buren-john-countryman.jpg",
+  "date": "1880",
+  "title": "A weak lead: a John Countryman in Arkansas",
+  "kind": "Census",
+  "text": "A John Countryman, 43, born in Georgia, was farming in Van Buren County, Arkansas, in June 1880, with a wife, Allis, 24, four small children and his mother, Mary P., 75, a widow. Could he be Margaret's missing husband, John F.? Probably not. His middle initial looks more like an H than an F, he's about four years too young, and nobody we know of fits his mother well. We keep the page because we have nothing better.",
+  "people": [
+   "k100"
+  ],
+  "place": "Griggs Township, Van Buren County, Arkansas",
+  "source": "1880 U.S. census, Griggs Township, Van Buren County, Arkansas, dwelling 422. National Archives",
+  "url": "https://archive.org/details/10thcensus0058unit/page/n437",
+  "licence": "U.S. census. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "John H. or F.",
+    "note": "43, farmer, born in Georgia.",
+    "x": 0.0054,
+    "y": 0.0282,
+    "w": 0.9892,
+    "h": 0.1408
+   },
+   {
+    "label": "Mary P.",
+    "note": "75, mother, a widow, born in South Carolina.",
+    "x": 0.0538,
+    "y": 0.8239,
+    "w": 0.9409,
+    "h": 0.1338
+   }
+  ],
+  "original": "Dwelling 422, family 422\nCountryman John H [or F] | w | m | 43 | [married] | Farmer | Georgia | Georgia | S C\n—— Allis | w | f | 24 | Wife | [married] | Keeping house | Georgia | Tenn | Tenn\n—— John H | w | m | 9 | Son | Georgia | GA | GA\n—— Lewis H | w | m | 4 | Son | Arkansas | GA | GA\n—— Leve [?] O | w | f | 1 | Daughter | Arkansas | GA | GA\n—— Mary E | w | f | 2/12, Mar | Daughter | Arkansas | GA | GA\n—— Mary P | w | f | 75 | Mother | [widowed] | At home | S Carolina | S C | S C",
+  "english": "",
+  "unsure": "We first read his initial as F. A second reader, who didn't know what we hoped for, read H. Of the two cards made later to index this family, one looks like H and the other like F."
+ },
+ {
+  "file": "1873-03-03-marco-polo-list-died-on-the-voyage.jpg",
+  "date": "1873",
+  "title": "Died on the voyage",
+  "kind": "Passenger list",
+  "text": "The passenger list of the Marco Polo has a column headed \"Died on the voyage,\" and it's filled in 29 times. Just after Michael Zoellmann and Andres come Wilhelm and Catharine Preuss with Paul, 6, and Maria, nine months old. Maria died on November 19, the day the papers say the ship left Bremen. In all, 362 people sailed, two babies were born and 29 people died, so 335 came ashore. Most of the dead were small children. No cause is given for anyone.",
+  "people": [
+   "42"
+  ],
+  "place": "New York",
+  "source": "Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157. National Archives microfilm M237, reel 372",
+  "url": "https://archive.org/details/passengerlistsof0372unit/page/n87",
+  "licence": "Passenger list. Public record. Film of the National Archives, on the Internet Archive.",
+  "regions": [
+   {
+    "label": "Michael and Andres",
+    "note": "47 and 16.",
+    "x": 0.0105,
+    "y": 0.133,
+    "w": 0.4421,
+    "h": 0.117
+   },
+   {
+    "label": "Maria Preuss",
+    "note": "Nine months old. \"Died Nov. 19.\"",
+    "x": 0.0105,
+    "y": 0.4202,
+    "w": 0.8526,
+    "h": 0.0691
+   }
+  ],
+  "original": "176 Anton Schaps [?] | 31 | m | labourer | Germany | U. S. of Am | steerage\n177 Anton Reich [?] | 36 | m | do\n178 Michael Zoellmann | 47 | m | labourer\n179 Andres do | 16 | m\n180 Wilhelm Preuss | 34 | m | labourer\n181 Catharine do | 24 | f\n182 Paul \" | 6 | m\n183 Maria \" | — | 9 [months] | f | died Nov. 19\n184 Michael Chemansky [?] | 40 | m | labourer\n185 Franz Liedke | 16 | m | servant\n186 Michael Bock [?] | 63 | m | labourer\n187 Christine \" | 60 | f\n188 Christine \" | 22 | f\n189 Leonore Lewandowsky | 63 | f\n190 August Makowsky [?] | 27 | m | labourer\n191 Maria do | 20 | f\n192 Jacob Fuchs | 24 | m | tailor",
+  "english": "",
+  "unsure": "The newspapers count 7 adults and 22 children among the dead. By the ages on the list it's 6 people of 15 and up and 23 children of 7 and under. One of the six, a girl, may be 13, not 15. A clerk's pencil total at the end says 336 landed; he seems to have missed one baby."
  }
 ]

@@ -1,0 +1,91 @@
+[
+ {
+  "child": "k100 John F. Countryman (possibly this man)",
+  "parent": "Mary P. Countryman, 75, widowed, born S.C.",
+  "role": "mother, stated on the page for the man of 1880, not for k100",
+  "source": "1880 U.S. census, Griggs Township, Van Buren County, Arkansas, page 46, dwelling 422, lines 17 to 23",
+  "url": "https://archive.org/details/10thcensus0058unit/page/n437",
+  "image": "1880-van-buren-ar-census-john-f-countryman-and-mother-mary.jpg",
+  "crop": "1880-van-buren-ar-census-john-f-countryman-and-mother-mary-crop.jpg",
+  "words": "Countryman John F., 43, farmer, Georgia, father Georgia, mother S.C.; Allis, wife, 24; John H., 9, Georgia; Lewis H., 4; Leve (?) O., 1; Mary E., 2/12, Arkansas; Mary P., 75, Mother, widowed, S. Carolina",
+  "matches": [
+   "name and middle initial",
+   "born in Georgia",
+   "mother born in South Carolina",
+   "Margaret marked married with no husband there in 1880",
+   "1850 neighbors in nearby Independence County by 1860"
+  ],
+  "rival": "An unknown John F. born about 1837, another branch",
+  "grade_suggested": "possible (2) that he is k100; no new parent for k100",
+  "why": "No page ties him to Margaret or Cass County. Age is four years off, his father is down as born in Georgia, and Mary P. fits neither Polly nor deaf Mary well."
+ },
+ {
+  "child": "John F. Countryman, 29, husband of Mahala. NOT k100",
+  "parent": "James F. Countryman, 58, born S.C.",
+  "role": "probably father; the page gives no relationship",
+  "source": "1860 U.S. census, St. Clair County, Alabama, dwellings 175 and 176",
+  "url": "https://archive.org/details/populationschedu023unit/page/n123",
+  "image": "1860-st-clair-al-census-james-f-and-john-f-countryman.jpg",
+  "crop": "1860-st-clair-al-census-james-f-and-john-f-countryman-crop.jpg",
+  "words": "James F. Countryman 58 Farmer South Carolina; Nacissa 52; Martha 18; Henry 14. John F. Countryman 29 Farmer Georgia; Mahala 24; John F. 4; Martha 2; Sarah P. 11/12",
+  "matches": [
+   "James F. of Habersham 1830 and Alabama 1840",
+   "next door",
+   "age"
+  ],
+  "rival": "",
+  "grade_suggested": "none for the tree; removes James F. as a candidate father of k100",
+  "why": "Two John F. Countrymans born in Georgia about 1831 to 1833. This one had an Alabama family while k100 had one in Cass County."
+ },
+ {
+  "child": "(kin) Andrew W. Countryman",
+  "parent": "",
+  "role": "same man as Andrew the younger of Cass County, 1850",
+  "source": "1860 U.S. census, Independence County, Arkansas, Pleasant Plains post office, dwelling 1701",
+  "url": "https://archive.org/details/populationschedu043unit/page/n253",
+  "image": "1860-independence-ar-census-a-w-countryman.jpg",
+  "crop": "1860-independence-ar-census-a-w-countryman-crop.jpg",
+  "words": "A W Countryman, 42 or 45, S. Carolina; Jane 38 Ala; John 16; Martha 14; Independence (?) 12; Mary J. 10; Melvis (?) 8; William 6; Samuel 2; Georgia",
+  "matches": [
+   "wife Jane born in Alabama",
+   "John, Martha, Independence and Mary at the right ages"
+  ],
+  "rival": "",
+  "grade_suggested": "probable that he's the same man",
+  "why": "The whole household matches 1850. No link to k100 is stated."
+ },
+ {
+  "child": "(neighbors) Anderson and Margaret Massey",
+  "parent": "",
+  "role": "long-time neighbors of Andrew Countryman",
+  "source": "1860 U.S. census, Independence County, Arkansas, dwelling 1670",
+  "url": "https://archive.org/details/populationschedu043unit/page/n249",
+  "image": "1860-independence-ar-census-anderson-massey.jpg",
+  "crop": "1860-independence-ar-census-anderson-massey-crop.jpg",
+  "words": "Anderson Massey, 60, farmer, S. Carolina; Margaret, 50 or 56, S. Carolina; ... James D., 18",
+  "matches": [
+   "Anderson, Margaret and James D. at the right ages"
+  ],
+  "rival": "Abraham and Margaret Massey, same county, from North Carolina: not them",
+  "grade_suggested": "probable that they're the same people",
+  "why": "Shows the 1850 neighborhood moved to Arkansas."
+ },
+ {
+  "child": "k100? J. F. Countryman, about 54 in 1890 or 1892",
+  "parent": "",
+  "role": "lead only",
+  "source": "Countryman v. East Tennessee, Virginia & Georgia Railway, Supreme Court of Georgia, October 1, 1892, 16 Southeastern Reporter 84-85",
+  "url": "https://archive.org/details/southeasternrep05compgoog/page/n105",
+  "image": "1892-southeastern-reporter-p84-countryman-v-railroad.jpg",
+  "crop": "1892-southeastern-reporter-p85-countryman-crop.jpg",
+  "words": "He was about 54 years old, and had been wearing glasses 12 or 13 years.",
+  "matches": [
+   "initials",
+   "rough age",
+   "Floyd County is next to Bartow"
+  ],
+  "rival": "Any other J. F. Countryman",
+  "grade_suggested": "unresolved (1)",
+  "why": "No first name, wife or birthplace."
+ }
+]

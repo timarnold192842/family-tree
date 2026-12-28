@@ -50,8 +50,8 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - [x] **Q29. (Done: eight stories.) Stories, third batch.** What the settlers found at Frankenlust (from the 1852 and 1853 newsletters), how the Klan case ended, Mallie's 34 years at the Rebel Drive-In (22), the granddaughters go to law (23).
 - [x] **Q30. (Done: no earlier generation.) The Griggs before St Dennis.** St Austell registers in print, and the Osborne and Law marriage licence of July 27, 1721.
 - Every hour: Q12, Sweden. If the images come back, it goes to the front.
-- [ ] **Q31. Mühltroff no. 061, scans 130 to 170,** for Christoph Hadlich, and Borna's court books, about 1606 to 1630, for Christoph Undeutsch, town judge. His heirs may name his father.
-- [ ] **Q32. (Southern families running December 28.) The census name indexes** (`soundex1880..` to `soundex1920..` on the Internet Archive) for every southern and Michigan family still missing a census.
+- [x] **Q31. (Done December 28: no father named.) Mühltroff no. 061, scans 130 to 170,** for Christoph Hadlich, and Borna's court books, about 1606 to 1630, for Christoph Undeutsch, town judge. His heirs may name his father.
+- [ ] **Q32. (Countryman done December 28, 1880 to 1910, ten states: no John F. Homer Lee and John Lee are still open.) The census name indexes** (`soundex1880..` to `soundex1920..` on the Internet Archive) for every southern and Michigan family still missing a census.
 - [x] **Q33. (Done: Homer not found in Bartow.) The rest of Bartow County, 1910,** for Homer Lee, 11, and Albert, about 1. Wolf Pen and Pine Log are read.
 
 ## Round three, December 27, afternoon (run `2026-12-27-near-links`), most ancestors first
@@ -59,5 +59,13 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - [x] **Q34. (Done: 12 to 6 and 9 to 4 proven. 8 and 13 stay probable; Tim knows them, so don't search further.) Wilhelm Undeutsch and Susanna Boehm to William (12, 13 to 6),** and John and Alma Arnold to Norman (8, 9 to 4): 1930, 1940 and 1950 censuses. The National Archives' own open storage has 1940 and 1950.
 - [x] **Q35. (Done: not proved.) William Grigg to his parents (88, 89 to 44):** the Michigan name indexes.
 - [x] **Q36. (Done: no new parent.) Draves, Pomerening, Arndt, Zoellman and Kleinert** in the Michigan name indexes.
-- [ ] **Q37. Borna's court books,** with Q31.
-- [ ] **Q38. Barbara Bischoff (k7) and Klara (k15).** (Running, December 27.) Records only descendants can order, and Berlin address books.
+- [x] **Q37. (Done December 28: Borna 096 and 099 read whole.) Borna's court books,** with Q31.
+- [ ] **Q38. Barbara Bischoff (k7) and Klara (k15).** (December 28: address books of 1938 to 1943 read. Now waits for Tim and Sharon: `runs/2026-12-28-overnight/bischoff/plan.md`.) Records only descendants can order, and Berlin address books.
+
+## From the overnight run, December 28
+
+- [ ] **Q39. Homer Lee (k24), 11 in 1910:** the rest of the Alabama and all the Tennessee cards, L000. Films and pages read so far: `runs/2026-12-28-overnight/soundex/notes.md`.
+- [ ] **Q40. The ship of Florentine Zoellman (21) and Susanna (43),** from Hamburg, August or September 1873. With its name, the New York papers will give the voyage.
+- [ ] **Q41. Marietta papers, 1866 to 1919, and the Keowee Courier from 1849,** at the Library of Congress, for Lee, Posey, Crow and Countryman.
+- [ ] **Q42. Pastor Jobst Nagler of Ebersgrün:** if he was ordained at Wittenberg or Leipzig, the list may name his father, and so the father of Mayor Hans Nagler (49256).
+- [ ] **Q43. A Lorenz Hase, living in 1584, and his brother Franz,** in the Pausa books, for the parents of 12306.

@@ -81,9 +81,9 @@ In April 1840 Kunigunda died, at 45. George Leonhard died that July. John was 11
 
 Two of his sisters went to Frankenlust ahead of him. They were probably his half sisters, Katharina and Maria Maurer. The family tree has both of them dying there. In the spring of 1853, when he was 24, he followed.
 
-!map crossing|From Harburg to New York, nine weeks under sail. The route is our sketch. The ship's log hasn't been found.
+!map crossing|From Harburg to New York, 39 days under sail. The route is our sketch. The ship's log hasn't been found.
 
-He sailed from Harburg, across the river from Hamburg, on a wooden sailing ship called the *Celle*. The crossing took nine weeks.[^book] On June 13 the captain swore to his passenger list in New York, and there, on line 145, is our man.
+He sailed from Harburg, across the river from Hamburg, on a wooden sailing ship called the *Celle*. The crossing took 39 days, by the New York papers.[^celle39] A county history of 1905 says nine weeks, but it was written 52 years later.[^book] On June 13 the captain swore to his passenger list in New York, and there, on line 145, is our man.
 
 !1853-06-13-bark-celle-arnold-gerhaeuser-closeup|Georg Arnold|Line 145: Georg Arnold, 24.
 
@@ -95,7 +95,7 @@ Look thirty lines up the same sheet and there's another name.
 
 !1850-emigrant-ship-roll-call||Roll call on an emigrant ship in 1850. This one was leaving Liverpool, but the *Celle* would have been much like it.
 
-Ten days behind the *Celle* came another ship, the *Harburg*. On board were [[66|Friedrich]] and [[67|Anna Barbara Zill]] with four of their children. 
+About ten days behind the *Celle* came another ship, the *Harburg*. On board were [[66|Friedrich]] and [[67|Anna Barbara Zill]] with four of their children. 
 
 !1853-06-23-harburg-zill-family|Joh. Geo. Fr. Zill, 46|"Joh. Geo. Fr. Zill, 46." The clerk was running short of room, or patience.
 
@@ -108,6 +108,7 @@ Their daughter [[33|Anna]] wasn't listed with them, so she must have come anothe
 [^maurer]: The church book calls her Maurer and a widow. A [card](https://www.ancestry.com/search/collections/60913/records/11351864) calls her Blümlein, from Seitendorf. The Maurer children, born from 1819 to 1825, are in Kevin's Ancestry tree. We haven't seen their records.
 [^loehe]: [Löhe and the Michigan settlements](https://archiv.hdbg.de/auswanderung/docs/lutz_bio_e.pdf); [Frankenlust historical marker](https://historicalmarkerproject.com/markers/HM2JRW_back-to-HM2JRW.html).
 [^book]: [History of Bay County, Michigan](https://archive.org/details/historyofbaycoun00gans/page/680) (1905), pages 680 and 681.
+[^celle39]: New York Herald and New-York Daily Tribune, June 14, 1853, page 8. Library of Congress.
 [^celle]: Passenger lists from the U.S. National Archives, scanned by the Internet Archive: [the Celle](https://archive.org/details/passengerlistsoo0127unix/page/n360/mode/1up) and [the Harburg](https://archive.org/details/passengerlistsoo0128unix/page/n132/mode/1up).
 
 # The farm next door | 1852 to 1917

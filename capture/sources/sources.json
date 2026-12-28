@@ -13100,5 +13100,153 @@
   "url": "https://archive.org/details/vitalrecordofrho0006jame",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᔫ",
+  "name": "1860 U.S. census, St. Clair County, Alabama, dwellings 175 and 176. National Archives",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1860",
+  "viewed": "December 28, 2026",
+  "doc": "1860-census-st-clair-james-f-countryman",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k100"
+  ],
+  "url": "https://archive.org/details/populationschedu023unit/page/n123",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔬ",
+  "name": "1860 U.S. census, Independence County, Arkansas, post office Pleasant Plains, dwellings 1670 and 1701. National Archives",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1860",
+  "viewed": "December 28, 2026",
+  "doc": "1860-census-independence-massey-countryman",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k100"
+  ],
+  "url": "https://archive.org/details/populationschedu043unit/page/n253",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔭ",
+  "name": "New York Herald, June 14, 22 and 23, 1853, page 8",
+  "kind": "record",
+  "publisher": "Library of Congress, Chronicling America",
+  "date": "1853",
+  "viewed": "December 28, 2026",
+  "doc": "1853-06-new-york-herald-celle-harburg",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "32",
+   "70",
+   "71",
+   "66",
+   "67"
+  ],
+  "url": "https://www.loc.gov/resource/sn83030313/1853-06-14/ed-1/?sp=8",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔮ",
+  "name": "New York Herald, March 2, 1873, page 13; Der Westbote, Columbus, Ohio, March 13, 1873, page 4",
+  "kind": "record",
+  "publisher": "Library of Congress, Chronicling America",
+  "date": "1873",
+  "viewed": "December 28, 2026",
+  "doc": "1873-03-marco-polo-103-days",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "42"
+  ],
+  "url": "https://www.loc.gov/resource/sn83030313/1873-03-02/ed-1/?sp=13",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔯ",
+  "name": "The Butler County Press, Hamilton, Ohio, December 17, 1943, page 3",
+  "kind": "record",
+  "publisher": "Library of Congress, Chronicling America",
+  "date": "1943",
+  "viewed": "December 28, 2026",
+  "doc": "1943-12-17-liberty-home-william-undeutsch",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "12"
+  ],
+  "url": "https://www.loc.gov/resource/sn83045012/1943-12-17/ed-1/?sp=3",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔰ",
+  "name": "The Banner, Abbeville, South Carolina, May 27, 1846, page 4",
+  "kind": "record",
+  "publisher": "Library of Congress, Chronicling America",
+  "date": "1846",
+  "viewed": "December 28, 2026",
+  "doc": "1846-05-27-sheriff-sale-james-m-yarbrough",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k204"
+  ],
+  "url": "https://www.loc.gov/resource/sn85026944/1846-05-27/ed-1/?sp=4",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔱ",
+  "name": "1880 U.S. census, Griggs Township, Van Buren County, Arkansas, dwelling 422. National Archives",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1880",
+  "viewed": "December 28, 2026",
+  "doc": "1880-census-van-buren-john-countryman",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k100"
+  ],
+  "url": "https://archive.org/details/10thcensus0058unit/page/n437",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔲ",
+  "name": "Passenger list of the bark Marco Polo, New York, March 3, 1873, list 157. National Archives microfilm M237, reel 372",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1873",
+  "viewed": "December 28, 2026",
+  "doc": "1873-03-03-marco-polo-list-died-on-the-voyage",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "42"
+  ],
+  "url": "https://archive.org/details/passengerlistsof0372unit/page/n87",
+  "note": "",
+  "covers": []
  }
 ]

@@ -1,0 +1,257 @@
+[
+ {
+  "id": "42",
+  "person": "Michael Zoellmann (with Andres, 16)",
+  "date": "1873-03-02; 1873-03-03; 1873-03-04; 1873-03-13",
+  "paper": "New York Herald; New-York Tribune; Der Deutsche Correspondent, Baltimore; Der Westbote, Columbus, Ohio",
+  "page": "13; 2; 2; 4",
+  "url": [
+   "https://www.loc.gov/resource/sn83030313/1873-03-02/ed-1/?sp=13",
+   "https://www.loc.gov/resource/sn83030214/1873-03-03/ed-1/?sp=2",
+   "https://www.loc.gov/resource/sn83045081/1873-03-04/ed-1/?sp=2",
+   "https://www.loc.gov/resource/sn85025948/1873-03-13/ed-1/?sp=4"
+  ],
+  "image": [
+   "research/runs/2026-12-28-overnight/newspapers/1873-03-02-new-york-herald-p13.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1873-03-03-new-york-tribune-p2.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1873-03-04-deutsche-correspondent-baltimore-p2.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1873-03-13-westbote-columbus-p4.jpg"
+  ],
+  "crop": [
+   "research/runs/2026-12-28-overnight/newspapers/1873-03-02-new-york-herald-p13-bark-marco-polo.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1873-03-03-new-york-tribune-p2-bark-marco-polo.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1873-03-04-deutsche-correspondent-baltimore-p2-marco-polo.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1873-03-13-westbote-columbus-p4-schreckliche-fahrt.jpg"
+  ],
+  "text": "[Herald:] Bark Marco Polo (Ger), Minssen, Bremen Nov 19, via Fayal 43 days, with mdse and 364 passengers to H Koop & Co. First part made the northern passage, and experienced strong W and NW gales; thence was driven south as far as lat 34, and had a succession of SW and NW gales; had 2 births and 29 deaths among the passengers (7 adults and 22 children); was 11 days west of Bermuda. The M C [so printed] put into Fayal for provisions and water. [Tribune:] Bark Marco Polo (Ger.), Minssen, Bremen 103 days, via Fayal 43 days, with mdse. and pass. [Westbote:] Eine schreckliche Fahrt hatten die Auswanderer zu bestehen, welche sich der Bremer Barke \"Marco Polo\" anvertraut hatten. Dieses Fahrzeug ging bereits am 19. November von Bremen ab, wurde aber gegen Süden bis nach Fayal getrieben und langte erst am 1. März, also nach einer Reise von 103 Tagen, in New York, an. Unterwegs starben 29 Passagiere, darunter 7 Erwachsene. Zwei Kinder wurden geboren.",
+  "english": "The emigrants who had trusted themselves to the Bremen bark \"Marco Polo\" had a terrible voyage to get through. This vessel left Bremen as early as November 19, but was driven south as far as Fayal and only arrived in New York on March 1, that is, after a voyage of 103 days. On the way 29 passengers died, 7 of them adults. Two children were born.",
+  "matches": [
+   "ship name and type",
+   "port of Bremen",
+   "our passenger list for the bark Marco Polo is dated March 3, 1873, two days after the ship came in"
+  ],
+  "rival": "None for the ship. That the man on the list is our Michael is already graded in the tree.",
+  "adds": "New. He sailed November 19, 1872, and was at sea 103 days, over a winter. 29 passengers died, 22 of them children. The ship came in on March 1; March 3 is the date of the list."
+ },
+ {
+  "id": "32, 70, 71",
+  "person": "John G. Arnold and Andreas and Anna Gerhäuser",
+  "date": "1853-06-14",
+  "paper": "New York Herald; New-York Daily Tribune",
+  "page": "8; 8",
+  "url": [
+   "https://www.loc.gov/resource/sn83030313/1853-06-14/ed-1/?sp=8",
+   "https://www.loc.gov/resource/sn83030213/1853-06-14/ed-1/?sp=8"
+  ],
+  "image": [
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-14-new-york-herald-p8.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-14-new-york-tribune-p8.jpg"
+  ],
+  "crop": [
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-14-new-york-herald-p8-bark-celle.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-14-new-york-tribune-p8-bark-celle.jpg"
+  ],
+  "text": "[Herald:] Bark Celle (Han), Pay, Hamburg, 39 days, with 181 passengers, to Winterhoff, Piper & Karck. [Tribune:] Bark Cette, (Hano.) Pay, 39 ds. fm. Harburg, in ballast and 181 passengers, to Winterhoff, Piper & Rorck",
+  "matches": [
+   "ship name, Hanoverian bark",
+   "our passenger list was sworn June 13, 1853, the day before"
+  ],
+  "rival": "None",
+  "adds": "New: 39 days at sea, not nine weeks; captain Pay; 181 passengers. The Herald says Hamburg. The Tribune and our list say Harburg."
+ },
+ {
+  "id": "66, 67, 33",
+  "person": "Johann Georg Friedrich Zill and family",
+  "date": "1853-06-23; 1853-06-22",
+  "paper": "New York Herald (and New-York Daily Tribune, June 22)",
+  "page": "8; 8",
+  "url": [
+   "https://www.loc.gov/resource/sn83030313/1853-06-23/ed-1/?sp=8",
+   "https://www.loc.gov/resource/sn83030313/1853-06-22/ed-1/?sp=8",
+   "https://www.loc.gov/resource/sn83030213/1853-06-22/ed-1/?sp=8"
+  ],
+  "image": [
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-23-new-york-herald-p8.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-22-new-york-herald-p8.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-22-new-york-tribune-p8.jpg"
+  ],
+  "crop": [
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-23-new-york-herald-p8-bark-harburg.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-22-new-york-herald-p8-bark-harburg-spoken.jpg",
+   "research/runs/2026-12-28-overnight/newspapers/1853-06-22-new-york-tribune-p8-bark-harburg-spoken.jpg"
+  ],
+  "text": "[June 23:] Bark Harburg (Han), Meyer, Harburg, 35 days, with 188 passengers, to Winterhoff, Piper & Karet. [June 22, in the report of another ship:] Ship Republic (Brem), Wenke, Bremen, 30 days, with 298 passengers, to Henschen & Kunhart. June 4, lat 44 50, lon 40 24, spoke Brem bark Diamant, from Hamburg for New York; 16th, lat 40 40, lon 66 35, spoke Han bark Harburg, from Harburg for New York; 17th, lat 40 41, lon 67 10, spoke Ham bark Theresa, hence for Hamburg; same date, lat 40 44, lon 67 40, spoke Brem bark Coriolan, hence for Bremen.",
+  "matches": [
+   "ship name",
+   "Captain Meyer, as on our passenger list",
+   "list sworn June 23, 1853"
+  ],
+  "rival": "None",
+  "adds": "New: 35 days at sea, 188 passengers, and where the ship was on June 16, 1853, six days before she came in, when another ship hailed her."
+ },
+ {
+  "id": "12",
+  "person": "Wilhelm Karl (William) Undeutsch",
+  "date": "1943-12-17",
+  "paper": "The Butler County Press, Hamilton, Ohio",
+  "page": "3",
+  "url": "https://www.loc.gov/resource/sn83045012/1943-12-17/ed-1/?sp=3",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1943-12-17-butler-county-press-p3.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1943-12-17-butler-county-press-p3-undeutsch-liberty-home.jpg",
+  "text": "OFFICERS ELECTED AT LIBERTY HOME. Officers for the Liberty Home association, Seventh and Walnut streets, were elected by acclamation as follows: President, Joe Lang; vice-president, William Undeutsch; recording secretary, F. E. Just; financial secretary, Gerhard Holstein; treasurer, Franz Klaber; trustee for three years, Phillip Burkhardt; two years, Bill Pisky; one year, Andy Schuber. The organization voted monetary gifts to the Salvation Army and the Victory Canteen, and also voted to purchase $300 worth of war bonds. Mr. and Mrs. F. E. Just were appointed to arrange for the dedication of an Honor roll at the Liberty Home. A social hour followed the meeting, and refreshments were served.",
+  "matches": [
+   "very rare surname",
+   "Hamilton, Ohio, his home from 1923 to 1951",
+   "called William in America"
+  ],
+  "rival": "His son William, who had just turned 18. Less likely to be vice president of a club, but the notice gives no age.",
+  "adds": "New. He was vice president of the Liberty Home association in Hamilton during the war. Address of the hall: Seventh and Walnut streets."
+ },
+ {
+  "id": "k204 (his son-in-law, James Madison Yarborough)",
+  "person": "James M. Yarbrough of Abbeville District",
+  "date": "1846-05-27 (also May 13, 20 and June 3; dated May 11)",
+  "paper": "The Banner, Abbeville, S.C.",
+  "page": "4",
+  "url": "https://www.loc.gov/resource/sn85026944/1846-05-27/ed-1/?sp=4",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1846-05-27-abbeville-banner-p4.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1846-05-27-abbeville-banner-p4-james-m-yarbrough-sheriff.jpg",
+  "text": "JUNE. By virtue of sundry Writs of Fieri Facias to me directed, will be sold, at Abbeville Court House, on the first Monday in June next, the following property.-- [ten other lots] At the residence of James M Yarbrough, on Tuesday the 2d day of June next, 1 Sideboard, 1 Table and 1 Cupboard, levied on as the property of James M Yarbrough, ads R B Smith. Terms Cash. J. RAMEY, Sheriff. May 11, 1846",
+  "matches": [
+   "first name and middle initial",
+   "Abbeville District, between the 1840 census (J. M.) and the 1850 census (James M., miller)"
+  ],
+  "rival": "A second James M. Yarbrough in the district. None turned up in the census pages read tonight by the South helper.",
+  "adds": "The sheriff seized his furniture for a debt to R. B. Smith. It keeps him in Abbeville in 1846. It names no wife, so it proves no link to Henry."
+ },
+ {
+  "id": "k204 (lead)",
+  "person": "A former owner of the \"Yarborough Tract,\" not named",
+  "date": "1847-08-18 (also August 4 and 25; dated July 28)",
+  "paper": "The Abbeville Banner, Abbeville, S.C.",
+  "page": "3",
+  "url": "https://www.loc.gov/resource/sn85026945/1847-08-18/ed-1/?sp=3",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1847-08-18-abbeville-banner-p3.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1847-08-18-abbeville-banner-p3-yarborough-tract.jpg",
+  "text": "The State of South Carolina, ABBEVILLE DISTRICT. In Equity. Elizabeth Richey, v. John B. Richey, and others.--Partition. By order of the Court of Equity, I will sell at Abbeville Court House, on Sale Day in September next, the lands mentioned in the Bill, viz: First, the Home Tract, containing 356 acres; Second, the Mountain Tract, containing 339 1/2 acres; Third, the Yarborough Tract containing 345 acres, more or less, situate in Abbeville District, on Flagreed and Calhoun's creeks, waters of Little River; the particular boundaries and descriptions of which will be given on the day of sale. ALSO, One half acre lot in Abbeville village, the boundaries of which will also be given on the day of sale. TERMS.--On a credit of one and two years, except as to the costs, which are to be paid in cash. Purchasers will be required to give bonds with good sureties, in penalties double the purchase money, and pay for titles. H. A. JONES, c. e. a. d. Commissioner's Office, July 28, 1847 23 5t",
+  "matches": [
+   "surname",
+   "district"
+  ],
+  "rival": "William, Moses, Sarah or Littleton Yarborough, all of Abbeville",
+  "adds": "A 345-acre farm that still carried the Yarborough name in 1847. Henry was in Georgia by 1850, so it could be his old place, but that's a guess. The deed to a Richey would name the seller."
+ },
+ {
+  "id": "k204, k102 (rival check)",
+  "person": "Henry Yarborough and George W. Yarborough of Edgefield",
+  "date": "1846-04-22 (repeated through the spring; dated February 24)",
+  "paper": "Edgefield Advertiser, Edgefield, S.C.",
+  "page": "4",
+  "url": "https://www.loc.gov/resource/sn84026897/1846-04-22/ed-1/?sp=4",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1846-04-22-edgefield-advertiser.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1846-04-22-edgefield-advertiser-moore-v-henry-and-george-w-yarborough.jpg",
+  "text": "State of South Carolina, EDGEFIELD DISTRIT. Robert T. Moore, vs. Henry Yarborough and George W. Yarborough. Bill for injunction and relief. IT appearing to the satisfaction of the Commissioner that George W. Yarborough, one of the defendants in this suit, resides beyond the limits of this State. on motion of Mr. Bauskett, Plaintiff's Attorney, it is ordered that the said defendant do appear and plead, answer or demur to the complainants said bill of complaint, within three months from the publication hereof, or the said bill will be taken pro confesso against him. S. S. TOMPKINS, C. E. E. D. Com'rs. Of Feb 24 1846",
+  "matches": [
+   "a Henry and a George together"
+  ],
+  "rival": "This George W. had a wife Elizabeth by April 1846 (next entry). Our George was at home with his parents in 1850 and married Polly Jones in 1852.",
+  "adds": "Probably not ours. Worth knowing so nobody joins them later. One thing it leaves open: this Henry is not said to live outside the state, and ours was in Georgia by 1850."
+ },
+ {
+  "id": "k102 (rival check)",
+  "person": "George W. Yarborough and Elizabeth his wife",
+  "date": "1846-06-10 (also May 6 and 20; dated April 22)",
+  "paper": "Edgefield Advertiser, Edgefield, S.C.",
+  "page": "4",
+  "url": "https://www.loc.gov/resource/sn84026897/1846-06-10/ed-1/?sp=4",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1846-06-10-edgefield-advertiser.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1846-06-10-edgefield-advertiser-george-w-and-elizabeth-yarborough.jpg",
+  "text": "South Carolina, EDGEFIELD DISTRICT. Mary Moore and others, vs. Michael Barr, Adm'r, and others. Bill for Injunction and Relief. IT appearing to the satisfaction of the Commissioner, that George W. Yarborough and Elizabeth his Wife, Defendants in this case, reside without the limits of this State, on motion of Mr. Bauskett, Compl. Solicitor, it is ordered that the Defendants do appear and plead, answer or demur, to the Complainants bill of complaint, within three months from the publication, hereof, or the said bill will be taken pro confesso, against them. S. S. TOMPKINS, C. E. E. D. April 22 1846",
+  "matches": [
+   "name only"
+  ],
+  "rival": "He is the rival",
+  "adds": "Shows the Edgefield George W. had a wife Elizabeth, so he is very likely not our George."
+ },
+ {
+  "id": "k102 (rival check)",
+  "person": "George W. Yarborough of Edgefield",
+  "date": "1844-06-19",
+  "paper": "Edgefield Advertiser, Edgefield, S.C.",
+  "page": "4",
+  "url": "https://www.loc.gov/resource/sn84026897/1844-06-19/ed-1/?sp=4",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1844-06-19-edgefield-advertiser.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1844-06-19-edgefield-advertiser-geo-w-yarborough.jpg",
+  "text": "Sheriff's Sales. ... Michael Barr, administrator, vs. Geo. W. Yarborough, and Robert T. Moore, survivors, one hundred and fifty-four acres of land, more or less, adjoining lands of Uriah Inabnet, Catharine Inabnet and others, the property of the defendant Geo. W. Yarborough. Terms, Cash. H. BOULWARE, s. e. d. June 12",
+  "matches": [
+   "name only"
+  ],
+  "rival": "He is the rival",
+  "adds": "Where the Edgefield George W. had land: next to the Inabnets."
+ },
+ {
+  "id": "k204 (possible kin)",
+  "person": "Moses Yarborough of Louisville, Mississippi, and T. M. Yarborough of Kosciusko",
+  "date": "1855-08-03",
+  "paper": "The Independent Press, Abbeville Court House, S.C.",
+  "page": "2",
+  "url": "https://www.loc.gov/resource/sn93067882/1855-08-03/ed-1/?sp=2",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1855-08-03-independent-press-p2.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1855-08-03-independent-press-p2-moses-yarborough.jpg",
+  "text": "[In a list of names and places that looks like a list of paid subscribers:] Joseph Agnew, Calhoun, [Miss.] T M Yarborough, Koskiusco, \" Moses Yarborough, Louisville, \"",
+  "matches": [
+   "name Moses, as in Abbeville in 1818 to 1833",
+   "an Abbeville paper"
+  ],
+  "rival": "Another Moses",
+  "adds": "Very likely the Moses of the Abbeville records, or his son, gone to Mississippi. A lead for the older Yarboroughs only."
+ },
+ {
+  "id": "k204 (possible kin)",
+  "person": "Dr. L. Yarbrough of Abbeville District",
+  "date": "1859-07-14 (also July 21); and 1846-10-21",
+  "paper": "The Abbeville Banner; The Banner",
+  "page": "3; 2",
+  "url": "https://www.loc.gov/resource/sn85026945/1859-07-14/ed-1/?sp=3",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1859-07-14-abbeville-banner-p3.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1859-07-14-abbeville-banner-p3-dr-yarbrough-bridges.jpg",
+  "text": "Notice. WILL be let to the Lowest Bidder, on Friday, the 22 inst., the building of two BRIDGES--one across Car's Creek, and the other across Gill's Creek, both on the Mosely Ferry Road, near Dr. Yarbrough's. S. S. BAKER, Com. July 4th, 1859. [October 21, 1846, a list of men by militia beat:] Capt Cowan's Beat.--Dr L Yarbrough, W Spear, Geo Graves.",
+  "matches": [
+   "Littleton Yarbrough is in the 1850 census of Abbeville"
+  ],
+  "rival": "",
+  "adds": "Littleton was a doctor and lived by the Mosely Ferry Road. He is not our ancestor. The road says where one Yarborough home was."
+ },
+ {
+  "id": "k48, k49 (setting only)",
+  "person": "Wolf Pen, Bartow County, Georgia: the children of W. L. Byars, neighbors at most",
+  "date": "1890-08-31 (also August 24)",
+  "paper": "The Morning News, Savannah, Ga.",
+  "page": "12",
+  "url": "https://www.loc.gov/resource/sn86063034/1890-08-31/ed-1/?sp=12",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1890-08-31-savannah-morning-news-p12.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1890-08-31-savannah-morning-news-p12-wolf-pen.jpg",
+  "text": "Two children of W. L. Byars, who lives at Wolf Pen, Bartow county, were frightfully burned a few days ago by powder, which had been thrown on the stove, resulting in the death of one of them, the youngest, and seriously injuring the other.",
+  "matches": [
+   "place only"
+  ],
+  "rival": "",
+  "adds": "What life was like in the mining hills where John and Celia Lee were renting ten years later. Not about them."
+ },
+ {
+  "id": "32, 70, 71 (setting only)",
+  "person": "Frankenlust Township, Bay County: a killing after a dance",
+  "date": "1903-04-24",
+  "paper": "The Owosso Times, Owosso, Mich.",
+  "page": "7",
+  "url": "https://www.loc.gov/resource/sn97070614/1903-04-24/ed-1/?sp=7",
+  "image": "research/runs/2026-12-28-overnight/newspapers/1903-04-24-owosso-times.jpg",
+  "crop": "research/runs/2026-12-28-overnight/newspapers/1903-04-24-owosso-times-shooting-at-amelith.jpg",
+  "text": "WOMAN SHOT DOWN. Row at a Dance Near Bay City Ends Fatally. Full text in notes.md.",
+  "matches": [
+   "place only"
+  ],
+  "rival": "",
+  "adds": "None of our people is named. It shows the Arbeiter hall at Amelith, in the township where several of our families first settled."
+ }
+]

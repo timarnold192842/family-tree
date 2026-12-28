@@ -667,3 +667,17 @@ Everything is in `research/runs/2026-12-27-near-links/`. Start with `report.md`;
 - **Still not found:** old Gall's father, in Mühltroff 060, 062 and 063 or Borna 097. Best next step: the 1583 tax register in Dresden, which Kai Hering has read.
 - **Checking claims is now a standing step** for anything we write about a person.
 - **Stopped:** Barbara Bischoff (k7), by a safety filter. Swedish church books, because the image server is down.
+
+### December 28, 2026: the overnight run
+
+Everything is in `research/runs/2026-12-28-overnight/`. Start with `report.md`. The ten best pages for Tim are in `needs-tim.md`.
+
+- **Proven:** Anna Seusel was the mother of Simon and Rebecca Nagler (24629).
+- **New people, Elizabeth's side only:** three generations of Polhills, back to a Southwark upholsterer who sailed to Georgia in 1735 (h380, h381, h760, h761, h1520, h1521). The step that joins them to us is only possible.
+- **No new parent** for Tim's or Kelly's lines. Every early Saxon court book that's online and fits has now been read, and none names old Gall's father. Next is the tax register of 1583, on paper in Dresden.
+- **The ships:** the Celle took 39 days in 1853, not nine weeks. The Marco Polo was 103 days at sea in the winter of 1872 to 1873, and 29 passengers died.
+- **Henry Yarbrough (k204)** was very probably in Abbeville, South Carolina, in 1830 and 1840.
+- **Ruled out or weak:** the John Countryman of Van Buren County, Arkansas, in 1880 is more likely John H. than our John F. (k100). James F. Countryman is unlikely to be John F.'s father.
+- **Five new stories,** among them the names of the people our families enslaved.
+- **For Tim to decide:** whether Feldbergstrasse 29 in Frankfurt becomes a story.
+- **A lesson:** a reader who doesn't know what we hope for caught a misread initial that two of us had missed. Do it before telling anybody.

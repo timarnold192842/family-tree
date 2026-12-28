@@ -113,7 +113,7 @@ const T=[['All of it',[[26,-124],[62,22]],1853,'The whole family, 1510 to 2020',
 ['Pomerania and Prussia',[[52.9,12.9],[54.3,19.6]],1800,'Pomerania and West Prussia','The Draves, Pommerening, Arndt and Zoellman families came from villages here. Most of this land is now in Poland.'],
 ['Berlin and Thuringia',[[50.75,10.4],[52.6,13.7]],1880,'Berlin and Thuringia','A miller\'s son became a Berlin tailor. His son was a butcher, and his grandson a locksmith in Erfurt.'],
 ['Frankfurt',[[49.6,8.45],[50.35,8.9]],1905,'Frankfurt','Jossy\'s family lived around Bornheim, which was once a village just outside the city.'],
-['Crossing the ocean',[[34,-90],[59,22]],1853.6,'Crossing the ocean','Harburg to New York took John G. Arnold nine weeks under sail. Seventy years later, Wilhelm Undeutsch crossed by steamship.'],
+['Crossing the ocean',[[34,-90],[59,22]],1853.6,'Crossing the ocean','Harburg to New York took John G. Arnold 39 days under sail. Seventy years later, Wilhelm Undeutsch crossed by steamship.'],
 ['Bay City',[[43.52,-83.99],[43.65,-83.76]],1896,'Bay City, Michigan','By 1896 the Arnolds, Kolbs, Griggs and Kleinerts all had farms within about ten miles of each other.'],
 ['Hamilton, Ohio',[[39.36,-84.62],[39.44,-84.5]],1930,'Hamilton, Ohio','Wilhelm and Susanna married here in 1924. William was born the next year.'],
 ['Sweden to Oregon',[[36,-126],[66,24]],1967.5,'Sweden to Oregon','Stig and Britta Annestrand flew the family west in 1967. He came to work on high-voltage power lines.']];
