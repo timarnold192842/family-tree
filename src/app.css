@@ -154,3 +154,4 @@ symbol{overflow:visible}
 
 .gone{margin:18px 0 0;font-size:16px;color:inherit;opacity:.92}#linepage .gone,.cover .gone{text-align:center}.gone .lk{min-height:40px;font:inherit;font-weight:500;color:inherit;text-decoration:underline;text-underline-offset:3px}#res em{font-style:normal;margin-left:6px;padding:1px 8px;border-radius:9px;background:#ecdcc0;color:#4b3520}
 #card .hms{display:flex;flex-direction:column;align-items:flex-start}#card .hms .lk{display:flex;gap:8px;align-items:center;min-height:44px;text-align:left}#card .hms svg{width:18px;height:18px;flex:none}
+#card .hms small{display:block;font-size:14px;font-weight:400;color:var(--soft);line-height:1.35}#card .hms .lk:has(small){align-items:flex-start;padding:6px 0}#card .hms .lk:has(small) svg{margin-top:3px}#card .hms .lk:has(small){text-decoration:none}

@@ -7,7 +7,7 @@ for d in('sheets','maps'):shutil.rmtree('site/'+d,ignore_errors=True)
 for f in os.listdir('capture/originals'):
     os.makedirs('site/documents',exist_ok=True);o='site/documents/'+f
     if not os.path.exists(o):shutil.copy2('capture/originals/'+f,o)
-subprocess.run([sys.executable,'scripts/build_map.py'],check=True)
+if subprocess.run([sys.executable,'scripts/build_map.py']).returncode:sys.exit(1)  # it has said why
 D=json.load(open('data/family.json'))
 s=json.dumps(D,ensure_ascii=False);assert not re.search(r'\b\d{3}-\d{2}-\d{4}\b',s),'looks like a Social Security number'
 open('site/data.js','w').write('// Generated from data/family.json by scripts/build.py. Do not edit by hand.\nwindow.FAMILY=JSON.parse('+json.dumps(json.dumps(D,ensure_ascii=False,separators=(',',':')),ensure_ascii=False).replace('</','<\\/').replace('\u2028','').replace('\u2029','')+');\n')

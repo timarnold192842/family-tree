@@ -1,5 +1,5 @@
 # people + tree facts + research -> site/atlas-data.js
-import json,re,glob,os,math
+import json,re,glob,os,math,sys,datetime
 R=6378137
 def ll(x,y): return round(math.degrees(2*math.atan(math.exp(y/R))-math.pi/2),5),round(math.degrees(x/R),5)
 FM=json.load(open('data/family.json'));P={str(p[0]):{'name':p[2],'dates':p[3]} for p in FM['P']+FM['KP']+FM.get('HP',[])};T=json.load(open('data/tree_facts.json'))
@@ -134,7 +134,42 @@ for k,b in BU.items():
     if k not in P or (b['source'] not in FM['Q'] and b['source'] not in RI):print('NO SOURCE for the burial of',k)
     assert b['precision'] in('cemetery','town','region') and b['sure'] in('proven','probable','possible'),k
     b['id']=re.sub(r'[^a-z]+','-',(b['cemetery']+' '+b['place'].split(',')[0]).lower()).strip('-');m=re.search(r'(?:–|died )(\d{4})',P[k]['dates']);b['y']=int(m[1]) if m else 0
-A={'burials':BU,'land':{'groups':LD['groups'],'spots':LD['spots'],'lost':LD['lost'],'maps':OM},'places':{g[0]:[g[1],g[2],g[3],g[4]] for g in GZ if g[0] in used},'lives':{k:[v['b'],v['d'],v['nd'],v['e']] for k,v in L.items()},'journeys':J,'sheets':S}
+# parishes: which church each person's records put them in, and the faith that follows from it. The labels and colors for FAITH are in src/tree.js
+FAITH='catholic lutheran united evangelical reformed anglican swedish methodist baptist other'.split();WHAT=['baptized','confirmed','married','buried from','member','had a child baptized','family book']
+PF='data/parishes.json';PA=json.load(open(PF)) if os.path.exists(PF) else [];no=[];ids=set();FW={}
+SK=set(json.load(open('data/app.json'))['skip']);PI={e['file'].rsplit('.',1)[0] for e in json.load(open('capture/period/period.json')) if e['file'] not in SK and os.path.exists('capture/period/'+e['file'])}
+for i,g in enumerate(PA):
+    n=str(g.get('id') or f'number {i+1}');bad=lambda m:no.append(f'  {n}: {m}')
+    if n in ids:bad('this id is used twice')
+    if not re.fullmatch(r'[a-z0-9-]+',str(g.get('id',''))):bad('the id must be small letters, numbers and dashes')
+    ids.add(n)
+    for f in('name','place'):
+        if not g.get(f):bad('no '+f)
+    if not all(isinstance(g.get(f),(int,float)) for f in('lat','lon')) or not(abs(g['lat'])<=90 and abs(g['lon'])<=180):bad('no usable lat and lon')
+    if g.get('precision') not in('church','town'):bad(f"precision {g.get('precision')!r} is not church or town")
+    if g.get('faith') not in FAITH:bad(f"unknown faith {g.get('faith')!r}. Use one of: {', '.join(FAITH)}")
+    if g.get('image') and g['image'] not in PI:bad(f"no picture {g['image']!r} in capture/period/period.json")
+    g['short']=g.get('short') or g.get('name','');g['books']=g.get('books') or [];g['people']=g.get('people') or []
+    for b in g['books']:
+        r=b.get('read');b['read']={True:'all','yes':'all','all':'all','part':'part','typed copy':'copy','printed copy':'copy','index':'index','no':'no','':'no',None:'no',False:'no'}.get(r,'?')
+        if b['read']=='?':bad(f"church book {b.get('name')!r}: read is {r!r}, not all, part, typed copy, index or no")
+    if not g['people']:print('NOBODY in parish',n)
+    for e in g['people']:
+        k=e['id']=str(e.get('id',''));e['date']=str(e.get('date') or '');m=re.search(r'\d{4}',e['date']);e['y']=int(m[0]) if m else 0
+        if k not in P:bad(f'unknown person {k!r}');continue
+        # nobody living: a death, or something more than 110 years ago
+        if not re.search(r'–\s*\d{4}|died',P[k]['dates']) and (int(re.sub(r'\D','',k))<4 or min([int(y) for y in re.findall(r'\d{4}',P[k]['dates'])]+[e['y'] or 9999])>datetime.date.today().year-110):bad(f"{k} ({P[k]['name']}) may be living: no death, and nothing more than 110 years ago")
+        if not e.get('source') or e['source'] not in FM['Q']:bad(f"{k} ({P[k]['name']}): source key {e.get('source')!r} is not in Q")
+        if e.get('what') not in WHAT:bad(f"{k}: what is {e.get('what')!r}. Use one of: {', '.join(WHAT)}")
+        if e.get('sure') not in('proven','probable','possible'):bad(f"{k}: sure is {e.get('sure')!r}, not proven, probable or possible")
+        if e.get('faith','')!='':bad(f"{k}: faith on a person can only be empty, which means this line says nothing about what they believed")
+        if e['date'] and not m:bad(f"{k}: no year in the date {e['date']!r}")
+        # a possible entry may be a tree's word or somebody else, so it gives nobody a color
+        if e.get('sure')!='possible' and 'faith' not in e:FW.setdefault(k,[]).append((e.get('what')!='baptized',e['date'] and e['y'] or 9999,e['date'],{'baptized':0,'married':1}.get(e.get('what'),2),g.get('faith')))
+if no:sys.exit('STOPPED: data/parishes.json needs fixing\n'+'\n'.join(no))
+# a baptism counts first, then whatever is closest to birth. Any other faith the records name comes after it
+FW={k:list(dict.fromkeys(x[-1] for x in sorted(v))) for k,v in FW.items()}
+A={'parishes':PA,'faith':FW,'burials':BU,'land':{'groups':LD['groups'],'spots':LD['spots'],'lost':LD['lost'],'maps':OM},'places':{g[0]:[g[1],g[2],g[3],g[4]] for g in GZ if g[0] in used},'lives':{k:[v['b'],v['d'],v['nd'],v['e']] for k,v in L.items()},'journeys':J,'sheets':S}
 open('site/atlas-data.js','w').write('// Generated by scripts/build_map.py. Do not edit by hand.\nwindow.ATLAS='+json.dumps(A,ensure_ascii=False,separators=(',',':'))+';\n')
 # the relief and the old maps, wrapped in scripts so the page also works from a plain folder
 import base64
