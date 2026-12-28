@@ -8,7 +8,7 @@ def tx(e):
         if a['href'].startswith('http') and not a.get('done'): a['done']=1;a.append(f" <{a['href']}>")
     return re.sub(r'\s+',' ',e.get_text(' ')).replace(' .','.').replace(' ,',',').strip()
 P=F['P']+F['KP']+F.get('HP',[]);name={str(p[0]):p[2] for p in P};LV={3:'documented',2:'partly documented',1:'tree only'}
-sid=lambda k:k[0] if k[0].isalpha() else '';num=lambda k:int(k.lstrip('khsr'));BU=json.load(open('data/burials.json'))
+sid=lambda k:k[0] if k[0].isalpha() else '';num=lambda k:int(k.lstrip('khsr'));BU=json.load(open('data/burials.json'));PA=json.load(open('data/parishes.json')) if os.path.exists('data/parishes.json') else []
 WHO={'':"Tim's ",'k':"Kelly's ",'h':"Elizabeth's "}
 def rel(k):
     v=num(k);g=int(math.log2(v));w='mother' if v%2 else 'father'
@@ -60,6 +60,9 @@ for (kk,g),ps in sorted(gens.items()):
             if gr[0]==4:gt+=' (checked by a person)' if k in set(F.get('CK',[])) else ' (not yet checked by a person)'
         w(f"- **{k}. {p[2]}** ({rel(k)}; {'living' if k in live else p[3] or 'dates not recorded'}; {lv}{gt}). {p[4]}")
         if k in BU:w(f"  - Buried ({BU[k]['sure']}): {', '.join(x for x in(BU[k]['cemetery'],BU[k]['place']) if x)}. Source: {F['Q'][BU[k]['source']][0]}")
+        for g in PA:
+            for q in g['people']:
+                if str(q['id'])==k:w(f"  - Parish ({q['sure']}): {g['name']}, {g['place']} ({g['faith']}). {q['what'].capitalize()}{' '+str(q['date']) if q.get('date') else ''}. Source: {F['Q'][q['source']][0]}")
         if gr:
             w(f"  - Why that grade: {gr[1]}")
             if len(gr)>2:w(f"  - What would settle it: {gr[2]}")

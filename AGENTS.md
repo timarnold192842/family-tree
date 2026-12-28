@@ -49,6 +49,7 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 | `data/lives_extra.json`, `data/journeys.json`, `data/tree_facts.json` | Map events and voyages |
 | `data/land.json`, `data/oldmaps.json` | Farm plots, mills and houses for the Places map, and where each old atlas page sits on the ground |
 | `data/burials.json` | Where people are buried: cemetery, coordinates, how sure, and the source key |
+| `data/parishes.json` | Churches and parishes: place, faith, church books, and who was there with the date, how sure and the source key |
 | `data/app.json` | Which records belong to which story |
 | `capture/records/` + `records.json` | Record images, with text, marked regions, transcription, translation |
 | `capture/sources/sources.json` | One entry per source, with an image or a card's facts |
@@ -69,6 +70,7 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 - `GR` `{id: [grade, why, what would settle it]}`. 4 proven, 3 probable, 2 possible, 1 unresolved, 0 disproven.
 - `TR` `{id: {b, w, n, o, c}}`: birth country, work, number of children, place of origin, cause of death. A **new birth country needs a color** in the 'born' list in `src/tree.js`, or the app breaks. Work is one of: Church and mission; Factory and labor; Farming; Household service; Military; Milling; Office, business, school; Trades and crafts.
 - `ST` stories per person. `FD` exact dates. `SAME` one ancestor reached by two paths. `MV` moves drawn in the circle. `CK` proofs Tim has checked.
+- `data/parishes.json` is a list; `docs/plan-parishes.md` has the format. The Parishes tab, the lines on a person's page and Color by, Faith all come from it. Nobody's faith is written anywhere else: the build takes the baptism first, then the record closest to birth, and a `possible` entry gives no color. The build stops if a person, faith, source key or picture is unknown, or if somebody may be living. A new faith needs a line in `FAITH` in both `scripts/build_map.py` and `src/tree.js`.
 
 ## Grading
 

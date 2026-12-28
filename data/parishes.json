@@ -1,0 +1,261 @@
+[
+ {
+  "id": "sample-fulda-dom",
+  "name": "SAMPLE Catholic church, Fulda",
+  "short": "SAMPLE Fulda church",
+  "place": "Fulda, Hesse, Germany",
+  "lat": 50.5541,
+  "lon": 9.6718,
+  "precision": "church",
+  "faith": "catholic",
+  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "image": "1870-fulda-cathedral",
+  "books": [
+   {
+    "name": "SAMPLE Baptisms 1784 to 1813",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/",
+    "read": "part"
+   },
+   {
+    "name": "SAMPLE Marriages <1800 & later>",
+    "where": "",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "226",
+    "what": "baptized",
+    "date": "1783-02-10",
+    "sure": "proven",
+    "source": "з"
+   },
+   {
+    "id": "113",
+    "what": "baptized",
+    "date": "1815",
+    "sure": "probable",
+    "source": "з"
+   },
+   {
+    "id": "112",
+    "what": "married",
+    "date": "1810",
+    "sure": "probable",
+    "source": "б"
+   }
+  ]
+ },
+ {
+  "id": "sample-fulda-town",
+  "name": "SAMPLE Lutheran church, Fulda",
+  "short": "SAMPLE Fulda, second church",
+  "place": "Fulda, Hesse, Germany",
+  "lat": 50.5512,
+  "lon": 9.6795,
+  "precision": "church",
+  "faith": "lutheran",
+  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "226",
+    "what": "married",
+    "date": "1812",
+    "sure": "proven",
+    "source": "з"
+   }
+  ]
+ },
+ {
+  "id": "sample-neuendettelsau",
+  "name": "SAMPLE Lutheran church, Neuendettelsau",
+  "short": "SAMPLE Neuendettelsau",
+  "place": "Neuendettelsau, Bavaria, Germany",
+  "lat": 49.2851,
+  "lon": 10.7887,
+  "precision": "church",
+  "faith": "lutheran",
+  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "image": "1860-neuendettelsau-church-interior",
+  "books": [],
+  "people": [
+   {
+    "id": "64",
+    "what": "baptized",
+    "date": "1781",
+    "sure": "proven",
+    "source": "Ѐ"
+   },
+   {
+    "id": "64",
+    "what": "married",
+    "date": "1815-05-02",
+    "sure": "proven",
+    "source": "Ѐ"
+   },
+   {
+    "id": "65",
+    "what": "married",
+    "date": "1815-05-02",
+    "sure": "proven",
+    "source": "Ѐ"
+   },
+   {
+    "id": "32",
+    "what": "baptized",
+    "date": "1828",
+    "sure": "proven",
+    "source": "Ѐ"
+   }
+  ]
+ },
+ {
+  "id": "sample-erfurt",
+  "name": "SAMPLE Protestant parish, Erfurt",
+  "short": "SAMPLE Erfurt",
+  "place": "Erfurt, Thuringia, Germany",
+  "lat": 50.9871,
+  "lon": 11.0265,
+  "precision": "town",
+  "faith": "united",
+  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "48",
+    "what": "married",
+    "date": "1874",
+    "sure": "probable",
+    "source": "c"
+   },
+   {
+    "id": "24",
+    "what": "baptized",
+    "date": "1875",
+    "sure": "probable",
+    "source": "e"
+   }
+  ]
+ },
+ {
+  "id": "sample-berlin",
+  "name": "SAMPLE Protestant parish, Berlin",
+  "short": "SAMPLE Berlin",
+  "place": "Berlin, Germany",
+  "lat": 52.517,
+  "lon": 13.3889,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "96",
+    "what": "family book",
+    "date": "",
+    "sure": "probable",
+    "source": "c"
+   }
+  ]
+ },
+ {
+  "id": "sample-husby",
+  "name": "SAMPLE Church of Sweden parish, Husby",
+  "short": "SAMPLE Husby",
+  "place": "Husby, Dalarna, Sweden",
+  "lat": 60.3906,
+  "lon": 15.9986,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "image": "1922-husby-church-dal-river",
+  "books": [],
+  "people": [
+   {
+    "id": "k16",
+    "what": "baptized",
+    "date": "1866",
+    "sure": "proven",
+    "source": "ι"
+   },
+   {
+    "id": "k17",
+    "what": "baptized",
+    "date": "1872",
+    "sure": "proven",
+    "source": "ζ"
+   },
+   {
+    "id": "k8",
+    "what": "baptized",
+    "date": "1898",
+    "sure": "proven",
+    "source": "θ"
+   }
+  ]
+ },
+ {
+  "id": "sample-st-dennis",
+  "name": "SAMPLE Church of England parish, St Dennis",
+  "short": "SAMPLE St Dennis",
+  "place": "St Dennis, Cornwall, England",
+  "lat": 50.3873,
+  "lon": -4.8832,
+  "precision": "church",
+  "faith": "anglican",
+  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "177",
+    "what": "baptized",
+    "date": "1830",
+    "sure": "possible",
+    "source": "A"
+   }
+  ]
+ },
+ {
+  "id": "sample-live-oak",
+  "name": "SAMPLE Baptist church, Aragon",
+  "short": "SAMPLE Live Oak",
+  "place": "Aragon, Georgia, United States",
+  "lat": 34.08201,
+  "lon": -85.0955,
+  "precision": "church",
+  "faith": "baptist",
+  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "k50",
+    "what": "buried from",
+    "date": "1919-01-05",
+    "sure": "proven",
+    "source": "О"
+   },
+   {
+    "id": "k51",
+    "what": "member",
+    "date": "",
+    "sure": "possible",
+    "source": "О"
+   },
+   {
+    "id": "h22",
+    "what": "member",
+    "date": "1900",
+    "sure": "probable",
+    "source": "ქ"
+   }
+  ]
+ }
+]
