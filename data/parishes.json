@@ -2261,7 +2261,7 @@
   "lon": -83.910507,
   "precision": "church",
   "faith": "lutheran",
-  "note": "The obituary says only Zion Lutheran Church. This one is nearest to Monitor Township, where she lived, so we think it is the one. The pin is on its address today.",
+  "note": "Both obituaries say only Zion Lutheran Church. John lived in Bay City and his mother in Monitor Township. This one is nearest to Monitor Township, so we think it is the one. The pin is on its address today.",
   "image": "",
   "books": [],
   "people": [
@@ -2279,6 +2279,21 @@
     "date": "1951-10-02",
     "sure": "probable",
     "source": "k"
+   },
+   {
+    "id": "8",
+    "what": "member",
+    "date": "1937-08",
+    "sure": "probable",
+    "source": "ᔳ",
+    "note": "From his obituary."
+   },
+   {
+    "id": "8",
+    "what": "buried from",
+    "date": "1937-08-12",
+    "sure": "probable",
+    "source": "ᔳ"
    }
   ]
  },
@@ -2310,6 +2325,36 @@
     "sure": "probable",
     "source": "ᔽ",
     "note": "The return has Beaver, and a pastor, on the line of the couple above. We think the clerk switched them. It doesn't name the church."
+   },
+   {
+    "id": "18",
+    "what": "member",
+    "date": "1955-02",
+    "sure": "probable",
+    "source": "ᔴ",
+    "note": "From his obituary."
+   },
+   {
+    "id": "18",
+    "what": "buried from",
+    "date": "1955-02-28",
+    "sure": "probable",
+    "source": "ᔴ"
+   },
+   {
+    "id": "19",
+    "what": "member",
+    "date": "1963-03",
+    "sure": "probable",
+    "source": "ᔵ",
+    "note": "From her obituary."
+   },
+   {
+    "id": "19",
+    "what": "buried from",
+    "date": "1963-03-28",
+    "sure": "probable",
+    "source": "ᔵ"
    }
   ]
  },
@@ -2333,6 +2378,14 @@
     "sure": "probable",
     "source": "ᒜ",
     "note": "From her obituary. She was also in its Ladies Aid."
+   },
+   {
+    "id": "10",
+    "what": "member",
+    "date": "1979-12",
+    "sure": "probable",
+    "source": "ᔶ",
+    "note": "From his obituary. He had moved to Baltimore about seven years before."
    }
   ]
  },
@@ -4120,6 +4173,12 @@
     "where": "Archion",
     "url": "https://www.archion.de/de/viewer/churchRegister/245656",
     "read": "part"
+   },
+   {
+    "name": "Baptisms, 1825 to 1829",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/245619",
+    "read": "part"
    }
   ],
   "people": [
@@ -4150,6 +4209,52 @@
     "date": "1795-05-01",
     "sure": "proven",
     "source": "ᕂ"
+   },
+   {
+    "id": "42",
+    "what": "baptized",
+    "date": "1826-04-14",
+    "sure": "proven",
+    "source": "ᕅ"
+   },
+   {
+    "id": "84",
+    "what": "had a child baptized",
+    "date": "1826-04-14",
+    "sure": "proven",
+    "source": "ᕅ",
+    "note": "Michael."
+   },
+   {
+    "id": "85",
+    "what": "had a child baptized",
+    "date": "1826-04-14",
+    "sure": "proven",
+    "source": "ᕅ",
+    "note": "Michael."
+   },
+   {
+    "id": "43",
+    "what": "baptized",
+    "date": "1828-10-19",
+    "sure": "proven",
+    "source": "ᕆ"
+   },
+   {
+    "id": "86",
+    "what": "had a child baptized",
+    "date": "1828-10-19",
+    "sure": "proven",
+    "source": "ᕆ",
+    "note": "Susanna."
+   },
+   {
+    "id": "87",
+    "what": "had a child baptized",
+    "date": "1828-10-19",
+    "sure": "proven",
+    "source": "ᕆ",
+    "note": "Susanna."
    }
   ]
  },
@@ -4176,15 +4281,15 @@
    {
     "id": "46",
     "what": "baptized",
-    "date": "1837",
-    "sure": "possible",
+    "date": "1837-11-19",
+    "sure": "probable",
     "source": "ᕃ",
-    "note": "Only if Gottfried Kleinert is our Frederick."
+    "note": "If Gottfried Kleinert is our Frederick, as we think."
    },
    {
     "id": "92",
     "what": "had a child baptized",
-    "date": "1837",
+    "date": "1837-11-19",
     "sure": "proven",
     "source": "ᕃ",
     "note": "Gottfried."
@@ -4192,10 +4297,40 @@
    {
     "id": "93",
     "what": "had a child baptized",
-    "date": "1837",
+    "date": "1837-11-19",
     "sure": "proven",
     "source": "ᕃ",
     "note": "Gottfried."
+   }
+  ]
+ },
+ {
+  "id": "faith-bay-city",
+  "name": "Faith Lutheran Church, Bay City",
+  "short": "Faith, Bay City",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.5945,
+  "lon": -83.8889,
+  "precision": "town",
+  "faith": "lutheran",
+  "note": "The pin is on the town. We haven't looked up the address.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "9",
+    "what": "member",
+    "date": "1981-12",
+    "sure": "probable",
+    "source": "ᔷ",
+    "note": "From her obituary."
+   },
+   {
+    "id": "9",
+    "what": "buried from",
+    "date": "1981-12-15",
+    "sure": "probable",
+    "source": "ᔷ"
    }
   ]
  }

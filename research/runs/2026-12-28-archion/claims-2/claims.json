@@ -1,0 +1,170 @@
+[
+ {
+  "where": "GR 84, reason; and E 84",
+  "kind": "source missing",
+  "now": "Our Michael was born in April 1826, by the 1900 census, and he was living in that village in 1859.",
+  "source_says": "Michael's death certificate gives his birth as April 14, 1826, the very day in the baptism. That is the best proof that the two are the same man, and the reason leaves it out. The 1900 census is weaker: it calls him \"Michel Selwin\" and we only say that is very likely him.",
+  "source": "capture/sources/1910-01-27-death-michael-zoellman.jpg (key ъ); capture/records/1900-census-zoellman-as-selwin-merritt.jpg",
+  "replace_with": "Our Michael's death certificate in Michigan gives the same birthday, April 14, 1826, and he was living in that village in 1859. [Add ъ to E 84]"
+ },
+ {
+  "where": "GR 85, reason; and E 85",
+  "kind": "source missing",
+  "now": "Our Michael was born in April 1826, by the 1900 census, and he was living in that village in 1859.",
+  "source_says": "Michael's death certificate gives his birth as April 14, 1826, the very day in the baptism. That is the best proof that the two are the same man, and the reason leaves it out. The 1900 census is weaker: it calls him \"Michel Selwin\" and we only say that is very likely him.",
+  "source": "capture/sources/1910-01-27-death-michael-zoellman.jpg (key ъ); capture/records/1900-census-zoellman-as-selwin-merritt.jpg",
+  "replace_with": "Our Michael's death certificate in Michigan gives the same birthday, April 14, 1826, and he was living in that village in 1859. [Add ъ to E 85]"
+ },
+ {
+  "where": "GR 86, reason; and E 86",
+  "kind": "source missing",
+  "now": "Our Susanna was a Maschke, and she was living in that village in 1859.",
+  "source_says": "This gives a name and a village, but no age, and other Maschkes lived there (Helene, 1859). We do hold more: the 1900 census has the wife \"Jozanna Selwin,\" very likely Susanna, born in October 1829, the right month and a year off. A Louise Timm was godmother in 1859, and the index has a Luise Maschke, daughter of this couple, marrying a Timm.",
+  "source": "capture/records/1900-census-zoellman-as-selwin-merritt.jpg (key ᓟ); capture/records/1859-08-21-baptism-florentine-zoellmann.jpg (ᔿ); index card ᔙ",
+  "replace_with": "Our Susanna was a Maschke, and she was living in that village in 1859. The 1900 census, where she is very likely \"Jozanna Selwin,\" has her born in October too, a year later. Her daughter's godmother in 1859, Louise Timm, was probably this couple's daughter Luise. [Add ᓟ to E 86]"
+ },
+ {
+  "where": "GR 87, reason; and E 87",
+  "kind": "source missing",
+  "now": "Our Susanna was a Maschke, and she was living in that village in 1859.",
+  "source_says": "This gives a name and a village, but no age, and other Maschkes lived there (Helene, 1859). We do hold more: the 1900 census has the wife \"Jozanna Selwin,\" very likely Susanna, born in October 1829, the right month and a year off. A Louise Timm was godmother in 1859, and the index has a Luise Maschke, daughter of this couple, marrying a Timm.",
+  "source": "capture/records/1900-census-zoellman-as-selwin-merritt.jpg (key ᓟ); capture/records/1859-08-21-baptism-florentine-zoellmann.jpg (ᔿ); index card ᔙ",
+  "replace_with": "Our Susanna was a Maschke, and she was living in that village in 1859. The 1900 census, where she is very likely \"Jozanna Selwin,\" has her born in October too, a year later. Her daughter's godmother in 1859, Louise Timm, was probably this couple's daughter Luise. [Add ᓟ to E 87]"
+ },
+ {
+  "where": "TR 43, birth country",
+  "kind": "wrong",
+  "now": "\"b\": \"Germany\"",
+  "source_says": "She was born at Klein Radowisk, now in Poland. Michael (42), born in the same village, and her parents are all down as Poland.",
+  "source": "capture/records/1828-10-19-baptism-susanna-maschke.jpg (key ᕆ)",
+  "replace_with": "\"b\": \"Poland\""
+ },
+ {
+  "where": "story 1859",
+  "kind": "wrong",
+  "now": "The mother in the second book is Euphrosine Bonk, not Bunk.",
+  "source_says": "Both baptisms are in one book, Gollub baptisms 1825 to 1829, images 21 and 55. Bunk is the index's spelling.",
+  "source": "capture/records/1828-10-19-baptism-susanna-maschke.jpg (key ᕆ); Q ᕅ and ᕆ",
+  "replace_with": "On Susanna's page the mother is Euphrosine Bonk, not Bunk as in the index."
+ },
+ {
+  "where": "story 1859",
+  "kind": "too sure",
+  "now": "Paul, the village tailor.",
+  "source_says": "\"Schneider zu Klein Radowisk\": a tailor there. It does not say he was the only one.",
+  "source": "capture/records/1828-10-19-baptism-susanna-maschke.jpg (key ᕆ)",
+  "replace_with": "Paul, a tailor in the village."
+ },
+ {
+  "where": "story 1859",
+  "kind": "too sure",
+  "now": "So Florentine's four grandparents all have names, and both couples were living in the village where she was born.",
+  "source_says": "The pages put the couples there in 1826 and 1828. We hold nothing that says any of the four was alive or there in 1859.",
+  "source": "capture/records/1826-04-14-baptism-michael-zoellmann.jpg; capture/records/1828-10-19-baptism-susanna-maschke.jpg (key ᕆ)",
+  "replace_with": "So Florentine's four grandparents all have names. In the 1820s both couples were living in the village where she was later born."
+ },
+ {
+  "where": "person 87",
+  "kind": "wrong",
+  "now": "When Susanna was baptized, one godmother was a Maria Schmelzer, born Bonk.",
+  "source_says": "There were two godparents: Paul Hapke and Maria Schmelzer. She was the only godmother. The surname Schmelzer is a doubtful reading.",
+  "source": "capture/records/1828-10-19-baptism-susanna-maschke.jpg (key ᕆ)",
+  "replace_with": "Susanna's godmother was a Maria, born Bonk, whose married name looks like Schmelzer."
+ },
+ {
+  "where": "person 85",
+  "kind": "too sure",
+  "now": "By the age she gave at her wedding, she was about 45 when Michael was born.",
+  "source_says": "The margin says only \"die Braut 20 Jahr.\" It does not say who gave the age.",
+  "source": "capture/records/1801-11-03-marriage-peter-zellmann-anna-klietz.jpg (key ᕀ)",
+  "replace_with": "By her age in the marriage book, she was about 45 when Michael was born."
+ },
+ {
+  "where": "record 1828-10-19-baptism-susanna-maschke, unsure",
+  "kind": "too sure",
+  "now": "The family tree has October 9. The 1900 census has October 1829.",
+  "source_says": "The blind reading and the picture leave two names in doubt. There is a mark over the a, so the godfather may be Häpke. Schmelzer has [?] in the transcription, but the text gives it flat.",
+  "source": "capture/records/1828-10-19-baptism-susanna-maschke.jpg (key ᕆ); research/runs/2026-12-28-archion/blind2/reading.md",
+  "replace_with": "The family tree has October 9. The 1900 census has October 1829. The godfather's name could be Häpke. The godmother's married name is hard to read."
+ },
+ {
+  "where": "record 1826-04-14-baptism-michael-zoellmann, unsure",
+  "kind": "source missing",
+  "now": "One of the dates may be a slip. Maria's maiden name is hard to read.",
+  "source_says": "The tree has the same day but another birthplace, Groß Leistenau. Person 84's old note said so and the new text dropped it, so the conflict is now told nowhere. The death certificate has the same day too.",
+  "source": "data/tree_facts.json, 42; capture/sources/1910-01-27-death-michael-zoellman.jpg (key ъ)",
+  "replace_with": "One of the dates may be a slip. His death certificate gives April 14 as his birthday. Maria's maiden name is hard to read. The family tree has the same birthday but another place, Groß Leistenau."
+ },
+ {
+  "where": "record 1837-11-15-birth-gottfried-kleinert, original (also english)",
+  "kind": "wrong",
+  "now": "Ort: Zanszucker[?] Colonie.",
+  "source_says": "Set beside no. 760 (Zakrzewke) and no. 768 (Zakrzewke) on the same page, in the same hand, this reads Zakrzewker Colonie, the colony at Zakrzewke. The baptism day is left out: \"do\" under 19 November, no. 760.",
+  "source": "research/runs/2026-12-28-archion/view/vandsburg-1837-friedrich-kleinert-taufe-bild81-000.jpg",
+  "replace_with": "Ort: Zakrzewker Colonie. Tag der Taufe: do [19. November]. / English: Place: Zakrzewke Colony. Baptized November 19."
+ },
+ {
+  "where": "record 1837-11-15-birth-gottfried-kleinert, unsure",
+  "kind": "wrong",
+  "now": "The name of the colony is hard to read.",
+  "source_says": "It can be read by comparing nos. 760 and 768. What needs saying is that the tree names a different village: \"Marienwerder bei Vansberg.\"",
+  "source": "research/runs/2026-12-28-archion/view/vandsburg-1837-friedrich-kleinert-taufe-bild81-000.jpg; data/tree_facts.json, 46",
+  "replace_with": "The colony is Zakrzewke, by two other entries on the page. The family tree has another place, \"Marienwerder bei Vansberg.\""
+ },
+ {
+  "where": "person 92",
+  "kind": "wrong",
+  "now": "in a colony in the parish of Vandsburg, West Prussia. The name of the place is hard to read.",
+  "source_says": "Zakrzewker Colonie, as above.",
+  "source": "research/runs/2026-12-28-archion/view/vandsburg-1837-friedrich-kleinert-taufe-bild81-000.jpg",
+  "replace_with": "in the colony at Zakrzewke, in the parish of Vandsburg, West Prussia."
+ },
+ {
+  "where": "GR 92 (93 says the same more briefly)",
+  "kind": "too sure",
+  "now": "The surname and the exact day of birth fit, and so does the parish, if the tree's \"Vansberg\" is Vandsburg.",
+  "source_says": "The tree says \"Marienwerder bei Vansberg.\" The page says Zakrzewke Colony. The parish fits but the village does not. Probable can still stand. No. 768 also puts a Schauer couple at Zakrzewke in 1837, and our Frederick married a Schauer. That is a hint in favor, not proof.",
+  "source": "research/runs/2026-12-28-archion/view/vandsburg-1837-friedrich-kleinert-taufe-bild81-000.jpg; data/tree_facts.json, 46",
+  "replace_with": "The surname and the exact day of birth fit, and so does the parish, if the tree's \"Vansberg\" is Vandsburg. The village doesn't: the tree says Marienwerder, the page Zakrzewke Colony. A Schauer family lived at Zakrzewke, and Frederick's wife was a Schauer."
+ },
+ {
+  "where": "E 92 and E 93, level",
+  "kind": "wrong",
+  "now": "[1, \"ᕃё\"]",
+  "source_says": "Level 1 means tree only. Both are named in a church book we hold; the open question is whether the baby is ours.",
+  "source": "research/runs/2026-12-28-archion/view/vandsburg-1837-friedrich-kleinert-taufe-bild81-000.jpg",
+  "replace_with": "[2, \"ᕃё\"]"
+ },
+ {
+  "where": "parish zion-bay-city, note",
+  "kind": "wrong",
+  "now": "The obituary says only Zion Lutheran Church. This one is nearest to Monitor Township, where she lived, so we think it is the one.",
+  "source_says": "This was written for John's mother (17) alone. John (8) is now listed too. His obituary also says only \"Zion Lutheran church,\" but he lived at 506 South Euclid Avenue, not in Monitor Township.",
+  "source": "capture/records/1937-08-10-obituary-john-g-arnold.jpg (key ᔳ)",
+  "replace_with": "Both obituaries say only Zion Lutheran Church. John lived in Bay City and his mother in Monitor Township. This one is nearest to Monitor Township, so we think it is the one."
+ },
+ {
+  "where": "sources.json, card ᔙ, second fact",
+  "kind": "wrong",
+  "now": "A Michael born in 1826 could be the next child, but no row names one.",
+  "source_says": "The baptism of April 14, 1826 names Michael as their son. The index still has no row for him.",
+  "source": "capture/records/1826-04-14-baptism-michael-zoellmann.jpg (key ᕅ)",
+  "replace_with": "The index has no row for Michael. His baptism in 1826 names the same parents."
+ },
+ {
+  "where": "ancestry-research-instructions.md, \"Archion, before the pass ends\" line",
+  "kind": "wrong",
+  "now": "Briesen (Florentine Zoellman, 1859), Gollub (Michael Zoellmann, 1826; Susanna Maschke, 1828; their marriage, 1851)",
+  "source_says": "All three baptisms are found. Only the marriage is still to get.",
+  "source": "research/runs/2026-12-28-archion/notes.md",
+  "replace_with": "Gollub (the marriage of Michael Zoellmann and Susanna Maschke, 1851)"
+ },
+ {
+  "where": "family-tree-plan-2026-12-23.md, December 28 midday entry",
+  "kind": "wrong",
+  "now": "**Now possible:** Peter Zoellmann (84) and his likely parents (168, 169). New: Anna Klietz, Paul Maschke, Euphrosine Bunk, Johann Kleinert, Charlotte Musolf (85, 86, 87, 92, 93).",
+  "source_says": "Later the same day 84 to 87 went to proven and 92, 93 to probable, and the name is Bonk. The diary has no entry for it.",
+  "source": "data/family.json, GR",
+  "replace_with": "Keep the entry and add below it: **Later the same day:** 84 to 87 are proven by the baptisms of 1826 and 1828 (the name is Bonk, not Bunk). Johann and Charlotte Kleinert (92, 93) are probable."
+ }
+]

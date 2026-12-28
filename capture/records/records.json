@@ -13218,7 +13218,7 @@
   "date": "1837-11-15",
   "title": "Gottfried Kleinert, eight in the evening",
   "kind": "Baptism record",
-  "text": "Gottfried was born on November 15, 1837, at eight in the evening, the son of the colonist Johann Kleinert and his wife, Charlotte. Frederick Kleinert's death certificate gives him the same birthday, to the day. The family tree has him born near \"Vansberg,\" which is probably Vandsburg, and this is the Vandsburg church book. So Gottfried may be our Frederick. The first name is against it. The baby's godfather was a Friedrich Kleinert.",
+  "text": "Gottfried was born on November 15, 1837, at eight in the evening, the son of the colonist Johann Kleinert and his wife, Charlotte. Frederick Kleinert's death certificate gives him the same birthday, to the day. The family tree has him born near \"Vansberg,\" which is probably Vandsburg, and this is the Vandsburg church book. So Gottfried was probably our Frederick. The first name is against it. The baby's godfather was a Friedrich Kleinert. Five entries further down the same page is a child of Michael and Elisabeth Schauer of Zakrzewke, and Frederick's wife was a Schauer.",
   "people": [
    "46",
    "92",
@@ -13229,8 +13229,48 @@
   "url": "https://www.archion.de/de/viewer/churchRegister/20075",
   "licence": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
   "regions": [],
-  "original": "763. November, fünfzehnte, 8 Abends. [Knabe, ehelich.] Ort: Zanszucker[?] Colonie. Täufling: Gottfried. Vater: Johann Kleinert. Mutter: Charlotte Musolf[?]. Stand des Vaters: Kolonist. Pathen: Friedrich Kleinert, Jggsell; Doroth. Kommond[?], Jgfer; Dorothea Schmidt, Frau.",
-  "english": "No. 763. Born November 15, 8 in the evening. A boy, legitimate. Place: Zanszucker[?] Colony. Baptized Gottfried. Father: Johann Kleinert. Mother: Charlotte Musolf[?]. Father's standing: colonist. Godparents: Friedrich Kleinert, bachelor; Dorothea Kommond[?], unmarried; Dorothea Schmidt, a married woman.",
-  "unsure": "Is he ours? The tree gives November 5, 1837 for Frederick, and we haven't seen the page for that day. The mother's surname could be Musolf or Masolf. The name of the colony is hard to read."
+  "original": "763. November, fünfzehnte, 8 Abends. [Knabe, ehelich.] Ort: Zakrzewker Colonie. Tag der Taufe: do [19. November]. Täufling: Gottfried. Vater: Johann Kleinert. Mutter: Charlotte Musolf[?]. Stand des Vaters: Kolonist. Pathen: Friedrich Kleinert, Jggsell; Doroth. Kommond[?], Jgfer; Dorothea Schmidt, Frau.",
+  "english": "No. 763. Born November 15, 8 in the evening. A boy, legitimate. Place: Zakrzewke Colony. Baptized November 19 as Gottfried. Father: Johann Kleinert. Mother: Charlotte Musolf[?]. Father's standing: colonist. Godparents: Friedrich Kleinert, bachelor; Dorothea Kommond[?], unmarried; Dorothea Schmidt, a married woman.",
+  "unsure": "Is he ours? The tree gives November 5, 1837 for Frederick. Tim looked at the pages for that day and found no Kleinert, so the 5 is probably a slip for 15. The mother's surname could be Musolf or Masolf. The colony is Zakrzewke, by two other entries on the page. The family tree has another place, \"Marienwerder bei Vansberg.\""
+ },
+ {
+  "file": "1826-04-14-baptism-michael-zoellmann.jpg",
+  "date": "1826-04-14",
+  "title": "A son at half past seven in the evening",
+  "kind": "Baptism record",
+  "text": "Michael was born at Klein Radowisk on April 14, 1826, at half past seven in the evening. His father was the farmer Peter Zoellmann and his mother was Peter's wife, Anna Klietz. The book has him baptized the same day. His godparents were Johann Bonk, a farmer's son, and Maria Drews, both of the village.",
+  "people": [
+   "42",
+   "84",
+   "85"
+  ],
+  "place": "Klein Radowisk, West Prussia, now Małe Radowiska, Poland",
+  "source": "Gollub country parish, baptisms 1825 to 1829, image 21, no. 25 of 1826. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/245619",
+  "licence": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "regions": [],
+  "original": "[Left page] Klein Radowisk. 25. [Boys] 10.\n[Right page] Am 14 April 1826.\nDer Ackerwirth Peter Zoellmann zu Klein Radowisk und dessen Ehefrau Anna Klietz ließen ihr am 14 April 1826 i. e. am Vierzehnten April Ein Tausend achthundert und Sechs und Zwanzig um halb Acht Uhr des Abends daselbst gebornes Söhnchen, am Vierzehnten c. taufen und Michael nennen. Testes: Johann Bonk Ackerwirthssohn zu Klein Radowisk, Maria Drews geb. Rückin[?] Einwohnersfrau zu Klein Radowisk.",
+  "english": "[Left page] Klein Radowisk. No. 25. Boys, no. 10.\n[Right page] On April 14, 1826.\nThe farmer Peter Zoellmann of Klein Radowisk and his wife, Anna Klietz, had their little son, born there on April 14, 1826, that is, the fourteenth of April, one thousand eight hundred and twenty-six, at half past seven in the evening, baptized on the fourteenth of this month and named Michael. Witnesses: Johann Bonk, a farmer's son of Klein Radowisk; Maria Drews, born Rück[?], a villager's wife, of Klein Radowisk.",
+  "unsure": "A baptism on the same day as a birth at half past seven in the evening is odd. One of the dates may be a slip. His death certificate gives April 14 as his birthday. Maria's maiden name is hard to read. The family tree has the same birthday but another place, Groß Leistenau."
+ },
+ {
+  "file": "1828-10-19-baptism-susanna-maschke.jpg",
+  "date": "1828-10-19",
+  "title": "Susanna, one in the morning",
+  "kind": "Baptism record",
+  "text": "Susanna was born at Klein Radowisk on October 12, 1828, at one in the morning, and baptized a week later. Her father was the farmer Paul Maschke and her mother was his wife, Euphrosine Bonk. Her godparents were Paul Hapke, a tailor, and Maria Schmelzer, a farmer's wife who was born Bonk herself, so she was probably family.",
+  "people": [
+   "43",
+   "86",
+   "87"
+  ],
+  "place": "Klein Radowisk, West Prussia, now Małe Radowiska, Poland",
+  "source": "Gollub country parish, baptisms 1825 to 1829, image 55, no. 47 of 1828. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/245619",
+  "licence": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "regions": [],
+  "original": "[Left page] Klein Radowisk. 47. [Girls] 25.\n[Right page] Am 19n October 1828.\nDer Ackerwirth Paul Maschke zu Klein Radowisk und dessen Ehefrau Euphrosine Bonk ließen ihr am 12n October 1828 i. e. am Zwölften October Ein Tausend achthundert und Acht und Zwanzig um Ein Uhr des Morgens daselbst gebornes Töchterchen, am Neunzehnten October c. taufen und Susanna nennen. Testes: Paul Hapke Schneider zu Klein Radowisk, Maria Schmelzer[?] geborne Bonk Ackerwirthsfrau zu Klein Radowisk.",
+  "english": "[Left page] Klein Radowisk. No. 47. Girls, no. 25.\n[Right page] On October 19, 1828.\nThe farmer Paul Maschke of Klein Radowisk and his wife, Euphrosine Bonk, had their little daughter, born there on October 12, 1828, that is, the twelfth of October, one thousand eight hundred and twenty-eight, at one in the morning, baptized on the nineteenth of October of this year and named Susanna. Witnesses: Paul Hapke, tailor, of Klein Radowisk; Maria Schmelzer[?], born Bonk, a farmer's wife, of Klein Radowisk.",
+  "unsure": "The family tree has October 9. The 1900 census has October 1829. The godfather's name could be Häpke. The godmother's married name is hard to read."
  }
 ]

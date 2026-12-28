@@ -12722,7 +12722,7 @@
   "card": true,
   "facts": [
    "Four brides named Zoellmann, all of Klein Radowisk, are indexed as daughters of Peter Zoellmann and Anna Klietz: Anna (1827), Eva (1832), Luise (1840) and Gottliebe (1842).",
-   "By their ages they were born from about 1808 to 1823. A Michael born in 1826 could be the next child, but no row names one.",
+   "By their ages they were born from about 1808 to 1823. The index has no row for Michael. His baptism in 1826 names the same parents.",
    "In 1827 Anna married Gottfried Hapke. In 1842 Luise Maschke, 20, daughter of Paul Maschke and Euphrosine Bunk, married Michael Timm. All were listed at Klein Radowisk.",
    "To find them, choose Kujawsko-pomorskie, then the parish Golub (ewang.). We've read the index, not the church book."
   ],
@@ -13607,6 +13607,46 @@
    "21"
   ],
   "url": "https://archive.org/details/12thcensusofpopu701unit/page/n876/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕅ",
+  "name": "Gollub country parish, baptisms 1825 to 1829, image 21, no. 25 of 1826. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1826-04-14",
+  "viewed": "December 28, 2026",
+  "doc": "1826-04-14-baptism-michael-zoellmann",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "42",
+   "84",
+   "85"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/245619",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕆ",
+  "name": "Gollub country parish, baptisms 1825 to 1829, image 55, no. 47 of 1828. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1828-10-19",
+  "viewed": "December 28, 2026",
+  "doc": "1828-10-19-baptism-susanna-maschke",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "43",
+   "86",
+   "87"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/245619",
   "note": "",
   "covers": []
  }

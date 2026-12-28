@@ -22,3 +22,9 @@ Michael and Susanna in the Briesen marriages, late 1858 (images 63 to 65). By th
 
 ## Next
 At the top of `ancestry-research-instructions.md`.
+
+## Second zip, the same afternoon
+- **Michael Zoellmann's baptism (1826) and Susanna Maschke's (1828)** prove Peter Zoellmann and Anna Klietz (84, 85) and Paul Maschke and Euphrosine Bonk (86, 87). Read blind by a helper, who agreed (`blind2/reading.md`). Susanna was born on October 12, not the tree's October 9.
+- **Kleinert:** Tim looked at Vandsburg images 79 and 80 and found no Kleinert. We haven't seen those pages. Johann and Charlotte (92, 93) go to probable.
+- **Churches from the day's obituaries** added to the Parishes tab: 8, 9, 10, 18, 19.
+- 6 Archion downloads left, by the typed notes.
