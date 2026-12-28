@@ -13649,5 +13649,41 @@
   "url": "https://www.archion.de/de/viewer/churchRegister/245619",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᕇ",
+  "name": "Vandsburg, baptisms 1838 to 1845, image 33, pages 62 and 63, no. 289. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1839-10-06",
+  "viewed": "December 28, 2026",
+  "doc": "1839-10-06-baptism-another-rose-schauer",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "47"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/20078",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕈ",
+  "name": "Vandsburg, baptisms 1838 to 1845, image 34, pages 64 and 65, nos. 295 and 297. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1839-10-27",
+  "viewed": "December 28, 2026",
+  "doc": "1839-10-27-baptism-schlieps-of-schoenwald",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "95"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/20078",
+  "note": "",
+  "covers": []
  }
 ]

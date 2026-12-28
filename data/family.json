@@ -373,7 +373,7 @@
    "",
    "Rosa Schauer",
    "1839–1903",
-   "Mother of Emma. She was 43 in the 1880 census, born in Prussia. Her own death certificate names her parents as George Schauer and Louise. The certificates of two of her children agree on Schauer, though the spelling wanders. She died of a stroke, 14 hours after it began.",
+   "Mother of Emma. She was 43 in the 1880 census, born in Prussia. Her own death certificate names her parents as George Schauer and Louise. The certificates of two of her children agree on Schauer, though the spelling wanders. By her own certificate she was born on October 17, 1839, and married at 22, so in 1861 or 1862. Her son William gave those facts. The 1880 census makes her two or three years older. A Rose Schauer born in the parish of Vandsburg in September 1839 was somebody else, a baby who died before she was two. Our Rosa died of a stroke, 14 hours after it began.",
    0
   ],
   [
@@ -677,7 +677,7 @@
    "",
    "George Schauer",
    "",
-   "Father of Rosa. He's named on her 1903 death certificate, which says he was born in Germany. The family may have come from the parish of Vandsburg, in West Prussia, now Więcbork in Poland. A list of its villages in 1809 has three Schauer households. No George Schauer is on it.",
+   "Father of Rosa. He's named on her 1903 death certificate, which says he was born in Germany. The family may have come from the parish of Vandsburg, in West Prussia, now Więcbork in Poland. A list of its villages in 1809 has three Schauer households. No George Schauer is on it. Schauers were still in the parish in 1839, some of them at Zakrzewke, where Frederick was probably born. We haven't found George there yet.",
    0
   ],
   [
@@ -685,7 +685,7 @@
    "",
    "Louise Schlip",
    "",
-   "Mother of Rosa. Her first name is clear on Rosa's death certificate, but Schlip is our best guess at the last name. It may have been Schliep, a name found around Vandsburg in West Prussia. In 1809 a farmer named Johann Schliep lived in the same parish as three Schauer households, with a son of seven.",
+   "Mother of Rosa. Her first name is clear on Rosa's death certificate, but Schlip is our best guess at the last name. It may have been Schliep, a name found around Vandsburg in West Prussia. In 1809 a farmer named Johann Schliep lived in the same parish as three Schauer households, with a son of seven. In 1839 there were Schlieps at Schönwald, in that parish. One was a Luise, but she was Michael Weinkauf's wife. She had a son on October 13, four days before Rosa's birthday as her death certificate gives it.",
    0
   ],
   [
@@ -5007,6 +5007,14 @@
   "ᕆ": [
    "Gollub country parish, baptisms 1825 to 1829, image 55, no. 47 of 1828. Evangelisches Zentralarchiv in Berlin, Archion",
    "https://www.archion.de/de/viewer/churchRegister/245619"
+  ],
+  "ᕇ": [
+   "Vandsburg, baptisms 1838 to 1845, image 33, pages 62 and 63, no. 289. Evangelisches Zentralarchiv in Berlin, Archion",
+   "https://www.archion.de/de/viewer/churchRegister/20078"
+  ],
+  "ᕈ": [
+   "Vandsburg, baptisms 1838 to 1845, image 34, pages 64 and 65, nos. 295 and 297. Evangelisches Zentralarchiv in Berlin, Archion",
+   "https://www.archion.de/de/viewer/churchRegister/20078"
   ]
  },
  "REC": {
@@ -8670,7 +8678,7 @@
   ],
   "47": [
    3,
-   "хцPѐᔍ"
+   "хцPѐᔍᕇ"
   ],
   "178": [
    3,
@@ -8978,11 +8986,11 @@
   ],
   "94": [
    3,
-   "хᔍ"
+   "хᔍᕇ"
   ],
   "95": [
    3,
-   "хᔍ"
+   "хᔍᕈ"
   ],
   "k12": [
    3,
@@ -16150,12 +16158,12 @@
   "92": [
    3,
    "The surname and the exact day of birth fit, and so does the parish, if the tree's \"Vansberg\" is Vandsburg. The village doesn't: the tree says Marienwerder, the page Zakrzewke Colony. A Schauer family lived at Zakrzewke, and Frederick's wife was a Schauer. But the baby was baptized Gottfried, not Friedrich. A man named Friedrich Kleinert was his godfather. August Kleinert, who died near Bay City in 1900, had parents called John and Charlotte. He was perhaps Frederick's brother. The page for November 5, 1837, the date in the family tree, has no Kleinert, by Tim's search.",
-   "Frederick's marriage to Rosine Schauer, about 1861, perhaps at Vandsburg, naming his parents or giving his full name."
+   "Frederick's marriage to Rosine Schauer, probably between October 1861 and October 1862, perhaps at Vandsburg, naming his parents or giving his full name."
   ],
   "93": [
    3,
    "The same as for Johann: the day and the surname fit Frederick, and the parish does by the tree, but the baby was baptized Gottfried. The page for November 5, 1837, the date in the family tree, has no Kleinert, by Tim's search. The village isn't the one in the tree. A Schauer family lived there, and Frederick's wife was a Schauer.",
-   "Frederick's marriage to Rosine Schauer, about 1861, perhaps at Vandsburg, naming his parents or giving his full name."
+   "Frederick's marriage to Rosine Schauer, probably between October 1861 and October 1862, perhaps at Vandsburg, naming his parents or giving his full name."
   ]
  },
  "CK": [

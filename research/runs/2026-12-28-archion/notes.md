@@ -28,3 +28,12 @@ At the top of `ancestry-research-instructions.md`.
 - **Kleinert:** Tim looked at Vandsburg images 79 and 80 and found no Kleinert. We haven't seen those pages. Johann and Charlotte (92, 93) go to probable.
 - **Churches from the day's obituaries** added to the Parishes tab: 8, 9, 10, 18, 19.
 - 6 Archion downloads left, by the typed notes.
+
+## Third zip, the same afternoon: Vandsburg, 1839
+- **Rosa Schauer's baptism wasn't found.** I read images 33 and 34 before the typed notes. We don't have image 35: that one is by the typed notes only.
+- **Rose Schauer, no. 289, is ruled out.** Pencil under her name: + 12/9 41. The typed notes read it the same way. No blind helper was used.
+- **Schlieps at Schönwald** (nos. 295, 297): Christian, David and Luise, wife of Michael Weinkauf.
+- **Where we differ from the typed notes:** no. 296, the mother is Bohm, not Krohn. No. 300, the father looks like Erdmann Kremm or Knamm, not Radmann. Neither matters to us.
+- **The Kleinert marriage** wasn't seen in images 55 to 75, a quick look. Rosa married at 22, so 1862 is the year to read next. 1859 is too early, if her age is right.
+- **Zoellmann and Maschke, Gollub, about 1851:** not seen. Partly read.
+- Downloads left, by the typed notes: 3 on the month's pass and 10 on a top-up.

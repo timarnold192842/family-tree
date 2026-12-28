@@ -1,0 +1,50 @@
+[
+ {
+  "file": "data/family.json",
+  "now": "By that same certificate she was born on October 17, 1839, and married at 22, so in 1861 or 1862. A Rose Schauer born in the parish of Vandsburg in September 1839 was somebody else. She died before she was two. She died of a stroke, 14 hours after it began.",
+  "problem": "UNCLEAR and TOO SURE (person 47). Two 'She died' sentences in a row now refer to two different people, so it reads as if the baby died of a stroke. 'That same certificate' now follows the children's certificates, not Rosa's own. The dates are right by the certificate: age 63 years 6 months 26 days on May 13, 1903 gives October 17, 1839, and age at marriage is 22. But her son William, born 1872, gave the facts, and the 1880 census has her 43, so born about 1837. At 22 that would put the wedding about 1859.",
+  "replace_with": "By her own certificate she was born on October 17, 1839, and married at 22, so in 1861 or 1862. Her son William gave those facts. The 1880 census makes her two or three years older. A Rose Schauer born in the parish of Vandsburg in September 1839 was somebody else, a baby who died before she was two. Our Rosa died of a stroke, 14 hours after it began."
+ },
+ {
+  "file": "ancestry-research-instructions.md",
+  "now": "(births September 20 to November 14, 1839)",
+  "problem": "WRONG. No. 286 on image 33 was born September 17: 'siebzehnte', with '17.' written under it. The end date isn't settled either: Tim's typed notes give November 14 in one place and November 6 in another for image 35, which we don't hold. Image 34 runs to a birth on November 5.",
+  "replace_with": "(births from September 17 to early November 1839; image 35 by Tim's typed notes only)"
+ },
+ {
+  "file": "ancestry-research-instructions.md",
+  "now": "Her death certificate says she married at 22, so between October 17, 1861 and October 16, 1862. **Start at image 74 or so and go on through 1862.** Images 55 to 75 (1860 to 1861) were looked at quickly and showed neither name.",
+  "problem": "TOO SURE, and it drops an open lead. The arithmetic is right, but only if the certificate's birth date and age are. The 1880 census (43) would put a wedding at 22 about 1859. The typed findings say images 52 to 54 (1859) were not looked at closely either. Image 75 is December 1861, and 21 images cover two years, so image 74 probably starts after October 17.",
+  "replace_with": "Her death certificate says she was born October 17, 1839 and married at 22. If both are right, the wedding was between October 17, 1861 and October 16, 1862. **Start at image 70 or so and go on through 1862.** Images 55 to 75 (1860 to 1861) were looked at quickly and showed neither name. If it isn't there, read 1859 (images 52 to 54), which wasn't looked at closely: the 1880 census makes her two or three years older."
+ },
+ {
+  "file": "capture/records/records.json",
+  "now": "She wasn't this one: Carl Gottlieb was born four days before Rosa.",
+  "problem": "TOO SURE. It rests on Rosa's birthday in 1839, known only from her 1903 death certificate. The 1880 census points to about 1837.",
+  "replace_with": "If Rosa's birthday is right, she wasn't this one: Carl Gottlieb was born four days before Rosa."
+ },
+ {
+  "file": "data/family.json",
+  "now": "One was a Luise, but she was Michael Weinkauf's wife and had a son four days before Rosa was born.",
+  "problem": "TOO SURE (person 95), for the same reason. The rest is right: no. 297, born October 13.",
+  "replace_with": "One was a Luise, but she was Michael Weinkauf's wife. She had a son on October 13, four days before Rosa's birthday as her death certificate gives it."
+ },
+ {
+  "file": "research/queue.md",
+  "now": "since Rosa married at 22.",
+  "problem": "TOO SURE. The age comes only from the 1903 death certificate, given by her son.",
+  "replace_with": "if her death certificate is right that she was born in October 1839 and married at 22."
+ },
+ {
+  "file": "family-tree-plan-2026-12-23.md",
+  "now": "Rosa married at 22, so look for the wedding between October 1861 and October 1862.",
+  "problem": "TOO SURE, for the same reason.",
+  "replace_with": "Her death certificate says she married at 22, so look first between October 1861 and October 1862."
+ },
+ {
+  "file": "capture/records/records.json",
+  "now": "We don't know if David was related to our George Schauer. Rosa's own baptism isn't on this page or the next.",
+  "problem": "TOO SURE in the transcription, small. The pastor's name (written out at nos. 284 and 294, 'do' here) could be Heller or Hiller. No dot over an i shows, so Heller can stay, with a note.",
+  "replace_with": "We don't know if David was related to our George Schauer. Rosa's own baptism isn't on this page or the next. The pastor's name could be Hiller."
+ }
+]
