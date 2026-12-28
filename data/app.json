@@ -380,7 +380,9 @@
    "docs": [
     "2006-cave-spring-school-for-the-deaf",
     "1830-census-habersham-countryman",
-    "1830-census-habersham-countryman-facing-page", "1840-census-cass-andrew-countryman-facing-page", "1840-census-cass-andrew-countryman",
+    "1830-census-habersham-countryman-facing-page",
+    "1840-census-cass-andrew-countryman-facing-page",
+    "1840-census-cass-andrew-countryman",
     "1850-08-13-census-cass-countryman",
     "1860-07-23-census-cass-andrew-countryman"
    ]
@@ -598,7 +600,7 @@
   },
   "1874": {
    "docs": [
-    "1854-family-book-fischer-house-661",
+    "1854-family-book-fischer-house-661", "1806-schneider-fulda-eichsfeld",
     "1874-10-fire-house-661-fulda",
     "1844-06-20-marriage-fischer-kircher",
     "1876-munich-volunteer-fireman"
@@ -651,6 +653,32 @@
   "1947h": {
    "docs": [
     "1940-tucson-old-main-habs"
+   ]
+  },
+  "1910b": {
+   "docs": [
+    "1910-05-14-census-monitor-haberland-kolb-arnold",
+    "1896-atlas-arnold-kolb-farms",
+    "1916-map-monitor-arnold-kolb",
+    "1916-map-bangor-john-m-arnold"
+   ]
+  },
+  "1730n": {
+   "docs": [
+    "1775-02-09-will-john-james-dupuy-names",
+    "1730-07-17-birth-jak",
+    "1744-06-list-of-king-william-parish",
+    "1857-11-06-inventory-henry-yarborough",
+    "1852-05-10-will-henry-yarborough",
+    "1870-08-05-census-bartow-yarbrough",
+    "1880-06-22-census-bartow-yarbrough",
+    "1852-03-31-sheriff-sale-george-s-butler",
+    "1775-10-10-will-john-james-trabue",
+    "1830-census-abbeville-yarbrough-facing-page", "1840-census-abbeville-yarbrough",
+    "1860-06-11-slave-schedule-cass-yarbrough",
+    "1850-slave-schedule-benjamin-slaton",
+    "1860-slave-schedule-benjamin-slayton",
+    "1895-jaudon-family-missouri"
    ]
   }
  },

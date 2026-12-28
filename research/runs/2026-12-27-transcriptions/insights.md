@@ -58,7 +58,7 @@ Our notes had most of this, with the right warnings.
 - **Coley Countryman, 1923:** the certificate seems to say divorced. Our note doesn't mention it.
 - **Harley Smith, 1917 (h10):** his church was Live Oak Church, Brown County. The word before "Minister" isn't read.
 - **Homer Lee, 1918 (k24):** short, medium build, blue eyes, black hair.
-- **Haberland, continued.** In the 1916 atlas Thomas's land in section 31 is parcel 3, 59.25 acres, shown only by number. The key isn't on the Monitor page. It may be on another page of the same atlas (Bangor Township, West Bay City, or a table at the back). The same page shows a Johann Kolb with 40 acres in section 36 and a Frederick Kolb with 20 in section 35. Maria Arnold's brothers in 1951 were George, John and Fred Kolb.
+- **Haberland, continued.** **Corrected December 28: Thomas's land is in section 30, not 31. See the overnight run's `baycounty/notes.md`.** In the 1916 atlas Thomas's land in section 31 is parcel 3, 59.25 acres, shown only by number. The key isn't on the Monitor page. It may be on another page of the same atlas (Bangor Township, West Bay City, or a table at the back). The same page shows a Johann Kolb with 40 acres in section 36 and a Frederick Kolb with 20 in section 35. Maria Arnold's brothers in 1951 were George, John and Fred Kolb.
 
 ## From the helpers' transcriptions, December 27, late (notes in 2026-12-28-overnight/census-a and /others)
 - **Corrected.** Andrew Countryman of Lancaster, 1810, held nobody in slavery. The 3 was his neighbor's.

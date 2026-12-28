@@ -1,6 +1,6 @@
 # Bay County: who owned the farms, the Neumeyers, directories
 
-December 27, 2026, 10:56 to 11:53 p.m.. All readings are mine alone. No second reader yet.
+December 27, 2026, 10:56 to 11:53 p.m. All readings are mine alone. No second reader yet.
 
 ## Read first
 1. **Haberland Drive is settled as far as ownership goes.** Barbara (Kolb) Haberland had her father's 60 acres by 1905, and she and Fred were still there in 1940. No page says who named the street.
@@ -145,7 +145,7 @@ The numbers are section, acres and assessed value. "f" is farmer.
 - **The Bavarian Settlements of the Saginaw Valley (1919); Greenholt's thesis chapter (1937):** none of our names, by machine text.
 - **Portrait and Biographical Record, 1892, both parts:** Neumeyer only. The machine text is bad ("ZiU" for Zill), so others may hide.
 - **Saginaw Rural Route Directories, 1901 and 1905:** Gerhauser Geo., Freeland R.F.D. 3, 60 acres, wife Barbara. Not one we can place.
-- **Newspapers:** no open Bay City paper. One four-page issue of the West Bay City Daily Post, July 5, 1890, is there. I was reading it by machine when I stopped; see the end. East Saginaw Courier: see the end of these notes.
+- **Newspapers:** no open Bay City paper. One four-page issue of the West Bay City Daily Post, July 5, 1890, is there. See the end. East Saginaw Courier: see the end of these notes.
 - **Church books:** a St. John's jubilee booklet (1897) is mentioned on bay.migenweb.org, but not put up. It needs a letter.
 - 1910 census, Monitor: all 44 pages, names read. 1920: n1006 to n1020 only. 1930: n760 to n779 only.
 
@@ -171,4 +171,4 @@ One note: I once wrote a command to stop my own download by name. It was refused
 
 ## Added at the end
 - **East Saginaw Courier, June 1859 to December 1866**, all 90 monthly files on the Internet Archive, searched by machine text for Arnold with a first name, Kolb, Zill, Gerhäuser, Neumeyer, Appold, Kleinert, Frankenlust and Amelith: nothing. The text is rough. Control: Salzburg comes up in the mill tables of 1864 and 1865.
-- **West Bay City Daily Post, July 5, 1890:** machine reading was slow and not finished. Treat it as not read: https://archive.org/details/page-2_202607
+- **West Bay City Daily Post, July 5, 1890:** pages 1 and 2 searched by machine text for our surnames: nothing (control: "Bay City" comes up). Pages 3 and 4 gave no text, so they are not read: https://archive.org/details/page-2_202607

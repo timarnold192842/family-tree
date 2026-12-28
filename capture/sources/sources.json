@@ -488,7 +488,7 @@
   "facts": [
    "A close-up of the corner of Monitor Township where John Michael Arnold farmed.",
    "In 1896 Thomas Kolb, his father-in-law, had the 60.15 acres to the west.",
-   "By 1916, a year after Thomas died, that land belonged to Gustav Wolff.",
+   "This atlas prints Gustav Wolff's name on that land. But census pages have Thomas's daughter Barbara and her husband, Fred Haberland, farming next to the Arnolds from 1910 to 1940, and a 1905 directory has an A. B. Haberland with 60 acres in this section. We don't know why the atlas differs.",
    "The Beaver Township map gives Herman Draves, spelled \"Drevs,\" 80 acres in section 28."
   ],
   "people": [
@@ -12130,6 +12130,380 @@
    "k102"
   ],
   "url": "https://archive.org/details/populationsc18300169unit/page/n60",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᓿ",
+  "name": "1910 U.S. census, Monitor Township, Bay County, Michigan, lines 75 to 90. National Archives",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1910-05-14",
+  "viewed": "December 28, 2026",
+  "doc": "1910-05-14-census-monitor-haberland-kolb-arnold",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "34",
+   "35",
+   "16",
+   "17",
+   "8"
+  ],
+  "url": "https://archive.org/details/13thcensus1910po636unit/page/n988/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔀ",
+  "name": "Portrait and Biographical Record of Saginaw and Bay Counties, Michigan (Chicago: Biographical Publishing Co., 1892), page 370",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1892",
+  "viewed": "December 28, 2026",
+  "doc": "1892-portrait-and-biographical-record-john-neumeyer",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "66",
+   "67",
+   "33"
+  ],
+  "url": "https://archive.org/details/portraitbiograph01biog/page/n373/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔁ",
+  "name": "The County of Bay (Atlas of Bay County, Michigan) (Bay City: Monroe & Learman, 1916), Bangor Township, section 19. University of Michigan copy, Internet Archive",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1916",
+  "viewed": "December 28, 2026",
+  "doc": "1916-map-bangor-john-m-arnold",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "16",
+   "32"
+  ],
+  "url": "https://archive.org/details/2743406.0001.001.umich.edu",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔂ",
+  "name": "Bay County directories, 1897 and 1905, from typed copies",
+  "kind": "source",
+  "publisher": "Bay County MIGenWeb, typed by volunteers",
+  "date": "1897 and 1905",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "1897: Thomas G. Kolb, farmer, 60 acres in section 30, Monitor Township.",
+   "1905: A. B. Haberland, farmer, 60 acres in section 30, Monitor Township.",
+   "1905: Charles Arndt, farmer, 40 acres in section 34, Merritt Township.",
+   "1905: Ernest Grigg, farmer, 4 acres in section 3, Merritt Township.",
+   "1897 and 1905: Herman Draves, spelled \"Drafs\" and then \"Dreves,\" 40 acres in section 28, Beaver Township.",
+   "We've read the volunteers' typing. We haven't seen the printed pages."
+  ],
+  "people": [
+   "34",
+   "20",
+   "22",
+   "18"
+  ],
+  "url": "https://bay.migenweb.org/1905Dir_H.html",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔃ",
+  "name": "Bay City directories, 1933, 1938 and 1950",
+  "kind": "source",
+  "publisher": "Bay City directories, on the Internet Archive",
+  "date": "1933, 1938 and 1950",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "1933, by street: \"Arndt Arth\" at 610 Sixteenth. \"Gigg Harold\" is next door, at 612. That is very probably Harold Grigg, Mabel's brother.",
+   "1938: Arthur and Mabel Arndt were still at 609 15th.",
+   "1950: Arthur Arndt at 226 North Farragut, with the sign for a home owner.",
+   "1950: Norman J. Arnold, student, living at 506 South Euclid.",
+   "The pages list other people too, so we don't show them."
+  ],
+  "people": [
+   "10",
+   "11",
+   "4"
+  ],
+  "url": "https://archive.org/details/bacy-city-directory-1933",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔄ",
+  "name": "Will of John James Dupuy, February 9, 1775, printed in B. H. Dupuy, The Huguenot Bartholomew Dupuy and his Descendants (Louisville, Ky.: Courier-Journal Job Printing Co., 1908), pages 157 to 160",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1775-02-09",
+  "viewed": "December 28, 2026",
+  "doc": "1775-02-09-will-john-james-dupuy-names",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h726",
+   "h363",
+   "h727"
+  ],
+  "url": "https://archive.org/details/huguenotbartholo00dupu/page/157/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔅ",
+  "name": "\"A List of King William Parish, June, 1744,\" quoted in B. H. Dupuy, The Huguenot Bartholomew Dupuy and his Descendants (Louisville, Ky.: Courier-Journal Job Printing Co., 1908), page 148",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1744-06",
+  "viewed": "December 28, 2026",
+  "doc": "1744-06-list-of-king-william-parish",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "h726",
+   "h1454"
+  ],
+  "url": "https://archive.org/details/huguenotbartholo00dupu/page/148/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔆ",
+  "name": "Joseph Schneider, Versuch einer Topographie der Residenzstadt Fulda (Fulda, 1806), pages 25 and 26",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1806",
+  "viewed": "December 28, 2026",
+  "doc": "1806-schneider-fulda-eichsfeld",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "224",
+   "112"
+  ],
+  "url": "https://archive.org/details/10086315bsb",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔇ",
+  "name": "Fulda cathedral parish, marriages 1703-1801, page 41, August 22, 1775",
+  "kind": "record",
+  "publisher": "Matricula",
+  "date": "1775-08-22",
+  "viewed": "December 28, 2026",
+  "doc": "1775-08-22-witness-johann-michael-reiz",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "456"
+  ],
+  "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=133",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔈ",
+  "name": "Pausa town book no. 001: Fabian Düntzsch buys a house, 1592",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 397",
+  "date": "1592",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Fabian Düntzsch bought a house in Pausa for 79 gulden early in 1592, and had paid it off by September 1593.",
+   "It stood between the houses of Anders Koch and Lorenz Nagler.",
+   "The seller's first name was Jobst. His surname is hard to read: Nöltel or Nebel.",
+   "Part of the money went straight to the seller's creditors.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "24614",
+   "24628"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔉ",
+  "name": "Pausa town book no. 002: Fabian Düntzsch and the heirs of Zacharias Juffa, 1610",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 002, folios 228 to 230",
+  "date": "1610-08-16",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Zacharias Juffa, a town councilman, had died. On August 16, 1610 his heirs sold his land to his widow, Maria.",
+   "The heirs are called his nearest kin and stepbrothers. Among them were Georg Düntzsch of Ebersgrün and Fabian Düntzsch of Pausa.",
+   "The page doesn't say which of them were the stepbrothers, or that Georg and Fabian were brothers. We think they probably were: they have the same surname and the same share, and Fabian had half a farm at Ebersgrün, where Georg lived. Two readers agree on both names.",
+   "Some other names, Juffa's among them, are hard to read.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "24614"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔊ",
+  "name": "Borna town books nos. 097 and 099: Christoph Undeutsch, 1567 to 1586",
+  "kind": "source",
+  "publisher": "Saxon State Archive, 12613 Gerichtsbücher, GB AG Borna Nr. 097 and 099",
+  "date": "1567 to 1586",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "No. 097 has a heading for business between Christoph Undeutsch and Heinrich Spindler. It's crossed out, and nothing was written under it. The entries around it are from 1567 and May 1568.",
+   "By 1574 he had a house in the Pegau street.",
+   "In 1585 a couple sold two meadows to \"their two dear brothers-in-law,\" Christoph Undeutsch and Nickel Rühling.",
+   "That same spring the two men and Miss Agnes Schrey bought land that had been the late Wolf Schrey's, called \"their dear late father.\" The page doesn't say whose father he was.",
+   "In 1580 Christoph's wife, Anna, had a share in Wolf Schrey's estate. So she was very probably his daughter.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens no. 097."
+  ],
+  "people": [
+   "12288"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=bea55f65-af82-47ad-96bb-c7a8d8366bc7#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔋ",
+  "name": "1840 U.S. census, Abbeville District, South Carolina, sheets 32 and 34 and the page facing 34. National Archives",
+  "kind": "record",
+  "publisher": "National Archives, on the Internet Archive",
+  "date": "1840",
+  "viewed": "December 28, 2026",
+  "doc": "1840-census-abbeville-yarbrough",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k204",
+   "k205"
+  ],
+  "url": "https://archive.org/details/populationsch1840507unit/page/n66",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔌ",
+  "name": "Official Register of the United States, 1843, page 333",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1843",
+  "viewed": "December 28, 2026",
+  "doc": "1843-official-register-rising-fawn-postmaster",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "k110"
+  ],
+  "url": "https://archive.org/details/officialregister12united/page/n636/mode/1up",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔍ",
+  "name": "The Protestant villagers of Vandsburg parish in 1809",
+  "kind": "source",
+  "publisher": "Hans Jürgen von Wilckens, in Deutsche Wissenschaftliche Zeitschrift für Polen, no. 28 (1934), pages 1 to 18",
+  "date": "1809",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "In 1809 the pastor of Vandsburg, West Prussia, listed the Protestants in his villages, house by house. It was printed in 1934.",
+   "It has three Schauer households: the farmer Daniel at Mühlenkabel, and Michael, an innkeeper, and Jakob, a miller, at Pempersin.",
+   "At Grünlinde was the farmer Johann Schliep, 38, with his wife, Barbara, and their son Georg, 7.",
+   "No George Schauer or Louise Schliep is on it. It leaves out the town of Vandsburg itself.",
+   "It shows that both rare names lived in one small parish. It doesn't show that any of these people are ours."
+  ],
+  "people": [
+   "94",
+   "95",
+   "47"
+  ],
+  "url": "https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1934-28.15982075",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔎ",
+  "name": "The farmers who settled the woods of southern Pomerania",
+  "kind": "source",
+  "publisher": "Emil Gohrbandt, in Baltische Studien, new series 38 (1936), pages 214 to 218",
+  "date": "1936",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Gohrbandt says the empty south of Pomerania was settled mostly from the later 1500s into the 1600s, by farmers who cleared the woods.",
+   "He lists the Pommerenings among the families that moved in from villages nearer the sea, and Grünewald as one of the places they went.",
+   "He gives no first names and no dates for them."
+  ],
+  "people": [
+   "152",
+   "76"
+  ],
+  "url": "https://archive.org/details/rcin.org.pl.WA308_1387_P369-Bd38_BALTISCHE-STUDIEN_I_14169",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔏ",
+  "name": "1820 census, Buncombe County, North Carolina: Benjamin Posey",
+  "kind": "source",
+  "publisher": "National Archives film, on the Internet Archive",
+  "date": "1820",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Benjamin Posey is on the line above Elijah Williamson. A local history says Benjamin married Elijah's daughter Rachel.",
+   "He had one boy under 10 and two boys of 10 to 15.",
+   "Only the heads of houses are named, so nothing says one of the boys was John.",
+   "Benjamin held people in slavery. The number on the facing page is written over and hard to read."
+  ],
+  "people": [
+   "k98"
+  ],
+  "url": "https://archive.org/details/populationsc18200080unit/page/n69/mode/1up",
   "note": "",
   "covers": []
  }

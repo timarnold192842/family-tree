@@ -1,0 +1,85 @@
+[
+ {
+  "child": "James Madison Yarborough (husband of Mary, daughter of k204)",
+  "parent": "Sarah Yarbrough",
+  "role": "mother",
+  "dates": "born about 1790 to 1800",
+  "place": "Abbeville District, South Carolina",
+  "source": "1840 U.S. census, Abbeville District, South Carolina, sheet 32 last line and sheet 33 first line; 1830 U.S. census, Abbeville District",
+  "url": "https://archive.org/details/populationsch1840507unit/page/n64",
+  "image": "1840-abbeville-sc-census-s-yarbrough.jpg",
+  "crop": "1830-and-1840-abbeville-sarah-yarbrough-rows.jpg",
+  "words": "None. J M Yarbrough and S Yarbrough are on lines one after the other.",
+  "translation": "",
+  "matches": [
+   "next line in 1840",
+   "in 1830 she had two boys of 10 to 20 at home",
+   "widow or head of house in both"
+  ],
+  "rival": "She could be an aunt or other kin",
+  "grade_suggested": "possible",
+  "why": "Neighbors and ages only. Not an ancestor of Kelly on present evidence."
+ },
+ {
+  "child": "k98",
+  "parent": "Benjamin Posey",
+  "role": "father",
+  "dates": "born about 1775 to 1780, died between 1830 and 1840",
+  "place": "Buncombe, later Henderson County, North Carolina",
+  "source": "1820 and 1830 U.S. census, Buncombe County, North Carolina",
+  "url": "https://archive.org/details/populationsc18200080unit/page/n69",
+  "image": "1820-buncombe-nc-census-benjamin-posey-elijah-williamson.jpg",
+  "crop": "1820-buncombe-nc-census-benjamin-posey-elijah-williamson-crop.jpg",
+  "words": "None. No page names a son John.",
+  "translation": "",
+  "matches": [
+   "two boys of 10 to 16 in 1820",
+   "born in North Carolina",
+   "John named children Benjamin and Rachel",
+   "a Sarah Williamson lived next door to John in Georgia in 1850"
+  ],
+  "rival": "Any other North Carolina Posey",
+  "grade_suggested": "unresolved",
+  "why": "Good fit, but common names and nothing that states it."
+ },
+ {
+  "child": "k98",
+  "parent": "Rachel Williamson",
+  "role": "mother",
+  "dates": "born about 1784, living 1850",
+  "place": "Henderson County, North Carolina",
+  "source": "1850 U.S. census, Henderson County, North Carolina, dwelling 100",
+  "url": "https://archive.org/details/populationschedu0634unix/page/n19",
+  "image": "1850-henderson-nc-census-rachel-posey.jpg",
+  "crop": "1850-henderson-nc-census-rachel-posey-crop.jpg",
+  "words": "Rachel Posey 66 F",
+  "translation": "",
+  "matches": [
+   "same as for Benjamin Posey"
+  ],
+  "rival": "Any other North Carolina Posey",
+  "grade_suggested": "unresolved",
+  "why": "Her maiden name rests on a 1947 county history. Nothing names a son John."
+ },
+ {
+  "child": "k110",
+  "parent": "",
+  "role": "",
+  "kind": "record, not a parent link",
+  "dates": "1843",
+  "place": "Rising Fawn, Dade County, Georgia",
+  "source": "Official Register of the United States, 1843, page *333, Post Office Department, Georgia",
+  "url": "https://archive.org/details/officialregister12united/page/n636",
+  "image": "1843-official-register-p333-guinn-postmaster.jpg",
+  "crop": "1843-official-register-p333-guinn-postmaster-crop.jpg",
+  "words": "Rising Fawn ..... Dade ..... Covington C. Guinn 5 56 11 76",
+  "translation": "",
+  "matches": [
+   "full name with middle initial",
+   "same place and county as in 1850 to 1880"
+  ],
+  "rival": "none known",
+  "grade_suggested": "",
+  "why": "Shows him in Dade County by 1843. Names no parent."
+ }
+]

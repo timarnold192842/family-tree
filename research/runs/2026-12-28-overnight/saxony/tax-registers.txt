@@ -1,0 +1,236 @@
+Saxon State Archive, Hauptstaatsarchiv Dresden, 10040 Obersteuerkollegium: Vogtland land-tax registers, from the archive's own list, read December 27, 2026
+Number | year and title | guid (open with https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=...)
+0291 1458 - 1559 Landsteuerregister von verschiedenen Ständen von den Jahren 1458 bis mit 1549 Bd. 2 | 9b894b03-6eaf-401a-accc-a38d5779291c
+0315 1542 Landsteuerregister von Amt- und Schriftsassen 1542 Bd. 1 | c79977fa-21fa-44b8-9014-10778dbd29e4
+0316 1542 Landsteuerregister von Amt- und Schriftsassen 1542 Bd. 2 | e23b4b85-8758-48d7-a633-d40aa7070b37
+0317 1542 Landsteuerregister von Amt- und Schriftsassen 1542 Bd. 3 | e82b8ce8-4c9e-4962-a0fc-3b7bd8aa3366
+0314/01 1542 Landsteuerregister von Ämtern und Städten 1542 | 37b2a3fc-02bb-4291-86ed-7b39c8e99a5d
+0314/02 1542 Landsteuerregister von Ämtern und Städten 1542 | 39f0426e-fb3a-4890-b286-eee156ed3758
+0318 1543 Landsteuerregister von Ämtern, Amt- und Schriftsassen, auch Städten 1543 | 85875a4c-e6c5-4c47-a2fc-fd4c3ceaa712
+0322 1546 Landsteuerregister von Amt- und Schriftsassen 1546 Bd. 1 | 75067419-d151-49ba-920f-b25cbbe7546c
+0323 1546 Landsteuerregister von Amt- und Schriftsassen 1546 Bd. 2 | 2e268c7b-8502-4d50-8774-7049681c6a28
+0324 1546 Landsteuerregister von Amt- und Schriftsassen 1546 Bd. 3 | bd3d77de-c77e-4507-972f-ffd5194cb079
+0325 1546 Landsteuerregister von Amt- und Schriftsassen 1546 Bd. 4 | 6752601d-0a0d-4b99-8761-3445ed0c364d
+0320 1546 Landsteuerregister von Ämtern 1546 Bd. 1 | 122e29fc-4df1-4249-ac66-03bc36f4bc15
+0321 1546 Landsteuerregister von Ämtern 1546 Bd. 2 | 0ac15adb-1699-490d-87fd-f55df2e93a66
+0328 1547 Landsteuerregister von Amt- und Schriftsassen 1547 Bd. 1 | 45209498-96c3-4609-8e60-ec745787dea4
+0329 1547 Landsteuerregister von Amt- und Schriftsassen 1547 Bd. 2 | ab227789-c8df-4e4c-b713-412ddbd9d730
+0327 1547 Landsteuerregister von Ämtern und Städten 1547 | e1959c95-ff3b-4f11-b013-7f49c60bf258
+0331 1550 Landsteuerregister von Ämtern, Schriftsassen und Städten 1550 | cd6a8c88-3924-49ee-93f6-48c5ca48b44f
+0341 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 1 | d6940c04-5ad3-4de5-b1e1-386e54e59f60
+0350 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 10 | 19bd9930-4998-4d46-8cfd-add7b07f16cd
+0351 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 11 | 0e24ab19-582a-4565-9fd1-62c7da21f3a9
+0352 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 12 | d699176f-4acf-465f-a8b0-6dd739417fd5
+0353 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 13 | e788b524-0ec4-45c8-a731-8fd7a9a5273f
+0342 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 2 | 4ffbffb0-0a3d-4686-b20a-388ead56613f
+0343 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 3 | 95ebb17b-2578-4c93-af85-70e24c7ff5ed
+0344 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 4 | 22086461-065c-4d5f-a585-93e4879289ed
+0345 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 5 | 6f382ccd-75d5-4668-86de-893965e057b0
+0346 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 6 | b8e3c362-b6da-4dd6-888e-56c1d2194b18
+0347 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 7 | 4f550688-1ffc-4ef7-a854-00724b61a635
+0348 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 8 | 8a249dbf-9189-4148-9060-268cdf1e0776
+0349 1551 Landsteuerregister von Amt- und Schriftsassen 1551 Bd. 9 | d21f2014-9f0f-4919-b931-6887e50b8176
+0333 1551 Landsteuerregister von Ämtern 1551 Bd. 1a | 025b5a0b-806a-4165-8557-0510fa4c40c0
+0334 1551 Landsteuerregister von Ämtern 1551 Bd. 1b | bed5271f-7ab1-46b9-9f0d-c1a2ab026812
+0335 1551 Landsteuerregister von Ämtern 1551 Bd. 2 | 53afc649-db47-4551-8dc2-979c1038233b
+0336 1551 Landsteuerregister von Ämtern 1551 Bd. 3a | 2bc80ac2-37a4-4d20-8e73-8991183866f5
+0338 1551 Landsteuerregister von Ämtern 1551 Bd. 4a | 9cfd5924-c2d8-4928-a987-fb1a5166a573
+0339 1551 Landsteuerregister von Ämtern 1551 Bd. 4b | 966668c3-28e7-49bd-8536-b4b6054974f5
+0370 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 1 | 52f6b4cc-8ab2-4f0a-b934-334ac5a97b44
+0379 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 10 | 9fb6a6bd-3db9-4148-90e4-43583a9bba33
+0380 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 11 | a5aec5e2-e040-4eac-b7b7-75580e655dab
+0381 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 12 | 3aee028c-bf6b-4401-b110-7e27f3237178
+0382 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 13 | 798b7b3d-9741-4092-948f-1d7ce57efcc7
+0371 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 2 | 1740a91b-735c-4ffa-b2f6-e0572b05d031
+0372 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 3 | 6b4930b5-eb57-4b6e-8edd-dcab2edf04b3
+0373 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 4 | b10728ff-016a-4ca6-9ba0-1b9bd8b5567d
+0374 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 5 | 28eef516-8d4e-47c7-8400-68d0cf15196b
+0375 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 6 | aff65933-1ac8-48e6-913e-1fcf3c2bfeaa
+0376 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 7 | 14c01e72-30f7-4cba-8c5d-6544dc8a2bc5
+0377 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 8 | 98c98c31-ae2e-4f3f-9d6a-d76c2a934207
+0378 1552 Landsteuerregister von Amt- und Schriftsassen 1552 Bd. 9 | 4f7a4edd-5999-4ae0-8bb1-60e289a05cc0
+0362 1552 Landsteuerregister von Ämtern 1552 Bd. 1 | 799ab3c1-be06-47ab-89e4-ee0cc4f34ba8
+0363 1552 Landsteuerregister von Ämtern 1552 Bd. 2a | 6f233f67-22c3-4204-a9dc-367259099739
+0364 1552 Landsteuerregister von Ämtern 1552 Bd. 2b | b471e9b8-30e0-4ff9-8360-fe27d787829a
+0365 1552 Landsteuerregister von Ämtern 1552 Bd. 3 | b2ce5ed1-79f6-415d-ba3c-c19713b66d5f
+0366 1552 Landsteuerregister von Ämtern 1552 Bd. 4a | 66a9da83-762a-437f-88f2-badec94badbf
+0367 1552 Landsteuerregister von Ämtern 1552 Bd. 4b | afdc4e12-4814-44c5-a6fd-c1a0f72c62b5
+0368 1552 Landsteuerregister von Ämtern 1552 Bd. 5 | 1a7e0ec6-7a94-4755-a8ff-deea53288aa5
+0386 1553 Landsteuerregister von den Ämtern 1553 | 3ae1ba3f-1f61-49b0-b0e1-e72adc97f1f0
+0400 1554 Landsteuerregister von Amt- und Schriftsassen 1554 Bd. 1a | 39d57e29-8452-4a1b-a3ba-da88ec60f91d
+0401 1554 Landsteuerregister von Amt- und Schriftsassen 1554 Bd. 1b | 19e084cb-6602-4f35-9f35-f87e724ce0ba
+0402 1554 Landsteuerregister von Amt- und Schriftsassen 1554 Bd. 2 | 8f87e119-4d97-44af-a114-f6f2c6f0a631
+0403 1554 Landsteuerregister von Amt- und Schriftsassen 1554 Bd. 3 | 7addd2bc-08d3-4668-a3ed-e97bb1fd4f4c
+0404 1554 Landsteuerregister von Amt- und Schriftsassen 1554 Bd. 4 | ab9b9fa3-213b-4e0d-9932-10c0d8f58bda
+0396 1554 Landsteuerregister von Ämtern 1554 Bd. 1 | eca974b4-1d40-4d74-9cba-ca87728674e8
+0397 1554 Landsteuerregister von Ämtern 1554 Bd. 2 | 9833b08a-03d1-4f14-b314-77ae050bb253
+0398 1554 Landsteuerregister von Ämtern 1554 Bd. 3 | e491d78c-dfd5-45ae-b4aa-8ded5091b6fc
+0399 1554 Landsteuerregister von Ämtern 1554 Bd. 5 | 91105ea5-98a8-4bd2-aa3f-7dba0ec82c87
+0409 1555 Landsteuerregister von Amt- und Schriftsassen 1555 Bd. 1 | d045ac82-75b5-4510-8e89-ab70807119a4
+0410 1555 Landsteuerregister von Amt- und Schriftsassen 1555 Bd. 2 | 30503752-e811-4a17-9a5a-031a06628a97
+0407 1555 Landsteuerregister von Ämtern 1555 | 44a20c5e-31c7-4d7d-812f-69e3e55cad05
+0416 1556 Landsteuerregister von den Ämtern 1556 | 05c64bd8-6dca-48fb-8a53-1967f5383d89
+0425 1557 Landsteuerregister von Amt- und Schriftsassen 1557 Bd. 1 | e2b1458b-53e5-42a1-894b-dc9f5c88594c
+0426 1557 Landsteuerregister von Amt- und Schriftsassen 1557 Bd. 2 | e2311962-bc32-4f08-8659-b1023445a0a6
+0427 1557 Landsteuerregister von Amt- und Schriftsassen 1557 Bd. 3 | 690bc61e-6ebe-47d0-ba71-82fb0fc14470
+0428 1557 Landsteuerregister von Amt- und Schriftsassen 1557 Bd. 4 | dd7fb76c-ef73-4682-bd9d-68479f109593
+0420 1557 Landsteuerregister von den Ämtern 1557 Bd. 1 | 25eb8e25-a22f-4ffa-b25e-554c58e9aa94
+0421 1557 Landsteuerregister von den Ämtern 1557 Bd. 2 | dc1c2055-f0a4-46fb-b232-f9c1126cb7fe
+0708 1576 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Andreä 1576 | f6c7fd9c-9072-4707-9418-e732be8d9deb
+0708/01 1576 Ständeregister des Vogtländischen Kreises, Landsteuer, Andreä 1576 | 1554685d-688a-4e38-b873-2d325da76540
+0723 1577 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Andreä 1577 | 5f5ac9aa-2caf-447e-8b6a-120ffb3cbca9
+0722 1577 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Trinitatis 1577 | 08bb6519-a3c2-4d89-9186-f9bcee62a6f1
+0723/01 1577 Ständeregister des Vogtländischen Kreises, Landsteuer, Andreä 1577 | f4d57df6-d4dd-4bdd-9a91-2c6eaa30b8d3
+0722/01 1577 Ständeregister des Vogtländischen Kreises, Landsteuer, Tinitatis 1577 | 0aae4081-bb3d-4422-914d-b6be0388b131
+0730 1578 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Andreä 1578 | 89665fa3-8b73-4194-9065-9436a5a8b6bb
+0729 1578 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Trinitatis 1578 | 07acba76-928e-49b4-8bbb-c04857e0b8f1
+0730/01 1578 Ständeregister des Vogtländischen Kreises, Landsteuer, Andreä 1578 | 8850910c-9761-4430-872f-35286d10274d
+0729/01 1578 Ständeregister des Vogtländischen Kreises, Landsteuer, Trinitatis 1578 | d2dff463-6214-41ca-85bc-db595fac3f84
+0737 1579 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Trinitatis 1579 | 845e76fe-c48c-4c1c-8ba8-fe26022991d1
+0737/01 1579 Ständeregister des Vogtländischen Kreises, Landsteuer, Trinitatis 1579 | d4055e8f-f960-4cdc-a098-cf6681ca03ad
+0752 1583 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1583 | 1c268b3f-686f-4d42-959a-824fc5aac95f
+0751 1583 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1583 | 4d528b0e-bb82-4d15-b718-8d5705a9bade
+0752/01 1583 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1583 | 030b291d-5bd8-4d04-b506-c63ec7020c61
+0751/01 1583 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1583 | 90360fea-15cb-44b7-bee2-b974b1726a46
+0763 1584 Landsteuerregister des Vogtländischen Kreises auf den Termin Bartholomäi 1584 | 8ec7fb2e-5d0f-4c5a-9e0b-de9b714f7356
+0762 1584 Landsteuerregister des Vogtländischen Kreises auf den Termin Lätare 1584 | 7c0ae968-8639-4f48-a883-626ef30cdda9
+0774 1585 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1585 | 0384890a-e230-473d-b3d3-096fc8f70103
+0773 1585 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1585 | e7f6e714-151c-4232-94aa-de4e80600261
+0774/01 1585 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1585 | ba478ded-ddc4-405b-adff-36c6973356ab
+0773/01 1585 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1585 | 27622bfc-ae2b-4493-9d74-3c7443214cff
+0786 1586 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1586 | 817da879-5410-4543-8397-bd07f5c777bf
+0785 1586 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1586 | eb5a2c7e-2dd1-4cc7-bba4-d1f10eb616dc
+0786/01 1586 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1586 | 439edafa-9a26-4b34-a8f5-0bbe77327530
+0785/01 1586 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1586 | e0eb84b4-4c4a-4e8f-aa2d-5eb6d52a21a9
+0798 1587 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1587 | 19805d41-81a5-4bdb-81be-07f5656e8d53
+0797 1587 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1587 | 865d8836-571f-4157-9256-e3046cdd79e0
+0798/01 1587 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1587 | 8c5e5de4-5646-495c-bca6-10a05a783f4c
+0797/01 1587 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1587 | 84221410-8773-4549-b609-9cea4edc44b8
+0809 1588 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1588 | 53c45176-30a5-4a1a-8562-e4f9d79f3e48
+0808 1588 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1588 | 4a99aaa2-bfa5-4da6-beb4-52d6912592a3
+0809/01 1588 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1588 | c1d08432-e5c4-4e31-ac5f-eea7d7df457f
+0808/01 1588 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1588 | 651236ea-1ac4-4186-a8a0-1b86a9455578
+0822 1589 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1589 | cf5207d5-a1a6-4a5f-af10-897e68ac2841
+0821 1589 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1589 | f5105724-27bd-4dca-aedb-3fe31d2f27a9
+0822/01 1589 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1589 | 1271ac92-00c5-4b5b-b4fd-e7e5260f9ca0
+0821/01 1589 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1589 | 1c8308f9-1613-4cfa-863c-347ab16df81c
+1377 1590 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1590 | e40bc8c0-a47e-4d68-be22-536d69b2dd41
+1375 1590 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1590 | 3b0e8bb8-3eaa-428e-9cd8-9797a7b74957
+1378 1590 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1590 | 62cbf942-2a3d-4c8f-93e8-e7aab1ad3e54
+1376 1590 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1590 | cf46344f-f409-4e62-b2cd-c23136c889e0
+0834 1595 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1595 | ad0c75c2-0ebe-4f3c-8c98-e1a858ea49c1
+0833 1595 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1595 | e6c6a5cb-7e33-4ea8-b9e6-003f00a8f2db
+0834/01 1595 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1595 | 1a4ee33a-9ade-4c34-af5c-12b6506c834a
+0833/01 1595 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1595 | 117cbae0-1528-46f9-841a-721d381d5d62
+0842 1600 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf die Termine Lätare und Bartholomäi 1600 | 2a2dce71-68eb-47a5-a2d8-9437d5dc0e31
+0842/01 1600 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare und Bartholomäi 1600 | 63b5bc52-5186-4b87-bc93-e2884daf98b5
+0844/02 1600 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare und Bartholomäi 1600 Bd. 2 | b3303e55-69fa-40fb-8403-e17192cddf4d
+0855 1602 Landsteuerauszug des Vogtländischen Kreises mit 3 Vol. Ständeregister auf die Termine Lätare und Bartholomäi 1602 | 9110f304-10ce-475b-af82-d1b53e8fc8fc
+0855/01 1602 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare und Bartholomäi 1602 Bd. 1 | f0df7fb0-ae88-4394-b3a6-9c4f831059fe
+0855/02 1602 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare und Bartholomäi 1602 Bd. 2 | d3f86243-bc7c-4f27-8a21-29499735ce5c
+0855/03 1602 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare und Bartholomäi 1602 Bd. 3 | ce8f9934-c715-478c-89db-0c29116a8788
+1943 1603 Landsteuerauszug des Vogtländischen Kreises mit 2 Vol. Ständeregister auf die Termine Lätare und Bartholomäi 1603 | 192e151d-2f01-4ccf-9dd1-54f0ef0be410
+1944 1603 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare und Bartholomäi 1603 Bd. 1 | 5e888d1e-e94e-4f18-82c0-ea1e9d1400f2
+1945 1603 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare und Bartholomäi 1603 Bd. 2 | 9d25de65-69e5-451a-a126-3eb44cf6c84a
+0865 1605 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1605 | 131d14c6-9235-4bc0-ad6d-a8a31fc86f6f
+0864 1605 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1605 | 3598454e-46c4-4d8d-8ae8-ec306a4710ef
+0865/01 1605 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1605 | 40c02ee6-425e-40c1-9567-c711bf04a4bc
+0864/01 1605 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1605 | b8b864f3-9c0d-402c-8358-ff7f427f9465
+2242 1610 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1610 | e7c1b7a1-eb5e-4344-a0c4-41fc0aaaf6eb
+2241 1610 Landsteuerregister des Vogtländischen Kreises auf den Termin Lätare 1610 | e03dba38-f608-4ff1-8680-67565b7dda8d
+2243 1610 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1610 | ba91fb93-c41a-42d1-8c80-549ed6448d77
+0874 1612 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1612 | 044c39be-33dd-469e-b0e2-8ea9a88be4a9
+0873 1612 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1612 | 80f95b8e-8ff1-432a-b0d8-2ecfca922f30
+0874/01 1612 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1612 | eed6f477-2cbd-464f-b7f9-11340b261f6a
+0873/01 1612 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1612 | 241d14a4-48d7-4035-9263-5a76f74e6edd
+2659 1620 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1620 | a8040ce1-5de2-41bc-bd18-6baa8579d919
+2657 1620 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1620 | 14ea1c6e-4ba0-4da8-8bdf-003dd2402c7a
+2660 1620 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1620 | 3f28d55a-12e0-4fdf-a897-65ebfa3e9ada
+2658 1620 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1620 | 2baa5539-7a24-49dd-89f6-f81d3771a297
+0882 1623 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1623 | a2420bc7-304a-49d8-87ee-f64bbb6248ae
+0881 1623 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1623 | 0d4bd370-2b3e-4309-9ec5-8e1d7c2d42ea
+0882/01 1623 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1623 | 3c524695-74cd-49d7-8cbb-db5f0d6ddbb2
+0881/01 1623 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1623 | 9152f29e-3a71-48e7-bc6b-dc48f211fce5
+2940 1628 Landsteuerauszug des Vogtländischen Kreises auf den Termin Bartholomäi 1628 | a27fcd99-518a-4530-9f42-ec0dbd3dbb44
+2938 1628 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1628 | 23a50b92-087c-480d-99ae-c3603dd04510
+2939 1628 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1628 | 0af0e796-ddd7-43c5-80fa-e83e23d17960
+2941 1628 - 1663 Landsteuerregister des Vogtländischen Kreises der Jahre 1628 - 1663 | e0c166c5-dd6a-47d9-a384-ecb833bd4963
+3027 1630 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1630 | 9a236b01-223c-4d93-be33-e2829e73a6b8
+3025 1630 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1630 | 5f187d10-4cbc-4f5b-be38-8e6820996455
+3028 1630 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1630 | 2b13c942-64df-4b11-a472-5e48d2067405
+3026 1630 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1630 | 0d975ff9-6027-4c68-9161-c8fd210dc874
+3029 1630 - 1632 Barschaftssteuerregister des Vogtländischen Kreises auf die Jahre 1630 - 1632 | 911e62a5-e1d0-404e-bb54-5b2cc0b61bbd
+3303 1642 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1642 | 164ec038-5ce2-45ab-841d-7b5977b629d3
+3301 1642 Landsteuerauszug des Vogtländischen Kreises mit 3 Vol. Ständeregister auf den Termin Lätare 1642 | aa94ee24-e411-433e-a118-96fc4e104dd5
+3304 1642 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1642 | 33045d4e-fe09-4d17-bd31-b6c056ca16b6
+3302 1642 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1642 Bd. 1 | 5f1fade1-604c-4174-91cc-92f47355553a
+3426 1650 Landsteuerauszug des Vogtländischen Kreises, Michaelismarkt 1650 | ee0c6509-3fe0-4a69-ae2b-85848c9c606d
+3425 1650 Landsteuerauszug des Vogtländischen Kreises, Ostermarkt 1650 | 08c2c550-a0ba-4fe2-a73f-415b3c4d5ab4
+3427 1650 Ständeregister des Vogtländischen Kreises, Landsteuer 1650 | 10c5e0ba-8857-4b7a-bed6-76de2ff790a8
+3677 1660 Landsteuerauszug des Vogtländischen Kreises, Ostermarkt 1660 | c78b8b3a-5b39-4e83-8a24-7cc99194a146
+3679 1660 Ständeregister des Vogtländischen Kreises, Landsteuer 1660 | d6b08590-d537-4765-b2ac-d877054230aa
+3704 1661 Landsteuerauszug der Reste des Vogtländischen Kreises auf den Termin Neujahr 1661 | b4958804-b901-487e-970a-580d70013128
+3707 1661 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1661 | cef3f91d-fd87-40c5-8115-41764ba09d75
+3705 1661 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1661 | fce587a5-b812-4158-ac33-e9867e527fbd
+3678 1661 Landsteuerauszug des Vogtländischen Kreises, Landsteuer, Michaelismarkt 1661 | 8adaa7c9-4be4-433e-91be-0fb0abb05cf5
+3708 1661 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1661 | aa4605be-1e5e-4478-bbc7-df2a978a4056
+3706 1661 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1661 | 87fb24e9-f0e9-4fdf-baa8-497192bab394
+3912 1668 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1668 | 3fa3e781-d365-40dc-a092-111ec2802467
+3910 1668 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1668 | 99372102-c153-4b9f-bade-d065d7982b7f
+3913 1668 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1668 | 118a0404-739a-4b93-91d7-d00afd1b9ee4
+3911 1668 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1668 | 43df39b2-3118-4a73-8307-154df523fdc3
+4213 1678 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1678 | c23befbe-cd45-4d2d-87e4-7464b3321ae6
+4211 1678 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1678 | 6ac53fff-cb98-44bc-87a3-d6587c42f581
+4214 1678 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1678 | cd2016ad-7321-49d3-8900-4bc64933aaa9
+4212 1678 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1678 | 66176c54-6619-41dd-acad-a37878c54e39
+4522 1688 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1688 | fc7ca8c1-c240-40aa-a353-540167d43341
+4520 1688 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1688 | 31cdf1d7-3fe8-4359-b6fa-bfaea7c591a0
+4523 1688 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1688 | ed577487-ce06-4a08-b7bf-4365ec0d5dd4
+4521 1688 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1688 | 3a30f8eb-86ca-4c52-833d-bf32efb4e24b
+6848 1688 Vogtländisches Kreisregister über die zum Termin Lätare 1688 bewilligte Landsteuer | b4366076-b69a-41c5-8687-b9c00ce1a9b3
+4902 1689 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1689 | e055447b-915a-467e-882f-1436343ad022
+4903 1698 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1698 | ecf57941-d695-4613-9d67-9ce45fa97b8c
+4901 1698 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1698 | 3da55734-cdc5-4ef6-add4-51d8d1d3ffe7
+4904 1698 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1698 | 492f2241-dff3-427e-8ffa-ffc58290cc65
+5311 1708 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1708 | 3c4486f9-cd1a-4145-9f26-0aff8f821464
+5309 1708 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1708 | e39c6ab9-ff62-4d12-b4b7-f8967bf58f01
+5312 1708 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1708 | b9a4f794-ad07-46d8-81f5-dd14eb9cb79b
+5310 1708 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1708 | 2fb312c9-9c4a-4008-bbf0-7b77833c23d1
+5754 1718 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1718 | 94ebe3cd-47ce-48a9-9091-805d983908a9
+5752 1718 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1718 | 11194003-e69a-4afa-a48a-f6b5a23e5b42
+5755 1718 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1718 | a7922b76-0ae8-416c-b359-55eeb08bf0f8
+5753 1718 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1718 | a3eb0427-192d-4ea0-a970-00ba3315519b
+6202 1728 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Bartholomäi 1728 | 32bee246-2966-483c-bad4-c368eddedb7a
+6200 1728 Landsteuerauszug des Vogtländischen Kreises mit 1 Vol. Ständeregister auf den Termin Lätare 1728 | b7376a42-d542-4825-a863-0e17b2e27ab9
+6203 1728 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1728 | d9867aeb-af26-4161-a0c7-ec307c649807
+6201 1728 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1728 | 487beecd-c7f6-4297-ad16-c05ec4224b78
+6655 1738 Landsteuerauszug des Vogtländischen Kreises auf den Termin Bartholomäi 1738 | 61dbcf71-8127-453d-8c43-cd88123b80e0
+6654 1738 Landsteuerauszug des Vogtländischen Kreises auf den Termin Lätare 1738 | 9a3aa8bc-d514-49d8-a87c-3499a2eea336
+6656 1738 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1738 | 4b6a0990-9fb8-41ec-a66c-56a75d031b9c
+7281 1748 Landsteuerauszug des Vogtländischen Kreises auf den Termin Bartholomäi 1748 | 8e4d929f-de99-48fc-bae0-9e5605e6d098
+7279 1748 Landsteuerauszug des Vogtländischen Kreises auf den Termin Lätare 1748 | 154c95fb-67a3-46c8-8f6b-1465b351a070
+7282 1748 Ständeregister des Vogtländischen Kreises, Landsteuer, Bartholomäi 1748 | 28016f07-8f9a-41d8-9ebd-8a606f49e7b9
+7280 1748 Ständeregister des Vogtländischen Kreises, Landsteuer, Lätare 1748 | da15f2bb-41f2-45d2-9e57-7cec6fef1844
+Rep. Ia, Nr. 10 1622 Steuerregister der Ämter, Schriftsassen und Städte des Voigtländischen Kreises von 1622 an 624 Foliis | 80e6961c-0172-4d5b-bb64-1318a93f9897
+Rep. Ia, Nr. 36 1628 Schockkataster der Ämter, Schriftsassen und Städte des Voigtländischen Kreises von 1628 an 391 Foliis | e4f940b3-4602-40b5-a9a4-4926f58cf5ea
+Rep. Ia, 707 1661 Steueranschlag des Amts Plauen vom Jahre 1661 | 6a6697f3-1cb8-4169-a9f7-d16ca7377ab6
+Rep. Ia, 803 1661 Steuerregister der Stadt Plauen vom Jahre 1661 | 9da7c6eb-c085-43a1-a64e-7966e1abdd60
+Rep. Ia, 768 1661 Steuerregister der Untertanen des Amts Mühltroff vom Jahre 1661 | d4d8cdb4-a144-4fcf-8b39-bf4239f4ebfa
+Rep. Ia, 745 1661 Steuerregister des Amts Pausa vom Jahre 1661 | b74df190-13c0-42f0-a23f-b43589c01fe0
+Rep. Ia, 806 1661 Steuerregister des Städtleins Pausa vom Jahre 1661 | fbabe3a5-43c9-45ab-8aae-2085eb205e6b
+Rep. Ia, 1361 1667 Steueranschlag des Amts Plauen vom Jahre 1667 | b8cf9df5-585e-46b5-93a5-5ba672748ca0
+Rep. Ia, 1457 1667 Steuerregister der Stadt Plauen vom Jahre 1667 | 0c2d0434-4b96-4bb9-a708-8a35eb31be0c
+Rep. Ia, 1460 1667 Steuerregister des Städtleins Pausa vom Jahre 1667 | 80d139b3-4ac9-4298-a4e2-b5a887e6c613
+Rep. Ia, 3276 1688 Steueranschlag des Amts Pausa vom Jahre 1688 | f4abc56b-3f95-4fbe-8497-bc589361dc94
+Rep. Ia, 3244 1688 Steueranschlag des Amts Plauen vom Jahre 1688 | 97165045-2215-4b7c-9a57-6e00b0325f9c
+Rep. Ia, 3356 1688 Steuerregister der Stadt Plauen vom Jahre 1688 | 4b9c8d11-4ddc-445f-a31a-f1d7ff2c039e
+Rep. Ia, 3309 1688 Steuerregister des Amts Mühltroff vom Jahre 1688 | 934e1f0a-a835-4622-a7fb-f938450dcf5b
+Rep. Ia, 3361 1692 Schockkatastrum der Stadt Pausa vom Jahre 1692 | f96719bd-b333-4c52-9e66-e2a81e34756c
+Rep. Ia, 3360 1698 Schockkatastrum des Städtleins Pausa vom Jahre 1698 | 2ee1af10-ce8c-420c-b5ee-1746bea22cbb
+Rep. IIa, 3925 1724 Individualkatastrum des Amts Pausavom Jahre 1724 | 8d8d7a55-dabd-48d0-9fd4-cdf9f916e089
+Rep. IIa, 3994 1724 Schockanschlag der Stadt Plauen vom Jahre 1724 | 8c560c52-bf6c-4a9f-ad34-84de3a7dfab4
+Rep. IIa, 3997 1724 Schockkatastrum der Stadt Pausa vom Jahre 1724 | 3a10f430-776c-4415-b442-1ddb1cbaf70a
+Rep. IIa, 3892 1724 Steueranschlag des Amts Plauen vom Jahre 1724 | 6f794b59-d807-4783-9062-2bdf46d71182
+Rep. IIa, 3951 1729 Steueranschlag über Steuerschocke der zum Rittergut Mühltroff gehörigen Untertanen vom Jahre 1729 | 7a0d5497-684f-40f2-9c6d-792a846879c3
+Rep. IIa, 3977 1752 Steuerschockkatastrum über das Städtlein Mühltroff vom Jahre 1752 | d5d0a780-29e2-4f76-bded-9c230b26b409
+Rep. IIIa, 4675 1824 Flurregister über die im Amtsbezirk Plauen befindlichen ungangbaren Bergfreiheitshäuser und auflässig gewordenen Berggrundstücke vom Jahre 1824 | 7289eacd-3889-492f-9b4b-ae144cd6bb31

@@ -136,7 +136,9 @@ His neighbors kept giving John Michael jobs. They elected him township treasurer
 
 !history-of-bay-county-1905-page-681|The wedding|From the 1905 county history, which spread John Michael's life across three pages.
 
-He was still farming the same two pieces of land in 1916.[^a1916]
+He was still farming the same two pieces of land in 1916, and he had his father's old thirty acres as well.[^a1916]
+
+Maria's sister Barbara farmed next door with her husband, Fred Haberland, very probably on Thomas's own land. In 1910 Thomas and his wife, Margaret, were living with them, one house from Maria. Thirty years later the two sisters were still neighbors. The street that runs through the old farm today is Haberland Drive.[^haberl]
 
 His father's old place is partly houses now. A street loops through the south half of John George's thirty acres, and it's called Arnold Court. We've never found out who named it.
 
@@ -349,7 +351,7 @@ That daughter waited until she was 27. Then she married [[452|Christoph Kircher]
 
 !1783-02-baptism-valentin-kircher|Valentin, his parents and godfather|Valentin's baptism. The left edge of the page has crumbled, and the day went with it.
 
-Valentin grew up to marry [[227|Josepha Dimmerling]], a blacksmith's daughter from Horas. Their girl [[113|Anna Barbara]] went into service in Fulda, and in 1844 she married the mason [[112|Franz Wilhelm Fischer]], who was 60, a widower, and lived at number 661 on Eichsfeld street.
+Valentin grew up to marry [[227|Josepha Dimmerling]], a blacksmith's daughter from Horas. Their girl [[113|Anna Barbara]] went into service in Fulda, and in 1844 she married the mason [[112|Franz Wilhelm Fischer]], who was 60, a widower, and lived at number 661 on Eichsfeld street. He'd been born on that street, and a doctor described it in 1806, when Franz Wilhelm was 21 or 22. The houses were small and bad and built close against each other, he wrote, and mostly poor people lived in them.[^schn]
 
 He had seven more years. When he died in April 1851 their eldest, [[56|Adolph]], was five, and the youngest hadn't been born yet. Two years later the house was sold in a bankruptcy.[^fu3]
 
@@ -497,9 +499,9 @@ In 1864 the war came right through this part of the county. John F. seems to hav
 
 He married young. [[k50|John Countryman]] was 17 and [[k51|Mary Yarbrough]] was 16 when they married in Bartow County on New Year's Eve in 1879.[^nye] She was very likely the daughter of [[k102|George Yarbrough]]. In 1860 he had a wife and a farm worth $5,000. When she was seven he was a farm hand, with no wife in the house and no property listed.[^yarb]
 
-The Yarbroughs had come from South Carolina, probably from Abbeville District, with George's parents, [[k204|Henry]] and [[k205|Agnes]].[^y1850] Henry's will names George as his son, and George and his brother John carried it out.[^will57] By 1860 George and two of his brothers farmed side by side, and between them they enslaved 23 people. Six were on George's farm. The youngest there was a boy of seven, and the oldest was a man of 60. The census took down the Yarbroughs' initials. It didn't record a single name for the others.[^slave60]
+The Yarbroughs had come from South Carolina, very probably from Abbeville District, with George's parents, [[k204|Henry]] and [[k205|Agnes]].[^y1850] Henry's will names George as his son, and George and his brother John carried it out.[^will57] By 1860 George and two of his brothers farmed side by side, and between them they enslaved 23 people. Six were on George's farm. The youngest there was a boy of seven, and the oldest was a man of 60. The census took down the Yarbroughs' initials. It didn't record a single name for the others.[^slave60]
 
-Their names were written down once, three years earlier, for another reason. When Henry died in 1857, his neighbors made a list of his property, with a price beside each line. The first twenty lines are people. They were Caroline and her child, Jerry, Hannah, Lewis, Louisa, Julia, Lucinda, Eliza, Oliver, Frank, Hulda, Wesley, Sarah and her child, Harvey, Mary, Burrell, Sam, Harriet and her child, Nace and Bob.[^inv57] Two of them may turn up again. In 1870 Lewis and Robert Yarber, both Black and both born in South Carolina, were farming with their families on the same census page as George.
+Their names were written down once, three years earlier, for another reason. When Henry died in 1857, his neighbors made a list of his property, with a price beside each line. The first twenty lines are people. They were Caroline, Jerry, Hannah, Lewis, Louisa, Julia, Lucinda, Eliza, Oliver, Frank, Hulda, Wesley, Sarah, Harvey, Mary, Burrell, Sam, Harriet, Nace and Bob. Caroline, Sarah and Harriet each had a child with them, and the list doesn't name the children.[^inv57] Two of them may turn up again. In 1870 Lewis and Robert Yarber, both Black and both born in South Carolina, were farming with their families on the same census page as George.
 
 !1857-11-06-inventory-henry-yarborough|Twenty lines of people|The first page of the inventory of Henry Yarborough's estate, November 6, 1857.
 
@@ -726,7 +728,7 @@ Mary's grandmother was [[h181|Elizabeth Trabue]], and here the two French famili
 
 [[h724|Anthony Trabue]] was born near Montauban, in the south of France, about 1667. In October 1685 Louis XIV revoked the Edict of Nantes, and being a Protestant in France stopped being legal. Two years later Anthony, who was about nineteen, made up his mind to go. He and another young man loaded a cart with wine and drove it out to sell to the farthest guard post; when night came they left the horses and the cart standing and got aboard an English ship.[^hwdt] His pastors gave him a certificate at Lausanne on the fifteenth of September 1687, and the text of it was still in the family two hundred years later. It describes a young man of good size and fine carriage, dark, with a scar under his left eye, who had committed no offence beyond what the violence of the persecutions justified. It commends him to the care of Divine Providence and to a cordial reception from the brethren.
 
-His grandson wrote that the ship took him to England. Another family tradition has him in Holland first. In 1701 he was in Virginia, in the strip of land on the James the colony had set aside for the French and called King William Parish. He was a church warden there for years, took up land on Swift Creek, and died in January 1724, leaving five children. One of them, [[h362|John James Trabue]], married [[h363|Olympia Dupuy]] about 1744. His will and her father's, both from 1775, share out enslaved people among the children. Her father's gives names. Olympia got Stephen, Temp, Bettie and Bettie's daughter Jene.[^tw75]
+His grandson wrote that the ship took him to England. Another family tradition has him in Holland first. In 1701 he was in Virginia, in the strip of land on the James the colony had set aside for the French and called King William Parish. He was a church warden there for years, took up land on Swift Creek, and died in January 1724, leaving five children. One of them, [[h362|John James Trabue]], married [[h363|Olympia Dupuy]] about 1744. His will and her father's, both from 1775, share out enslaved people among the children. Her father's gives names. Olympia got Stephen, Temp, Bettie and Bettie's daughter Jene. They are four of the 29 people he named.[^tw75]
 
 Anthony's wife, [[h725|Magdalene Verreuil]], had come on the *Peter and Anthony* in September 1700 with her parents and four other children. Her father, [[h1450|Moïse]], was a merchant from Rouen, and the family had been living in The Hague. He died within about a year. Her mother then married Jacob Flournoy, a widower off the same ship. For generations the family books had Magdalene down as a Flournoy.[^hwver]
 
@@ -849,3 +851,7 @@ A tree grows a ring every year whether anyone is watching or not. A family histo
 There's plenty we still don't know. We don't know who thought of the name Annestrand, or who Rut Byfelt's father was, or which regiment Georg Marx belonged to. We don't know how Bob met Barbara, or how Sharon met Peter. We don't know who was waiting for Wilhelm in Hamilton, or whether anyone ever told Ernest Grigg that his great-great-grandfather met death with a cheerful gasp.
 
 Some of those answers are in archives. The best ones are probably in a drawer at your house. If you have a photograph with a name on the back, a letter, or just a story someone told you at Christmas, please tell Tim.
+
+[^haberl]: Censuses of Monitor Township, 1910, 1930 and 1940; the atlas of 1896; a typed copy of the 1905 directory, which has an A. B. Haberland with 60 acres in the same section. The atlas of 1916 prints another name, Gustav Wolff, on the land, and we don't know why.
+
+[^schn]: Joseph Schneider, *Versuch einer Topographie der Residenzstadt Fulda*, 1806, [pages 25 and 26](https://archive.org/details/10086315bsb).
