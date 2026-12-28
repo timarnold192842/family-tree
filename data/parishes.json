@@ -2299,17 +2299,17 @@
     "id": "18",
     "what": "married",
     "date": "1895-03-10",
-    "sure": "possible",
-    "source": "t",
-    "note": "Only the online tree says so. We have not seen the record."
+    "sure": "probable",
+    "source": "ᔽ",
+    "note": "The return has Beaver, and a pastor, on the line of the couple above. We think the clerk switched them. It doesn't name the church."
    },
    {
     "id": "19",
     "what": "married",
     "date": "1895-03-10",
-    "sure": "possible",
-    "source": "t",
-    "note": "Only the online tree says so. We have not seen the record."
+    "sure": "probable",
+    "source": "ᔽ",
+    "note": "The return has Beaver, and a pastor, on the line of the couple above. We think the clerk switched them. It doesn't name the church."
    }
   ]
  },
@@ -4031,6 +4031,171 @@
     "date": "1951-03",
     "sure": "possible",
     "source": "ᐉ"
+   }
+  ]
+ },
+ {
+  "id": "briesen",
+  "name": "Protestant parish of Briesen",
+  "short": "Briesen",
+  "place": "Briesen, West Prussia, now Wąbrzeźno, Poland",
+  "lat": 53.28,
+  "lon": 18.948,
+  "precision": "town",
+  "faith": "united",
+  "note": "West Prussia was Prussian, where the Lutheran and Reformed churches were joined from 1817. The book says Protestant. The pin is on the town.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, 1854 to 1869",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/13919",
+    "read": "part"
+   },
+   {
+    "name": "Marriages, 1830 to 1889",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/20678",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "21",
+    "what": "baptized",
+    "date": "1859-08-21",
+    "sure": "proven",
+    "source": "ᔿ"
+   },
+   {
+    "id": "42",
+    "what": "had a child baptized",
+    "date": "1859-08-21",
+    "sure": "proven",
+    "source": "ᔿ",
+    "note": "Auguste Florentine."
+   },
+   {
+    "id": "43",
+    "what": "had a child baptized",
+    "date": "1859-08-21",
+    "sure": "proven",
+    "source": "ᔿ",
+    "note": "Auguste Florentine."
+   }
+  ]
+ },
+ {
+  "id": "gollub",
+  "name": "Protestant country parish of Gollub",
+  "short": "Gollub",
+  "place": "Gollub, West Prussia, now Golub-Dobrzyń, Poland",
+  "lat": 53.112,
+  "lon": 19.054,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "The pin is on the town. Klein Radowisk is several miles away, and people were buried in the village.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, from November 1781",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/13970",
+    "read": "part"
+   },
+   {
+    "name": "Marriages, 1792 to 1818",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/245636",
+    "read": "part"
+   },
+   {
+    "name": "Burials, 1784 to 1800",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/245651",
+    "read": "part"
+   },
+   {
+    "name": "Burials, 1801 to 1815",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/245656",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "84",
+    "what": "married",
+    "date": "1801-11-03",
+    "sure": "proven",
+    "source": "ᕀ"
+   },
+   {
+    "id": "85",
+    "what": "married",
+    "date": "1801-11-03",
+    "sure": "proven",
+    "source": "ᕀ"
+   },
+   {
+    "id": "168",
+    "what": "buried from",
+    "date": "1801-07-14",
+    "sure": "proven",
+    "source": "ᕁ"
+   },
+   {
+    "id": "169",
+    "what": "buried from",
+    "date": "1795-05-01",
+    "sure": "proven",
+    "source": "ᕂ"
+   }
+  ]
+ },
+ {
+  "id": "vandsburg",
+  "name": "Protestant parish of Vandsburg",
+  "short": "Vandsburg",
+  "place": "Vandsburg, West Prussia, now Więcbork, Poland",
+  "lat": 53.354,
+  "lon": 17.492,
+  "precision": "town",
+  "faith": "united",
+  "note": "West Prussia was Prussian, where the Lutheran and Reformed churches were joined from 1817. The pin is on the town.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, 1834 to 1838",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/20075",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "46",
+    "what": "baptized",
+    "date": "1837",
+    "sure": "possible",
+    "source": "ᕃ",
+    "note": "Only if Gottfried Kleinert is our Frederick."
+   },
+   {
+    "id": "92",
+    "what": "had a child baptized",
+    "date": "1837",
+    "sure": "proven",
+    "source": "ᕃ",
+    "note": "Gottfried."
+   },
+   {
+    "id": "93",
+    "what": "had a child baptized",
+    "date": "1837",
+    "sure": "proven",
+    "source": "ᕃ",
+    "note": "Gottfried."
    }
   ]
  }

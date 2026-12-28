@@ -3568,5 +3568,59 @@
     "born"
    ]
   ]
+ },
+ "84": {
+  "only": [
+   [
+    1801,
+    "radowisk",
+    "married"
+   ]
+  ]
+ },
+ "85": {
+  "only": [
+   [
+    1801,
+    "radowisk",
+    "married"
+   ]
+  ]
+ },
+ "168": {
+  "only": [
+   [
+    1801,
+    "radowisk",
+    "lived"
+   ]
+  ]
+ },
+ "169": {
+  "only": [
+   [
+    1795,
+    "radowisk",
+    "lived"
+   ]
+  ]
+ },
+ "86": {
+  "only": [
+   [
+    1842,
+    "radowisk",
+    "lived"
+   ]
+  ]
+ },
+ "87": {
+  "only": [
+   [
+    1842,
+    "radowisk",
+    "lived"
+   ]
+  ]
  }
 }

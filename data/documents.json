@@ -5634,7 +5634,7 @@
   "f": "documents/c-6ec5bd.jpg",
   "t": "documents/c-6ec5bd.jpg",
   "w": 1260,
-  "h": 972,
+  "h": 1053,
   "d": "",
   "y": 0,
   "title": "Protestant marriages at Gollub, 1827 to 1842: Peter Zoellmann's daughters",
@@ -5805,6 +5805,31 @@
   "place": "",
   "src": "Pausa town book no. 001: Gall Undeutsch buys a house, June 14, 1585, Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 233, June 14, 1585",
   "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "lic": "",
+  "r": [],
+  "o": "",
+  "e": "",
+  "u": ""
+ },
+ {
+  "id": "c-a734f5",
+  "f": "documents/c-a734f5.jpg",
+  "t": "documents/c-a734f5.jpg",
+  "w": 1260,
+  "h": 909,
+  "d": "",
+  "y": 0,
+  "title": "1900 U.S. census, Merritt Township, Bay County, Michigan, family 286: Charles and Augusta Arndt",
+  "kind": "Archive card",
+  "g": "Sources",
+  "text": "",
+  "p": [
+   "20",
+   "21"
+  ],
+  "place": "",
+  "src": "1900 U.S. census, Merritt Township, Bay County, Michigan, family 286: Charles and Augusta Arndt, National Archives, Internet Archive, 1900",
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n876/mode/1up",
   "lic": "",
   "r": [],
   "o": "",
@@ -10352,6 +10377,31 @@
   "u": ""
  },
  {
+  "id": "1795-05-01-burial-euphrosina-zellmann",
+  "f": "documents/1795-05-01-burial-euphrosina-zellmann.jpg",
+  "t": "thumbs/1795-05-01-burial-euphrosina-zellmann.webp",
+  "w": 1900,
+  "h": 332,
+  "d": "1795-05-01",
+  "y": 1795,
+  "title": "Euphrosina Zellmann, born Nass",
+  "kind": "Burial record",
+  "g": "Records",
+  "text": "Euphrosina, born Nass, was the wife of the farmer Peter Zellmann of Klein Radowisk. She died at six in the morning on April 28, 1795, aged 40, of a wasting disease, probably tuberculosis. Six years later her husband died of a disease like it.",
+  "p": [
+   "169",
+   "168"
+  ],
+  "place": "Klein Radowisk, West Prussia, now Małe Radowiska, Poland",
+  "src": "Gollub country parish, burials 1784 to 1800, image 34, page 114, no. 49. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/245651",
+  "lic": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "r": [],
+  "o": "Kl. Radowisk. 49. Fr. Euphrosina Zellmann geb. Naß Ehefrau des [above the line: Bauer aus Kl. Radowisk] Peter Zellmann starb d. 28 April 1795 Morgens 6 Uhr alt 40 Jahr an der Schwindsucht und wurde d. 1 May in Kl. Radowisk begraben.",
+  "e": "Klein Radowisk. No. 49. Mrs. Euphrosina Zellmann, born Nass, wife of Peter Zellmann, farmer from Klein Radowisk, died on April 28, 1795 at 6 in the morning, aged 40, of consumption, and was buried on May 1 in Klein Radowisk.",
+  "u": "It doesn't name any children."
+ },
+ {
   "id": "1798-08-05-citation-andrew-countryman",
   "f": "documents/1798-08-05-citation-andrew-countryman.jpg",
   "t": "thumbs/1798-08-05-citation-andrew-countryman.webp",
@@ -10530,6 +10580,56 @@
   "o": "Die Charité | La Charité. Bei Gaspare Weiss et Co. in Berlin",
   "e": "The Charité. Published by Gaspare Weiss and Co. in Berlin",
   "u": "The source gives no date. About 1800 is our estimate from the clothing."
+ },
+ {
+  "id": "1801-07-14-burial-peter-zellmann",
+  "f": "documents/1801-07-14-burial-peter-zellmann.jpg",
+  "t": "thumbs/1801-07-14-burial-peter-zellmann.webp",
+  "w": 1900,
+  "h": 405,
+  "d": "1801-07-14",
+  "y": 1801,
+  "title": "Peter Zellmann, widower",
+  "kind": "Burial record",
+  "g": "Records",
+  "text": "An older Peter Zellmann, a widower and a farmer at Klein Radowisk, died on July 12, 1801 of a wasting disease of the lungs, probably tuberculosis. He was buried in the village two days later. In November a young Peter Zellmann, a farmer in the same village, got married. They may have been father and son. The name, the trade and the village fit, but neither page says so.",
+  "p": [
+   "168",
+   "84"
+  ],
+  "place": "Klein Radowisk, West Prussia, now Małe Radowiska, Poland",
+  "src": "Gollub country parish, burials 1801 to 1815, image 9, page 206, no. 48. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/245656",
+  "lic": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "r": [],
+  "o": "Kl. Radowisk. 48. Wittwer Peter Zellmann Bauer in Kl. Radowisk ist den Zwölften Julii Ein Tausend Acht hundert und Eins /: d. 12 Julii 1801 :/ nach einem Alter von 53[?] Jahr an der Lungen[blot]sucht verstorben und d. 14t ej. in Kl. Radowisk begraben worden.\n[Margin] Pag 439. No 2. Lungensucht. [One word not read.]",
+  "e": "Klein Radowisk. No. 48. The widower Peter Zellmann, farmer in Klein Radowisk, died on the twelfth of July, one thousand eight hundred and one, at the age of 53[?], of consumption of the lungs, and was buried on the 14th of the same month in Klein Radowisk.",
+  "u": "His age is badly written. It looks most like 53, but 52 or 58 are possible. The family tree has him born in 1744, which would make him about 57. The start of the word for the disease is blotted, but the margin has Lungen, lungs."
+ },
+ {
+  "id": "1801-11-03-marriage-peter-zellmann-anna-klietz",
+  "f": "documents/1801-11-03-marriage-peter-zellmann-anna-klietz.jpg",
+  "t": "thumbs/1801-11-03-marriage-peter-zellmann-anna-klietz.webp",
+  "w": 1900,
+  "h": 358,
+  "d": "1801-11-03",
+  "y": 1801,
+  "title": "Peter Zellmann marries Anna Klietz",
+  "kind": "Marriage record",
+  "g": "Records",
+  "text": "Peter Zellmann, a farmer at Klein Radowisk, was 21 and had not been married before. Anna Klietz was 20, a farmer's daughter. They married in the church at Gollub on November 3, 1801. An index has four of their daughters marrying there later, under the name Zoellmann.",
+  "p": [
+   "84",
+   "85"
+  ],
+  "place": "Gollub, West Prussia, now Golub-Dobrzyń, Poland",
+  "src": "Gollub country parish, marriages 1792 to 1818, image 27, page 185. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/245636",
+  "lic": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "r": [],
+  "o": "Der Jung Gesell Peter Zellmann Bauer in Kl. Radowisk ist mit seiner verlobten Braut der Jungfer Anna Klietz Bauers Tochter aus Kl.[?] Wallicz[?] den dritten [blot] Ein Tausend Achthundert und Ein /: d. 3 November 1801 :/ in der hiesigen Kirche copuliret worden.\n[Margin] Der Bräutigam ist 21 Jahr und die Braut 20 Jahr.",
+  "e": "The bachelor Peter Zellmann, farmer in Klein Radowisk, was married to his betrothed, the maiden Anna Klietz, a farmer's daughter from Klein[?] Wallitz, on the third of November, one thousand eight hundred and one, in the church here.\n[Margin] The groom is 21 and the bride 20.",
+  "u": "It doesn't name either one's parents. The short word before Wallitz could be Klein or something else. The family tree has Peter born on September 4, 1781, which would make him 20, not 21."
  },
  {
   "id": "1810-fulda-from-the-north-coudray",
@@ -11723,6 +11823,32 @@
   "o": "",
   "e": "",
   "u": ""
+ },
+ {
+  "id": "1837-11-15-birth-gottfried-kleinert",
+  "f": "documents/1837-11-15-birth-gottfried-kleinert.jpg",
+  "t": "thumbs/1837-11-15-birth-gottfried-kleinert.webp",
+  "w": 1900,
+  "h": 1364,
+  "d": "1837-11-15",
+  "y": 1837,
+  "title": "Gottfried Kleinert, eight in the evening",
+  "kind": "Baptism record",
+  "g": "Records",
+  "text": "Gottfried was born on November 15, 1837, at eight in the evening, the son of the colonist Johann Kleinert and his wife, Charlotte. Frederick Kleinert's death certificate gives him the same birthday, to the day. The family tree has him born near \"Vansberg,\" which is probably Vandsburg, and this is the Vandsburg church book. So Gottfried may be our Frederick. The first name is against it. The baby's godfather was a Friedrich Kleinert.",
+  "p": [
+   "46",
+   "92",
+   "93"
+  ],
+  "place": "Parish of Vandsburg, West Prussia, now Więcbork, Poland",
+  "src": "Vandsburg, baptisms 1834 to 1838, image 81, pages 158 and 159, no. 763. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/20075",
+  "lic": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "r": [],
+  "o": "763. November, fünfzehnte, 8 Abends. [Knabe, ehelich.] Ort: Zanszucker[?] Colonie. Täufling: Gottfried. Vater: Johann Kleinert. Mutter: Charlotte Musolf[?]. Stand des Vaters: Kolonist. Pathen: Friedrich Kleinert, Jggsell; Doroth. Kommond[?], Jgfer; Dorothea Schmidt, Frau.",
+  "e": "No. 763. Born November 15, 8 in the evening. A boy, legitimate. Place: Zanszucker[?] Colony. Baptized Gottfried. Father: Johann Kleinert. Mother: Charlotte Musolf[?]. Father's standing: colonist. Godparents: Friedrich Kleinert, bachelor; Dorothea Kommond[?], unmarried; Dorothea Schmidt, a married woman.",
+  "u": "Is he ours? The tree gives November 5, 1837 for Frederick, and we haven't seen the page for that day. The mother's surname could be Musolf or Masolf. The name of the colony is hard to read."
  },
  {
   "id": "1837-1962-grantor-index-countryman",
@@ -14227,6 +14353,59 @@
   "o": "21. Johann Gottlob Adolph Undeutsch, Müllergesell aus Schkölen. Evang.\nGottlob Undeutsch, gewes. Einwoh. und Zeugarbeiter hier.\n35 [Jahre]. Aeltern todt. Unverehelicht.\nFr. Marie Rosine Wilhelmine, geschied. Schuhmacher Hopf aus Gera.",
   "e": "21. Johann Gottlob Adolph Undeutsch, journeyman miller from Schkölen. Lutheran.\nGottlob Undeutsch, former resident and mill workman here.\n35 [years old]. Parents dead. Never married.\nMrs. Marie Rosine Wilhelmine, divorced from the shoemaker Hopf, of Gera.",
   "u": "The word for his father's work looks like Zeugarbeiter, someone who built and repaired the gears in a mill. The wedding was in Gera, and the Schkölen clerk didn't know the day."
+ },
+ {
+  "id": "1859-08-21-baptism-florentine-zoellmann",
+  "f": "documents/1859-08-21-baptism-florentine-zoellmann.jpg",
+  "t": "thumbs/1859-08-21-baptism-florentine-zoellmann.webp",
+  "w": 1900,
+  "h": 1525,
+  "d": "1859-08-21",
+  "y": 1859,
+  "title": "Auguste Florentine, two in the afternoon",
+  "kind": "Baptism record",
+  "g": "Records",
+  "text": "Florentine was born at Klein Radowisk on August 13, 1859, at two in the afternoon, and baptized on August 21. The book calls her Auguste Florentine. Her father was Michael Zoellmann, a cottager who owned his place, and her mother was Susanna, born Maschke. Both were Protestant. The four godparents were all from the village. Two of them may have been family: Johann Hapke and Louise Timm.",
+  "p": [
+   "21",
+   "42",
+   "43",
+   "84",
+   "86"
+  ],
+  "place": "Klein Radowisk, West Prussia, now Małe Radowiska, Poland",
+  "src": "Briesen, baptisms 1854 to 1869, image 96, page 91, no. 120. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/13919",
+  "lic": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "r": [
+   [
+    "Father",
+    "Michael Zoellmann, Eigenkäthner.",
+    0.7396,
+    0.3219,
+    0.2292,
+    0.1107
+   ],
+   [
+    "Mother",
+    "Susanna geb. Maschke.",
+    0.0211,
+    0.807,
+    0.1789,
+    0.0711
+   ],
+   [
+    "Godparents",
+    "Paul Felske, Johann Hapke, Louise Timm, Helene Maschke.",
+    0.3684,
+    0.807,
+    0.3158,
+    0.1219
+   ]
+  ],
+  "o": "120. [Töchter, ehelich] 62.\nTag der Taufe: (21) ein und zwanzigsten August.\nTaufname: Auguste Florentine.\nTag und Stunde der Geburt: (13) dreizehnten August 2 Uhr Nachmittags.\nVater: Michael Zoellmann, Eigenkäthner, evgl.\nMutter: Susanna geb. Maschke, evgl.\nWohnort: Kl. Radowisk.\nTauf-Pathen: Paul Felske, Einsasse in Kl. Radowisk; Jggs. Johann Hapke[?], daselbst; Louise Timm, Käthnerfrau, daselbst; Helene Maschke, Einsassenfrau, daselbst.",
+  "e": "No. 120. Legitimate daughters, no. 62.\nBaptized August 21.\nName: Auguste Florentine.\nBorn August 13 at 2 in the afternoon.\nFather: Michael Zoellmann, cottager with his own place, Protestant.\nMother: Susanna, born Maschke, Protestant.\nHome: Klein Radowisk.\nGodparents: Paul Felske, farmer in Klein Radowisk; Johann Hapke, a bachelor, of the same place; Louise Timm, a cottager's wife, of the same place; Helene Maschke, a farmer's wife, of the same place.",
+  "u": "Hapke could be read Stapke. The record doesn't say how any godparent was related to the baby."
  },
  {
   "id": "1860-census-kolb-as-curbe",
@@ -16904,8 +17083,7 @@
   "text": "August Pomerening, 55, was farming at Ecorse, near Detroit, in 1880. He had a daughter Matilda, 17. Our Matilda was born in November 1867, so she would have been 12, and she told three censuses that she came to America in 1887, 1891 or 1893.",
   "p": [
    "19",
-   "38",
-   "39"
+   "38"
   ],
   "place": "Ecorse, Michigan",
   "src": "1880 U.S. census, Ecorse, Wayne County, Michigan, family 331",
@@ -18589,6 +18767,59 @@
   "u": "The doctor most likely gave the facts himself, from memory. He says his father died in 1873 and his mother was born in 1805. A 1931 genealogy says 1870 and 1809. He calls his sister Annie. Her memorial says Matilda Anne, called Tannie. The story of two brothers leaving France soon after the Massacre of St. Bartholomew is a family story. The massacre was in 1572, a hundred years before there were Huguenots in South Carolina."
  },
  {
+  "id": "1895-03-10-marriage-herman-draves-matilda-pommerening",
+  "f": "documents/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "t": "thumbs/1895-03-10-marriage-herman-draves-matilda-pommerening.webp",
+  "w": 1900,
+  "h": 944,
+  "d": "1895-03-10",
+  "y": 1895,
+  "title": "Herman marries Matilda, and the clerk gets muddled",
+  "kind": "Marriage record",
+  "g": "Records",
+  "text": "Herman Draves, 24, a farmer, and Matilda Pommerening, 26, a domestic, got their license on March 7, 1895. Both lived in Beaver Township and were born in Germany. His parents are Fred Draves and Caroline Rosat. Her mother is Amelia Johnka. In the box for her father the clerk wrote \"Caroline Rosat\" again, so we don't learn his name. The right-hand page has the weddings of two couples the wrong way round. Beside Herman and Matilda it says Pinconning, March 7. Beside the Pinconning couple above, it says Beaver, March 10, with Harry Draves as a witness. That one was Herman and Matilda's: her obituary gives March 10 too.",
+  "p": [
+   "18",
+   "19",
+   "36",
+   "37",
+   "39"
+  ],
+  "place": "Beaver Township, Bay County, Michigan",
+  "src": "\"Michigan, Marriages, 1868-1925\", Bay County, quarter ending March 31, 1895, no. 4737",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:NQ3S-Q8V",
+  "lic": "Public record. Digital image from FamilySearch, supplied by the family.",
+  "r": [
+   [
+    "The two couples",
+    "Aplin and Mitchell above, Draves and Pommerening below.",
+    0.0,
+    0.3183,
+    1.0,
+    0.1614
+   ],
+   [
+    "Herman's mother, and Matilda's",
+    "Caroline Rosat, then Amelia Johnka.",
+    0.0158,
+    0.8789,
+    0.1366,
+    0.1116
+   ],
+   [
+    "The wedding in Beaver",
+    "March 10, 1895, Pastor Max A. Donner, witnesses Harry Draves and Minnie Kraft. It is on the line of the couple above.",
+    0.2079,
+    0.7035,
+    0.7921,
+    0.1211
+   ]
+  ],
+  "o": "[Left page]\n4736. Mar 7 1895. Wm. C. Aplin, 27, W, Pinconning, born Unknown, Laborer, father Unknown.\nLizzie Mitchell, 22, Pinconning, born Columbiaville Mich, Home, father Oliver[?] Le Valley.\n4737. Mar 7 1895. Herman Draves, 24, W, Beaver Bay Co, born Germany, Farmer, father Fred Draves.\nMatilda Pommerening, 26, Beaver Bay Co, born Germany, Domestic, father [the clerk has written] Caroline Rosat.\n\n[Right page]\n[Beside 4736] Mother unknown, 0 [times married before]. Mother Helen[?] Sills, 0. Mar 10 1895, Beaver, Max A. Donner[?], Pastor. Witnesses Harry Draves, Minnie Kraft. Not given in Return.\n[Beside 4737] Mother Caroline Rosat, 0. Mother Amelia Johnka[?], 0. Mar 7 1895, Pinconning, Alex. Danscin[?], Pastor. Witnesses Ed. Bell, Rose Bell, Pinconning.",
+  "e": "",
+  "u": "This is the copy the county sent to the state, not the license or the church book, so the mistakes may be the copyist's. That the two weddings were switched is our reading. Rosat is probably Rezek, as on Caroline's death certificate. Johnka could be Johuka or Jahnka. Matilda was 27, by her obituary, not 26."
+ },
+ {
   "id": "1895-05-06-baptism-theresia-boehm",
   "f": "documents/1895-05-06-baptism-theresia-boehm.jpg",
   "t": "thumbs/1895-05-06-baptism-theresia-boehm.webp",
@@ -19776,8 +20007,7 @@
   "g": "Records",
   "text": "August, born in 1825, and his wife Minnie, born in May 1835, live with their son Edward. All three came to America in 1874. August and Minnie had been married 50 years, and all six of her children were living.",
   "p": [
-   "38",
-   "39"
+   "38"
   ],
   "place": "Homer Township, Midland County, Michigan",
   "src": "1900 U.S. census, Homer Township, Midland County, Michigan (T623, roll 732)",
@@ -21043,6 +21273,32 @@
   "o": "18. szám. Németkereszturott, 1904 február hó 26. Megjelent: Stockmayer Antalné Sommer Teréz, bába. Atya: néhai Böhm István, római katholikus, napszámos, 33 éves. Anya: özvegy Böhm Istvánné Pultz Teréz, római katholikus, napszámosnő, 30 éves. Ideje: 1904 február 25, délelőtt ½10 óra. Leány, római katholikus, Zsuzsanna. Megjegyzés: Bejelentő bába kijelenti, hogy a szülésnél közreműködött. A törvényes atya 1903 évi szeptember hó 17-én halt meg. Halálesete ezen anyakönyvi kerület halotti anyakönyvének 1903 évi 99 száma alatt van bejegyezve.",
   "e": "No. 18. Németkeresztúr, February 26, 1904. Appeared: Theresia Stockmayer, born Sommer, midwife. Father: the late Stefan Böhm, Roman Catholic, day laborer, 33. Mother: the widow Theresia Böhm, born Pultz, Roman Catholic, day laborer, 30. Time: February 25, 1904, half past nine in the morning. A girl, Roman Catholic, Susanna. Note: The midwife states that she assisted at the birth. The lawful father died on September 17, 1903. His death is entered in this district's death register for 1903 as no. 99.",
   "u": "The notes that came with the scan gave the hour as ten. It says ½10, fél tíz, which is half past nine."
+ },
+ {
+  "id": "1904-04-13-marriage-hannah-draves-michael-landowski",
+  "f": "documents/1904-04-13-marriage-hannah-draves-michael-landowski.jpg",
+  "t": "thumbs/1904-04-13-marriage-hannah-draves-michael-landowski.webp",
+  "w": 1900,
+  "h": 631,
+  "d": "1904-04-13",
+  "y": 1904,
+  "title": "Herman's sister Hannah marries",
+  "kind": "Marriage record",
+  "g": "Records",
+  "text": "Hannah Draves, 20, born in Germany, married Michael Landowski, a farmer of 23, in Beaver Township on April 13, 1904. Her father was August and her mother Caroline, with a surname that looks like Rezett, probably for Rezek. In 1955 Herman's obituary named his sister as Mrs. Michael Landowsky, so August was very probably Herman's father too.",
+  "p": [
+   "36",
+   "37",
+   "18"
+  ],
+  "place": "Beaver Township, Bay County, Michigan",
+  "src": "\"Michigan, Marriages, 1868-1925\", Bay County, 1904, page 174, no. 9768",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:N363-XBD",
+  "lic": "Public record. Digital image from FamilySearch, supplied by the family.",
+  "r": [],
+  "o": "9768. April 2 1904 [license].\nMicheal Landowski, 23, W, Beaver, born Germany, farmer, father Gottlieb, mother Gusta Zelma[?], married before: no.\nHannah Draves, 20, W, Beaver, born Germany, at home, father August, mother Caroline Rezett[?], married before: no.\nApr 13 1904, Beaver. F. A. Ahner, Pastor. Witnesses Kristof Kruger, Beaver; Ferdinand Buchler, Beaver.",
+  "e": "",
+  "u": "Herman's own marriage calls his father Fred. He may have been August Friedrich, or one clerk was wrong. The end of Caroline's surname is hard to read: Rezek, Rezett or Regett."
  },
  {
   "id": "1904-cole-city-coke-ovens",
@@ -23260,7 +23516,7 @@
   "title": "Caroline, written down as Kraft",
   "kind": "Death certificate",
   "g": "Records",
-  "text": "The certificate calls her Caroline Kraft and says she was married, not widowed. The tree says August Draves died in 1895, and the 1900 and 1910 censuses show that she had married again, to Edward Kraft. Herman Draves, her son by our tree, gave the details, and named her father as Carl Rezek. She died of pneumonia, and no doctor had been treating her.",
+  "text": "The certificate calls her Caroline Kraft and says she was married, not widowed. The tree says August Draves died in 1895, and the 1900 and 1910 censuses show that she had married again, to Edward Kraft. Herman Draves, her son, gave the details, and named her father as Carl Rezek. She died of pneumonia, and no doctor had been treating her.",
   "p": [
    "37",
    "74",
@@ -26507,7 +26763,7 @@
   "title": "Amalie Schmidt, born Zoellman",
   "kind": "Death certificate",
   "g": "Records",
-  "text": "Amalie was born in Germany on July 7, 1854, and died in Frankenlust on February 12, 1934. Her parents were Michael Zoellman and Susanna, whose maiden name looks like Maschke. That supports the couple our tree gives as Florentine's parents. She died of stomach cancer.",
+  "text": "Amalie was born in Germany on July 7, 1854, and died in Frankenlust on February 12, 1934. Her parents were Michael Zoellman and Susanna, whose maiden name looks like Maschke. Florentine's baptism in 1859 names a couple with the same first names, Zoellmann and Maschke. She died of stomach cancer.",
   "p": [
    "42",
    "43"
@@ -29071,7 +29327,7 @@
   "r": [],
   "o": "[February 25, 1955]\nDraves — Herman F. Draves, 414 South Alp street, died Thursday at Mercy hospital after a lingering illness. Born in Germany July 1, 1870, he came to Bay City when he was 17 years old and later moved to a farm in Beaver. He married Miss Matilda P, Ommering, of Bay City, March 10, 1895, and was a member of Beaver Zion Lutheran church. Surviving are his widow; four daughters, Mrs. Alma Arnold, Mrs. Frieda Fick, Mrs. Arthur Haberland and Mrs. Helen Kolb, of Bay City; four sons, Albert, of Bay City, Arthur, of Saginaw, Emil, of Beaver, and Edward, of Harrison; 29 grandchildren; 21 great-grandchildren; and a sister, Mrs. Michael Landowsky, of Beaver. Funeral services will be Monday afternoon at 2:30 o'clock at Beaver Zion church, with the Rev. Fred Reimann officiating. Prayer services will be conducted at Taylor chapel in Auburn at 2 o'clock. The body will be at the chapel after 2 o'clock Saturday afternoon. Burial will be in Floral Gardens cemetery.\n\n[February 26, 1955]\nDraves — Funeral services for Herman F. Draves, 414 South Alp street, who died Thursday at Mercy hospital, will be Monday afternoon at 2:30 o'clock at Beaver Zion church. Prayer services will be conducted at Taylor chapel in Auburn at 2 o'clock. Burial will be in Floral Gardens cemetery. He was married to Miss Matilda Pommerening, of Bay City, March 10, 1895. Survivors include: His widow; four daughters, Mrs. Alma Arnold, Mrs. Frieda Fick, Mrs. Arthur Haberland and Mrs. Helen Kolb, of Bay City; four sons, Albert, of Bay City, Arthur, of Saginaw, Emil, of Beaver, and Ewald, of Harrison; 29 grandchildren, 21 great-grandchildren; and a sister, Mrs. Michael Landowsky, of Beaver.",
   "e": "",
-  "u": "It doesn't name his parents. His sister, Mrs. Michael Landowsky, is new to us, and her marriage or death record might. The first notice calls the son in Harrison Edward, the second Ewald. At 17 he'd have come in 1887 or 1888. The 1900 census says 1890."
+  "u": "It doesn't name his parents. His sister, Mrs. Michael Landowsky, was Hannah. Her 1904 marriage names her parents as August and Caroline. The first notice calls the son in Harrison Edward, the second Ewald. At 17 he'd have come in 1887 or 1888. The 1900 census says 1890."
  },
  {
   "id": "1959-05-15-tempelhof-airport",

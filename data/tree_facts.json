@@ -2393,68 +2393,6 @@
    }
   ]
  },
- "39": {
-  "name": "Wilhelmine Mueller",
-  "events": [
-   [
-    "BIRT",
-    "01 Dec 1824",
-    "Stuttgart, Württemberg, Germany"
-   ],
-   [
-    "BAPM",
-    "12 Dec 1824",
-    "Württemberg, Deutschland"
-   ],
-   [
-    "Arrival",
-    "30 Apr 1869",
-    "New York, New York"
-   ],
-   [
-    "RESI",
-    "1870",
-    "New York Ward 5 District 5, New York, New York, USA"
-   ],
-   [
-    "Arrival",
-    "1876",
-    ""
-   ],
-   [
-    "RESI",
-    "1880",
-    "Ecorse, Wayne, Michigan, USA"
-   ],
-   [
-    "RESI",
-    "1910",
-    "Homer, Midland, Michigan, USA"
-   ],
-   [
-    "Departure",
-    "",
-    "Bremen, Germany"
-   ],
-   [
-    "DEAT",
-    "16 Sep 1918",
-    "Midland, Midland, Michigan, USA"
-   ]
-  ],
-  "marriages": [
-   {
-    "spouse": [
-     "August Christian Christlieb Pommerening"
-    ],
-    "date": "1850",
-    "place": "Germany",
-    "children": [
-     "Matilda J Pomerening (b. 1867)"
-    ]
-   }
-  ]
- },
  "40": {
   "name": "Ernest Arndt",
   "events": [
@@ -3689,26 +3627,6 @@
     "place": "Grunewald, Germany",
     "children": [
      "August Christian Christlieb Pommerening (b. 1824)"
-    ]
-   }
-  ]
- },
- "78": {
-  "name": "John Miller",
-  "events": [
-   [
-    "BIRT",
-    "",
-    "Germany"
-   ]
-  ],
-  "marriages": [
-   {
-    "spouse": [],
-    "date": "",
-    "place": "",
-    "children": [
-     "Wilhelmine Pommerening (b. 1824)"
     ]
    }
   ]

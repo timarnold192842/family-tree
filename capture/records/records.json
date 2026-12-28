@@ -2585,7 +2585,7 @@
   "date": "1914-03-27",
   "title": "Caroline, written down as Kraft",
   "kind": "Death certificate",
-  "text": "The certificate calls her Caroline Kraft and says she was married, not widowed. The tree says August Draves died in 1895, and the 1900 and 1910 censuses show that she had married again, to Edward Kraft. Herman Draves, her son by our tree, gave the details, and named her father as Carl Rezek. She died of pneumonia, and no doctor had been treating her.",
+  "text": "The certificate calls her Caroline Kraft and says she was married, not widowed. The tree says August Draves died in 1895, and the 1900 and 1910 censuses show that she had married again, to Edward Kraft. Herman Draves, her son, gave the details, and named her father as Carl Rezek. She died of pneumonia, and no doctor had been treating her.",
   "people": [
    37,
    74,
@@ -9766,8 +9766,7 @@
   "text": "August Pomerening, 55, was farming at Ecorse, near Detroit, in 1880. He had a daughter Matilda, 17. Our Matilda was born in November 1867, so she would have been 12, and she told three censuses that she came to America in 1887, 1891 or 1893.",
   "people": [
    "19",
-   "38",
-   "39"
+   "38"
   ],
   "place": "Ecorse, Michigan",
   "source": "1880 U.S. census, Ecorse, Wayne County, Michigan, family 331",
@@ -10792,8 +10791,7 @@
   "kind": "Census",
   "text": "August, born in 1825, and his wife Minnie, born in May 1835, live with their son Edward. All three came to America in 1874. August and Minnie had been married 50 years, and all six of her children were living.",
   "people": [
-   38,
-   39
+   38
   ],
   "place": "Homer Township, Midland County, Michigan",
   "source": "1900 U.S. census, Homer Township, Midland County, Michigan (T623, roll 732)",
@@ -12878,7 +12876,7 @@
   "regions": [],
   "original": "[February 25, 1955]\nDraves — Herman F. Draves, 414 South Alp street, died Thursday at Mercy hospital after a lingering illness. Born in Germany July 1, 1870, he came to Bay City when he was 17 years old and later moved to a farm in Beaver. He married Miss Matilda P, Ommering, of Bay City, March 10, 1895, and was a member of Beaver Zion Lutheran church. Surviving are his widow; four daughters, Mrs. Alma Arnold, Mrs. Frieda Fick, Mrs. Arthur Haberland and Mrs. Helen Kolb, of Bay City; four sons, Albert, of Bay City, Arthur, of Saginaw, Emil, of Beaver, and Edward, of Harrison; 29 grandchildren; 21 great-grandchildren; and a sister, Mrs. Michael Landowsky, of Beaver. Funeral services will be Monday afternoon at 2:30 o'clock at Beaver Zion church, with the Rev. Fred Reimann officiating. Prayer services will be conducted at Taylor chapel in Auburn at 2 o'clock. The body will be at the chapel after 2 o'clock Saturday afternoon. Burial will be in Floral Gardens cemetery.\n\n[February 26, 1955]\nDraves — Funeral services for Herman F. Draves, 414 South Alp street, who died Thursday at Mercy hospital, will be Monday afternoon at 2:30 o'clock at Beaver Zion church. Prayer services will be conducted at Taylor chapel in Auburn at 2 o'clock. Burial will be in Floral Gardens cemetery. He was married to Miss Matilda Pommerening, of Bay City, March 10, 1895. Survivors include: His widow; four daughters, Mrs. Alma Arnold, Mrs. Frieda Fick, Mrs. Arthur Haberland and Mrs. Helen Kolb, of Bay City; four sons, Albert, of Bay City, Arthur, of Saginaw, Emil, of Beaver, and Ewald, of Harrison; 29 grandchildren, 21 great-grandchildren; and a sister, Mrs. Michael Landowsky, of Beaver.",
   "english": "",
-  "unsure": "It doesn't name his parents. His sister, Mrs. Michael Landowsky, is new to us, and her marriage or death record might. The first notice calls the son in Harrison Edward, the second Ewald. At 17 he'd have come in 1887 or 1888. The 1900 census says 1890."
+  "unsure": "It doesn't name his parents. His sister, Mrs. Michael Landowsky, was Hannah. Her 1904 marriage names her parents as August and Caroline. The first notice calls the son in Harrison Edward, the second Ewald. At 17 he'd have come in 1887 or 1888. The 1900 census says 1890."
  },
  {
   "file": "1963-03-26-obituary-matilda-draves.jpg",
@@ -13043,5 +13041,196 @@
   "original": "MARRIAGES\nLicenses issued Monday:\n[The list starts under this heading and goes on at the top of the next column, where this is the fifth line.]\nPeter Annestrand & Sharon Lee",
   "english": "",
   "unsure": "The part of the list with their names has no heading of its own. We read it as the rest of the marriage licenses: that list stops at the foot of the column before, and here nearly every couple has two surnames, while nearly every couple in the divorce list below has one. A license isn't a wedding, and this doesn't give the date they married."
+ },
+ {
+  "file": "1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "date": "1895-03-10",
+  "title": "Herman marries Matilda, and the clerk gets muddled",
+  "kind": "Marriage record",
+  "text": "Herman Draves, 24, a farmer, and Matilda Pommerening, 26, a domestic, got their license on March 7, 1895. Both lived in Beaver Township and were born in Germany. His parents are Fred Draves and Caroline Rosat. Her mother is Amelia Johnka. In the box for her father the clerk wrote \"Caroline Rosat\" again, so we don't learn his name. The right-hand page has the weddings of two couples the wrong way round. Beside Herman and Matilda it says Pinconning, March 7. Beside the Pinconning couple above, it says Beaver, March 10, with Harry Draves as a witness. That one was Herman and Matilda's: her obituary gives March 10 too.",
+  "people": [
+   "18",
+   "19",
+   "36",
+   "37",
+   "39"
+  ],
+  "place": "Beaver Township, Bay County, Michigan",
+  "source": "\"Michigan, Marriages, 1868-1925\", Bay County, quarter ending March 31, 1895, no. 4737",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:NQ3S-Q8V",
+  "licence": "Public record. Digital image from FamilySearch, supplied by the family.",
+  "regions": [
+   {
+    "label": "The two couples",
+    "note": "Aplin and Mitchell above, Draves and Pommerening below.",
+    "x": 0.0,
+    "y": 0.3183,
+    "w": 1.0,
+    "h": 0.1614
+   },
+   {
+    "label": "Herman's mother, and Matilda's",
+    "note": "Caroline Rosat, then Amelia Johnka.",
+    "x": 0.0158,
+    "y": 0.8789,
+    "w": 0.1366,
+    "h": 0.1116
+   },
+   {
+    "label": "The wedding in Beaver",
+    "note": "March 10, 1895, Pastor Max A. Donner, witnesses Harry Draves and Minnie Kraft. It is on the line of the couple above.",
+    "x": 0.2079,
+    "y": 0.7035,
+    "w": 0.7921,
+    "h": 0.1211
+   }
+  ],
+  "original": "[Left page]\n4736. Mar 7 1895. Wm. C. Aplin, 27, W, Pinconning, born Unknown, Laborer, father Unknown.\nLizzie Mitchell, 22, Pinconning, born Columbiaville Mich, Home, father Oliver[?] Le Valley.\n4737. Mar 7 1895. Herman Draves, 24, W, Beaver Bay Co, born Germany, Farmer, father Fred Draves.\nMatilda Pommerening, 26, Beaver Bay Co, born Germany, Domestic, father [the clerk has written] Caroline Rosat.\n\n[Right page]\n[Beside 4736] Mother unknown, 0 [times married before]. Mother Helen[?] Sills, 0. Mar 10 1895, Beaver, Max A. Donner[?], Pastor. Witnesses Harry Draves, Minnie Kraft. Not given in Return.\n[Beside 4737] Mother Caroline Rosat, 0. Mother Amelia Johnka[?], 0. Mar 7 1895, Pinconning, Alex. Danscin[?], Pastor. Witnesses Ed. Bell, Rose Bell, Pinconning.",
+  "english": "",
+  "unsure": "This is the copy the county sent to the state, not the license or the church book, so the mistakes may be the copyist's. That the two weddings were switched is our reading. Rosat is probably Rezek, as on Caroline's death certificate. Johnka could be Johuka or Jahnka. Matilda was 27, by her obituary, not 26."
+ },
+ {
+  "file": "1904-04-13-marriage-hannah-draves-michael-landowski.jpg",
+  "date": "1904-04-13",
+  "title": "Herman's sister Hannah marries",
+  "kind": "Marriage record",
+  "text": "Hannah Draves, 20, born in Germany, married Michael Landowski, a farmer of 23, in Beaver Township on April 13, 1904. Her father was August and her mother Caroline, with a surname that looks like Rezett, probably for Rezek. In 1955 Herman's obituary named his sister as Mrs. Michael Landowsky, so August was very probably Herman's father too.",
+  "people": [
+   "36",
+   "37",
+   "18"
+  ],
+  "place": "Beaver Township, Bay County, Michigan",
+  "source": "\"Michigan, Marriages, 1868-1925\", Bay County, 1904, page 174, no. 9768",
+  "url": "https://www.familysearch.org/ark:/61903/1:1:N363-XBD",
+  "licence": "Public record. Digital image from FamilySearch, supplied by the family.",
+  "regions": [],
+  "original": "9768. April 2 1904 [license].\nMicheal Landowski, 23, W, Beaver, born Germany, farmer, father Gottlieb, mother Gusta Zelma[?], married before: no.\nHannah Draves, 20, W, Beaver, born Germany, at home, father August, mother Caroline Rezett[?], married before: no.\nApr 13 1904, Beaver. F. A. Ahner, Pastor. Witnesses Kristof Kruger, Beaver; Ferdinand Buchler, Beaver.",
+  "english": "",
+  "unsure": "Herman's own marriage calls his father Fred. He may have been August Friedrich, or one clerk was wrong. The end of Caroline's surname is hard to read: Rezek, Rezett or Regett."
+ },
+ {
+  "file": "1859-08-21-baptism-florentine-zoellmann.jpg",
+  "date": "1859-08-21",
+  "title": "Auguste Florentine, two in the afternoon",
+  "kind": "Baptism record",
+  "text": "Florentine was born at Klein Radowisk on August 13, 1859, at two in the afternoon, and baptized on August 21. The book calls her Auguste Florentine. Her father was Michael Zoellmann, a cottager who owned his place, and her mother was Susanna, born Maschke. Both were Protestant. The four godparents were all from the village. Two of them may have been family: Johann Hapke and Louise Timm.",
+  "people": [
+   "21",
+   "42",
+   "43",
+   "84",
+   "86"
+  ],
+  "place": "Klein Radowisk, West Prussia, now Małe Radowiska, Poland",
+  "source": "Briesen, baptisms 1854 to 1869, image 96, page 91, no. 120. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/13919",
+  "licence": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "regions": [
+   {
+    "label": "Father",
+    "note": "Michael Zoellmann, Eigenkäthner.",
+    "x": 0.7396,
+    "y": 0.3219,
+    "w": 0.2292,
+    "h": 0.1107
+   },
+   {
+    "label": "Mother",
+    "note": "Susanna geb. Maschke.",
+    "x": 0.0211,
+    "y": 0.807,
+    "w": 0.1789,
+    "h": 0.0711
+   },
+   {
+    "label": "Godparents",
+    "note": "Paul Felske, Johann Hapke, Louise Timm, Helene Maschke.",
+    "x": 0.3684,
+    "y": 0.807,
+    "w": 0.3158,
+    "h": 0.1219
+   }
+  ],
+  "original": "120. [Töchter, ehelich] 62.\nTag der Taufe: (21) ein und zwanzigsten August.\nTaufname: Auguste Florentine.\nTag und Stunde der Geburt: (13) dreizehnten August 2 Uhr Nachmittags.\nVater: Michael Zoellmann, Eigenkäthner, evgl.\nMutter: Susanna geb. Maschke, evgl.\nWohnort: Kl. Radowisk.\nTauf-Pathen: Paul Felske, Einsasse in Kl. Radowisk; Jggs. Johann Hapke[?], daselbst; Louise Timm, Käthnerfrau, daselbst; Helene Maschke, Einsassenfrau, daselbst.",
+  "english": "No. 120. Legitimate daughters, no. 62.\nBaptized August 21.\nName: Auguste Florentine.\nBorn August 13 at 2 in the afternoon.\nFather: Michael Zoellmann, cottager with his own place, Protestant.\nMother: Susanna, born Maschke, Protestant.\nHome: Klein Radowisk.\nGodparents: Paul Felske, farmer in Klein Radowisk; Johann Hapke, a bachelor, of the same place; Louise Timm, a cottager's wife, of the same place; Helene Maschke, a farmer's wife, of the same place.",
+  "unsure": "Hapke could be read Stapke. The record doesn't say how any godparent was related to the baby."
+ },
+ {
+  "file": "1801-11-03-marriage-peter-zellmann-anna-klietz.jpg",
+  "date": "1801-11-03",
+  "title": "Peter Zellmann marries Anna Klietz",
+  "kind": "Marriage record",
+  "text": "Peter Zellmann, a farmer at Klein Radowisk, was 21 and had not been married before. Anna Klietz was 20, a farmer's daughter. They married in the church at Gollub on November 3, 1801. An index has four of their daughters marrying there later, under the name Zoellmann.",
+  "people": [
+   "84",
+   "85"
+  ],
+  "place": "Gollub, West Prussia, now Golub-Dobrzyń, Poland",
+  "source": "Gollub country parish, marriages 1792 to 1818, image 27, page 185. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/245636",
+  "licence": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "regions": [],
+  "original": "Der Jung Gesell Peter Zellmann Bauer in Kl. Radowisk ist mit seiner verlobten Braut der Jungfer Anna Klietz Bauers Tochter aus Kl.[?] Wallicz[?] den dritten [blot] Ein Tausend Achthundert und Ein /: d. 3 November 1801 :/ in der hiesigen Kirche copuliret worden.\n[Margin] Der Bräutigam ist 21 Jahr und die Braut 20 Jahr.",
+  "english": "The bachelor Peter Zellmann, farmer in Klein Radowisk, was married to his betrothed, the maiden Anna Klietz, a farmer's daughter from Klein[?] Wallitz, on the third of November, one thousand eight hundred and one, in the church here.\n[Margin] The groom is 21 and the bride 20.",
+  "unsure": "It doesn't name either one's parents. The short word before Wallitz could be Klein or something else. The family tree has Peter born on September 4, 1781, which would make him 20, not 21."
+ },
+ {
+  "file": "1801-07-14-burial-peter-zellmann.jpg",
+  "date": "1801-07-14",
+  "title": "Peter Zellmann, widower",
+  "kind": "Burial record",
+  "text": "An older Peter Zellmann, a widower and a farmer at Klein Radowisk, died on July 12, 1801 of a wasting disease of the lungs, probably tuberculosis. He was buried in the village two days later. In November a young Peter Zellmann, a farmer in the same village, got married. They may have been father and son. The name, the trade and the village fit, but neither page says so.",
+  "people": [
+   "168",
+   "84"
+  ],
+  "place": "Klein Radowisk, West Prussia, now Małe Radowiska, Poland",
+  "source": "Gollub country parish, burials 1801 to 1815, image 9, page 206, no. 48. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/245656",
+  "licence": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "regions": [],
+  "original": "Kl. Radowisk. 48. Wittwer Peter Zellmann Bauer in Kl. Radowisk ist den Zwölften Julii Ein Tausend Acht hundert und Eins /: d. 12 Julii 1801 :/ nach einem Alter von 53[?] Jahr an der Lungen[blot]sucht verstorben und d. 14t ej. in Kl. Radowisk begraben worden.\n[Margin] Pag 439. No 2. Lungensucht. [One word not read.]",
+  "english": "Klein Radowisk. No. 48. The widower Peter Zellmann, farmer in Klein Radowisk, died on the twelfth of July, one thousand eight hundred and one, at the age of 53[?], of consumption of the lungs, and was buried on the 14th of the same month in Klein Radowisk.",
+  "unsure": "His age is badly written. It looks most like 53, but 52 or 58 are possible. The family tree has him born in 1744, which would make him about 57. The start of the word for the disease is blotted, but the margin has Lungen, lungs."
+ },
+ {
+  "file": "1795-05-01-burial-euphrosina-zellmann.jpg",
+  "date": "1795-05-01",
+  "title": "Euphrosina Zellmann, born Nass",
+  "kind": "Burial record",
+  "text": "Euphrosina, born Nass, was the wife of the farmer Peter Zellmann of Klein Radowisk. She died at six in the morning on April 28, 1795, aged 40, of a wasting disease, probably tuberculosis. Six years later her husband died of a disease like it.",
+  "people": [
+   "169",
+   "168"
+  ],
+  "place": "Klein Radowisk, West Prussia, now Małe Radowiska, Poland",
+  "source": "Gollub country parish, burials 1784 to 1800, image 34, page 114, no. 49. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/245651",
+  "licence": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "regions": [],
+  "original": "Kl. Radowisk. 49. Fr. Euphrosina Zellmann geb. Naß Ehefrau des [above the line: Bauer aus Kl. Radowisk] Peter Zellmann starb d. 28 April 1795 Morgens 6 Uhr alt 40 Jahr an der Schwindsucht und wurde d. 1 May in Kl. Radowisk begraben.",
+  "english": "Klein Radowisk. No. 49. Mrs. Euphrosina Zellmann, born Nass, wife of Peter Zellmann, farmer from Klein Radowisk, died on April 28, 1795 at 6 in the morning, aged 40, of consumption, and was buried on May 1 in Klein Radowisk.",
+  "unsure": "It doesn't name any children."
+ },
+ {
+  "file": "1837-11-15-birth-gottfried-kleinert.jpg",
+  "date": "1837-11-15",
+  "title": "Gottfried Kleinert, eight in the evening",
+  "kind": "Baptism record",
+  "text": "Gottfried was born on November 15, 1837, at eight in the evening, the son of the colonist Johann Kleinert and his wife, Charlotte. Frederick Kleinert's death certificate gives him the same birthday, to the day. The family tree has him born near \"Vansberg,\" which is probably Vandsburg, and this is the Vandsburg church book. So Gottfried may be our Frederick. The first name is against it. The baby's godfather was a Friedrich Kleinert.",
+  "people": [
+   "46",
+   "92",
+   "93"
+  ],
+  "place": "Parish of Vandsburg, West Prussia, now Więcbork, Poland",
+  "source": "Vandsburg, baptisms 1834 to 1838, image 81, pages 158 and 159, no. 763. Evangelisches Zentralarchiv in Berlin, Archion",
+  "url": "https://www.archion.de/de/viewer/churchRegister/20075",
+  "licence": "Evangelisches Zentralarchiv in Berlin, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "regions": [],
+  "original": "763. November, fünfzehnte, 8 Abends. [Knabe, ehelich.] Ort: Zanszucker[?] Colonie. Täufling: Gottfried. Vater: Johann Kleinert. Mutter: Charlotte Musolf[?]. Stand des Vaters: Kolonist. Pathen: Friedrich Kleinert, Jggsell; Doroth. Kommond[?], Jgfer; Dorothea Schmidt, Frau.",
+  "english": "No. 763. Born November 15, 8 in the evening. A boy, legitimate. Place: Zanszucker[?] Colony. Baptized Gottfried. Father: Johann Kleinert. Mother: Charlotte Musolf[?]. Father's standing: colonist. Godparents: Friedrich Kleinert, bachelor; Dorothea Kommond[?], unmarried; Dorothea Schmidt, a married woman.",
+  "unsure": "Is he ours? The tree gives November 5, 1837 for Frederick, and we haven't seen the page for that day. The mother's surname could be Musolf or Masolf. The name of the colony is hard to read."
  }
 ]

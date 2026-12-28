@@ -2080,7 +2080,7 @@
   "facts": [
    "Amalie was born in Germany on July 7, 1854, and died in Frankenlust on February 12, 1934.",
    "Her parents were Michael Zoellman and Susanna, whose maiden name looks like Maschke.",
-   "That supports the couple our tree gives as Florentine's parents.",
+   "Florentine's baptism in 1859 names a couple with the same first names, Zoellmann and Maschke.",
    "She died of stomach cancer."
   ],
   "people": [
@@ -12723,7 +12723,7 @@
   "facts": [
    "Four brides named Zoellmann, all of Klein Radowisk, are indexed as daughters of Peter Zoellmann and Anna Klietz: Anna (1827), Eva (1832), Luise (1840) and Gottliebe (1842).",
    "By their ages they were born from about 1808 to 1823. A Michael born in 1826 could be the next child, but no row names one.",
-   "People named Maschke lived in the same village.",
+   "In 1827 Anna married Gottfried Hapke. In 1842 Luise Maschke, 20, daughter of Paul Maschke and Euphrosine Bunk, married Michael Timm. All were listed at Klein Radowisk.",
    "To find them, choose Kujawsko-pomorskie, then the parish Golub (ewang.). We've read the index, not the church book."
   ],
   "people": [
@@ -13443,6 +13443,170 @@
    "k3"
   ],
   "url": "https://www.genealogybank.com/",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔽ",
+  "name": "\"Michigan, Marriages, 1868-1925\", Bay County, quarter ending March 31, 1895, no. 4737",
+  "kind": "record",
+  "publisher": "FamilySearch",
+  "date": "1895-03-10",
+  "viewed": "December 28, 2026",
+  "doc": "1895-03-10-marriage-herman-draves-matilda-pommerening",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "18",
+   "19",
+   "36",
+   "37",
+   "39"
+  ],
+  "url": "https://www.familysearch.org/ark:/61903/1:1:NQ3S-Q8V",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔾ",
+  "name": "\"Michigan, Marriages, 1868-1925\", Bay County, 1904, page 174, no. 9768",
+  "kind": "record",
+  "publisher": "FamilySearch",
+  "date": "1904-04-13",
+  "viewed": "December 28, 2026",
+  "doc": "1904-04-13-marriage-hannah-draves-michael-landowski",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "36",
+   "37",
+   "18"
+  ],
+  "url": "https://www.familysearch.org/ark:/61903/1:1:N363-XBD",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔿ",
+  "name": "Briesen, baptisms 1854 to 1869, image 96, page 91, no. 120. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1859-08-21",
+  "viewed": "December 28, 2026",
+  "doc": "1859-08-21-baptism-florentine-zoellmann",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "21",
+   "42",
+   "43",
+   "84",
+   "86"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/13919",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕀ",
+  "name": "Gollub country parish, marriages 1792 to 1818, image 27, page 185. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1801-11-03",
+  "viewed": "December 28, 2026",
+  "doc": "1801-11-03-marriage-peter-zellmann-anna-klietz",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "84",
+   "85"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/245636",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕁ",
+  "name": "Gollub country parish, burials 1801 to 1815, image 9, page 206, no. 48. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1801-07-14",
+  "viewed": "December 28, 2026",
+  "doc": "1801-07-14-burial-peter-zellmann",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "168",
+   "84"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/245656",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕂ",
+  "name": "Gollub country parish, burials 1784 to 1800, image 34, page 114, no. 49. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1795-05-01",
+  "viewed": "December 28, 2026",
+  "doc": "1795-05-01-burial-euphrosina-zellmann",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "169",
+   "168"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/245651",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕃ",
+  "name": "Vandsburg, baptisms 1834 to 1838, image 81, pages 158 and 159, no. 763. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1837-11-15",
+  "viewed": "December 28, 2026",
+  "doc": "1837-11-15-birth-gottfried-kleinert",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "46",
+   "92",
+   "93"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/20075",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕄ",
+  "name": "1900 U.S. census, Merritt Township, Bay County, Michigan, family 286: Charles and Augusta Arndt",
+  "kind": "source",
+  "publisher": "National Archives, Internet Archive",
+  "date": "1900",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Charles Arndt, 48, a farmer, came in 1872.",
+   "His wife, Augusta, 39, was born in August 1860 by this census, and came in 1873. They had been married 25 years.",
+   "A couple written \"Selwin,\" very likely the Zoellmanns, are five houses away, and they came in 1873 too."
+  ],
+  "people": [
+   "20",
+   "21"
+  ],
+  "url": "https://archive.org/details/12thcensusofpopu701unit/page/n876/mode/1up",
   "note": "",
   "covers": []
  }

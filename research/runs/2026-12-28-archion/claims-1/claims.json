@@ -1,0 +1,298 @@
+[
+ {
+  "where": "family.json P 19",
+  "kind": "wrong",
+  "now": "She married Herman in Bay City on March 10, 1895.",
+  "source_says": "The return has March 10, 1895 at Beaver, with a pastor and Harry Draves as witness. Only the 1963 Saginaw obituary says Bay City. Story 1890a has already dropped Bay City.",
+  "source": "capture/records/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "replace_with": "She married Herman on March 10, 1895, in Beaver Township by the return. One of her obituaries says Bay City."
+ },
+ {
+  "where": "family.json P 21",
+  "kind": "too sure",
+  "now": "She was baptized Auguste Florentine, so that fits. She was born at Klein Radowisk, West Prussia, on August 13, 1859, at two in the afternoon.",
+  "source_says": "The baptism is of a baby named Auguste Florentine Zoellmann. No record we hold gives Augusta Arndt's maiden name; only the tree says she was a Zoellmann. What fits: the first name, her age in 1880 (21), a mother from West Prussia in the 1920 census, arrival in 1873, and probable Zoellmanns five houses away.",
+  "source": "capture/records/1859-08-21-baptism-florentine-zoellmann.jpg; capture/records/1920-census-arndt-merritt.jpg; research/runs/2026-12-27-near-links/michigan-index/notes.md",
+  "replace_with": "Florentine was born at Klein Radowisk, West Prussia, on August 13, 1859, at two in the afternoon, and baptized Auguste Florentine. That fits Carl's wife, Augusta, whose children said she came from West Prussia. No record we've read gives Augusta's maiden name."
+ },
+ {
+  "where": "family.json GR 21",
+  "kind": "too sure",
+  "now": "Florentine was baptized Auguste Florentine. In 1900 Augusta gave her birthday as August 1860, a year off, and lived five houses from Florentine's parents.",
+  "source_says": "Same name taken for same person without saying so. The 1900 neighbors are written \"Selwin\" and are only very likely the Zoellmanns. Grades 42 and 43 can stay proven as the baby's parents only if this entry says where the doubt is.",
+  "source": "capture/records/1900-census-zoellman-as-selwin-merritt.jpg; capture/records/1859-08-21-baptism-florentine-zoellmann.jpg",
+  "replace_with": "That Augusta was Florentine Zoellmann comes from the tree, and it fits. Florentine was baptized Auguste Florentine. In 1900 Augusta was born in August 1860 by the census, a year off, and lived five houses from a couple who were very likely Florentine's parents. In 1920 Arthur's mother was from West Prussia. No record we've read gives Augusta's maiden name."
+ },
+ {
+  "where": "sources.json ᕄ, facts",
+  "kind": "too sure",
+  "now": "The Zoellmanns, written \"Selwin\", are five houses away, and they came in 1873 too.",
+  "source_says": "The page says Selwin. Our own record note says they were \"very likely\" the Zoellmanns.",
+  "source": "capture/records/1900-census-zoellman-as-selwin-merritt.jpg",
+  "replace_with": "A couple written \"Selwin,\" very likely the Zoellmanns, are five houses away, and they came in 1873 too."
+ },
+ {
+  "where": "family.json GR 43",
+  "kind": "too sure",
+  "now": "Amalie Schmidt's death certificate in Bay County names the same couple.",
+  "source_says": "It names Micheal Zoellman and Susana, with a maiden name that looks like Machake. Same names, not shown to be the same people.",
+  "source": "capture/sources/1934-02-12-death-amalie-zoellman-schmidt.jpg",
+  "replace_with": "Amalie Schmidt's death certificate in Bay County names a Michael Zoellman and a Susanna, whose maiden name looks like Machake. They were probably the same couple."
+ },
+ {
+  "where": "family.json P 43",
+  "kind": "too sure",
+  "now": "Amalie Schmidt's death certificate names the same couple as her parents.",
+  "source_says": "As above.",
+  "source": "capture/sources/1934-02-12-death-amalie-zoellman-schmidt.jpg",
+  "replace_with": "Amalie Schmidt's death certificate names what is probably the same couple as her parents."
+ },
+ {
+  "where": "family.json GR 37",
+  "kind": "too sure",
+  "now": "His sister Hannah's marriage in 1904 and his sister Bertha's death certificate have Caroline Rezek, and Herman gave the details for Caroline's own certificate.",
+  "source_says": "The 1904 name reads Rezett on the page. The grade of proven holds, but its best support is left out: in 1900 Hanna Draves, born June 1883, is the daughter in Caroline Kraft's house. That ties the names to our Caroline.",
+  "source": "capture/records/1904-04-13-marriage-hannah-draves-michael-landowski.jpg; capture/records/1900-census-kraft-caroline-beaver.jpg",
+  "replace_with": "His sister Hannah's marriage in 1904 names her mother as Caroline, with a surname like Rezett, and in 1900 Hannah was at home with Caroline Kraft as her daughter. Herman gave the details for Caroline's own certificate, which has her father as Rezek. The spellings differ, but it's one woman."
+ },
+ {
+  "where": "records.json 1904-04-13-marriage-hannah-draves-michael-landowski, original",
+  "kind": "wrong",
+  "now": "mother Caroline Rezek[?]",
+  "source_says": "The letters read Rezett. The blind reading has Rezett too. Rezek is what we expect, not what is written.",
+  "source": "capture/records/1904-04-13-marriage-hannah-draves-michael-landowski.jpg",
+  "replace_with": "mother Caroline Rezett[?]"
+ },
+ {
+  "where": "records.json 1904-04-13-marriage-hannah-draves-michael-landowski, text",
+  "kind": "too sure",
+  "now": "with a surname that looks like Rezek",
+  "source_says": "As above.",
+  "source": "capture/records/1904-04-13-marriage-hannah-draves-michael-landowski.jpg",
+  "replace_with": "with a surname that looks like Rezett, probably for Rezek"
+ },
+ {
+  "where": "story-1890a",
+  "kind": "too sure",
+  "now": "So the tree's Wilhelmine is out, and probably August with her.",
+  "source_says": "The return names Amelia Johnka, but the same line has a wrong name in the next box. GR 39 says for that reason it \"isn't quite proven.\"",
+  "source": "capture/records/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "replace_with": "So the tree's Wilhelmine is very probably out, and August with her."
+ },
+ {
+  "where": "story-1890a, small",
+  "kind": "source missing",
+  "now": "Passenger list of the Rhein, Baltimore, June 20, 1890; 1880, 1900, 1910 and 1920 censuses.",
+  "source_says": "The story now rests on the 1895 return, and the source line leaves it out.",
+  "source": "capture/records/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "replace_with": "Return of marriages, Bay County, March 1895, no. 4737. Passenger list of the Rhein, Baltimore, June 20, 1890; 1880, 1900, 1910 and 1920 censuses."
+ },
+ {
+  "where": "parishes.json zion-beaver, person 18",
+  "kind": "too sure",
+  "now": "The return says Beaver, and a pastor. It doesn't name the church.",
+  "source_says": "Beaver and the pastor are written beside the couple above, Aplin and Mitchell. Beside Herman and Matilda it says Pinconning. The switch is our reading, a sound one.",
+  "source": "capture/records/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "replace_with": "The return has Beaver, and a pastor, on the line of the couple above. We think the clerk switched them. It doesn't name the church."
+ },
+ {
+  "where": "parishes.json zion-beaver, person 19",
+  "kind": "too sure",
+  "now": "The return says Beaver, and a pastor. It doesn't name the church.",
+  "source_says": "Beaver and the pastor are written beside the couple above, Aplin and Mitchell. Beside Herman and Matilda it says Pinconning. The switch is our reading, a sound one.",
+  "source": "capture/records/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "replace_with": "The return has Beaver, and a pastor, on the line of the couple above. We think the clerk switched them. It doesn't name the church."
+ },
+ {
+  "where": "family.json P 38 and 39 (the pair in the tree)",
+  "kind": "too sure",
+  "now": "Amelia Johnka",
+  "source_says": "With Amelia in place 39, the app will pair her with August Pommerening (38) as the parents of one child. No source puts them together, and we think August is the wrong man. The page template prints \"Had children with\".",
+  "source": "capture/records/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg; src/old/page.html line 417",
+  "replace_with": "Add to the note of 39: \"She stands beside August Pommerening here only because of the tree. We don't think they were a couple.\""
+ },
+ {
+  "where": "family.json P 168",
+  "kind": "wrong",
+  "now": "His age is written badly, 53 or 57.",
+  "source_says": "The second figure looks most like a 3. The blind reading gives 53, 52 or 58. 57 comes from the tree's birth year.",
+  "source": "capture/records/1801-07-14-burial-peter-zellmann.jpg; research/runs/2026-12-28-archion/blind/reading.md",
+  "replace_with": "His age is written badly. It looks most like 53."
+ },
+ {
+  "where": "records.json 1801-07-14-burial-peter-zellmann, unsure",
+  "kind": "wrong",
+  "now": "It could be 53 or 57. The family tree has him born in 1744, which fits 57.",
+  "source_says": "As above.",
+  "source": "capture/records/1801-07-14-burial-peter-zellmann.jpg",
+  "replace_with": "It looks most like 53, but 52 or 58 are possible. The family tree has him born in 1744, which would make him about 57."
+ },
+ {
+  "where": "family.json P 168, dates",
+  "kind": "too sure",
+  "now": "1744–1801",
+  "source_says": "1744 is from the tree only. An age of 53 gives about 1748.",
+  "source": "capture/records/1801-07-14-burial-peter-zellmann.jpg",
+  "replace_with": "died 1801"
+ },
+ {
+  "where": "records.json 1801-07-14-burial-peter-zellmann, text",
+  "kind": "too sure",
+  "now": "They were very likely father and son, but neither page says so.",
+  "source_says": "GR 168 is possible, and the bio says \"possibly.\" No page names the younger Peter's father.",
+  "source": "capture/records/1801-07-14-burial-peter-zellmann.jpg; capture/records/1801-11-03-marriage-peter-zellmann-anna-klietz.jpg",
+  "replace_with": "They may have been father and son. The name, the trade and the village fit, but neither page says so."
+ },
+ {
+  "where": "story-1859",
+  "kind": "too sure",
+  "now": "He was probably young Peter's father.",
+  "source_says": "Same mismatch with the grade of possible.",
+  "source": "capture/records/1801-07-14-burial-peter-zellmann.jpg",
+  "replace_with": "He may have been young Peter's father."
+ },
+ {
+  "where": "family.json GR 169",
+  "kind": "too sure",
+  "now": "The name, the village and the ages fit. The older Peter was a farmer at Klein Radowisk and died in July 1801, and in November a younger Peter was a farmer there. The family's online tree makes them father and son. Neither page says so.",
+  "source_says": "This is Peter's reason copied. It never says why she is here.",
+  "source": "capture/records/1795-05-01-burial-euphrosina-zellmann.jpg",
+  "replace_with": "She was the wife of a Peter Zellmann, a farmer at Klein Radowisk, and died in 1795. The Peter who died there in 1801 was a widower, so he was probably her husband. The younger Peter was born about 1780, when she was about 25. No page says he was their son."
+ },
+ {
+  "where": "records.json 1859-08-21-baptism-florentine-zoellmann, text",
+  "kind": "too sure",
+  "now": "Two of them were probably family: Johann Hapke and Louise Timm.",
+  "source_says": "The page gives no kinship. It rests on two marriages in an index, and the story says only \"may have been.\"",
+  "source": "capture/records/1859-08-21-baptism-florentine-zoellmann.jpg; research/runs/2026-12-28-overnight/prussia/notes.md, find 0",
+  "replace_with": "Two of them may have been family: Johann Hapke and Louise Timm."
+ },
+ {
+  "where": "family.json GR 86",
+  "kind": "too sure",
+  "now": "a godmother who was very probably his daughter Luise",
+  "source_says": "A Luise Maschke married Michael Timm in 1842, and a Louise Timm was godmother in 1859. Name and village match, nothing more. The bio says \"If she was Luise.\" The same index has a Paul Maschke with a wife Marianna Laskowska and a daughter born about 1809, so there may have been two Pauls.",
+  "source": "research/runs/2026-12-28-overnight/prussia/notes.md, find 0",
+  "replace_with": "a godmother who was probably his daughter Luise"
+ },
+ {
+  "where": "family.json GR 87",
+  "kind": "too sure",
+  "now": "Luise was very probably the godmother Louise Timm in 1859.",
+  "source_says": "As above.",
+  "source": "research/runs/2026-12-28-overnight/prussia/notes.md, find 0",
+  "replace_with": "Luise was probably the godmother Louise Timm in 1859."
+ },
+ {
+  "where": "family.json P 86",
+  "kind": "wrong",
+  "now": "An index makes him the father of Luise Maschke, who married Michael Timm there in 1842.",
+  "source_says": "The index is of marriages in the church at Gollub. Klein Radowisk is the village listed.",
+  "source": "research/runs/2026-12-28-overnight/prussia/notes.md, find 0",
+  "replace_with": "An index makes him the father of Luise Maschke of that village, who married Michael Timm at Gollub in 1842."
+ },
+ {
+  "where": "sources.json ᔙ, facts (cited by 84, 85, 86, 87)",
+  "kind": "source missing",
+  "now": "People named Maschke lived in the same village.",
+  "source_says": "The card lacks the rows the new text rests on: Anna's husband Gottfried Hapke (1827), and Michael Timm with Luise Maschke, daughter of Paul and Euphrosine Bunk (1842). Its people list also lacks 85, 86 and 87.",
+  "source": "research/runs/2026-12-28-overnight/prussia/geneteka-gollub-leistenau-marriages.txt",
+  "replace_with": "In 1827 Anna married Gottfried Hapke. In 1842 Luise Maschke, 20, daughter of Paul Maschke and Euphrosine Bunk, married Michael Timm. All were listed at Klein Radowisk."
+ },
+ {
+  "where": "story-1859",
+  "kind": "too sure",
+  "now": "Florentine was about 14 when she left for Michigan (story 1873).",
+  "source_says": "Her sailing is from the tree only; story 1873 says so.",
+  "source": "data/tree_facts.json, 21",
+  "replace_with": "By the family tree, Florentine was 14 when she left for America (story 1873)."
+ },
+ {
+  "where": "family.json GR 92",
+  "kind": "too sure",
+  "now": "The surname, the exact day of birth and the parish all fit.",
+  "source_says": "Surname and day are on the 1914 certificate. The parish is not: that comes from the tree's \"bei Vansberg.\"",
+  "source": "capture/sources/1914-05-10-death-fredrick-kleinert.jpg; data/tree_facts.json, 46",
+  "replace_with": "The surname and the exact day of birth fit, and so does the parish, if the tree's \"Vansberg\" is Vandsburg."
+ },
+ {
+  "where": "family.json GR 93",
+  "kind": "too sure",
+  "now": "The same as for Johann: the day, the surname and the parish fit Frederick, but the baby was baptized Gottfried.",
+  "source_says": "As above.",
+  "source": "data/tree_facts.json, 46",
+  "replace_with": "The same as for Johann: the day and the surname fit Frederick, and the parish does by the tree, but the baby was baptized Gottfried."
+ },
+ {
+  "where": "family.json GR 92",
+  "kind": "too sure",
+  "now": "If there's a Friedrich Kleinert there, he is ours and Gottfried isn't.",
+  "source_says": "The certificate says November 15, not 5. A Friedrich on the 5th would be the better match, but not proof.",
+  "source": "capture/sources/1914-05-10-death-fredrick-kleinert.jpg",
+  "replace_with": "If there's a Friedrich Kleinert there, he is probably ours and Gottfried isn't."
+ },
+ {
+  "where": "family.json TR 92 and 93, b",
+  "kind": "unsupported",
+  "now": "Poland",
+  "source_says": "The 1837 page shows where they lived, not where they were born. Looked in the record and the notes. The same goes for TR 85, 86, 87, 168 and 169.",
+  "source": "capture/records/1837-11-15-birth-gottfried-kleinert.jpg",
+  "replace_with": "Leave b out, or keep it knowing it means where they lived."
+ },
+ {
+  "where": "records.json 1801-11-03-marriage-peter-zellmann-anna-klietz, unsure",
+  "kind": "wrong",
+  "now": "The village before Wallitz could be Klein or something else.",
+  "source_says": "It is a short word before the village name.",
+  "source": "capture/records/1801-11-03-marriage-peter-zellmann-anna-klietz.jpg",
+  "replace_with": "The short word before Wallitz could be Klein or something else."
+ },
+ {
+  "where": "story-1873 (leftover)",
+  "kind": "too sure",
+  "now": "who was probably her mother",
+  "source_says": "Too weak now: the 1859 baptism names Susanna as Florentine's mother. What is only probable is that the \"Jozanna Selwin\" in the census is that Susanna.",
+  "source": "capture/records/1859-08-21-baptism-florentine-zoellmann.jpg",
+  "replace_with": "Replace \"The census says Susanna, who was probably her mother, came in 1873 too.\" with \"By the census her mother, Susanna, very likely came in 1873 too.\""
+ },
+ {
+  "where": "page.html, answered questions, The home villages (leftover)",
+  "kind": "source missing",
+  "now": "We now have a likely birthplace for John G. Arnold, Thomas Kolb, Carl Arndt, Florentine Zoellman and Susanna Boehm.",
+  "source_says": "Florentine's is recorded: Klein Radowisk.",
+  "source": "capture/records/1859-08-21-baptism-florentine-zoellmann.jpg",
+  "replace_with": "We now have a likely birthplace for John G. Arnold, Thomas Kolb, Carl Arndt and Susanna Boehm. Florentine Zoellman was born at Klein Radowisk, by her baptism."
+ },
+ {
+  "where": "sources.json щ, facts (leftover)",
+  "kind": "source missing",
+  "now": "That supports the couple our tree gives as Florentine's parents.",
+  "source_says": "They no longer come only from the tree.",
+  "source": "capture/records/1859-08-21-baptism-florentine-zoellmann.jpg",
+  "replace_with": "Florentine's baptism in 1859 names a couple with the same first names, Zoellmann and Maschke."
+ },
+ {
+  "where": "records.json 1914-03-27-death-caroline-rezek-draves, text (leftover)",
+  "kind": "source missing",
+  "now": "her son by our tree",
+  "source_says": "The 1895 return names his mother as Caroline.",
+  "source": "capture/records/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "replace_with": "her son"
+ },
+ {
+  "where": "records.json 1955-02-25-obituary-herman-draves, unsure (leftover)",
+  "kind": "wrong",
+  "now": "is new to us, and her marriage or death record might.",
+  "source_says": "We now hold her 1904 marriage. It names August and Caroline.",
+  "source": "capture/records/1904-04-13-marriage-hannah-draves-michael-landowski.jpg",
+  "replace_with": "was Hannah. Her 1904 marriage names her parents as August and Caroline."
+ },
+ {
+  "where": "ancestry-research-instructions.md, New on December 28 (leftover)",
+  "kind": "wrong",
+  "now": "**Added that morning, now first:** the marriage of Herman Draves and Matilda Pommerening",
+  "source_says": "Both marriages are found, and so is Florentine's 1859 baptism, listed below it as still to do.",
+  "source": "capture/records/1895-03-10-marriage-herman-draves-matilda-pommerening.jpg",
+  "replace_with": "Cross these off. Next: the marriage book of Zion Lutheran, Beaver, 1895; Matilda's baptism, 1867; Hannah Landowsky's death certificate, 1960; Michael Zoellmann's baptism, 1826; Susanna Maschke's, 1828; Vandsburg baptisms, early November 1837."
+ }
+]

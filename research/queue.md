@@ -70,4 +70,5 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - [ ] **Q42. Pastor Jobst Nagler of Ebersgrün:** if he was ordained at Wittenberg or Leipzig, the list may name his father, and so the father of Mayor Hans Nagler (49256).
 - [ ] **Q43. A Lorenz Hase, living in 1584, and his brother Franz,** in the Pausa books, for the parents of 12306.
 - [ ] **Q44. Matilda Pommerening (19), arriving about 1884 at 16,** born November 18, 1867, in "Schoenan," probably a Schönau. The obituaries of 1963 say so. Look for a ship to Baltimore or New York, 1883 to 1885, and her parents. Tim can get the 1895 marriage record.
-- [ ] **Q45. Mrs. Michael Landowsky, Herman Draves's sister (18),** Beaver Township, living in 1955. Census, marriage and death, for the parents (36, 37).
+- [x] **Q45. (Done December 28: Hannah, daughter of August and Caroline.) Mrs. Michael Landowsky, Herman Draves's sister (18),** Beaver Township, living in 1955. Census, marriage and death, for the parents (36, 37).
+- [ ] **Q46. Gottfried or Friedrich Kleinert (46)?** Vandsburg baptisms of early November 1837, images 79 and 80 (Tim). If there is no Friedrich, Gottfried is very likely ours. Also August Kleinert, born August 19, 1842: is his mother Charlotte Musolf?

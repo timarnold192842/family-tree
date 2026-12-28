@@ -8,7 +8,7 @@ On farm number 24 he found [[152|Erdmann Pommerening]], who worked half a farm f
 
 A generation later, probably in 1813, another hand wrote [[76|Christian's]] name beside the same farm.[^owners] The boy on the list had become the farmer. By a study of the farms he died in 1837, though two men there had the same name.
 
-His son [[38|August]] did not stay. He went to Michigan, and he lived to be 89. The family's online tree says his daughter [[19|Matilda]] married [[18|Herman Draves]], and for a while we said so too. But August's Matilda was 17 in 1880 and ours was 12, so she was probably somebody else's daughter. By the tree, Herman's people came from the same part of Pomerania. In 1917 Herman and Matilda's daughter [[9|Alma]] married a farmer's son named [[8|John Arnold]].
+His son [[38|August]] did not stay. He went to Michigan, and he lived to be 89. The family's online tree says his daughter [[19|Matilda]] married [[18|Herman Draves]], and for a while we said so too. But August's Matilda was 17 in 1880 and ours was 12. And when ours married, her mother was written down as [[39|Amelia Johnka]], not August's wife. So she was probably somebody else's daughter. By the tree, Herman's people came from the same part of Pomerania. In 1917 Herman and Matilda's daughter [[9|Alma]] married a farmer's son named [[8|John Arnold]].
 
 !1916-map-beaver-drevs-farms|Herman Drevs, 80 acres|Herman Draves's 80 acres in Beaver Township in 1916. The mapmaker spelled him "Drevs."
 

@@ -1,5 +1,14 @@
 # Family tree: status and plan
 
+## December 28, 2026, midday: church books from Archion, and two marriage returns
+
+Tim's downloads. Notes: `research/runs/2026-12-28-archion/notes.md`. New story 1859, "Who came to the christening."
+
+- **Now proven:** Michael Zoellmann and Susanna Maschke (42, 43), Caroline Rezek (37).
+- **Now probable:** August Draves (36). Amelia Johnka (39) is Matilda's mother, in place of the tree's Wilhelmine Mueller. Wilhelmine's father, John Miller (78), is off the tree.
+- **Now possible:** Peter Zoellmann (84) and his likely parents (168, 169). New: Anna Klietz, Paul Maschke, Euphrosine Bunk, Johann Kleinert, Charlotte Musolf (85, 86, 87, 92, 93).
+- **Open:** is Gottfried Kleinert, born November 15, 1837, our Frederick?
+
 ## December 28, 2026, morning: 29 more newspaper pages
 
 Tim's GenealogyBank searches. Notes: `research/runs/2026-12-28-genealogybank/notes.md`. Ten new records, no new ancestors, no grade changed. New story 1943f, "The names at Feldbergstrasse 29." The tenants haven't been looked up yet in the Neuer Börneplatz and Federal Archives memorial books, or the house registration cards.

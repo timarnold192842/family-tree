@@ -111,7 +111,7 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 
 ## New on December 28, 2026: read this first
 
-**Added that morning, now first:** the marriage of Herman Draves and Matilda Pommerening, Bay County, March 10, 1895 (18, 19). Copy both sets of parents. Then Mrs. Michael Landowsky, born Draves, of Beaver Township, living in 1955: her marriage and death, for the same parents (36, 37).
+**Found the same day:** Herman and Matilda's marriage return (1895), Hannah Draves Landowski's (1904), Florentine Zoellmann's baptism (1859), the Peter Zellmanns at Gollub (1795, 1801) and a Gottfried Kleinert at Vandsburg (1837). **Now first,** on Archion before January 22, 2027: Michael Zoellmann's baptism, April 14, 1826, and Susanna Maschke's, October 9, 1828, both at Gollub by the tree; then the Vandsburg baptisms of early November 1837, images 79 and 80. **After those:** the marriage book of Zion Lutheran Church, Beaver Township, March 10, 1895, for Matilda's father; Matilda's baptism, November 18, 1867, at a "Schoenan"; Johanna Landowsky's death certificate, March 3, 1960.
 
 The ten best pages from the overnight run, with links, are in `research/runs/2026-12-28-overnight/needs-tim.md`. More, line by line, are at the end of each helper's `notes.md` in that folder. In short:
 
