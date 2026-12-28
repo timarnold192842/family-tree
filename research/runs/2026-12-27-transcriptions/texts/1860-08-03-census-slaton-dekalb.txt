@@ -1,0 +1,18 @@
+[1860 CENSUS, FREE INHABITANTS. Our picture is a strip of eight lines. The record says Valley Head, DeKalb County, Alabama, August 3, 1860. The heading and census taker's name aren't in it.]
+
+[Columns:] 1 Dwelling. 2 Family. 3 Name. 4 Age. 5 Sex. 6 Color [left blank]. 7 Profession, occupation, or trade of each person over 15. 8 Value of real estate. 9 Value of personal estate. 10 Place of birth. 11 Married within the year. 12 Attended school within the year. 13 Persons over 20 who cannot read & write. 14 Whether deaf and dumb, blind, insane, idiotic, pauper, or convict.
+
+OUR HOUSEHOLD
+[Line 27] 130 | 130 | Benjamin F Slayton | 57 [?] | M | Farmer | $1000 | $6000 | Ga
+[28] Jane Slayton | 40 | f | Domestic | Tenn
+[29] Susan Slaton | 68 | f | Domestic | Ga | cannot read & write
+[30] Elizabeth Slayton | 9 | f | Ala | attended school
+[31] Martha Slayton | 7 | f | Ala | attended school
+[32] Elisha Slayton | 4 | M | Ala
+[33] John Slayton | 2 | M | Ala
+
+NEIGHBORS
+[26] The last of the household before: John S [?] B[...], cut off.
+[34] 131 | 131 | Philip [?] Young [?] | 45 | M | Farmer | $250 | $800 | S C.
+=== UNSURE
+Benjamin's age is 57 as we read it, but it could be 51. He was 40 in 1850 and 60 in 1870, which fits 51 better. The lines climb to the right, so we followed the ruled lines to match the marks at the far right to the right people.

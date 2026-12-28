@@ -4,6 +4,35 @@ December 28, 2026. Barbara Renate Bischoff (k7), born July 13, 1939, by a member
 
 Almost every record that would answer this can only be ordered by close family. **Sharon is the key: as Barbara's and Bob's daughter, Sharon can order the first three.** Kelly, as a grandchild, can order the German ones.
 
+## 0. The Berlin address books of 1938 to 1943: two Klara Bischoffs
+
+Tim supplied five years as text on the night of December 27: 1938, 1939, 1940, 1941 and 1943. It's a machine reading, full of mistakes. We've seen one page as a picture, page 215 of 1939, and both Klaras are on it.
+
+| Book | What it says | File |
+|---|---|---|
+| 1938 | Klara, **Kunstgewerblerin** (a maker of decorative arts), W 30, Neue Winterfeldtstr. 17. The street section agrees | 231, 5811 |
+| 1939 | Klara, Kunstgewerblerin, W 30, Neue Winterfeldtstr. 17. The street section agrees. **Just before her, a second one: "Klara, Frau, Reinickendorf, Emmentaler Str. 90"** (the number is blotted and could be 30). The street pages have "Bischoff, K., Ww.," a widow, in that street | 251, 5940, 6802 |
+| 1940 | Klara, **Verkäuferin** (saleswoman), same address. The street section agrees | 249, 6075 |
+| 1941 | Klara, Verkäuferin, same address. The street section agrees | 250, 6112 |
+| 1943 | Klara, Verkäuferin, same address. The street section agrees | 249, 6095 |
+
+So one Klara lived in the same house, in Schöneberg, for at least five years. The second Klara, a widow in Reinickendorf, is in the 1939 book only, as far as we can read.
+
+**Is either of them ours? We don't know.** Only the name and the city fit. Barbara was born in July 1939, by a member tree in Berlin. The books list heads of household, so:
+- If our Klara was married and living with her husband, or with her parents, or as a lodger, she might not be in any of them.
+- If she's the Klara of number 17, she had her own household and a job before and after Barbara was born. That could mean she wasn't married, and that Bischoff was the name she was born with. But she could also have been divorced or living apart from her husband. It's only a guess.
+- The widow in Reinickendorf fits less well, if her husband had died before the 1939 book was put together, probably in late 1938. Barbara was born in July 1939. But we don't know when he died, and she can't be ruled out.
+
+A Wilhelm Bischoff, goldsmith, was a few doors away at number 10 in 1938 and 1940. She worked in decorative arts and he was a goldsmith, so they might be family, but nothing says so.
+
+**What would settle it:**
+1. **Barbara's birth entry,** with the mother's address and work. If it says Neue Winterfeldtstrasse 17, she's the one. If it says Emmentaler Strasse 90, it's the other. The registry offices of Schöneberg are the first to ask, then Reinickendorf. But a baby was registered where she was born, often at a hospital in another district.
+2. **Ask Sharon:** did Barbara ever talk about Schöneberg, Winterfeldtplatz or Nollendorfplatz? Did Klara sew, make things or work in a shop?
+
+In the 1940 book no Bischoff is spelled Clara, and there's no Ingrid. A Clara Bischof, one f, had a dairy shop in Rigaer Strasse in every year we could check. (The books print a surname once and then dashes, so it's easy to give someone the wrong family.)
+
+The pages are in `bischoff/berlin-1938/` to `berlin-1943/`.
+
 ## 1. Barbara's Texas death certificate, 2012 (start here)
 Texas death certificates have a line for the father's name and one for the mother's name before marriage, and usually a birthplace. That could answer all of it at once, though it's only as good as what the family told the funeral home.
 - For 25 years only close family can order it: a child, spouse, parent, brother or sister, or grandparent. **Not a grandchild.** So Sharon or Tommy would order it, or sign a notarized statement for Kelly.
@@ -46,7 +75,7 @@ Berlin address books for 1938 to 1943 list heads of household. Bischoff is a com
 Searched on December 27, 2026, just before 11 p.m.: obituaries and burial listings for Barbara Lee, Klara Bischoff and Ingrid Henning; Klara Bischoff in Berlin. **No open page names Barbara's parents.** The search tool drops the names of private people from a query, so this isn't a full search. A person at a browser can do better.
 
 **Free and open to anyone at a browser, but closed to helpers (the site has a check against robots):**
-- **Berlin address books, 1940, 1941 and 1943, residents by name.** Public domain, from the Berlin city library. Open [1943, volume 1](https://digital.zlb.de/viewer/image/34115495_1943/31/) or [1940](https://digital.zlb.de/viewer/image/34115495_1940/43/), and use the page slider to reach "Bischoff." The entries run last name, first name, trade, district, street.
+- **Berlin address books, residents by name. (1940 is done: see part 0.)** Public domain, from the Berlin city library. Open [1943, volume 1](https://digital.zlb.de/viewer/image/34115495_1943/31/) or [1940](https://digital.zlb.de/viewer/image/34115495_1940/43/), and use the page slider to reach "Bischoff." The entries run last name, first name, trade, district, street.
   - Look for **Klara**, or "Clara," with "Wwe." (widow), "Frau" or a trade. Married women aren't listed, only heads of household. So if she isn't there, she was probably living with a husband, and he's one of the other Bischoffs.
   - Save the page (the viewer gives a PDF of a single page) and put it in `research/inbox/`. I'll read it and list every one.
   - On its own this can't prove anything. With the district from the birth record it can show the father's name and trade.

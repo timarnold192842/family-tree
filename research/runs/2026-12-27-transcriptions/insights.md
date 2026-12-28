@@ -59,3 +59,12 @@ Our notes had most of this, with the right warnings.
 - **Harley Smith, 1917 (h10):** his church was Live Oak Church, Brown County. The word before "Minister" isn't read.
 - **Homer Lee, 1918 (k24):** short, medium build, blue eyes, black hair.
 - **Haberland, continued.** In the 1916 atlas Thomas's land in section 31 is parcel 3, 59.25 acres, shown only by number. The key isn't on the Monitor page. It may be on another page of the same atlas (Bangor Township, West Bay City, or a table at the back). The same page shows a Johann Kolb with 40 acres in section 36 and a Frederick Kolb with 20 in section 35. Maria Arnold's brothers in 1951 were George, John and Fred Kolb.
+
+## From the helpers' transcriptions, December 27, late (notes in 2026-12-28-overnight/census-a and /others)
+- **Corrected.** Andrew Countryman of Lancaster, 1810, held nobody in slavery. The 3 was his neighbor's.
+- **Corrected.** Margaretta Zill's married name was Neumeyer, not Newinger. A real door to the Zills (66, 67).
+- **New.** The court paper of 1798 calls Rhoda and James Countryman "next of kin" of Andrew. Read in mirror image through the sheet. The front should be fetched.
+- **New.** John G. Arnold (32) had two sisters who came about 1851 and married in Frankenlust. Nobody has named them. Their marriage entries could name the parents.
+- **New.** In 1860 the census taker wrote why Sarah J. Posey, 13, was deaf, but it runs into the fold of the book.
+- **New.** Robert and Lewis Yarber's families in 1870, very likely the Bob and Lewis of Henry Yarborough's inventory: Robert, 35, Martha, 32, Aleck, 14, Harry, 12, Sidney, 8, Quinn, 6, Charley, 3; Lewis, 36, Syntha, 30, Francis, 9, and a baby girl. For the page of names.
+- **New.** Mary Countryman married a Coverston; Andrew W. Countryman's other children were Henry J. and Martha D. Bullard (power of attorney, 1879). Benjamin Bullard came from Arkansas for the money.

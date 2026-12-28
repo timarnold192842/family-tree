@@ -1,0 +1,23 @@
+1880 UNITED STATES CENSUS. SCHEDULE 1. Page No. 42, B. Supervisor's District No. 2. Enumeration District No. 103.
+Inhabitants in District No 1, in the County of Smith, State of Mississippi. Enumerated by me on the 28th day of June, 1880. W. H. Jones, Enumerator.
+
+[Columns: dwelling; family; name; color; sex; age; month of birth if born within the census year; relationship to the head; single, married, widowed; married during the census year; occupation; health; attended school, cannot read, cannot write; birthplace; father's birthplace; mother's birthplace.]
+
+Line 34. Dwelling 380, family 382. Smith, Solomon. W, M, 38. Husb. Married. Farmer. Born Ala, father N C, mother Ga.
+Line 35. ", Sarah A. W, F, 30. Wife. Married. House Keeper. Born Miss, father S C, mother Ala.
+Line 36. ", James M. W, M, 14. Son. Single. Born Miss, father Ala, mother Miss.
+Line 37. ", Sarah C. W, F, 11. Dau. Miss, Ala, Miss.
+Line 38. ", Mollie A. W, F, 9. Dau. Miss, Ala, Miss.
+Line 39. ", Josephin. W, F, 7. Dau. Miss, Ala, Miss.
+Line 40. ", Thomas. W, M, 5. Son. Miss, Ala, Miss.
+Line 41. ", John H. W, M, 3. Son. Miss, Ala, Miss.
+Line 42. ", Minnie F. W, F, 1. Dau. Miss, Ala, Miss.
+Line 43. Scott, Parthena. W, F, 42. [No relationship is given.] Widowed. House Keeper. Born Ala, father S C, mother S C. [She has no house number of her own, so she is counted with the Smiths.]
+
+NEIGHBORS
+Family 380. Boykin, Wm, Black, 32, farmer; wife Sofa, 26; daughter Densie, 5; Hamelton, John, Black, 22, and Jones, Jessie, white, 22, farmers.
+Family 381. Boykin, Alex, white, 25, farmer; wife Josefine, 27; children Authar P. [?], 3, and Oline E. [?], 2.
+Family 383. Chisolm, Cathern, 47, widowed, housekeeper; children Mary J., 24, Wm A., 21, Anna J., 16, Amanda, 13, John, 11, and Della, 9.
+
+=== UNSURE
+The line for Parthena Scott is set in the name column a little to the left, like a new surname in the same house. Her ages and birthplaces don't show whether she was kin.

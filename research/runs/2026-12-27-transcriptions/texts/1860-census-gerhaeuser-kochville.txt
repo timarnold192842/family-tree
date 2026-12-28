@@ -1,0 +1,18 @@
+[1860 CENSUS, FREE INHABITANTS. Our picture is a strip of lines 18 to 24. The record says Kochville Township, Saginaw County, Michigan. The heading, date and census taker's name aren't in it.]
+
+[Columns:] 1 Dwelling. 2 Family. 3 Name. 4 Age. 5 Sex. 6 Color [left blank]. 7 Profession, occupation, or trade of each person over 15. 8 Value of real estate. 9 Value of personal estate. 10 Place of birth. 11 Married within the year. 12 Attended school within the year. 13 Persons over 20 who cannot read & write. 14 Whether deaf and dumb, blind, insane, idiotic, pauper, or convict.
+
+OUR HOUSEHOLD
+[Line 19] 1445 | 1403 | Andrew Gerhesher | 34 | " [M] | Farmer | $300 | $120 | Bavaria
+[20] Anna B " | 30 | F | " [Bavaria]
+[21] Margaret " | 6 | " [F] | Mich
+[22] George " | 3 | M | " [Mich]
+[23] Barbara " | 9/12 [?] | F | " [Mich]
+
+NEXT DOOR
+[24] 1446 | 1404 | George Gerhouser | 23 | M | Farmer | $140 | $50 | Bavaria
+
+NEIGHBOR
+[18] The last of the household before: George, [?]/12, a boy.
+=== UNSURE
+The baby's age is some number of twelfths. It's most like 9/12, but 7/12 or 1/12 is possible. The surnames are hard to pin down: "Gerhesher" or "Gerherher," and "Gerhouser" or "Gerheuser."

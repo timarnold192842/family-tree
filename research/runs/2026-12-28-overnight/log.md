@@ -8,3 +8,16 @@
 - 22:57 Bischoff: done in the main session, no filter. No parent found, but seven ways in, the best being the 2012 Texas death certificate, which Sharon can order. See bischoff/plan.md.
 - 22:57 Berlin city library (digital.zlb.de): robots.txt allows page images, but the site has a bot check (Anubis). Stopped after two requests. On Tim's list. The tree has no impossible ages: a scan of parents' and children's dates found only "died before" notes misread by the script.
 - 22:58 Story 1860: Hannah and her daughters added from the whole will. To be claim-checked with the next batch.
+- 23:06 census-a done, all 35. Checked by me: the "3 enslaved" of 1810 isn't Andrew Countryman's; Nancy Crow's house in 1850 stops at the foot of the page. Fixed (apply2). New helper "overleaf" sent for the next pages.
+- 23:09 "others" done, all 76. Checked by me: Neumeyer, not Newinger; John Lee's "Paralisis." Fixed (apply3). Both Zill and Arnold leads passed to the Bay County helper.
+- 23:09 census-b done, all 47. Fixed two texts (apply4). The first name of the 1880 Powell: a blind reader saw "Sever" or "Lewis," both guesses. It stays unread and no grade moves.
+- 23:10 Tim put the 1940 Berlin address book (text) in the inbox. One Klara Bischoff, saleswoman, Neue Winterfeldtstr. 17; confirmed in the street section. Only a name match, so nothing on the tree. Hermann Undeutsch, master painter, Kaiser-Wilhelm-Str. 76, Lankwitz: card and address added (apply5).
+- 23:28 Sweden done: no new parents. Image server still 503. Two photos probably of Nils (k10), for Tim to open. k16 still unresolved.
+- 23:28 Tim: "Don't forget Fischer and the other German lines." Two helpers sent: fulda, prussia.
+- 23:28 Site test before these edits: 258 ok, no FAIL, errors [] twice.
+- 23:33 Another session read the 1943 address book, from Tim. Klara Bischoff, saleswoman, is still at Neue Winterfeldtstr. 17. Checked by me in the machine text; nobody has seen the page picture. Still only a name match: no grade, nothing on the tree.
+- 23:35 "overleaf" done. Read by me on the page: the deaf marks of 1830 and 1840 (Mary), Henry Yarbrough's three enslaved people of 1830, the end of Nancy Crow's house in 1850 (no second boy; we already held that page). Three new records, texts and story 1850 mended (apply6). No grade changed. My own correction of the 1840 Crow record earlier tonight was out of date, and is fixed.
+- Leads for later: James and Margaret Crow, both 70 in 1850, fourteen houses from Nancy (possible parents of Peter Crow, k202). A rival Margaret Crow, 15, at William Crow's.
+- 23:36 Claim checker, first pass: 5 fixes made (apply7), among them two Claras I had wrongly listed as Bischoffs.
+- 23:41 Tim added the 1938, 1939 and 1941 books. Klara Bischoff is at Neue Winterfeldtstr. 17 in all five, as Kunstgewerblerin in 1938 and 1939 and Verkäuferin from 1940. 1939 has a second one, "Klara Frau," address unreadable. For Tim: that page as a picture. No grade, nothing on the tree.
+- 23:45 Tim sent page 215 of the 1939 book as a picture. Read by me: "Klara Frau Reinickendf Emmentaler Str 90" (or 30), then "Klara Kunstgewerblerin W 30 Neue Winterfeldtstr 17." The first is a widow by the street pages. Site test on the corrected build: see the commit.
