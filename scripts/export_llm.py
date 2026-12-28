@@ -62,7 +62,7 @@ for (kk,g),ps in sorted(gens.items()):
         if k in BU:w(f"  - Buried ({BU[k]['sure']}): {', '.join(x for x in(BU[k]['cemetery'],BU[k]['place']) if x)}. Source: {F['Q'][BU[k]['source']][0]}")
         for g in PA:
             for q in g['people']:
-                if str(q['id'])==k:w(f"  - Parish ({q['sure']}): {g['name']}, {g['place']} ({g['faith']}). {q['what'].capitalize()}{' '+str(q['date']) if q.get('date') else ''}. Source: {F['Q'][q['source']][0]}")
+                if str(q['id'])==k:w(f"  - Parish ({q['sure']}): {g['name']}, {g['place']} ({g['faith']}). {q['what'].capitalize()}{' '+str(q['date']) if q.get('date') else ''}. {q['note']+' ' if q.get('note') else ''}Source: {F['Q'][q['source']][0]}")
         if gr:
             w(f"  - Why that grade: {gr[1]}")
             if len(gr)>2:w(f"  - What would settle it: {gr[2]}")

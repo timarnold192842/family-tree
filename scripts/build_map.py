@@ -162,9 +162,10 @@ for i,g in enumerate(PA):
         if not e.get('source') or e['source'] not in FM['Q']:bad(f"{k} ({P[k]['name']}): source key {e.get('source')!r} is not in Q")
         if e.get('what') not in WHAT:bad(f"{k}: what is {e.get('what')!r}. Use one of: {', '.join(WHAT)}")
         if e.get('sure') not in('proven','probable','possible'):bad(f"{k}: sure is {e.get('sure')!r}, not proven, probable or possible")
+        if e.get('faith','')!='':bad(f"{k}: faith on a person can only be empty, which means this line says nothing about what they believed")
         if e['date'] and not m:bad(f"{k}: no year in the date {e['date']!r}")
         # a possible entry may be a tree's word or somebody else, so it gives nobody a color
-        if e.get('sure')!='possible':FW.setdefault(k,[]).append((e.get('what')!='baptized',e['date'] and e['y'] or 9999,e['date'],{'baptized':0,'married':1}.get(e.get('what'),2),g.get('faith')))
+        if e.get('sure')!='possible' and 'faith' not in e:FW.setdefault(k,[]).append((e.get('what')!='baptized',e['date'] and e['y'] or 9999,e['date'],{'baptized':0,'married':1}.get(e.get('what'),2),g.get('faith')))
 if no:sys.exit('STOPPED: data/parishes.json needs fixing\n'+'\n'.join(no))
 # a baptism counts first, then whatever is closest to birth. Any other faith the records name comes after it
 FW={k:list(dict.fromkeys(x[-1] for x in sorted(v))) for k,v in FW.items()}
