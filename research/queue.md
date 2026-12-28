@@ -60,3 +60,4 @@ Running first: Q20 with other Pausa books, Q18 and Q19, Q21, John Lee in 1870 an
 - [x] **Q35. (Done: not proved.) William Grigg to his parents (88, 89 to 44):** the Michigan name indexes.
 - [x] **Q36. (Done: no new parent.) Draves, Pomerening, Arndt, Zoellman and Kleinert** in the Michigan name indexes.
 - [ ] **Q37. Borna's court books,** with Q31.
+- [ ] **Q38. Barbara Bischoff (k7) and Klara (k15).** (Running, December 27.) Records only descendants can order, and Berlin address books.

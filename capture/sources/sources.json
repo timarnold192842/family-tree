@@ -11868,5 +11868,31 @@
   "url": "https://archive.org/details/10thcensus0142unit/page/n631",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᓨ",
+  "name": "Borna town book no. 101: Christoph Undeutsch, town judge, and his brother Jacob, 1617",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Borna Nr. 101",
+  "date": "May 21, 1617",
+  "viewed": "December 27, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Jacob Undeutsch of Borna had died. His widow, Eva, and his children sold his house for 250 gulden.",
+   "Mr. Christoph Undeutsch, \"weilandt Stadtrichter alhier,\" late town judge here, had left 700 gulden to \"seinen bruder Jacob,\" his brother Jacob, shortly before he died.",
+   "Of that, 100 gulden were to go to the school building and 50 to the town's common chest. Another page says the 50 were for the school too.",
+   "Jacob's children were Joseph and Christoph, both away from Borna, Catharina, from his first marriage, and Maria, from his second.",
+   "In the Mühltroff court book of 1630 the first of the four is called Jobst. Both names are clear.",
+   "Neither book says who Jacob's father was."
+  ],
+  "people": [
+   "12288",
+   "24576"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=36c420de-e760-46eb-a1fa-179ce6590c57#digitalisat",
+  "note": "",
+  "covers": []
  }
 ]

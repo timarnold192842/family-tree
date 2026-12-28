@@ -1,0 +1,177 @@
+[
+ {
+  "parish": "husby",
+  "file": "pictures/1931-husby-church.jpg",
+  "or_held": "",
+  "date": "1931",
+  "title": "Husby church in 1931",
+  "kind": "Photograph",
+  "text": "Husby church across the Dal river in 1931. Frida Karlsson and Erik August Johansson married in this parish in 1924, and Stig was born in it in 1933.",
+  "people": [
+   "k4",
+   "k8",
+   "k9"
+  ],
+  "place": "Husby, Dalarna",
+  "maker": "I. Källström",
+  "source": "Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/aa53e518-f543-4193-bd66-b24dfcc14b5f",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "why": "It shows the church itself.",
+  "second_choice": "1922-husby-church-dal-river"
+ },
+ {
+  "parish": "hedemora",
+  "file": "pictures/1903-hedemora-church.jpg",
+  "or_held": "",
+  "date": "1903",
+  "title": "Hedemora church in 1903",
+  "kind": "Photograph",
+  "text": "Hedemora church from the south, with snow on the ground, in 1903. Johan Jansson and Anna Erika Eriksson were farming in this parish in 1900.",
+  "people": [
+   "k8",
+   "k16",
+   "k17",
+   "k34",
+   "k35"
+  ],
+  "place": "Hedemora, Dalarna",
+  "maker": "Thorvald Gehrman",
+  "source": "Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/cd35fecf-5437-4113-ad22-2a1ee148f445",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "why": "It shows the church itself.",
+  "second_choice": "undated-hedemora-from-the-air"
+ },
+ {
+  "parish": "garpenberg",
+  "file": "pictures/undated-garpenberg-church.jpg",
+  "or_held": "",
+  "date": "Not dated",
+  "title": "Garpenberg church",
+  "kind": "Photograph",
+  "text": "Garpenberg church from the southeast, on an old plate with scratches. The date is not known. By the census, Johan Jansson and his son Erik August were born in this parish.",
+  "people": [
+   "k8",
+   "k16"
+  ],
+  "place": "Garpenberg, Dalarna",
+  "maker": "Unknown",
+  "source": "Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/7e0b1607-d2eb-43c8-bdf8-2b38d3950828",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "why": "It shows the church itself.",
+  "second_choice": "undated-garpenberg-postcard"
+ },
+ {
+  "parish": "mariestad",
+  "file": "pictures/undated-mariestad-cathedral.jpg",
+  "or_held": "",
+  "date": "Not dated, before about 1905",
+  "title": "Mariestad cathedral across the water",
+  "kind": "Postcard",
+  "text": "A postcard of Mariestad and its cathedral from the north, before the church was restored. By the census, Gunhilda Svensson was born in this parish in 1892.",
+  "people": [
+   "k11",
+   "k23",
+   "k46",
+   "k47"
+  ],
+  "place": "Mariestad, Västergötland",
+  "maker": "Unknown",
+  "source": "Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/21268331-7826-4553-8d44-0d0df5ae863a",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "why": "It shows the church itself.",
+  "second_choice": "1932-mariestad-from-the-water"
+ },
+ {
+  "parish": "visnum",
+  "file": "pictures/undated-visnum-church.jpg",
+  "or_held": "",
+  "date": "Not dated",
+  "title": "Visnum church",
+  "kind": "Photograph",
+  "text": "The wooden church at Visnum, from the northwest. The date is not known. By the census, Elin Maria Olsson was born in this parish in 1892.",
+  "people": [
+   "k21"
+  ],
+  "place": "Visnum, Värmland",
+  "maker": "Unknown",
+  "source": "Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/70e5fe23-014e-4753-9ea1-88ee1080526a",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "why": "It shows the church itself.",
+  "second_choice": "1989-visnum-from-the-air"
+ },
+ {
+  "parish": "fulda-dom",
+  "file": "",
+  "or_held": "1870-fulda-cathedral"
+ },
+ {
+  "parish": "petersberg",
+  "file": "",
+  "or_held": "1907-petersberg-near-fulda"
+ },
+ {
+  "parish": "bornheim",
+  "file": "",
+  "or_held": "1912-bornheim-from-a-zeppelin"
+ },
+ {
+  "parish": "neuendettelsau",
+  "file": "",
+  "or_held": "1860-neuendettelsau-church-interior"
+ },
+ {
+  "parish": "pausa",
+  "file": "",
+  "or_held": "1844-pausa-town-view"
+ },
+ {
+  "parish": "berlin-dreifaltigkeit",
+  "file": "",
+  "or_held": "1906-berlin-dreifaltigkeitskirche"
+ },
+ {
+  "parish": "st-dennis",
+  "file": "",
+  "or_held": "1858-st-dennis-churchyard-cross"
+ },
+ {
+  "parish": "rudskoga",
+  "file": "",
+  "or_held": "undated-rudskoga-church"
+ },
+ {
+  "parish": "sodra-rada",
+  "file": "",
+  "or_held": "1912-sodra-rada-new-church"
+ },
+ {
+  "parish": "amneharad",
+  "file": "",
+  "or_held": "undated-amneharad-church"
+ },
+ {
+  "parish": "nysund",
+  "file": "",
+  "or_held": "1913-nysund-church"
+ },
+ {
+  "parish": "lastad",
+  "file": "",
+  "or_held": "1892-lastad-church-drawing"
+ },
+ {
+  "parish": "ballefors",
+  "file": "",
+  "or_held": "1900-ballefors-church"
+ },
+ {
+  "parish": "live-oak-aragon",
+  "file": "",
+  "or_held": "1950-aragon-live-oak-church-map-crop"
+ }
+]

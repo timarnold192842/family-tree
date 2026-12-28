@@ -1,0 +1,128 @@
+[
+ {
+  "rank": 1,
+  "where": "capture/period/period.json 2006-cave-spring-school-for-the-deaf.jpg",
+  "kind": "wrong",
+  "now": "The photographer says the building dates from 1846; the picture is from 2006. Mary was past 30 by then, and we have no sign she ever went to school.",
+  "source_says": "The marker in this same photo says the school began in 1846 with four pupils in a log cabin, and that a brick building went up after that (1847, by my reading; the last digit is worn). So this brick building isn't from 1846. Also, \"by then\" now points at 2006. Mary was 35 in the 1850 census and 47 in 1860, so about 31 to 33 in 1846.",
+  "source": "capture/period/2006-cave-spring-school-for-the-deaf.jpg (the marker, lines 6 to 9); 1850 and 1860 censuses, story 1850",
+  "replace_with": "The marker says it began in 1846, with four pupils in a log cabin, and got a brick building soon after. The picture is from 2006. Mary was already past 30 when the school opened, and we have no sign she ever went."
+ },
+ {
+  "rank": 2,
+  "where": "data/story_trees.json 1985, John Lee and Celia",
+  "kind": "too sure",
+  "now": "{\"n\": \"Albert\", \"q\": 1, ...} listed as a child of \"John Lee & Celia\"",
+  "source_says": "Celia died in 1901 and Albert was born about 1909, so she can't be his mother. The words under his name say so, but the line still comes down from the couple. That he was John's son is itself only very likely.",
+  "source": "capture/records/1920-01-census-wolf-pen-albert-lee.jpg; story 1985; GR k48, k49",
+  "replace_with": "Take Albert out of that list and give John's second marriage its own top row, after the first: {\"n\": \"John Lee, again\", \"id\": \"k48\", \"w\": \"Fannie\", \"x\": \"probably his second wife. Married by 1910\", \"k\": [{\"n\": \"Albert\", \"q\": 1, \"x\": \"born about 1909, long after Celia died. Very likely John's son, by Fannie or another second wife\"}]}. Then cut \"probably married again, to Fannie\" from the first row."
+ },
+ {
+  "rank": 3,
+  "where": "data/story_trees.json 1868, Maria Anna Reiz and Adolph Fischer",
+  "kind": "too sure",
+  "now": "{\"n\": \"a first child\", \"x\": \"had a different father\"} listed under \"Maria Anna & Adolph Fischer\"",
+  "source_says": "The baptism of 1868 calls Alexander his mother's second child and his father's first. So the earlier child isn't Adolph's, but the line comes down from both of them. The note is right; its place isn't clear enough.",
+  "source": "capture/records/1868-09-02-baptism-alexander-fischer.jpg",
+  "replace_with": "{\"n\": \"an earlier child\", \"x\": \"hers, not Adolph's. We don't know the father\"}"
+ },
+ {
+  "rank": 4,
+  "where": "capture/period/period.json 1909-porto-alegre-insurance-office.jpg",
+  "kind": "too sure",
+  "now": "A life insurance office in Porto Alegre, about 1909.",
+  "source_says": "The library calls both the title and the date unverified. The helper wrote that in the notes, but it was lost from the caption.",
+  "source": "research/runs/2026-12-27-near-links/story-pics/us/notes.md, line 34",
+  "replace_with": "A life insurance office, in Porto Alegre by the library's title, about 1909. The library hasn't checked the place or the date."
+ },
+ {
+  "rank": 5,
+  "where": "capture/period/period.json 1870-baltimore-harbor-stereo.jpg",
+  "kind": "too sure",
+  "now": "Mathilde Pommranning's ship came in to this port in June 1890, 20 years later.",
+  "source_says": "The ship and date are right. But the caption shows on Matilda Pomerening's page (19), and nothing proves the two are the same. It is also tagged to 38 and 39, August and Wilhelmine, whose link to Matilda is graded 1 and called probably wrong.",
+  "source": "story 1890a; capture/records/1890-06-20-ship-rhein-mathilde-ferdinand.jpg; GR 38, 39",
+  "replace_with": "Mathilde Pommranning, who may be our Matilda, landed at this port in June 1890, 20 years later. (Take 38 and 39 out of its people.)"
+ },
+ {
+  "rank": 6,
+  "where": "capture/period/period.json 1941-heard-county-georgia-sawmill.jpg",
+  "kind": "too sure",
+  "now": "John Lee was logging for a sawmill farther north in 1910, when Albert was a baby.",
+  "source_says": "The story says the logger of 1910 was \"probably the same man.\" His age and birthplace don't match well. Albert isn't in that house.",
+  "source": "capture/records/1910-04-27-census-wolf-pen-john-lee.jpg; story 1985",
+  "replace_with": "John Lee, probably Homer's father, was logging for a sawmill farther north in 1910, about the time Albert was born."
+ },
+ {
+  "rank": 7,
+  "where": "data/story_trees.json 1870a, fourth child",
+  "kind": "source missing",
+  "now": "{\"n\": \"a fourth child\"}",
+  "source_says": "The census names her: Lara, 15, the oldest. The page doesn't say how she was related, and no other record we hold does, so the link should be dashed.",
+  "source": "capture/records/1870-08-04-census-bartow-countryman.jpg",
+  "replace_with": "Put first in the list: {\"n\": \"Lara\", \"q\": 1, \"x\": \"15 in 1870\"}"
+ },
+ {
+  "rank": 8,
+  "where": "capture/period/period.json 1701-hohberg-land-register-office.jpg",
+  "kind": "wrong",
+  "now": "Johann Zisch had his house and fields written into Pausa's town book in much the same way.",
+  "source_says": "In 1715 he sold his half of a house to his youngest son and gave his fields to his three children. He was handing them over, not registering them as his. Pausa's council came as a group; \"much the same way\" is our guess.",
+  "source": "story 1715; research/runs/2026-12-26-deeper-lines/saxony3/notes.md, line 37",
+  "replace_with": "In 1715 Johann Zisch handed over his half of a house and his fields to his children, and it was all written into Pausa's town book."
+ },
+ {
+  "rank": 9,
+  "where": "capture/period/period.json 1671-ostade-shoemaker.jpg",
+  "kind": "unsupported",
+  "now": "Hans Zisch the elder paid 15 gulden for his son to learn the same trade in Pausa.",
+  "source_says": "The page says his son Hans, a shoemaker, cost him 15 gulden \"Lehrgeld.\" It doesn't say where he learned. I read the page.",
+  "source": "research/runs/2026-12-26-deeper-lines/saxony3/1687-pausa-hans-zisch-the-elder-will-crop-son.jpg",
+  "replace_with": "Hans Zisch the elder, of Pausa, paid 15 gulden for his son to learn the same trade."
+ },
+ {
+  "rank": 10,
+  "where": "data/story_trees.json 1630, Parents not known",
+  "kind": "wrong",
+  "now": "perhaps Jobst Undeutsch the miller",
+  "source_says": "The grade is 3, probable, and his page says \"Probably the father of Gallus.\" The story says \"We think it was a Jobst.\" Here it's weaker than everywhere else.",
+  "source": "GR and note for 24576, data/family.json; story 1630",
+  "replace_with": "probably Jobst Undeutsch the miller, but no page says so"
+ },
+ {
+  "rank": 11,
+  "where": "data/story_trees.json 1985, Grady and Etta",
+  "kind": "too sure",
+  "now": "\"took Albert in, by 1920\" and \"took in their father, by 1920\"",
+  "source_says": "The census shows who lived in whose house in January 1920. It doesn't say who took whom in, or why.",
+  "source": "capture/records/1920-01-census-wolf-pen-albert-lee.jpg and -john-lee-etta-bailey.jpg",
+  "replace_with": "Grady: \"Albert was living with him in 1920\". Etta: \"their father was living with her in 1920\""
+ },
+ {
+  "rank": 12,
+  "where": "capture/period/period.json 1701-hohberg-sick-woman.jpg",
+  "kind": "too sure",
+  "now": "In Pausa in the 1670s, Rebecca Hase asked her husband from her sickbed not to forsake their two youngest.",
+  "source_says": "The town book shows only that she was dead by March 5, 1678. The year 1673 comes from the online tree, and we last have her alive in 1657. Story 1678's last line has the same \"in the 1670s.\"",
+  "source": "note for 6157, data/family.json; story 1678",
+  "replace_with": "In Pausa, some time before March 1678, Rebecca Hase begged her husband in her last illness not to forsake their two youngest."
+ },
+ {
+  "rank": 13,
+  "where": "capture/period/period.json 1600s-bloemaert-goats.jpg",
+  "kind": "wrong",
+  "now": "Two goats graze beside a goatherd in a Dutch print of the 1600s.",
+  "source_says": "One goat grazes. The other has its head up.",
+  "source": "the picture",
+  "replace_with": "Two goats and a resting goatherd, in a Dutch print of the 1600s."
+ },
+ {
+  "rank": 14,
+  "where": "capture/period/period.json 1560-van-der-borcht-peasant-wedding.jpg",
+  "kind": "too sure",
+  "now": "beer comes straight from the barrel",
+  "source_says": "Somebody fills a jug from a barrel. Nothing in the picture or finds.json says what is in it.",
+  "source": "the picture; research/runs/2026-12-27-near-links/story-pics/saxon/finds.json",
+  "replace_with": "The bride sits still in front of a hung cloth, and a jug is being filled straight from the barrel. ... her guardian paid for a barrel of beer."
+ }
+]

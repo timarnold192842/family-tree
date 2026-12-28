@@ -89,6 +89,7 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 6. Build, test, look, commit.
 
 Stories: `<article id="story-1903">` in date order. Link records and people through `data/app.json` and `ST`.
+A story with many names gets a small tree above its text, from `data/story_trees.json`: `n` name, `id` our person, `w` and `wid` the spouse, `x` a few words, `q` when the link is only probable, `u` when nobody is known, `k` children. Give every story a picture, too: `story-pics/add.py` in the December 27 run puts one first.
 Book: `# Title | years` starts a chapter, `% key | Title | subtitle` a family. `[[32|John]]` links a person, `[^x]` is a footnote, `!record-id|Region|Caption` shows a record or one marked part of it. Figures need a blank line before and after.
 The family switches follow one rule in every view, `Tree.shows(people)`: show a thing if anybody it is about belongs to a family that is on. Hillman and Werstler start off.
 New burial: add the person to `data/burials.json`, with a source key. Never put a pin on a guess: a headstone with no cemetery named is not enough. Use the town, and say so with `precision`, when the cemetery can't be found.

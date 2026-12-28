@@ -1,0 +1,121 @@
+[
+ {
+  "child": "12288 Gall Undeutsch the elder",
+  "parent": "24576 Jobst Undeutsch",
+  "role": "father",
+  "dates": "May 21, 1617",
+  "place": "Borna",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Borna Nr. 101, folio 212, scan 236; also scans 238 and 239",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=36c420de-e760-46eb-a1fa-179ce6590c57#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1617-borna-jacob-undeutsch-widow-and-heirs-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1617-borna-jacob-undeutsch-widow-and-heirs-1-crop-name-josephs.jpg",
+  "words": "der beyden Außlendischen Josephs und Christoffs Undeutzschen",
+  "translation": "of the two who are abroad, Joseph and Christoph Undeutsch",
+  "matches": [
+   "No page read names a father"
+  ],
+  "rival": "Simon Undeutsch of Wallengrün, a witness in 1556 and 1569",
+  "grade_suggested": "probable",
+  "why": "Grade unchanged, but one clue is weaker: the grandson called Jobst in 1630 is Joseph three times in 1617."
+ },
+ {
+  "child": "Christoph Undeutsch, town judge of Borna (not an ancestor)",
+  "parent": "the same unnamed father as Jacob Undeutsch of Borna",
+  "role": "father",
+  "dates": "May 21, 1617",
+  "place": "Borna",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Borna Nr. 101, folio 214, scan 238; also folio 213, scan 237",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=36c420de-e760-46eb-a1fa-179ce6590c57#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1617-borna-christoph-undeutsch-town-judge-brother-jacob.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1617-borna-christoph-undeutsch-town-judge-brother-jacob-crop-tight-seinen-bruder-jacob.jpg",
+  "words": "an den Sieben hundert gülden, so herr Christoff Undeutzsch, weilandt Stadtrichter alhier, kurtz vor seinen absterben, seinen bruder Jacob Undeutzsch, ihren Man und Mündtlein Vatter seligen, vertestiret",
+  "translation": "of the 700 gulden that Mr. Christoph Undeutsch, late town judge here, shortly before his death left by will to his brother Jacob Undeutsch, their late husband and wards' father",
+  "matches": [
+   "Called brother on two pages",
+   "Same place, Borna",
+   "Jacob's wife and children named"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "The page says brother. Needs a blind second reading before use."
+ },
+ {
+  "child": "Christoph Undeutsch, town judge of Borna (not an ancestor)",
+  "parent": "the same unnamed father as 12288 Gall Undeutsch the elder",
+  "role": "father",
+  "dates": "1617 and March 6, 1630",
+  "place": "Borna and Wallengrün",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Borna Nr. 101, folio 214, scan 238, with GB AG Pausa Nr. 064, folios 189 to 190b, scans 261 to 263",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=36c420de-e760-46eb-a1fa-179ce6590c57#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1617-borna-christoph-undeutsch-town-judge-brother-jacob.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1617-borna-christoph-undeutsch-town-judge-brother-jacob-crop-brother-jacob.jpg",
+  "words": "seinen bruder Jacob Undeutzsch",
+  "translation": "his brother Jacob Undeutsch",
+  "matches": [
+   "Jacob of Borna's four children are the same in both books",
+   "In 1630 they stand in the same degree to Ursula Prager as Gall's children",
+   "Christoph left 20 gulden to a Pausa woman; Gall might claim (1618)"
+  ],
+  "rival": "A different Jacob, a cousin: very unlikely",
+  "grade_suggested": "probable",
+  "why": "No page says in words that Jacob of Borna was Gall's brother."
+ },
+ {
+  "child": "Joseph or Jobst, Christoph, Catharina and Maria Undeutsch (not ancestors)",
+  "parent": "Jacob Undeutsch of Borna",
+  "role": "father",
+  "dates": "May 21, 1617",
+  "place": "Borna",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Borna Nr. 101, folios 212 to 215, scans 236 to 239",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=36c420de-e760-46eb-a1fa-179ce6590c57#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1617-borna-jacob-undeutsch-widow-and-heirs-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1617-borna-jacob-undeutsch-widow-and-heirs-1-crop-widow-eva-sons.jpg",
+  "words": "Jacob Undeutzschen seligen wittben und Erben, Als Fraw Eva, wittbe ... Catharinen, Erster Ehe, und herr Nicol Rühlingk Marien, ander Ehe",
+  "translation": "the late Jacob Undeutsch's widow and heirs, namely Mrs. Eva, widow ... Catharina, of the first marriage, and Mr. Nicol Rühling for Maria, of the second marriage",
+  "matches": [
+   "Same four in the lawsuit of 1630",
+   "Maria's husband Jacob Schumann in both places"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "The eldest son's first name differs between the books. Eva was the mother of Maria only; the first wife is not named."
+ },
+ {
+  "child": "Barbara, wife of Andreas Haase of Dröswein (not an ancestor)",
+  "parent": "Georg Nelcken or Nöltel of Pausa",
+  "role": "father",
+  "dates": "July 1624",
+  "place": "Mühltroff",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 062, folio 253b, scan 276",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=0536403d-9f15-49bc-9d71-866f3f76eeb9#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1624-muehltroff-barbara-haase-daughter-of-georg-noelckel-cedes-share.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1624-muehltroff-barbara-haase-daughter-of-georg-noelckel-cedes-share-crop-names.jpg",
+  "words": "Barbaren, George Nelcken(?) zu Paußa seel. Nachgelaßene Tochter, Andreas Haßen zum Dreßwein Eheweibe",
+  "translation": "Barbara, daughter left by the late Georg Nelcken(?) of Pausa, wife of Andreas Haase of Dröswein",
+  "matches": [
+   "Same woman and husband in 1618 at Pausa"
+  ],
+  "rival": "None",
+  "grade_suggested": "proven",
+  "why": "An heir of Adam and Ursula Prager. Her mother may have been an Undeutsch: possible, not stated."
+ },
+ {
+  "child": "Anna, wife of Christoph Undeutsch of Borna (not an ancestor)",
+  "parent": "Wolf Schrey the elder of Borna",
+  "role": "father",
+  "dates": "December 12, 1580",
+  "place": "Borna",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Borna Nr. 098, folio 262, scan 268",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3d0f1719-244a-442b-b20d-75f706b62a7a#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1580-borna-anna-schrey-wife-of-christoph-undeutsch.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-27-near-links/saxony/1580-borna-anna-schrey-wife-of-christoph-undeutsch-crop-anna.jpg",
+  "words": "Wolffen Schreyen seligen des Eltern hinterlassene Erben ... Christoff Undeutzsch wegen seiner hausfrauen Annen",
+  "translation": "the heirs left by the late Wolf Schrey the elder ... Christoph Undeutsch on behalf of his wife Anna",
+  "matches": [
+   "Andreas Walter and Nickel Rühling, sharers in the same estate, are his schwager in 1583 and 1584"
+  ],
+  "rival": "A granddaughter or niece",
+  "grade_suggested": "probable",
+  "why": "She is an heir. The words read don't say daughter."
+ }
+]

@@ -55,11 +55,15 @@
    "tour": 1
   },
   "1688": {
-   "docs": [],
+   "docs": [
+    "1673-boeckler-water-mill"
+   ],
    "tour": 1
   },
   "1731": {
-   "docs": [],
+   "docs": [
+    "1780-linen-shirt"
+   ],
    "tour": 1
   },
   "1754": {
@@ -98,6 +102,7 @@
   },
   "1852": {
    "docs": [
+    "1910-michigan-white-pine-logs",
     "1870-census-monitor-michael-kolb-closeup",
     "1880-06-28-census-kolb-families",
     "1905-bay-city-lumber-industry"
@@ -121,6 +126,7 @@
   },
   "1890": {
    "docs": [
+    "1905-bangor-cornfield-and-coal-mines",
     "1896-atlas-arnold-kolb-farms",
     "1916-map-monitor-arnold-kolb"
    ],
@@ -128,6 +134,7 @@
   },
   "1896": {
    "docs": [
+    "1896-representative-citizens-bay-county",
     "1896-atlas-portrait-w-griggs-merritt",
     "1896-map-merritt-grigg-section-3"
    ],
@@ -191,7 +198,8 @@
   "1945": {
    "docs": [
     "1950-03-31-census-dade-lee",
-    "1940-10-16-draft-card-robert-owen-lee"
+    "1940-10-16-draft-card-robert-owen-lee",
+    "1950-new-salem-census-map-crop"
    ],
    "tour": 11
   },
@@ -211,6 +219,7 @@
   },
   "1920": {
    "docs": [
+    "1914-aragon-cotton-mill-map-crop",
     "1920-01-17-census-aragon-lee-countryman",
     "1879-12-31-marriage-countryman-yarbrough",
     "1900-06-14-census-cedartown-countryman",
@@ -244,6 +253,7 @@
   },
   "1972": {
    "docs": [
+    "undated-portland-federal-courthouse",
     "1972-09-11-petition-stig-annestrand",
     "1972-11-16-oath-stig-annestrand",
     "1978-06-06-petition-peter-annestrand"
@@ -251,6 +261,7 @@
   },
   "1900": {
    "docs": [
+    "1900-cartersville-felton-ore-bank-miners",
     "1877-06-29-marriage-lee-posey",
     "1900-06-04-census-wolf-pen-lee",
     "1910-04-25-census-wolf-pen-lee-brothers",
@@ -269,6 +280,7 @@
   },
   "1864k": {
    "docs": [
+    "1864-cassville-thomas-headquarters",
     "1860-06-08-census-cassville-posey",
     "1870-07-15-census-bartow-posey"
    ],
@@ -278,11 +290,13 @@
    "docs": [
     "1857-11-06-inventory-henry-yarborough",
     "1852-05-10-will-henry-yarborough",
-    "1870-08-05-census-bartow-yarbrough"
+    "1870-08-05-census-bartow-yarbrough",
+    "1861-slavery-map-north-georgia-alabama-crop"
    ]
   },
   "1922h": {
    "docs": [
+    "1909-porto-alegre-insurance-office",
     "1923-08-09-passport-harley-and-alice",
     "1920-11-05-passport-alice-bagby"
    ]
@@ -302,7 +316,8 @@
     "1918-09-12-draft-card-homer-lee",
     "1923-12-26-death-coley-countryman",
     "1936-12-27-death-mary-lou-lee",
-    "1967-12-30-death-robert-owen-lee"
+    "1967-12-30-death-robert-owen-lee",
+    "1936-rising-fawn-map-crop"
    ]
   },
   "1880a": {
@@ -329,13 +344,19 @@
    ]
   },
   "1612": {
-   "docs": []
+   "docs": [
+    "1560-van-der-borcht-peasant-wedding"
+   ]
   },
   "1698": {
-   "docs": []
+   "docs": [
+    "1600s-bloemaert-goats"
+   ]
   },
   "1783": {
-   "docs": []
+   "docs": [
+    "1769-encyclopedie-joiners-planes"
+   ]
   },
   "1840": {
    "docs": [
@@ -356,6 +377,7 @@
   },
   "1850": {
    "docs": [
+    "2006-cave-spring-school-for-the-deaf",
     "1830-census-habersham-countryman",
     "1840-census-cass-andrew-countryman",
     "1850-08-13-census-cass-countryman",
@@ -364,6 +386,7 @@
   },
   "1910": {
    "docs": [
+    "1905-sugar-beet-farming-bay-county",
     "1900-census-emma-kleinert-portsmouth",
     "1908-04-15-death-emma-kleinert-grigg",
     "1972-05-09-obituary-mabel-arndt",
@@ -372,6 +395,7 @@
   },
   "1929": {
    "docs": [
+    "1905-bay-city-bridge-depot-cemetery",
     "1929-01-21-death-william-m-grigg",
     "1929-10-14-death-martha-erwin-grigg",
     "1921-08-26-death-robert-grigg-brother",
@@ -403,30 +427,41 @@
   "1860s": {
    "docs": [
     "1860-slave-schedule-benjamin-slayton",
-    "1850-slave-schedule-benjamin-slaton"
+    "1850-slave-schedule-benjamin-slaton",
+    "1861-slavery-map-north-georgia-alabama-crop"
    ]
   },
   "1900d": {
    "docs": [
+    "1896-beaver-township-ittner-sawmill-store",
     "1900-census-kraft-caroline-beaver",
     "1910-census-draves-kraft-beaver",
     "1914-03-27-death-caroline-rezek-draves"
    ]
   },
   "1678": {
-   "docs": []
+   "docs": [
+    "1701-hohberg-sick-woman"
+   ]
   },
   "1687a": {
-   "docs": []
+   "docs": [
+    "1671-ostade-shoemaker"
+   ]
   },
   "1698a": {
-   "docs": []
+   "docs": [
+    "1701-hohberg-pond"
+   ]
   },
   "1715": {
-   "docs": []
+   "docs": [
+    "1701-hohberg-land-register-office"
+   ]
   },
   "1870a": {
    "docs": [
+    "1906-etowah-railroad-bridge-cartersville",
     "1870-08-04-census-bartow-countryman",
     "1880-06-23-census-bartow-countryman",
     "1853-11-24-marriage-countryman-crow",
@@ -435,6 +470,7 @@
   },
   "1900a": {
    "docs": [
+    "1908-rising-fawn-iron-furnace",
     "1900-census-powell-dade-county",
     "1880-06-census-powell-walker-county",
     "1910-04-29-census-powell-slaton-dade-county",
@@ -449,6 +485,7 @@
   },
   "1880b": {
    "docs": [
+    "1888-west-bay-city-davidson-shipyard",
     "1880-06-24-census-monitor-arnold",
     "1880-06-05-census-arnold-family",
     "history-of-bay-county-1905-page-681"
@@ -456,6 +493,7 @@
   },
   "1985": {
    "docs": [
+    "1941-heard-county-georgia-sawmill",
     "1985-01-20-obituary-homer-lee",
     "1920-01-census-wolf-pen-albert-lee",
     "1900-06-04-census-wolf-pen-lee",
@@ -463,16 +501,21 @@
    ]
   },
   "1624": {
-   "docs": []
+   "docs": [
+    "1574-amman-tanner"
+   ]
   },
   "1883b": {
    "docs": [
+    "1886-chattanooga-birds-eye",
     "1883-10-24-newspaper-sevier-powell-daughter",
     "1880-06-census-powell-walker-county"
    ]
   },
   "1596": {
-   "docs": []
+   "docs": [
+    "1510-lucas-van-leyden-milkmaid-cows"
+   ]
   },
   "1751": {
    "docs": [
@@ -493,6 +536,7 @@
   },
   "1873": {
    "docs": [
+    "1868-new-york-castle-garden-emigrants",
     "1873-03-03-bark-marco-polo-michael-zoellmann",
     "1900-census-zoellman-as-selwin-merritt",
     "1910-census-arndt-merritt",
@@ -510,6 +554,7 @@
   },
   "1890a": {
    "docs": [
+    "1870-baltimore-harbor-stereo",
     "1890-06-20-ship-rhein-mathilde-ferdinand",
     "1900-census-draves-beaver",
     "1910-census-draves-kraft-beaver",
@@ -518,6 +563,7 @@
   },
   "1981": {
    "docs": [
+    "1940s-chattanooga-market-street",
     "1997-12-24-obituary-mollie-lee",
     "1997-12-24-death-notice-mollie-lee",
     "1950-03-31-census-dade-lee",
@@ -525,13 +571,76 @@
    ]
   },
   "1630": {
-   "docs": []
+   "docs": [
+    "1574-amman-weaver"
+   ]
   },
   "1930": {
    "docs": [
+    "1915-hamilton-champion-paper-mill",
     "1930-04-18-census-hamilton-undeutsch",
     "1940-04-05-census-hamilton-undeutsch",
     "1950-04-20-census-hamilton-undeutsch"
+   ]
+  },
+  "1506": {
+   "docs": [
+    "1519-duerer-peasants-hens-eggs"
+   ]
+  },
+  "1654": {
+   "docs": [
+    "1628-pausa-town-view-dilich"
+   ]
+  },
+  "1874": {
+   "docs": [
+    "1876-munich-volunteer-fireman"
+   ]
+  },
+  "1880": {
+   "docs": [
+    "1910-dalarna-old-farmhouse"
+   ]
+  },
+  "1687": {
+   "docs": [
+    "1696-huguenots-fleeing-france-luyken"
+   ]
+  },
+  "1700": {
+   "docs": [
+    "1700s-manakin-town-plan"
+   ]
+  },
+  "1784h": {
+   "docs": [
+    "1700s-seated-tailor-drawing"
+   ]
+  },
+  "1869h": {
+   "docs": [
+    "1875-jackson-mississippi-emigrant-wagons"
+   ]
+  },
+  "1881b": {
+   "docs": [
+    "1870-bahia-harbor-brazil"
+   ]
+  },
+  "1902h": {
+   "docs": [
+    "1902-landing-at-ellis-island"
+   ]
+  },
+  "1929h": {
+   "docs": [
+    "1929-atwater-kent-console-radio"
+   ]
+  },
+  "1947h": {
+   "docs": [
+    "1940-tucson-old-main-habs"
    ]
   }
  },

@@ -1,0 +1,92 @@
+[
+ {
+  "rank": 1,
+  "where": "src/old/page.html story-1630, fifth paragraph",
+  "kind": "too sure",
+  "now": "That makes Christoph, very likely, one more brother of old Gall the miller.",
+  "source_says": "The Borna page calls Christoph the brother of Jacob of Borna. No page says that Jacob is the Jacob who once owned the mill with old Gall. The story used to say so (\"here is a Jacob, very likely that brother\"). That line is gone, so the reader isn't told what the \"very likely\" hangs on.",
+  "source": "research/runs/2026-12-27-near-links/saxony/notes.md, section 2; blind-reading.md, page F, last line",
+  "replace_with": "Old Gall had a brother Jacob, who once owned half the mill, and this was very likely the same man. If so, Christoph was one more brother."
+ },
+ {
+  "rank": 2,
+  "where": "data/family.json GR 24576",
+  "kind": "too sure",
+  "now": "Jacob had a son who is called Jobst in a court book of 1630, which would fit a grandfather of that name.",
+  "source_says": "The reason used to say \"a Jacob Undeutsch, very likely Gall's brother.\" The hedge was lost when the text was changed. No page says Jacob of Borna is Gall's brother.",
+  "source": "research/runs/2026-12-27-near-links/saxony/notes.md; research/runs/2026-12-27-open-ends/second-look-2/notes.md, line 47",
+  "replace_with": "Jacob of Borna, very likely Gall's brother, had a son who is called Jobst in a court book of 1630, which would fit a grandfather of that name."
+ },
+ {
+  "rank": 3,
+  "where": "capture/period/period.json 1870-bahia-harbor-brazil.jpg",
+  "kind": "too sure",
+  "now": "The harbor of Bahia, now called Salvador, from the water.",
+  "source_says": "The museum says the place is probably Salvador. finds.json has that; the caption and title don't.",
+  "source": "research/runs/2026-12-27-near-links/story-pics/others/finds.json, story 1881b, \"why\"",
+  "replace_with": "A harbor from the water, probably Bahia, now called Salvador. (Title: \"A harbor in Brazil, probably Bahia\")"
+ },
+ {
+  "rank": 4,
+  "where": "capture/period/period.json 1700s-manakin-town-plan.jpg",
+  "kind": "wrong",
+  "now": "It was printed in 1886 across two pages, put side by side here, so a little is lost in the fold.",
+  "source_says": "The two pages are from the 1962 reprint. In the 1886 book the plan was a fold-out, which the scan we'd have liked has lost.",
+  "source": "research/runs/2026-12-27-near-links/story-pics/others/notes.md, Weak spots, 1700",
+  "replace_with": "It was printed in a book of 1886. This is from the 1962 reprint, where it runs across two pages, so a little is lost in the fold."
+ },
+ {
+  "rank": 5,
+  "where": "capture/period/period.json 1700s-manakin-town-plan.jpg, date",
+  "kind": "too sure",
+  "now": "Early 1700s, printed 1886",
+  "source_says": "The plan has no date anyone could read. \"Early 1700s\" is the helper's reading, from Nicholson's name.",
+  "source": "research/runs/2026-12-27-near-links/story-pics/others/notes.md, Weak spots, 1700; the picture",
+  "replace_with": "No date, probably about 1700. Printed 1886"
+ },
+ {
+  "rank": 6,
+  "where": "src/old/page.html story-1630, fifth paragraph",
+  "kind": "too sure",
+  "now": "shortly before he died he left Jacob 700 gulden",
+  "source_says": "He did, but 150 of it was to go on to the common chest (50) and the school building (100). I read the page.",
+  "source": "research/runs/2026-12-27-near-links/saxony/1617-borna-christoph-undeutsch-town-judge-brother-jacob-crop-brother-jacob.jpg",
+  "replace_with": "shortly before he died he left Jacob 700 gulden, 150 of it to be passed on to the school and the town's common chest"
+ },
+ {
+  "rank": 7,
+  "where": "capture/sources/sources.json, Borna town book no. 101",
+  "kind": "wrong",
+  "now": "Of that, 100 gulden were to go to the school and 50 to the poor chest or the school. The page says it both ways.",
+  "source_says": "Folio 214 says 50 to the \"Gemeinen Kasten,\" the common chest, and 100 to the school building. Folio 213, another page, says the 50 were for the school building. No page says \"poor chest.\"",
+  "source": "research/runs/2026-12-27-near-links/saxony/blind-reading.md, pages A and C",
+  "replace_with": "Of that, 100 gulden were to go to the school building and 50 to the town's common chest. Another page says the 50 were for the school too."
+ },
+ {
+  "rank": 8,
+  "where": "data/story_trees.json 1630, Jobst",
+  "kind": "too sure",
+  "now": "came to court. Borna calls him Joseph",
+  "source_says": "The 1617 page has a Joseph where the 1630 page has Jobst. That they are one man is our reading. The story says so (\"or somebody we take to be him\").",
+  "source": "research/runs/2026-12-27-near-links/saxony/blind-reading.md, last section",
+  "replace_with": "came to court. Probably the Joseph of the Borna page"
+ },
+ {
+  "rank": 9,
+  "where": "capture/period/period.json 1940-tucson-old-main-habs.jpg",
+  "kind": "too sure",
+  "now": "By the car, it was about 1940.",
+  "source_says": "The date is our guess from the car. The date field says \"probably.\"",
+  "source": "research/runs/2026-12-27-near-links/story-pics/others/finds.json; the picture",
+  "replace_with": "By the look of the car, it was probably about 1940."
+ },
+ {
+  "rank": 10,
+  "where": "capture/period/period.json 1876-munich-volunteer-fireman.jpg",
+  "kind": "too sure",
+  "now": "This is what a German fireman wore two years after it.",
+  "source_says": "The book shows the Munich brigade only.",
+  "source": "the picture and its source line",
+  "replace_with": "This is what a Munich fireman wore two years after it."
+ }
+]

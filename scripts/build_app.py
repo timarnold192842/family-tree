@@ -81,12 +81,20 @@ def clean(e):
             m=re.match(r'#docs?(\w+)',h);a.replace_with(a.get_text()) if 1 else 0
     return re.sub(r'\s+',' ',e.decode_contents()).strip()
 stories=[]
+# small family trees inside a story, for the ones with many names: data/story_trees.json
+TREES=json.load(open('data/story_trees.json',encoding='utf-8'));assert not (set(TREES)-{a['id'][6:] for a in S.select('#stories article')}),'story_trees.json names a story we do not have'
+def _tree(n):
+    assert n.get('n') and not set(n)-set('n id w wid x q u k'.split()),n
+    for f in('id','wid'):assert n.get(f) is None or n[f] in names,(n,'nobody has that id')
+    for c in n.get('k',[]):_tree(c)
+for t in TREES.values():
+    for n in t['k']:_tree(n)
 for a in S.select('#stories article'):
     i=a['id'].replace('story-','');s=X['story'].get(i,{})
     for f in a.select('figure'):f.extract()
     ps=[clean(p) for p in a.select('p')];ps=[re.sub(r'\s*<a[^>]*query=[^>]*>.*?</a>','',p) for p in ps];ps=[p for p in ps if not re.match(X['dropre'],p)]
     src=a.small and re.sub(r'(\s*[;,.]?\s*)(See (the|both|it|St|Wallen)[^.;]*?)(?=[.;]|$)','',clean(a.small)) or ''
-    yr=int(re.search(r'\d{4}',i)[0]);stories.append({'id':i,'y':yr,'yl':a.b.get_text(),'title':s.get('title') or a.h3.get_text(),'ps':s.get('ps') or ps,'src':saved(src.strip(' .;')+'.') if src else '','p':[p for p in s.get('people',who.get(i,[])) if p in names],'docs':[x for x in s.get('docs',[]) if x in {d['id'] for d in docs}],'tour':s.get('tour')})
+    yr=int(re.search(r'\d{4}',i)[0]);stories.append({'id':i,'y':yr,'yl':a.b.get_text(),'title':s.get('title') or a.h3.get_text(),'ps':s.get('ps') or ps,'src':saved(src.strip(' .;')+'.') if src else '','p':[p for p in s.get('people',who.get(i,[])) if p in names],'docs':[x for x in s.get('docs',[]) if x in {d['id'] for d in docs}],'tour':s.get('tour'),'tree':TREES.get(i,{}).get('k')})
 stories.sort(key=lambda s:s['y'])
 # ---- the book
 book=[];part=None;ids={d['id']:d for d in docs}
