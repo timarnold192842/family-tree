@@ -124,12 +124,18 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 
 **Free, still to do, best first:**
 
+**A, B and C: the Fischers of Eichsfeld street, Fulda (added to the top December 27, 2026).** Two generations hang on these.
+
+- **A. Who was the mason's mother, Jahn or Krämer? (225)** Open [Fulda cathedral, baptisms, 2-03](https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-03/), September 11, 1780, a daughter of the mason Anton Fischer. The mother's surname was written, struck out and changed to "Jahnin". Zoom in on the struck word. Is it Krämerin? If that doesn't settle it, try the [Lehnerz family book, 1714 to 1894](https://data.matricula-online.eu/de/deutschland/fulda/DE-Ful3_JCT/), part B, Dietershan, for Jahn and Krämer.
+- **B. Was Martin Fischer Anton's father? (448, 449)** Open [Fulda cathedral, deaths, 4-01](https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-01/), and look from July 1775 to September 1776 for Anna Catharina Fischer, born Dehler, wife of Anton, Eichsfeld street. If she died then, the widower of 1776 is Martin's son. Look too for a wife of Anton Fischer who died between 1780 and 1784, in case he married a third time.
+- **C. Was one of the 1776 couple tied to the garrison?** The entry mentions a certificate from the garrison's chaplain. We don't know yet where the garrison's church books are. The diocese archive in Fulda could say.
+
 1. **Anna Maria Vogt, wife of Johann Adam Barth**, buried between 1729 and 1740, Marbach 1-01. It would prove Melchior Barth (1812).
 2. **Nikolaus Kircher of Steinhaus**: his own baptism, about 1710 to 1725, and his marriage before 1747, Margretenhaun 1-01. He is not in the marriage index under K.
 3. **Johann Adam Ulmicher** (460), died June 12, 1831. The death entry in DE-Ful3_JCL/4-02 should give his age, and so his baptism.
 4. **Conrad Dimmerling and Eva Koch** (454, 455), Horas: marriage about 1784, DE-Ful3_JCM/1-06. The groom is not in the index under D.
 5. **Philipp Händler and Anna Margaretha Friedrich** (462, 463), Bachrain. The parish was Florenberg (DE-Ful3_JHJ). Marriages 1727 to 1797 are in 1-01.
-6. **Anton Fischer** (224): the 1775 and 1776 marriages in DE-Ful3_JCL/3-01, and who Katharina Krämer was.
+6. **Anton Fischer** (224): see A, B and C above.
 7. **Lorenz Daube and Barbara Quanz** (58, 59): not Burghaun. Oberstoppel belonged to Kruspis, on Archion, with books from 1668.
 8. **Anna Maria Jul** (907) came from Morles, parish of Hofaschenbach: books 1-02 and 6-01.
 9. **Johann Michael Dach and Maria Elisabeth Rohn** (922, 923): Petersberg family books 6-02 and 6-01.

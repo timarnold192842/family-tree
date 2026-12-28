@@ -21,7 +21,8 @@ Tim Arnold is researching his own family (Arnold, Undeutsch), his wife Kelly's (
 
 - Plain, warm, short words. Guesses must sound like guesses.
 - Every source gets a name and an image saved here. If we can't show one, make a card. A link alone is not enough.
-- Cursive is transcribed. German, Latin, Hungarian and Swedish are translated.
+- Cursive is transcribed. German, Latin, Hungarian and Swedish are translated. That means the whole text in `original` and `english`, not a summary and not an excerpt with dots. A source scan in `sources.json` takes the same fields. As of December 27, 2026, 243 records in English still have only a summary.
+- A story shows its own source first in `docs` when we hold a picture of it, then the pictures of the time.
 - Strong maybes go on the tree with a full entry. Their border is dashed because the grade is below proven.
 - An unknown partner is a "?" box, never "Wife of X". Each person is entered once.
 - Add history around the ancestor: what was going on there then. Keep it apart from what we know about the person.
@@ -97,7 +98,7 @@ The family switches follow one rule in every view, `Tree.shows(people)`: show a 
 New burial: add the person to `data/burials.json`, with a source key. Never put a pin on a guess: a headstone with no cemetery named is not enough. Use the town, and say so with `precision`, when the cemetery can't be found.
 New map places: add a line to `GZ` in `scripts/build_map.py`. If it's far from every old place, cut the base map again so its streets show: `cd tools/basemap && npm install && node cut.mjs <date>`, with a recent date from the Protomaps builds.
 New land: add a plot to `data/land.json`, as a piece of a survey section. For a new atlas page, add it to `SH` in `scripts/pin_maps.py` and run that; it says how many feet the page is off. A plot that isn't proven ours gets `sure: 0` and a dashed border. A mill or house in `spots` can have an `air` photo and old `maps` too; see `MILL` in the same script. The Satellite switch uses only open photo services, listed in `AIR` in `src/basemap.js`.
-New house or address: whenever a record gives one, even on a line we don't usually copy (death certificates, draft cards, directories, the edge of a census page), add it to `spots` in `data/land.json` with `k` House, `adr`, `src` and a town at the end of its name. If we can't place it, put it in `lost`. The Houses tab, its Google Maps and Street View links and the search all come from there. The Census geocoder places U.S. addresses. Leave out anywhere a living person may still be.
+New house or address: whenever a record gives one, even on a line we don't usually copy (death certificates, draft cards, directories, the edge of a census page), add it to `spots` in `data/land.json` with `k` House, `adr`, `src` and a town at the end of its name. If we can't place it, put it in `lost`. The Houses tab, its Google Maps and Street View links and the search all come from there. The Census geocoder places U.S. addresses. Leave out anywhere a living person may still be, unless Tim says yes. He did for Bob and Barbara Lee's Texas addresses and Peter's in 1978.
 On the map a solid line is a journey from `data/journeys.json`. Dashed lines are worked out from where the records put someone, so check those before trusting them.
 
 ## Research tricks that worked

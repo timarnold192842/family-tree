@@ -38,7 +38,7 @@ for e in SL:
         p='capture/sources/'+os.path.basename(e['file']) if e.get('file') else 'capture/sources/cards/source-'+slug(e['name'])+'.jpg'
         if not os.path.exists(p):print('NO PICTURE for source',e['key'],e['name']);continue
         n=cid(p);i=re.sub(r'\.\w+$','',n)
-        add({'file':n,'date':e['date'] if e.get('title') else '','title':e.get('title') or e['name'],'kind':e.get('kindname') or ('Archive card' if '/cards/' in p else 'Saved copy'),'text':'' if '/cards/' in p else ' '.join(e.get('facts',[])),'people':e.get('people',[]),'source':', '.join(x for x in(e['name'],e.get('publisher',''),str(e.get('date',''))) if x),'url':e.get('url','')},p,e.get('group','Sources'))
+        add({'file':n,'date':e['date'] if e.get('title') else '','title':e.get('title') or e['name'],'kind':e.get('kindname') or ('Archive card' if '/cards/' in p else 'Saved copy'),'text':'' if '/cards/' in p else ' '.join(e.get('facts',[])),'people':e.get('people',[]),'source':', '.join(x for x in(e['name'],e.get('publisher',''),str(e.get('date',''))) if x),'url':e.get('url',''),'original':e.get('original',''),'english':e.get('english',''),'unsure':e.get('unsure','')},p,e.get('group','Sources'))
     SR[e['key']]=i
     for v in e.get('covers') or []:CV.setdefault(v.split(' (')[0]+(' husby' if '(Annes' in v else ''),[]).append(i)
     if e['key'].startswith('book:'):CV.setdefault(e['key'],[]).append(i)

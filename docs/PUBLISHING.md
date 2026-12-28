@@ -26,6 +26,7 @@ The site names living people. Decide each of these with the people concerned:
 - [ ] `h6`, `h7`: birthdays of James and Dorothy Werstler, who may be living
 - [ ] Bob Lee's second wife, who may be living: source Ф, the sentence in `k6`, the `rosa` footnote in the book
 - [ ] `k3`, `k6`, `k7`, `k12`: a divorce, a birth and how someone died. Ask Kelly
+- [ ] Houses in `data/land.json`: `palisades`, `bentmeadow`, `stoney`, `grasshollow` and their source `ᓺ`, because somebody living may still be there, and Peter (`k2`) in `tree`
 - [ ] Sources `t`, `3`, `π`, `ρ`
 - [ ] Portraits in `static/photos/` came from an online tree. Who owns them?
 - [ ] Scans from FamilySearch, Ancestry and newspapers: check each site's terms for republishing
