@@ -151,8 +151,8 @@ for i,g in enumerate(PA):
     if g.get('image') and g['image'] not in PI:bad(f"no picture {g['image']!r} in capture/period/period.json")
     g['short']=g.get('short') or g.get('name','');g['books']=g.get('books') or [];g['people']=g.get('people') or []
     for b in g['books']:
-        r=b.get('read');b['read']={True:'all','yes':'all','all':'all','part':'part','no':'no','':'no',None:'no',False:'no'}.get(r,'?')
-        if b['read']=='?':bad(f"church book {b.get('name')!r}: read is {r!r}, not all, part or no")
+        r=b.get('read');b['read']={True:'all','yes':'all','all':'all','part':'part','typed copy':'copy','printed copy':'copy','index':'index','no':'no','':'no',None:'no',False:'no'}.get(r,'?')
+        if b['read']=='?':bad(f"church book {b.get('name')!r}: read is {r!r}, not all, part, typed copy, index or no")
     if not g['people']:print('NOBODY in parish',n)
     for e in g['people']:
         k=e['id']=str(e.get('id',''));e['date']=str(e.get('date') or '');m=re.search(r'\d{4}',e['date']);e['y']=int(m[0]) if m else 0

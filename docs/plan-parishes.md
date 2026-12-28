@@ -9,6 +9,7 @@ A list, one entry per church or parish:
  "people":[{"id":"226","what":"baptized","date":"1783-02-10","sure":"proven","source":"K"}]}
 ```
 - `precision`: `church` when the pin is on the building, `town` when we only know the place. `faith`: one of the ids below. `what`: `baptized`, `confirmed`, `married`, `buried from`, `member`, `had a child baptized`, `family book`. `sure`: `proven`, `probable`, `possible`. `source`: a key in `Q`. Dates may be a year, or empty.
+- `read` for a church book is `all`, `part`, `typed copy`, `index` or `no`.
 - `note` on a person's line is a sentence about what the record does and doesn't say. An empty `faith` (`""`) on a person's line means it doesn't show what they believed, like a grave beside a church, so it gives no color.
 - **Only what a record says.** Living in a village isn't membership. A marriage or baptism puts somebody in a parish; a birth in a country doesn't. A tree-only parish is `possible`.
 - Living people are left out: nobody who isn't already on the tree with a death or a birth more than 110 years ago.
