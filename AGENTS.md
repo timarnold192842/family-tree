@@ -71,7 +71,7 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 - `GR` `{id: [grade, why, what would settle it]}`. 4 proven, 3 probable, 2 possible, 1 unresolved, 0 disproven.
 - `TR` `{id: {b, w, n, o, c}}`: birth country, work, number of children, place of origin, cause of death. A **new birth country needs a color** in the 'born' list in `src/tree.js`, or the app breaks. Work is one of: Church and mission; Factory and labor; Farming; Household service; Military; Milling; Office, business, school; Trades and crafts.
 - `ST` stories per person. `FD` exact dates. `SAME` one ancestor reached by two paths. `MV` moves drawn in the circle. `CK` proofs Tim has checked.
-- `data/parishes.json` is a list; `docs/plan-parishes.md` has the format. The Parishes tab, the lines on a person's page and Color by, Faith all come from it. Nobody's faith is written anywhere else: the build takes the baptism first, then the record closest to birth, and a `possible` entry gives no color. The build stops if a person, faith, source key or picture is unknown, or if somebody may be living. A new faith needs a line in `FAITH` in both `scripts/build_map.py` and `src/tree.js`.
+- `data/parishes.json` is a list; `docs/plan-parishes.md` has the format. The Parishes tab, the lines on a person's page and Color by, Faith all come from it. Nobody's faith is written anywhere else: the build takes the baptism first, then the record closest to birth, and a `possible` entry gives a color only when nothing surer does. An entry with an empty `faith` gives none. The build stops if a person, faith, source key or picture is unknown, or if somebody may be living. A new faith needs a line in `FAITH` in both `scripts/build_map.py` and `src/tree.js`.
 
 ## Grading
 
