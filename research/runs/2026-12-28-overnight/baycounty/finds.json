@@ -1,0 +1,87 @@
+[
+ {
+  "child": "Barbara (Anna Barbara) Kolb, Mrs. Fred Haberland (sister of 17)",
+  "parent": "Thomas G. Kolb (34)",
+  "role": "father",
+  "dates": "1910",
+  "place": "Kasemeyer Road, Monitor Township, Bay County, Michigan",
+  "source": "1910 U.S. census, Monitor Township, ED 62, family 392, lines 75-83. T624 roll 636, image n988",
+  "url": "https://archive.org/details/13thcensus1910po636unit/page/n988/mode/1up",
+  "image": "research/runs/2026-12-28-overnight/baycounty/1910-monitor-haberland-kolb-arnold-page.jpg",
+  "crop": "research/runs/2026-12-28-overnight/baycounty/1910-monitor-haberland-kolb-arnold-crop.jpg",
+  "words": "Haberland Frederick, Head, 35 ... Anna B., wife, 31 ... Kolb Thomas, Father in Law, 68 ... Margurite, Mother in Law, 59",
+  "translation": "",
+  "matches": [
+   "1905 history names Barbara A. (Mrs. Heaberland)",
+   "Fred Haberland was informant in 1915",
+   "next house is John M. Arnold"
+  ],
+  "rival": "none",
+  "grade_suggested": "proven",
+  "why": "The census states Fred is Thomas's son-in-law and the 1905 history lists Barbara among Thomas's children."
+ },
+ {
+  "child": "Margaretta Barbara Zill, Mrs. John Neumeyer",
+  "parent": "Johann Georg Friedrich Zill (66)",
+  "role": "father",
+  "dates": "married December 7, 1858",
+  "place": "Frankenlust, Bay County, Michigan",
+  "source": "Portrait and Biographical Record of Saginaw and Bay Counties, Michigan (1892), p. 370",
+  "url": "https://archive.org/details/portraitbiograph01biog/page/n373/mode/1up",
+  "image": "research/runs/2026-12-28-overnight/baycounty/1892-frankenlust-john-neumeyer-barbara-zill-p370.jpg",
+  "crop": "",
+  "words": "Mr. Neumeyer was married December 7, 1858, to Miss Barbara Maggie Zill, who was born in Germany and came to America during the same year as Mr. Neumeyer",
+  "translation": "",
+  "matches": [
+   "surname Neumeyer",
+   "Frankenlust",
+   "arrival 1853",
+   "son Christopher fits the 1899 informant"
+  ],
+  "rival": "wife of the brother Christopher Neumeyer",
+  "grade_suggested": "probable",
+  "why": "The book gives the marriage; the 1899 certificate names the father Frederick Zill. The book doesn't name her parents."
+ },
+ {
+  "child": "Neumeyer family on the Harburg",
+  "parent": "John Jacob Neumeyer",
+  "role": "father",
+  "dates": "June 23, 1853",
+  "place": "New York",
+  "source": "M237 roll 128, list 596, bark Harburg, lines 77-81",
+  "url": "https://archive.org/details/passengerlistsoo0128unix/page/n132/mode/1up",
+  "image": "research/runs/2026-12-28-overnight/baycounty/1853-new-york-harburg-neumeyer-zill-page.jpg",
+  "crop": "research/runs/2026-12-28-overnight/baycounty/1853-new-york-harburg-neumeyer-zill-crop.jpg",
+  "words": "John James Neumeyer 44; Maria Marg. 23; Johann 19; Martin 16; Marg. 38",
+  "translation": "",
+  "matches": [
+   "names",
+   "year",
+   "Zills on the same page"
+  ],
+  "rival": "",
+  "grade_suggested": "probable",
+  "why": "Names and year fit; ages don't, and Christopher is missing."
+ },
+ {
+  "child": "John G. Arnold's (32) sister",
+  "parent": "",
+  "role": "",
+  "dates": "born June 21, 1824; died December 1, 1890",
+  "place": "Frankenlust, Michigan",
+  "source": "Gansser, History of Bay County (1905), pp. 589-590 and 614",
+  "url": "https://archive.org/details/historyofbaycoun00gans/page/614/mode/1up",
+  "image": "research/runs/2026-12-28-overnight/baycounty/1905-frankenlust-christian-appold-p614.jpg",
+  "crop": "",
+  "words": "The mother of our subject was Barbara Arnold, who came to America on the same vessel that brought Mr. Appold across the ocean.",
+  "translation": "",
+  "matches": [
+   "surname",
+   "Frankenlust",
+   "came 1852"
+  ],
+  "rival": "Katharina and Maria Maurer; other Arnold families of Frankenlust",
+  "grade_suggested": "unresolved",
+  "why": "No page ties her to John G. She was born three years before his parents married."
+ }
+]

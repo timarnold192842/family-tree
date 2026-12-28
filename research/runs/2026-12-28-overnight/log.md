@@ -21,3 +21,4 @@
 - 23:36 Claim checker, first pass: 5 fixes made (apply7), among them two Claras I had wrongly listed as Bischoffs.
 - 23:41 Tim added the 1938, 1939 and 1941 books. Klara Bischoff is at Neue Winterfeldtstr. 17 in all five, as Kunstgewerblerin in 1938 and 1939 and Verkäuferin from 1940. 1939 has a second one, "Klara Frau," address unreadable. For Tim: that page as a picture. No grade, nothing on the tree.
 - 23:45 Tim sent page 215 of the 1939 book as a picture. Read by me: "Klara Frau Reinickendf Emmentaler Str 90" (or 30), then "Klara Kunstgewerblerin W 30 Neue Winterfeldtstr 17." The first is a widow by the street pages. Site test on the corrected build: see the commit.
+- 23:58 Bay County and Fulda reported: no new parents. Notes not yet applied. A reply about ordering Barbara's records was stopped by a safety filter; not written again. Everything is summed up in STATUS.md.
