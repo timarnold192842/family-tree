@@ -12471,14 +12471,15 @@
   "people": [
    "h380",
    "h760",
-   "h761"
+   "h761",
+   "h1520"
   ],
   "place": "Georgia and South Carolina",
-  "source": "David Benedict, A General History of the Baptist Denomination in America, volume 2 (Boston, 1813), pages 183 and 184",
+  "source": "David Benedict, A General History of the Baptist Denomination in America, volume 2 (Boston, 1813), pages 183 and 184, with pages 172 and 185",
   "url": "https://archive.org/details/generalhistoryof02bene",
   "licence": "Public domain. Scan from the Internet Archive.",
   "regions": [],
-  "original": "[Page 183] As Mr. Stirk's second wife was a woman honourable and eminent in her day among the few Baptists who were then scattered in this part of Georgia, it may be proper to give a short account of her.\nThis lady is remarkable for having been the wife of two Baptist ministers, and the mother of a third. She was born in South-Carolina, in 1732, of pious and reputable parents, of the Presbyterian persuasion. Her name at first was Hannah Barkersdale. She was four times married. Her husbands' names were Miller, Polhill, Stirk, and Scott. The first was a merchant of Charleston, with whom she lived but about a year. The second was a preacher in Mr. Whitefield's connexion, a pious and worthy man. He embarked for England in 1761, to ob-\n[Page 184] tain Episcopal ordination. But before he left Charleston harbour, a violent whirlwind divided the river so that the channel was seen, and the ship and all on board were swallowed up by the returning waves. Mr. Stirk has been mentioned. Her fourth and last husband was Rev. Alexander Scott, for many years pastor of the church at Black Swamp, in South-Carolina. With him she lived about seven years; and then, after lingering some time, died in peace, March 10, 1780, in the 48th year of her age. Mr. Scott, about three years ago, removed to the Missisippi country, where he died shortly after.\nRev. Thomas Polhill, the only surviving child of this venerable woman, is of opinion that she was the first person who was baptized in Georgia. While the Baptists were but few in the parts where she lived, her house was a home for preachers, and her active benevolence was extended to all around her.",
+  "original": "[Page 183] As Mr. Stirk's second wife was a woman honourable and eminent in her day among the few Baptists who were then scattered in this part of Georgia, it may be proper to give a short account of her.\nThis lady is remarkable for having been the wife of two Baptist ministers, and the mother of a third. She was born in South-Carolina, in 1732, of pious and reputable parents, of the Presbyterian persuasion. Her name at first was Hannah Barkersdale. She was four times married. Her husbands' names were Miller, Polhill, Stirk, and Scott. The first was a merchant of Charleston, with whom she lived but about a year. The second was a preacher in Mr. Whitefield's connexion, a pious and worthy man. He embarked for England in 1761, to ob-\n[Page 184] tain Episcopal ordination. But before he left Charleston harbour, a violent whirlwind divided the river so that the channel was seen, and the ship and all on board were swallowed up by the returning waves. Mr. Stirk has been mentioned. Her fourth and last husband was Rev. Alexander Scott, for many years pastor of the church at Black Swamp, in South-Carolina. With him she lived about seven years; and then, after lingering some time, died in peace, March 10, 1780, in the 48th year of her age. Mr. Scott, about three years ago, removed to the Missisippi country, where he died shortly after.\nRev. Thomas Polhill, the only surviving child of this venerable woman, is of opinion that she was the first person who was baptized in Georgia. While the Baptists were but few in the parts where she lived, her house was a home for preachers, and her active benevolence was extended to all around her.\n\n[Page 172, footnote, not shown:] Polhill was the grandfather of the present Thomas Polhill, of Newington, who writes me, that it is doubtful in his mind whether he was a Baptist.",
   "english": "",
   "unsure": "The book prints her name as Barkersdale. It doesn't give the preacher's first name here, but earlier on the page it calls her \"the widow of Nathaniel and the mother of the present Thomas Polhill.\" The river parting is probably Thomas's story, or his mother's. He was a baby then."
  },
@@ -12583,5 +12584,33 @@
   "original": "The 23d December, 1727, was born to Mr. Jean Villain a negro named guillaume\nThe 11th July, 1729, was born a black girl to Jean Levillain, named Ollive.\nThe 28th July, 1731, was born to Jean Levilain a black girl named Julienne.\nThe 7th August, 1733, was born a black girl to Jean Levilain, named Agar.\nThe 29th July, 1734, was born a black to Jean Levilain, named Gedeon.\n22d 7ber, 1735, was born to Jean Levilain, Sr., a black named Estiene.\nThe 28th July, 1736, was born to Jean Vilain a black girl named Pegg.\nThe 27th March, 1738, was born to Jean Levilian a black named Pedro.\nThe 14th April, 1738, was born to Jean Levilian a black named Jo.\nThe 29th May, 1740, was born to Jean Levilain, Sr., a black named William.\nThe 2d 9ber, 1742, was born a black girl to Jean Vilain, Sr.; her name is Moll.",
   "english": "",
   "unsure": "\"7ber\" is September and \"9ber\" is November. Another girl, Judith, was born and died in 1740 in the son's house. The elder Jean Levilain died in 1746, and later entries under that name aren't shown here."
+ },
+ {
+  "file": "1839-11-03-marriage-warren-luther-barton.jpg",
+  "date": "1839",
+  "title": "Joseph H. Luther marries Catherine Barton",
+  "kind": "Book",
+  "text": "A Joseph H. Luther married Catherine Barton at Warren, Rhode Island, on November 3, 1839. The 1850 census has a Joseph H. and a Catherine, 33, in one house with John H. Luther, a student of 24. So this was probably John Hill Luther's father, marrying again after his first wife, Nancy, had died.",
+  "people": [
+   "h92",
+   "h93"
+  ],
+  "place": "Warren, Rhode Island",
+  "source": "James N. Arnold, Vital Record of Rhode Island, volume 6 (1894), Warren, page 29",
+  "url": "https://archive.org/details/vitalrecordofrho0006jame",
+  "licence": "Published 1894. Public domain. Scan from the Internet Archive.",
+  "regions": [
+   {
+    "label": "Joseph H. and Catherine",
+    "note": "Married by Rev. John C. Welch.",
+    "x": 0.0308,
+    "y": 0.4162,
+    "w": 0.9385,
+    "h": 0.0703
+   }
+  ],
+  "original": "[The line for this couple:] 4-24 LUTHER Joseph H., and Catherine Barton; m. by Rev. John C. Welch, Nov. 3, 1839.",
+  "english": "",
+  "unsure": "The page doesn't give anybody's age or parents, or say if either had been married before. This is a printed list made from the town's books."
  }
 ]

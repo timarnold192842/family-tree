@@ -1773,7 +1773,7 @@
    "",
    "Gallus Undeutsch",
    "1555–1619",
-   "Miller at Wallengrün. In 1583 he owned the mill with his brother Jacob. Ten years later he gave Jacob a house and farm in Pausa for his half. He died early in 1619 without a will, leaving two sons and four married daughters. He probably had another brother, Christoph, who became town judge of Borna and left Jacob 700 gulden. Christoph's name is in a Borna town book by 1567 or 1568, and by 1574 he had a house there. Ursula Undeutsch, the wife of Adam Prager of Wallengrün, was probably his sister. She had no children, and in 1623 his son Gall and son-in-law Peter Lang bought the Pragers' farm.",
+   "Miller at Wallengrün. In 1583 he owned the mill with his brother Jacob. In 1585 he bought a house and farm in Pausa, the Spitzenburg, and Jacob and Adam Prager came in from Wallengrün as his witnesses. In 1593 he gave Jacob that house and farm for his half of the mill. He died early in 1619 without a will, leaving two sons and four married daughters. He probably had another brother, Christoph, who became town judge of Borna and left Jacob 700 gulden. Christoph's name is in a Borna town book by 1567 or 1568, and by 1574 he had a house there. Ursula Undeutsch, the wife of Adam Prager of Wallengrün, was probably his sister. She had no children, and in 1623 his son Gall and son-in-law Peter Lang bought the Pragers' farm.",
    0
   ],
   [
@@ -1965,7 +1965,7 @@
    "",
    "Lorenz Nagler",
    "1554–1615",
-   "Father of Simon. He lived at Pausa, and bought a house there from his father-in-law, Caspar Seusel, in 1585. In 1592 Fabian Düntzsch bought the house next door. His son Johann became a chaplain at the court of the elector's widow. His children divided what he left in April 1615.",
+   "Father of Simon. He lived at Pausa, and bought a house there from his father-in-law, Caspar Seusel, in 1585. In 1592 Fabian Düntzsch bought the house next door. His son Johann became a chaplain at the court of the elector's widow. He gave his brother Johann 7 gulden toward the losses from a fire. He was alive in December 1614. His children divided what he left in April 1615.",
    0
   ],
   [
@@ -1973,7 +1973,7 @@
    "",
    "Anna Seusel",
    "1563–1611",
-   "Probably the mother of Simon. Lorenz Nagler married a daughter of Caspar Seusel by 1585. That page doesn't give her name, but her son Johannes does. In 1614, when he became a pastor, he wrote that his mother was Anna Seusel. Simon's mother had died by 1615.",
+   "Mother of Simon and Rebecca. Lorenz Nagler married a daughter of Caspar Seusel by 1585. That page doesn't give her name, but her son Johannes does. In November 1614, when he was ordained, he wrote that his mother was Anna Seusel. A page from that December has Lorenz's three children among Caspar Seusel's heirs, sharing one part. She had died by April 1615, and probably before December 1614. The family tree gives her dates.",
    0
   ],
   [
@@ -2029,7 +2029,7 @@
    "",
    "Hans Nagler",
    "died by about 1608",
-   "Father of Lorenz, and once mayor of Pausa. He was a tanner, by a printed list of pastors that includes his son. He left five children. Two of his sons, Johann and Georg, were pastors. His house stood in the town, and he had set its price himself, 150 gulden, while he was alive. Among the bills his children paid were cloth for the burial and beer when they divided the estate.",
+   "Father of Lorenz, and once mayor of Pausa. He was a tanner, by a printed list of pastors that includes his son. He left five children. Two of his sons, Johann and Georg, were pastors. His house stood in the town. He had set its price himself, 150 gulden, while he was alive, and his son Johann took it over. It burned to the ground in 1602, but we don't know if Hans lived to see it. He was very probably the Mayor Hans Nagler in office when Gall Undeutsch bought a house in Pausa in 1585. Among the bills his children paid were cloth for the burial and beer when they divided the estate.",
    1
   ],
   [
@@ -2044,8 +2044,8 @@
    49258,
    "",
    "Caspar Seusel",
-   "living 1588",
-   "Father of Lorenz Nagler's wife. In 1574 he was a warden of the town's common chest. In 1585 he sold his house to his son-in-law, Lorenz.",
+   "died by December 1614",
+   "Father of Lorenz Nagler's wife. In 1574 he was a warden of the town's common chest. In 1585 he sold a house to his son-in-law, Lorenz. He had died by December 1614. His heirs then were his daughters Katharina and Margaretha and the three children of Lorenz Nagler. He left a widow, but the page doesn't name her.",
    1
   ],
   [
@@ -2060,8 +2060,8 @@
    98516,
    "",
    "Hans Seusel",
-   "living 1574",
-   "Father of Caspar. He was mayor of Pausa in 1574, when he and Caspar traded fields. By July 1587 he was dead, and Caspar had paid his stepmother, Katharina, what Hans had left her.",
+   "died by 1585",
+   "Father of Caspar. He was mayor of Pausa in 1574, when he and Caspar traded fields. He was dead by Easter 1585, when the other heirs let Caspar have his house for 118 gulden. Two daughters, Catharina and Anna, are among them, and probably the children of a third. By July 1587 Caspar had paid his stepmother, Katharina, what Hans had left her.",
    1
   ]
  ],
@@ -4844,9 +4844,25 @@
    "The Colonial Records of the State of Georgia, volumes 2, 8 and 9: the Polhills",
    "https://archive.org/details/colonial-records-georgia_1970_2"
   ],
+  "ᔧ": [
+   "Pausa town book no. 003: Caspar Seusel's house, December 12, 1614",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat"
+  ],
+  "ᔨ": [
+   "Pausa town book no. 002: Mayor Hans Nagler's house and the fire of 1602",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat"
+  ],
+  "ᔩ": [
+   "Pausa town book no. 001: the heirs of Mayor Hans Seusel, Easter 1585",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat"
+  ],
+  "ᔪ": [
+   "Pausa town book no. 001: Gall Undeutsch buys a house, June 14, 1585",
+   "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat"
+  ],
   "ᔦ": [
-   "James N. Arnold, Vital Record of Rhode Island, volume 6, Warren, page 29: marriages, Luther",
-   "https://archive.org/search?query=arnold+vital+record+of+rhode+island+bristol+county"
+   "James N. Arnold, Vital Record of Rhode Island, volume 6 (1894), Warren, page 29",
+   "https://archive.org/details/vitalrecordofrho0006jame"
   ]
  },
  "REC": {
@@ -8561,7 +8577,7 @@
   ],
   "12288": [
    2,
-   "Xtᐼᑈᓣᓤᓬᓨᔊ"
+   "Xtᐼᑈᓣᓤᓬᓨᔊᔪ"
   ],
   "24576": [
    2,
@@ -9701,7 +9717,7 @@
   ],
   "12314": [
    3,
-   "ᒨᓂᓅ"
+   "ᒨᓂᓅᔧ"
   ],
   "140": [
    1,
@@ -9725,27 +9741,27 @@
   ],
   "24628": [
    3,
-   "ᓅᓆᓇᓔᓕᔈ"
+   "ᓅᓆᓇᓔᓕᔈᔧᔨ"
   ],
   "24629": [
    3,
-   "ᓇᓔ"
+   "ᓇᓔᔧᓅ"
   ],
   "49256": [
    3,
-   "ᓆᓕ"
+   "ᓆᓕᔨᔪ"
   ],
   "49258": [
    3,
-   "ᓇᓈᓔ"
+   "ᓇᓈᓔᔧᔩᔪ"
   ],
   "98516": [
    3,
-   "ᓈ"
+   "ᓈᔩ"
   ],
   "12317": [
    3,
-   "ᓅᓏ"
+   "ᓅᓏᔧ"
   ],
   "k104": [
    2,
@@ -11095,7 +11111,8 @@
   ],
   "12314": [
    1678,
-   1624
+   1624,
+   1614
   ],
   "3076": [
    "1687a",
@@ -11120,7 +11137,8 @@
    1624
   ],
   "12317": [
-   1624
+   1624,
+   1614
   ],
   "12289": [
    1596
@@ -11211,6 +11229,18 @@
   ],
   "h380": [
    "1737"
+  ],
+  "24629": [
+   1614
+  ],
+  "24628": [
+   1614
+  ],
+  "49258": [
+   1614
+  ],
+  "49256": [
+   1614
   ]
  },
  "DC": {
@@ -14894,9 +14924,9 @@
    ""
   ],
   "24629": [
-   3,
-   "In 1614 Simon's brother Johannes named his parents, Lorenz Nagler and Anna Seusel. In 1615 Johannes, Simon and their sister Rebecca divided what \"their father and late mother\" had left, which reads as one mother for all three. We've seen Johannes's statement only in a printed copy, and no page names Anna as Simon's mother.",
-   "Simon Nagler's baptism at Pausa, about 1588, naming his mother."
+   4,
+   "In December 1614 Lorenz Nagler's three children, not named, were among Caspar Seusel's heirs. In April 1615, four months later, Lorenz's heirs were exactly three, Johannes, Simon and Rebecca, and they shared what their father and late mother had left. Johannes had named his mother as Anna Seusel. No single page says it all, but together they make her the mother of all three.",
+   ""
   ],
   "24630": [
    1,
@@ -15949,7 +15979,7 @@
   ],
   "h1520": [
    3,
-   "In 1736 he asked for a town lot for \"my Younger son Nathaniel.\" In 1760 a Nathaniel said his father had been given 150 acres in Georgia, the same as this man's grant. The history of 1813 also says Thomas's grandfather was among the first settlers. In 1760 he calls himself his father's son and heir, so an older brother had probably died.",
+   "In 1736 he asked for a town lot for \"my Younger son Nathaniel.\" In 1760 a Nathaniel said his father had been given 150 acres in Georgia, the same as this man's grant. The history of 1813 also says Thomas's grandfather was among the first settlers. The younger Nathaniel called himself his father's son and heir in 1760, so an older brother had probably died.",
    "A will or church record that names father and son. We've seen the letter of 1736 and the council's minutes of 1760 only in print."
   ],
   "h1521": [

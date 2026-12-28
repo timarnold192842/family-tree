@@ -78,25 +78,6 @@
   "why": "No Lorenz among his children, and no Wolf, so he is not the father of 12312 either."
  },
  {
-  "child": "12306 Lorenz Hase, dead by 1651",
-  "parent": "not shown; an older Lorenz Hase of Pausa, dead by February 1576, left children Adam and Eva and a married daughter",
-  "role": "father",
-  "dates": "St. Matthias's day (February 24), 1576",
-  "place": "Pausa",
-  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 65 and back (scans 159 and 162)",
-  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
-  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1576-pausa-older-lorenz-hase-heirs.jpg",
-  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1576-pausa-older-lorenz-hase-heirs-crop-lorenz-hase.jpg",
-  "words": "hat Caspar Seusel geordenter vormundt der Lorenz Hasen Erben Adam undt Eva derselben vetterlich behausung ... seinem schwager dem Caspar Helmert ... verkaufft",
-  "translation": "Caspar Seusel, appointed guardian of Lorenz Hase's heirs Adam and Eva, sold their father's house to his brother-in-law Caspar Helmert",
-  "matches": [
-   "first name and surname only"
-  ],
-  "rival": "any other Hase of Pausa",
-  "grade_suggested": "unresolved",
-  "why": "A lead by name: our Lorenz could be a grandson through Adam. No page says so. Do not add."
- },
- {
   "child": "12288 Gall Undeutsch",
   "parent": "24576 Jobst Undeutsch",
   "role": "father",
@@ -146,5 +127,182 @@
   "rival": "",
   "grade_suggested": "unresolved",
   "why": "Shows a second Undeutsch family, at Pausa and Plauen. No Gall, Jacob or Christoph in it."
+ },
+ {
+  "child": "12314 Simon Nagler, and 12317 Rebecca Nagler",
+  "parent": "24629 Anna Seusel",
+  "role": "mother",
+  "dates": "December 12, 1614",
+  "place": "Pausa",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, back of folio 66, folio 67 and back (scans 129 and 130); with folios 164 to 171, April 1615, and the ordination of Johannes Nagler, 1614",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1614-pausa-caspar-seusel-heirs-nagler-children-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1614-pausa-caspar-seusel-heirs-nagler-children-1-crop-heirs.jpg",
+  "words": "Als nach absterbung Caspar Seusels seine nachgelaßene Erben, als Katharina Johan Hartmans itzigen Cantors zu Auhma, undt Lorentz Nagler seine drey kinder, das hauß so gemelter ihr vatter nach sich verließ, Hansen Keltzen als ein mit Erben seines weibes Margreta ... gelaßen",
+  "translation": "After Caspar Seusel's death his heirs, namely Katharina, wife of Johann Hartmann, now cantor at Auma, and Lorenz Nagler's three children, let Hans Keltz, a co-heir through his wife Margaretha, have the house that their father left",
+  "matches": [
+   "Lorenz Nagler, son-in-law of Caspar Seusel, 1585 and 1588",
+   "exactly three children in April 1615: Johann, Simon, Rebecca",
+   "Johann names his mother Anna Seusel"
+  ],
+  "rival": "a second wife of Lorenz as mother of the younger ones: ruled out, because all three are Seusel heirs",
+  "grade_suggested": "proven, once read again",
+  "why": "All three of Lorenz's children inherit from Caspar Seusel, so all three are his grandchildren."
+ },
+ {
+  "child": "Adam Hase, heir in 1576 and 1582 (not on our tree)",
+  "parent": "Lorenz Hase, pastor at Pelwitz, dead by 1571",
+  "role": "father",
+  "dates": "1575, 1576 and December 11, 1582",
+  "place": "Pausa",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, back of folio 15 to 16 (scan 62), folio 65 (scans 159 and 162), back of 176 and 177 (scans 388 and 389)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1582-pausa-adam-hase-son-of-pastor-lorenz.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1575-pausa-pastor-lorenz-hase-children-crop-heading.jpg",
+  "words": "Er Lorentz Hasens Pfarherr zu Pelwitzs seligenn seinem hinderlaßenen sohn Adam genandt",
+  "translation": "to Adam, son left by the late Mr. Lorenz Hase, pastor at Pelwitz",
+  "matches": [
+   "guardian Caspar Seusel in all three",
+   "sisters Margaretha and Eva"
+  ],
+  "rival": "Adam Hase the cooper, son of Paul",
+  "grade_suggested": "proven, once read again",
+  "why": "Named outright. Not an ancestor as far as shown."
+ },
+ {
+  "child": "12306 Lorenz Hase, dead by 1651",
+  "parent": "Adam Hase, town clerk of Pausa, who had children in 1613",
+  "role": "father",
+  "dates": "1611 to 1613",
+  "place": "Pausa",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folios 6 to 8 (scan 34); Nr. 002, folio 269 (scan 424)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1613-pausa-adam-hase-town-clerk.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1613-pausa-adam-hase-town-clerk-crop-clerk.jpg",
+  "words": "ihr Vetter Adam Hase Stadtschreiber ... undt seinen kindern",
+  "translation": "her kinsman Adam Hase, town clerk ... and his children",
+  "matches": [
+   "surname and town only"
+  ],
+  "rival": "any other Hase of Pausa or Unterreichenau",
+  "grade_suggested": "unresolved",
+  "why": "A lead. The clerk may be the son of Pastor Lorenz, and the name fits, but no child is named. Do not add."
+ },
+ {
+  "child": "Anna, wife of Christoph Undeutsch of Borna (not an ancestor)",
+  "parent": "Wolf Schrey the elder, councilman of Borna",
+  "role": "father",
+  "dates": "February 24, 1589",
+  "place": "Borna",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Borna Nr. 099, folios 375 to 379 (scans 383 to 387)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=6f26c6a4-c910-452f-aff2-fba47c1b23aa#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1589-borna-wolf-schrey-heirs-house-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1589-borna-wolf-schrey-heirs-house-2-crop-wives.jpg",
+  "words": "Christoff Undeutzsch und Nicol Ruling in ehlicher vormundschafft ihrer weiber Sibyllen, Annen und Barbaren ... alle Wolff Schreiens seligen ... hinderlaßene kinder und kindes kinder",
+  "translation": "Christoph Undeutsch and Nicol Rühling as husbands and guardians of their wives Sibylla, Anna and Barbara ... all children and grandchildren left by the late Wolf Schrey",
+  "matches": [
+   "wife Anna in the Schrey estate of 1580",
+   "brother-in-law of Jeremias and Agnes Schrey, 1585 and 1589"
+  ],
+  "rival": "",
+  "grade_suggested": "proven, once read again",
+  "why": "Three husbands and three wives in the same order. The deed also gives a share to 'Christoff Undeutzschens haußfrau'."
+ },
+ {
+  "child": "24577 \"Ursula Nottling\" of the online tree",
+  "parent": "a Prager of Pausa, perhaps",
+  "role": "father",
+  "dates": "Friday after Martinmas, 1574",
+  "place": "Pausa",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, back of folio 11 and folio 12 (scan 54)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1574-pausa-ursula-noeltel-sister-of-zacharias-prager.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1574-pausa-ursula-noeltel-sister-of-zacharias-prager-crop-heading.jpg",
+  "words": "seiner schwester Ursula Noltlin wittben",
+  "translation": "his sister Ursula Nöltel, widow",
+  "matches": [
+   "first name and surname only"
+  ],
+  "rival": "",
+  "grade_suggested": "unresolved",
+  "why": "A real Ursula Nöltel lived at Pausa in 1574, a widow, born Prager. Nothing ties her to an Undeutsch. It may explain where the online tree got the name."
+ },
+ {
+  "child": "49258 Caspar Seusel",
+  "parent": "98516 Hans Seusel, mayor of Pausa",
+  "role": "father",
+  "dates": "Easter Tuesday 1585 and March 2, 1586",
+  "place": "Pausa",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folios 254b and 255 (scans 597 and 598)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1585-pausa-mayor-hans-seusel-heirs-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1585-pausa-mayor-hans-seusel-heirs-1-crop-heirs.jpg",
+  "words": "Nach deme Hans Seußel Burgermeister ... abgeschied[en], als haben ... seine gelaßenen Erben, mit Nahmen Hans Geyer, Paul Roth undt Caspar Helmert in Elicher vormundschafft ihrer weiber Catharina, Anna undt Margretta, undt Adam Haaß Organist ... weil Caspar Seußel kauffer auch ein mit Erbe ist",
+  "translation": "Since Mayor Hans Seusel has died, his heirs, namely Hans Geyer, Paul Roth and Caspar Helmert for their wives Catharina, Anna and Margaretha, and Adam Hase, organist ... since Caspar Seusel, the buyer, is also a co-heir",
+  "matches": [
+   "same mayor and son as in 1574 and 1587"
+  ],
+  "rival": "",
+  "grade_suggested": "proven (already), one more page",
+  "why": "Gives the whole family: Caspar, Catharina, Anna and a dead daughter who was the wife of Pastor Lorenz Hase. The mayor was dead by Easter 1585."
+ },
+ {
+  "child": "Lorenz Hase of Pausa, living 1584 (not on our tree), and his brother Franz",
+  "parent": "Peter Hase of Pausa, dead by 1586",
+  "role": "father",
+  "dates": "June 29, 1584; April 1586; 1589",
+  "place": "Pausa",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 218b (scan 516), folio 258b (scan 607), folio 318 (scan 723)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1584-pausa-lorenz-hase-sells-to-brother-franz.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1584-pausa-lorenz-hase-sells-to-brother-franz-crop-lorenz.jpg",
+  "words": "Lorentz Haaß ... seinem brudern Frantz Haasen; and in 1586: Peter Hasen seligen nachgelaßene witfraw undt derselben Kinder, auch Frantz Haas vor sich",
+  "translation": "Lorenz Hase ... to his brother Franz Hase; and in 1586: the late Peter Hase's widow and her children, and Franz Hase for himself",
+  "matches": [
+   "Franz in both",
+   "Georg Schneider, husband of Peter's daughter Catharina, calls Franz his brother-in-law"
+  ],
+  "rival": "an unnamed other father of Franz and Lorenz",
+  "grade_suggested": "probable",
+  "why": "Lorenz speaks of land from father and mother, but Peter's widow was living in 1588, so she must have been a second wife."
+ },
+ {
+  "child": "49261 Gertraud, second wife of Thomas Hartmann the elder",
+  "parent": "Paul Neuper of Kleinwolfersdorf",
+  "role": "father",
+  "dates": "November 17, 1592",
+  "place": "Pausa",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 381 (scan 852, right page)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1592-pausa-thomas-hartmann-wives-2.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1592-pausa-thomas-hartmann-wives-2-crop-neuper.jpg",
+  "words": "sich mit Gertraud Paul Neupers tochter zu Klein Wolffersdorff wieder umb vorehelicht, auch in dieser stehender Ander ehe Kinder mit ihr erzeugt",
+  "translation": "married again, to Gertraud, daughter of Paul Neuper at Kleinwolfersdorf, and has had children with her in this second marriage",
+  "matches": [
+   "Thomas Hartmann the elder, citizen of Pausa"
+  ],
+  "rival": "",
+  "grade_suggested": "proven, once read again",
+  "why": "Named outright. But the Hartmanns hang on 12315 to 24630, which is still tree only, so keep them off the tree for now."
+ },
+ {
+  "child": "49256 Hans Nagler, mayor of Pausa",
+  "parent": "Hans Nagler the elder, \"outside the gate\", dead by 1592",
+  "role": "father",
+  "dates": "November 17, 1592",
+  "place": "Pausa",
+  "source": "Sächsisches Staatsarchiv, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folios 380 and 380b (scans 850 and 852)",
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "image": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1592-pausa-thomas-hartmann-wives-1.jpg",
+  "crop": "/Users/tarnold/code/family-tree/research/runs/2026-12-28-overnight/saxony/1592-pausa-thomas-hartmann-wives-1-crop-nagler.jpg",
+  "words": "Hansen Naglers des Eltern gewesene tochter vor dem thor ... in der Weida neben Burgermeister Hansen Naglern ... neben Hansen Naglern Burgermeist[er] undt Ern Jobst Naglern pfarhern zu Ebersgrün gelegen",
+  "translation": "former daughter of Hans Nagler the elder outside the gate ... in the Weida beside Mayor Hans Nagler ... lying beside Hans Nagler, mayor, and Jobst Nagler, pastor at Ebersgrün",
+  "matches": [
+   "surname and town",
+   "neighboring plots, as heirs often had"
+  ],
+  "rival": "any other Nagler of Pausa",
+  "grade_suggested": "possible",
+  "why": "The page does not say the mayor was his son. A lead for one more generation."
  }
 ]

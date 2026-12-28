@@ -109,6 +109,15 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 
 **December 26, evening:** the page images were still down. The archive's catalogue and search services are open to automated use, so a helper can do this job once the images are back. Exact volumes for all 14 people are in `research/runs/2026-12-26-deeper-lines/sweden/notes.md`. Rudskoga has one birth book for 1768 to 1850.
 
+## New on December 28, 2026: read this first
+
+The ten best pages from the overnight run, with links, are in `research/runs/2026-12-28-overnight/needs-tim.md`. More, line by line, are at the end of each helper's `notes.md` in that folder. In short:
+
+- **Archion, before the pass ends on January 22, 2027:** Briesen (Florentine Zoellman, 1859), Gollub (Michael Zoellmann, 1826; Susanna Maschke, 1828; their marriage, 1851), Vandsburg (Kleinert and Schauer), and Pausa: the marriage of Lorenz Hase and Maria Düntzsch, before 1618 (12306, 12307).
+- **Dresden, on paper only:** the tax registers of 1583, 10040 nos. 0751/01 and 0752/01, for Gall Undeutsch's father.
+- **Kelly's side:** William Crow and James Crow, estates, Habersham and Rabun counties, Georgia, 1830 to 1850 (k202). Yarbrough and Yarborough estates, Abbeville and Fairfield, South Carolina (k204).
+- **Elizabeth's side:** the Polhill family record in Stafford (1943), and Joseph H. Luther's death record at Warren, about 1850 to 1860.
+
 ## Priority 1E: the German lines (Arnold and Undeutsch)
 
 **How it was done, so it can be repeated.** Find the parish on Matricula or Archion first. Look for a volume marked Registerbuch, or images marked Reg, before turning pages: these are old name indexes. Then open the page the index gives. Fulda cathedral parish also has family books (Familienbuch) that put three generations on one page.
@@ -178,6 +187,8 @@ Tim has to open these. Matricula bars AI agents, and so does digitalisate-he.arc
 
 **The one thing to know.** Wallengrün and Thierbach belonged to the lordship of Mühltroff, not to the district of Pausa. Records of the two are in different places.
 
+**December 28:** every early court book online that fits Gall's place and years has now been read: Mühltroff 058 to 063, Pausa 001 to 003, Borna 096, 097, 099 and 101. None names his father. What's left is the 1583 tax register, the slander case of 1612 (Chemnitz, 30722 no. 081) and the church books.
+
 **Printed, on paper or as a paid PDF. Best first:**
 
 1. **Max Frotscher and Fritz Karff, Die Türkensteuerlisten der Stadt Mühltroff 1531/42**, Familie und Volk, 1955, issue 2, pages 55 to 59. Is there an Undeutsch in 1531/32? This covers the town. Check whether the villages are in it.
@@ -216,6 +227,8 @@ The Luthers of Warren, Rhode Island, descend from **Rev. Samuel Luther (1636–1
 
 **December 26:** the claim was in print by 1872, but nobody gives the steps. No birth or marriage turned up in Arnold's printed Vital Record for Bristol County. Leslie Luther's book has an entry, no. 1033, for Joseph Hill Luther of Warren. Borrow it and read that first.
 
+**December 28:** the 1850 census has Joseph H. Luther, 51, undertaker, at Warren, with John H., 24, a student. He was probably dead by June 1860, when his children were in Nathan Munro's house. His death record should name his parents. A Joseph H. Luther married Catherine Barton at Warren in 1839, so Nancy had probably died by then.
+
 **Do this:**
 1. Find Joseph Hill Luther and Nancy Marvell in Warren, Rhode Island: town birth, marriage and death records, and the 1820 to 1850 censuses. Who were his parents?
 2. The standard source is Leslie L. Luther, *The Luther Family in America* (1976). It is on the Internet Archive but borrow-only. If you can reach it, look up Joseph Hill Luther and report the page.
@@ -231,6 +244,8 @@ The Luthers of Warren, Rhode Island, descend from **Rev. Samuel Luther (1636–1
 - One hypothesis worth testing, which is ours and not in any tree: Thomas Polhill II married **Thirza E. Lawton** on June 18, 1806, and Thirza died in 1811; he married Judith Rebecca Jaudon afterwards. A daughter born in 1809 and named Sarah **Thirza** would fit the first marriage exactly. Find the record that settles it.
 
 The Jaudons and Roberts of French Santee were Huguenots; Robertville is named for the Huguenot minister Pierre Robert. If this line holds, there is a second independent Huguenot descent in these children, which is worth a paragraph of its own.
+
+**December 28:** "Came over with Oglethorpe in 1733" is wrong. The 150 acres were granted in 1733, and Nathaniel sailed in 1735. The line from Rev. Thomas back to him is now on the tree as probable. The weak step is Thomas, Thirza's husband, to the preacher: a genealogy of 1931, page 153, no source. General Leroy Augustus Stafford (1943, borrow only) prints a Polhill family record that may settle it.
 
 **Do this:** South Carolina and Georgia probate and land records for Benjamin Anderson Jaudon; Black Swamp Baptist Church records; the 1850 and 1860 censuses for the Jaudon household; a marriage record for Benjamin and Sarah Thirza; and anything naming Sarah Thirza's father.
 

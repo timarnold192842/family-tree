@@ -12977,24 +12977,127 @@
   "covers": []
  },
  {
-  "key": "ᔦ",
-  "name": "James N. Arnold, Vital Record of Rhode Island, volume 6, Warren, page 29: marriages, Luther",
+  "key": "ᔧ",
+  "name": "Pausa town book no. 003: Caspar Seusel's house, December 12, 1614",
   "kind": "source",
-  "publisher": "Internet Archive",
-  "date": "1839",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 003, folios 66 to 68",
+  "date": "December 12, 1614",
   "viewed": "December 28, 2026",
   "doc": "",
   "file": "",
   "card": true,
   "facts": [
-   "Joseph H. Luther and Catherine Barton were married at Warren on November 3, 1839.",
-   "Printed in 1894 from the town records."
+   "This is the receipt. The house had been divided earlier; the page doesn't say when.",
+   "Caspar Seusel's heirs let Hans Keltz, who was an heir through his wife, Margaretha, have the house for 260 gulden.",
+   "His widow got 170 gulden. She isn't named.",
+   "Three heirs got 30 gulden each: Katharina, whose husband, Johann Hartmann, was cantor at Auma; Margaretha; and Lorenz Nagler's three children together.",
+   "The three children also got the front part of a barn, as far as a mark cut in a beam.",
+   "Read twice, the second time by a reader who wasn't told what we hoped for.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
   ],
+  "people": [
+   "24629",
+   "49258",
+   "24628",
+   "12314",
+   "12317"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=5afc8ef9-61ad-443e-80ea-872c8f5c9362#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔨ",
+  "name": "Pausa town book no. 002: Mayor Hans Nagler's house and the fire of 1602",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 002, folios 157 to 159",
+  "date": "about 1608",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "The house burned to the ground in 1602, along with others.",
+   "Hans Nagler's debts came to 80 gulden and 18 groschen. After that, 69 gulden were left for five heirs.",
+   "Georg Nagler, pastor at Grumbach, gave his share, 13 gulden, 17 groschen and 4 pennies, to his brother Johann toward the losses from the fire.",
+   "The other three left Johann part of their shares for the same reason: Lorenz Nagler 7 gulden, Barthel Frantz 9 and Hans Liebolt 5.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "49256",
+   "24628"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=3a14c52d-4b32-45d5-a0bf-b95ae2a2739c#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔩ",
+  "name": "Pausa town book no. 001: the heirs of Mayor Hans Seusel, Easter 1585",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folios 254 and 255",
+  "date": "1585 and 1586",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Mayor Hans Seusel had died. His heirs sold his house to Caspar Seusel, their brother-in-law and kinsman, for 118 gulden.",
+   "They were Hans Geyer, Paul Roth and Caspar Helmert, for their wives, Catharina, Anna and Margaretha, and Adam Hase, an organist, for himself and his unmarried sister, Eva.",
+   "After the debts, the rest was split four ways, and one share was Caspar's own. Caspar Helmert and the two Hases took one share together, so his wife and the Hases were probably the children of a daughter who had died.",
+   "Read once by a helper. We checked the names on the page.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "98516",
+   "49258"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔪ",
+  "name": "Pausa town book no. 001: Gall Undeutsch buys a house, June 14, 1585",
+  "kind": "source",
+  "publisher": "Saxon State Archive, Dresden, 12613 Gerichtsbücher, GB AG Pausa Nr. 001, folio 233",
+  "date": "June 14, 1585",
+  "viewed": "December 28, 2026",
+  "doc": "",
+  "file": "",
+  "card": true,
+  "facts": [
+   "Gall Undeutsch bought the Spitzenburg, a house at Pausa with a yard, fields and meadows, from Georg Nolckel for 302 gulden, in three payments.",
+   "His witnesses were Matthes F...ter, who is also called mayor, and Adam Prager and Jacob Undeutsch, \"both of Wallengrün.\" The mayor in office was Hans Nagler, and a Caspar Seuss sat on the council.",
+   "The page doesn't say how they were related to him.",
+   "Read once by a helper. We checked the witnesses on the page.",
+   "The archive doesn't allow its pages to be shown without permission. The link opens the book."
+  ],
+  "people": [
+   "12288",
+   "49256",
+   "49258"
+  ],
+  "url": "https://www.archiv.sachsen.de/archiv/bestand.jsp?guid=7e558242-b956-4e45-96f5-e41dc4649065#digitalisat",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᔦ",
+  "name": "James N. Arnold, Vital Record of Rhode Island, volume 6 (1894), Warren, page 29",
+  "kind": "record",
+  "publisher": "Internet Archive",
+  "date": "1839",
+  "viewed": "December 28, 2026",
+  "doc": "1839-11-03-marriage-warren-luther-barton",
+  "file": "",
+  "card": false,
+  "facts": [],
   "people": [
    "h92",
    "h93"
   ],
-  "url": "https://archive.org/search?query=arnold+vital+record+of+rhode+island+bristol+county",
+  "url": "https://archive.org/details/vitalrecordofrho0006jame",
   "note": "",
   "covers": []
  }

@@ -40,3 +40,8 @@
 - 02:10 Fetched page 153 of Our Family Circle (1931) for study only (git-ignored). It says Thomas Polhill II was the son of Rev. Thomas and Rachel Patton. No source cited, so possible.
 - 02:12 Claims-5: 14 flagged. The worst was mine: "gñten" means "said," not "good." Claims-6: 28 flagged of about 230. All fixed (apply22, apply24). h47 stays probable: one census household doesn't make a proof under our rules.
 - 02:13 Q10: the tax lists fit a birth about 1722 for John James Trabue better than before 1714. Not settled. The 1904 Dudley letter doesn't name a Bagby, so none of the three claimed couples goes on the tree.
+- 02:24 Test clean (258). Committed 1db8321. Sent a helper to the Library of Congress newspapers (newspapers/), Tim's and Kelly's sides only.
+- 02:27 Seusel page (Dec 12, 1614) read by me and by an unprimed reader: agrees. 24629 Anna Seusel goes to proven as mother of Simon and Rebecca Nagler. Story 1614 drafted (apply25), waiting for the Saxony helper's last pages.
+- 02:32 **Lead, Kelly's side:** 1880, Griggs Township, Van Buren County, Arkansas: John F. Countryman, 43, born Georgia, wife Allis, 24, and his mother Mary P., 75, born S.C. (found by the soundex helper; I read the page and the cards). He may be k100, who vanished before 1870 while Margaret was still marked married in 1880. Four years too young. The helper is now looking for a rival John F.
+- 02:52 Saxony helper finished. **No father for Gall in any early court book that is online.** Mayor Hans Seusel was dead by Easter 1585. apply25 run and built: Anna Seusel proven, story 1614. Seventh claim check and test running.
+- 03:01 Claims-7: 16 flagged of about 135; all fixed (apply26). The proof for Anna Seusel holds, as several pages together. Test running, then commit.
