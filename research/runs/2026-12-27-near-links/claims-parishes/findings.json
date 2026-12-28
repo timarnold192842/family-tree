@@ -1,0 +1,1394 @@
+[
+ {
+  "parish": "amneharad",
+  "person": "k5",
+  "kind": "wrong",
+  "action": "remove line",
+  "now": {
+   "id": "k5",
+   "what": "member",
+   "date": "1934-04",
+   "sure": "proven",
+   "source": "κ",
+   "note": "Her birth was written into the book here and crossed out, because she was born in Nysund."
+  },
+  "source_says": "No. 25 is crossed out. The columns headed 'counted in the parish' hold dashes, where the living children around her have a 1. The note says she was born in Nysund and that word went there. So this page says she was not counted here.",
+  "source": "capture/records/1934-04-05-birth-britta-amneharad.jpg",
+  "change": {},
+  "why": "The Nysund line already covers her."
+ },
+ {
+  "parish": "husby",
+  "person": "k4",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "k4",
+   "what": "baptized",
+   "date": "1933-09",
+   "sure": "proven",
+   "source": "θ",
+   "note": "Born on September 18, by the birth book extract."
+  },
+  "source_says": "The extract gives his birth, September 18, and counts him in the parish (a 1 in that column). It has no baptism date, and no column on this page shows one.",
+  "source": "capture/records/1933-09-18-birth-stig-husby.jpg",
+  "change": {
+   "what": "member",
+   "date": "1933-09-18",
+   "note": "Stig's birth was written into the birth and baptism book here, and he was counted in the parish. The page gives no baptism date."
+  },
+  "why": "Keep it proven for being in this parish. It is the parish office's own yearly copy, which we have read."
+ },
+ {
+  "parish": "husby",
+  "person": "k8",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "k8",
+   "what": "had a child baptized",
+   "date": "1933-09",
+   "sure": "proven",
+   "source": "θ"
+  },
+  "source_says": "The extract gives his birth, September 18, and counts him in the parish (a 1 in that column). It has no baptism date, and no column on this page shows one.",
+  "source": "capture/records/1933-09-18-birth-stig-husby.jpg",
+  "change": {
+   "what": "member",
+   "date": "1933-09-18",
+   "note": "Stig's birth was written into the birth and baptism book here, and he was counted in the parish. The page gives no baptism date."
+  },
+  "why": "Keep it proven for being in this parish. It is the parish office's own yearly copy, which we have read."
+ },
+ {
+  "parish": "husby",
+  "person": "k9",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "k9",
+   "what": "had a child baptized",
+   "date": "1933-09",
+   "sure": "proven",
+   "source": "θ"
+  },
+  "source_says": "The extract gives his birth, September 18, and counts him in the parish (a 1 in that column). It has no baptism date, and no column on this page shows one.",
+  "source": "capture/records/1933-09-18-birth-stig-husby.jpg",
+  "change": {
+   "what": "member",
+   "date": "1933-09-18",
+   "note": "Stig's birth was written into the birth and baptism book here, and he was counted in the parish. The page gives no baptism date."
+  },
+  "why": "Keep it proven for being in this parish. It is the parish office's own yearly copy, which we have read."
+ },
+ {
+  "parish": "immanuel-bay-city",
+  "person": "11",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "11",
+   "what": "member",
+   "date": "1972-05",
+   "sure": "proven",
+   "source": "ᒜ",
+   "note": "From her obituary. She was also in its Ladies Aid."
+  },
+  "source_says": "The obituary says she was a member of Immanuel Lutheran Church and the Immanuel Ladies Aid.",
+  "source": "capture/records/1972-05-09-obituary-mabel-arndt.jpg",
+  "change": {
+   "sure": "probable"
+  },
+  "why": "An obituary is probable at best. The fact itself is right."
+ },
+ {
+  "parish": "rising-fawn-methodist",
+  "person": "k27",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "k27",
+   "what": "member",
+   "date": "1988-11",
+   "sure": "proven",
+   "source": "ᒠ",
+   "note": "From her obituary."
+  },
+  "source_says": "The obituary says \"she was a member of Rising Fawn Methodist Church.\"",
+  "source": "capture/records/1988-11-28-obituary-callie-powell.jpg",
+  "change": {
+   "sure": "probable"
+  },
+  "why": "An obituary is probable at best. The fact itself is right."
+ },
+ {
+  "parish": "deutschkreutz",
+  "person": "26",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "26",
+   "what": "member",
+   "date": "1903-09-17",
+   "sure": "proven",
+   "source": "ᐟ",
+   "note": "His death record says he was Roman Catholic and was born and lived here."
+  },
+  "source_says": "A town death record. It says Roman Catholic, and born and living in Németkeresztúr. It names no church.",
+  "source": "capture/records/1903-09-17-death-stefan-boehm.jpg",
+  "change": {
+   "sure": "probable",
+   "note": "His town death record says he was Roman Catholic and was born and lived here. It does not name the church."
+  },
+  "why": "His 1895 line, from the baptism book, stays proven."
+ },
+ {
+  "parish": "champaign-presbyterian",
+  "person": "h26",
+  "kind": "too sure",
+  "action": "remove line",
+  "now": {
+   "id": "h26",
+   "what": "married",
+   "date": "1897-09-29",
+   "sure": "proven",
+   "source": "ᑷ",
+   "note": "The minister was Presbyterian. That does not show he was.",
+   "faith": ""
+  },
+  "source_says": "Charles N. Wilder, \"a Presbyterian clergyman\", certifies that he married them at Champaign. No church is named or implied.",
+  "source": "capture/records/1897-09-29-marriage-stipes-keelor.jpg",
+  "change": {},
+  "why": "The wedding is proven, but this is not a parish. Drop both lines and the parish entry. The minister is already in Daisy's note. If it must stay: sure \"possible\", faith \"\"."
+ },
+ {
+  "parish": "champaign-presbyterian",
+  "person": "h27",
+  "kind": "too sure",
+  "action": "remove line",
+  "now": {
+   "id": "h27",
+   "what": "married",
+   "date": "1897-09-29",
+   "sure": "proven",
+   "source": "ᑷ",
+   "note": "The minister was Presbyterian. That does not show she was.",
+   "faith": ""
+  },
+  "source_says": "Charles N. Wilder, \"a Presbyterian clergyman\", certifies that he married them at Champaign. No church is named or implied.",
+  "source": "capture/records/1897-09-29-marriage-stipes-keelor.jpg",
+  "change": {},
+  "why": "The wedding is proven, but this is not a parish. Drop both lines and the parish entry. The minister is already in Daisy's note. If it must stay: sure \"possible\", faith \"\"."
+ },
+ {
+  "parish": "live-oak-brown",
+  "person": "h10",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "h10",
+   "what": "member",
+   "date": "1917-06-05",
+   "sure": "proven",
+   "source": "ჶ",
+   "note": "He was its minister, by his draft card."
+  },
+  "source_says": "The card says: Minister, employed by Live Oak Church, Brown County. It does not say what kind of church.",
+  "source": "capture/records/1917-06-05-draft-card-harley-smith.jpg",
+  "change": {
+   "faith": "",
+   "note": "He was its minister, by his draft card. The card does not say what kind of church it was."
+  },
+  "why": "Proven is right for the church. Baptist still reaches him through Porto Alegre."
+ },
+ {
+  "parish": "fulda-dom",
+  "person": "461",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "461",
+   "what": "family book",
+   "date": "1829-02",
+   "sure": "proven",
+   "source": "ᒉ",
+   "note": "The date is when she died, from the family book."
+  },
+  "source_says": "The note above her name reads February 24 or 27, and the year could be 1829 or 1822. Our own record says so.",
+  "source": "capture/records/1854-family-book-ulmicher-fulda.jpg",
+  "change": {
+   "date": "",
+   "note": "The family book says she died in February. The year is hard to read: 1829 or 1822."
+  }
+ },
+ {
+  "parish": "fulda-dom",
+  "person": "56",
+  "kind": "more in the source",
+  "action": "change",
+  "now": {
+   "id": "56",
+   "what": "buried from",
+   "date": "1884-03",
+   "sure": "proven",
+   "source": "е",
+   "note": "He died on March 5. The entry is in the parish death book."
+  },
+  "source_says": "The line is right, but the page gives the burial day in its own column: 1884-03-08.",
+  "source": "capture/sources/1884-03-05-death-adolph-fischer-fulda.jpg",
+  "change": {
+   "date": "1884-03-08",
+   "note": "He died on March 5 and was buried on the 8th."
+  }
+ },
+ {
+  "parish": "fulda-dom",
+  "person": "57",
+  "kind": "more in the source",
+  "action": "change",
+  "now": {
+   "id": "57",
+   "what": "buried from",
+   "date": "1883-12",
+   "sure": "proven",
+   "source": "д",
+   "note": "She died on December 18. The entry is in the parish death book."
+  },
+  "source_says": "The line is right, but the page gives the burial day in its own column: 1883-12-21.",
+  "source": "capture/sources/1883-12-18-death-maria-anna-reiz-fischer-fulda.jpg",
+  "change": {
+   "date": "1883-12-21",
+   "note": "She died on December 18 and was buried on the 21st."
+  }
+ },
+ {
+  "parish": "fulda-dom",
+  "person": "112",
+  "kind": "more in the source",
+  "action": "change",
+  "now": {
+   "id": "112",
+   "what": "buried from",
+   "date": "1851-04",
+   "sure": "proven",
+   "source": "и",
+   "note": "He died on April 10. The entry is in the parish death book."
+  },
+  "source_says": "The line is right, but the page gives the burial day in its own column: 1851-04-13.",
+  "source": "capture/sources/1851-04-10-death-franz-wilhelm-fischer-fulda.jpg",
+  "change": {
+   "date": "1851-04-13",
+   "note": "He died on April 10 and was buried on the 13th."
+  }
+ },
+ {
+  "parish": "bornheim",
+  "person": "124",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "124",
+   "what": "married",
+   "date": "1850-06-04",
+   "sure": "probable",
+   "source": "Q",
+   "note": "His death record of 1875 gives the wedding day and says it was in Bornheim. It does not name the church."
+  },
+  "source_says": "Johann's death record says 'getraut dahier', married here, on June 4, 1850. It names no church and gives nobody's religion.",
+  "source": "capture/sources/1875-03-05-death-johann-friedrich-krebs-bornheim.jpg",
+  "change": {
+   "sure": "possible",
+   "faith": "",
+   "note": "Johann's death record of 1875 says they married in Bornheim on this day. It names no church and no religion."
+  },
+  "why": "Same case as 126 and 127. Only their son Hermann (62) is recorded as Protestant, and the plan says not to carry faith from family."
+ },
+ {
+  "parish": "bornheim",
+  "person": "125",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "125",
+   "what": "married",
+   "date": "1850-06-04",
+   "sure": "probable",
+   "source": "Q",
+   "note": "Johann's death record of 1875 gives the wedding day and says it was in Bornheim. It does not name the church."
+  },
+  "source_says": "Johann's death record says 'getraut dahier', married here, on June 4, 1850. It names no church and gives nobody's religion.",
+  "source": "capture/sources/1875-03-05-death-johann-friedrich-krebs-bornheim.jpg",
+  "change": {
+   "sure": "possible",
+   "faith": "",
+   "note": "Johann's death record of 1875 says they married in Bornheim on this day. It names no church and no religion."
+  },
+  "why": "Same case as 126 and 127. Only their son Hermann (62) is recorded as Protestant, and the plan says not to carry faith from family."
+ },
+ {
+  "parish": "heppenheim",
+  "person": "126",
+  "kind": "unsupported",
+  "action": "remove line",
+  "now": {
+   "id": "126",
+   "what": "married",
+   "date": "1835-09-28",
+   "sure": "possible",
+   "source": "ᐾ",
+   "note": "The printed family book has the wedding at Heppenheim. It does not say which church, so this gives him no faith.",
+   "faith": ""
+  },
+  "source_says": "We have only seen the free index and a list of corrections: Philipp Ferdinand Köhler, married at Heppenheim, September 28, 1835. No church. The tree cites Lutheran books for his family.",
+  "source": "capture/sources/sources.json, card ᐾ; research/runs/2026-12-26-deeper-lines/hesse/finds.json",
+  "change": {},
+  "why": "It pins them on a Catholic church nothing puts them in. If kept, change the note: we saw the index, not the family book."
+ },
+ {
+  "parish": "heppenheim",
+  "person": "127",
+  "kind": "unsupported",
+  "action": "remove line",
+  "now": {
+   "id": "127",
+   "what": "married",
+   "date": "1835-09-28",
+   "sure": "possible",
+   "source": "ᐾ",
+   "note": "The printed family book has the wedding at Heppenheim. It does not say which church, so this gives her no faith.",
+   "faith": ""
+  },
+  "source_says": "We have only seen the free index and a list of corrections: Philipp Ferdinand Köhler, married at Heppenheim, September 28, 1835. No church. The tree cites Lutheran books for his family.",
+  "source": "capture/sources/sources.json, card ᐾ; research/runs/2026-12-26-deeper-lines/hesse/finds.json",
+  "change": {},
+  "why": "It pins them on a Catholic church nothing puts them in. If kept, change the note: we saw the index, not the family book."
+ },
+ {
+  "parish": "teltow",
+  "person": "48",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "48",
+   "what": "member",
+   "date": "1883-07-17",
+   "sure": "possible",
+   "source": "c",
+   "note": "His death record says he was Protestant and lived in Teltow. It does not name a church."
+  },
+  "source_says": "\"evangelischer Religion\", living in Teltow. No church and no union.",
+  "source": "capture/originals/1883-07-17-death-friedrich-undeutsch-berlin-2243.jpg",
+  "change": {
+   "faith": "evangelical"
+  },
+  "why": "The plan keeps \"evangelical\" for exactly this word. \"United\" is worked out from Prussian history."
+ },
+ {
+  "parish": "erfurt",
+  "person": "24",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "24",
+   "what": "member",
+   "date": "1900-01-15",
+   "sure": "possible",
+   "source": "e",
+   "note": "His son's birth record says he was Protestant. It does not name a church."
+  },
+  "source_says": "\"evangelischer Religion\". No church and no union.",
+  "source": "capture/originals/1900-01-15-birth-wilhelm-undeutsch-erfurt-108.jpg",
+  "change": {
+   "faith": "evangelical"
+  },
+  "why": "As for Teltow."
+ },
+ {
+  "parish": "erfurt",
+  "person": "25",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "25",
+   "what": "member",
+   "date": "1900-01-15",
+   "sure": "possible",
+   "source": "e",
+   "note": "Her son's birth record says she was Protestant. It does not name a church."
+  },
+  "source_says": "\"evangelischer Religion\". No church and no union.",
+  "source": "capture/originals/1900-01-15-birth-wilhelm-undeutsch-erfurt-108.jpg",
+  "change": {
+   "faith": "evangelical"
+  },
+  "why": "As for Teltow."
+ },
+ {
+  "parish": "erfurt",
+  "person": "",
+  "kind": "too sure",
+  "action": "change parish",
+  "now": {
+   "faith": "united"
+  },
+  "source_says": "The record says only \"evangelisch\", and the entry itself says the parish is not known.",
+  "source": "capture/originals/1900-01-15-birth-wilhelm-undeutsch-erfurt-108.jpg",
+  "change": {
+   "faith": "evangelical"
+  }
+ },
+ {
+  "parish": "lanczyn",
+  "person": "h24",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h24",
+   "what": "family book",
+   "date": "1872-11-20",
+   "sure": "probable",
+   "source": "ᑿ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᑿ",
+  "change": {
+   "faith": ""
+  },
+  "why": "If the title page says which church books it uses, faith can come back."
+ },
+ {
+  "parish": "lanczyn",
+  "person": "h48",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h48",
+   "what": "family book",
+   "date": "1846",
+   "sure": "probable",
+   "source": "ᑿ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᑿ",
+  "change": {
+   "faith": ""
+  },
+  "why": "If the title page says which church books it uses, faith can come back."
+ },
+ {
+  "parish": "lanczyn",
+  "person": "h49",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h49",
+   "what": "family book",
+   "date": "1851-10-01",
+   "sure": "probable",
+   "source": "ᑿ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᑿ",
+  "change": {
+   "faith": ""
+  },
+  "why": "If the title page says which church books it uses, faith can come back."
+ },
+ {
+  "parish": "lanczyn",
+  "person": "h96",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h96",
+   "what": "family book",
+   "date": "1813-09-12",
+   "sure": "probable",
+   "source": "ᑿ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᑿ",
+  "change": {
+   "faith": ""
+  },
+  "why": "If the title page says which church books it uses, faith can come back."
+ },
+ {
+  "parish": "lanczyn",
+  "person": "h97",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h97",
+   "what": "family book",
+   "date": "1818",
+   "sure": "probable",
+   "source": "ᑿ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᑿ",
+  "change": {
+   "faith": ""
+  },
+  "why": "If the title page says which church books it uses, faith can come back."
+ },
+ {
+  "parish": "lanczyn",
+  "person": "h192",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h192",
+   "what": "family book",
+   "date": "1775-04-22",
+   "sure": "probable",
+   "source": "ᑿ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᑿ",
+  "change": {
+   "faith": ""
+  },
+  "why": "If the title page says which church books it uses, faith can come back."
+ },
+ {
+  "parish": "lanczyn",
+  "person": "h193",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h193",
+   "what": "family book",
+   "date": "1778",
+   "sure": "probable",
+   "source": "ᑿ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᑿ",
+  "change": {
+   "faith": ""
+  },
+  "why": "If the title page says which church books it uses, faith can come back."
+ },
+ {
+  "parish": "stanislau",
+  "person": "h24",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h24",
+   "what": "family book",
+   "date": "1872-11-20",
+   "sure": "probable",
+   "source": "ᒀ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᒀ",
+  "change": {
+   "faith": ""
+  }
+ },
+ {
+  "parish": "stanislau",
+  "person": "h48",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h48",
+   "what": "family book",
+   "date": "",
+   "sure": "probable",
+   "source": "ᒀ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᒀ",
+  "change": {
+   "faith": ""
+  }
+ },
+ {
+  "parish": "stanislau",
+  "person": "h49",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h49",
+   "what": "family book",
+   "date": "",
+   "sure": "probable",
+   "source": "ᒀ",
+   "note": "From the index to a printed family book. We take the people on one page to be one family."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᒀ",
+  "change": {
+   "faith": ""
+  }
+ },
+ {
+  "parish": "stanislau",
+  "person": "h385",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h385",
+   "what": "family book",
+   "date": "1750",
+   "sure": "possible",
+   "source": "ᒀ",
+   "note": "She is there as the wife of a Werschler. She may not be ours."
+  },
+  "source_says": "The index gives names, dates and page numbers. Nothing we hold from it gives a religion or a church.",
+  "source": "capture/sources/sources.json, card ᒀ",
+  "change": {
+   "faith": ""
+  }
+ },
+ {
+  "parish": "weisenheim",
+  "person": "h192",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "h192",
+   "what": "baptized",
+   "date": "1775-04-22",
+   "sure": "possible",
+   "source": "ᑪ",
+   "note": "From a descendant's page. We have not seen the church book."
+  },
+  "source_says": "The descendant's page says born on April 22, 1775, at Weisenheim. It gives no baptism, church or religion.",
+  "source": "capture/sources/sources.json, card ᑪ",
+  "change": {
+   "date": "1775",
+   "faith": "",
+   "note": "A descendant's page says he was born here on April 22. We have not seen the church book."
+  }
+ },
+ {
+  "parish": "weisenheim",
+  "person": "h384",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "h384",
+   "what": "had a child baptized",
+   "date": "1775-04-22",
+   "sure": "possible",
+   "source": "ᑪ",
+   "note": "From a descendant's page. We have not seen the church book."
+  },
+  "source_says": "The page says his son was born on April 22, 1775. It gives no baptism, church or religion.",
+  "source": "capture/sources/sources.json, card ᑪ",
+  "change": {
+   "date": "1775",
+   "faith": "",
+   "note": "A descendant's page says his son was born here on April 22. We have not seen the church book."
+  }
+ },
+ {
+  "parish": "herxheim",
+  "person": "h384",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "h384",
+   "what": "baptized",
+   "date": "1736-12-05",
+   "sure": "possible",
+   "source": "ᑪ",
+   "note": "From a descendant's page. We have not seen the church book."
+  },
+  "source_says": "The page says born on December 5, 1736, at Herxheim. It gives no baptism, church or religion.",
+  "source": "capture/sources/sources.json, card ᑪ",
+  "change": {
+   "date": "1736",
+   "faith": "",
+   "note": "A descendant's page says he was born here on December 5. We have not seen the church book."
+  },
+  "why": "His and his son's Landestreu lines can still give \"evangelical\": card ᑫ says Lutherans founded the village. That is weak, and stays possible."
+ },
+ {
+  "parish": "hamilton-st-stephen",
+  "person": "27",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "27",
+   "what": "buried from",
+   "date": "1962",
+   "sure": "probable",
+   "source": "B",
+   "note": "A list has a Theresa Boehm of Deutschkreutz, 1874 to 1962, in St. Stephen's Cemetery. Very probably her. It does not say where the funeral was."
+  },
+  "source_says": "A list of graves has a Theresa Boehm of Deutschkreutz in St. Stephen's Cemetery. It gives no funeral church.",
+  "source": "capture/sources/sources.json, card B",
+  "change": {
+   "sure": "possible",
+   "faith": ""
+  },
+  "why": "Treat it like the other graves (20, k48 to k51). She stays Catholic from the Deutschkreutz books."
+ },
+ {
+  "parish": "delaware-christ-church",
+  "person": "88",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "88",
+   "what": "buried from",
+   "date": "1866-10",
+   "sure": "probable",
+   "source": "ᒪ",
+   "note": "He died on October 14. A list of the stones has him here."
+  },
+  "source_says": "A web page, from a list of the stones, has them in the Anglican cemetery. We have seen neither the list nor the stones.",
+  "source": "capture/sources/sources.json, card ᒪ",
+  "change": {
+   "faith": ""
+  },
+  "why": "A grave, like 20 and k48 to k51. They stay Church of England from Cornwall."
+ },
+ {
+  "parish": "delaware-christ-church",
+  "person": "89",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "89",
+   "what": "buried from",
+   "date": "1855-07",
+   "sure": "probable",
+   "source": "ᒪ",
+   "note": "She died on July 28. A list of the stones has her here."
+  },
+  "source_says": "A web page, from a list of the stones, has them in the Anglican cemetery. We have seen neither the list nor the stones.",
+  "source": "capture/sources/sources.json, card ᒪ",
+  "change": {
+   "faith": ""
+  },
+  "why": "A grave, like 20 and k48 to k51. They stay Church of England from Cornwall."
+ },
+ {
+  "parish": "eternal-shepherd",
+  "person": "4",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "4",
+   "what": "buried from",
+   "date": "2014-11",
+   "sure": "probable",
+   "source": "n"
+  },
+  "source_says": "The obituary puts his ashes at the church. What we hold of it does not say he was a member. data/burials.json has the service on November 28, 2014.",
+  "source": "capture/sources/sources.json, card n; data/burials.json",
+  "change": {
+   "date": "2014-11-28",
+   "faith": "",
+   "note": "His ashes are at the church, by his obituary. What we hold of it does not say he was a member."
+  },
+  "why": "Janet (5) can keep Lutheran: her notice says \"her church's columbarium\"."
+ },
+ {
+  "parish": "eternal-shepherd",
+  "person": "5",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "5",
+   "what": "buried from",
+   "date": "2011-10-27",
+   "sure": "probable",
+   "source": "a"
+  },
+  "source_says": "Card a says only \"her church's columbarium\". The church's name comes from Norman's obituary (n) and data/burials.json.",
+  "source": "capture/sources/sources.json, cards a and n",
+  "change": {
+   "note": "Her obituary says her church's columbarium. Norman's names the church."
+  }
+ },
+ {
+  "parish": "neuendettelsau",
+  "person": "32",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "32",
+   "what": "baptized",
+   "date": "1828-08-21",
+   "sure": "probable",
+   "source": "ѕ",
+   "note": "A typed card copied from the church books gives his birthday. We have not seen the baptism itself."
+  },
+  "source_says": "The card has a star, meaning born: 21.8.1828 in Neuendettelsau. It gives no baptism. It is a printed form filled in by hand, not typed.",
+  "source": "capture/records/1828-08-21-birth-card-john-george-arnold.jpg",
+  "change": {
+   "date": "1828-08",
+   "note": "A card copied by hand from the church books says he was born here on August 21. We have not seen the baptism itself."
+  }
+ },
+ {
+  "parish": "neuendettelsau",
+  "person": "64",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "64",
+   "what": "had a child baptized",
+   "date": "1828-08",
+   "sure": "probable",
+   "source": "ѕ"
+  },
+  "source_says": "The card gives the birth only, August 21, 1828.",
+  "source": "capture/records/1828-08-21-birth-card-john-george-arnold.jpg",
+  "change": {
+   "note": "A card copied from the church books gives the birth on August 21, not the baptism."
+  }
+ },
+ {
+  "parish": "neuendettelsau",
+  "person": "65",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "65",
+   "what": "had a child baptized",
+   "date": "1828-08",
+   "sure": "probable",
+   "source": "ѕ"
+  },
+  "source_says": "The card gives the birth only, August 21, 1828.",
+  "source": "capture/records/1828-08-21-birth-card-john-george-arnold.jpg",
+  "change": {
+   "note": "A card copied from the church books gives the birth on August 21, not the baptism."
+  }
+ },
+ {
+  "parish": "neuendettelsau",
+  "person": "64",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "64",
+   "what": "buried from",
+   "date": "1840-07",
+   "sure": "probable",
+   "source": "Ѫ",
+   "note": "He died on July 17, by a typed card copied from the church books."
+  },
+  "source_says": "The card is written by hand on a printed form. The date is right.",
+  "source": "capture/records/1827-07-01-marriage-card-arnold-maurer.jpg",
+  "change": {
+   "note": "He died on July 17, by a card copied by hand from the church books."
+  }
+ },
+ {
+  "parish": "neuendettelsau",
+  "person": "65",
+  "kind": "wrong",
+  "action": "change",
+  "now": {
+   "id": "65",
+   "what": "buried from",
+   "date": "1840-04",
+   "sure": "probable",
+   "source": "Ѫ",
+   "note": "She died on April 8, by a typed card copied from the church books."
+  },
+  "source_says": "The card is written by hand on a printed form. The date is right.",
+  "source": "capture/records/1827-07-01-marriage-card-arnold-maurer.jpg",
+  "change": {
+   "note": "She died on April 8, by a card copied by hand from the church books."
+  }
+ },
+ {
+  "parish": "deutschkreutz",
+  "person": "13",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "13",
+   "what": "baptized",
+   "date": "1904-02",
+   "sure": "probable",
+   "source": "ᒘ",
+   "note": "The extract from the birth register says she was Roman Catholic. It does not give the baptism."
+  },
+  "source_says": "The extract gives her birth, February 25, 1904, and \"röm. kath.\". It gives no baptism, as the note itself says.",
+  "source": "capture/records/1904-02-25-birth-extract-susanna-boehm.jpg",
+  "change": {
+   "what": "member",
+   "date": "1904-02-25",
+   "note": "The extract from the birth register says she was Roman Catholic and born here. It does not give the baptism."
+  }
+ },
+ {
+  "parish": "nysund",
+  "person": "k5",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "k5",
+   "what": "baptized",
+   "date": "1934-04",
+   "sure": "probable",
+   "source": "λ",
+   "note": "Born on April 5, by the index to the birth book."
+  },
+  "source_says": "The index gives her birth on April 5. We could not open the record. The Amnehärad page shows the birth was sent on to Nysund.",
+  "source": "capture/sources/sources.json, card λ; capture/records/1934-04-05-birth-britta-amneharad.jpg",
+  "change": {
+   "what": "member",
+   "date": "1934-04-05",
+   "note": "Her birth is in the book here, by the index. It does not give the baptism."
+  }
+ },
+ {
+  "parish": "nysund",
+  "person": "k11",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "k11",
+   "what": "had a child baptized",
+   "date": "1934-04",
+   "sure": "probable",
+   "source": "λ"
+  },
+  "source_says": "The index gives the birth, not a baptism.",
+  "source": "capture/sources/sources.json, card λ",
+  "change": {
+   "what": "member",
+   "date": "1934-04-05",
+   "note": "Her daughter's birth is in the book here, by the index."
+  }
+ },
+ {
+  "parish": "nysund",
+  "person": "k10",
+  "kind": "unsupported",
+  "action": "remove line",
+  "now": {
+   "id": "k10",
+   "what": "had a child baptized",
+   "date": "1934-04",
+   "sure": "probable",
+   "source": "κ",
+   "note": "The Amnehärad book names him as the father and says she was born in Nysund."
+  },
+  "source_says": "The page gives a birth in Nysund, not a baptism, and puts his home elsewhere: he moved to Amnehärad in 1912.",
+  "source": "capture/records/1934-04-05-birth-britta-amneharad.jpg",
+  "change": {},
+  "why": "His Nysund wedding line already puts him here."
+ },
+ {
+  "parish": "wofford-crossroads",
+  "person": "k48",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "k48",
+   "what": "buried from",
+   "date": "1922-07-30",
+   "sure": "possible",
+   "source": "Ђ",
+   "note": "A grave in the churchyard does not show he was a Baptist.",
+   "faith": ""
+  },
+  "source_says": "The Find a Grave index has only his death, July 29. The burial day, July 30, is on his death certificate, which says Cross Roads Cemetery.",
+  "source": "capture/records/1922-07-29-death-john-lee.jpg",
+  "change": {
+   "source": "Ψ",
+   "note": "His death certificate says Cross Roads Cemetery. A Find a Grave entry names the churchyard. A grave there does not show he was a Baptist."
+  }
+ },
+ {
+  "parish": "live-oak-aragon",
+  "person": "k51",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "k51",
+   "what": "buried from",
+   "date": "1928-04",
+   "sure": "possible",
+   "source": "Ы",
+   "note": "A grave in the churchyard does not show she was a Baptist.",
+   "faith": ""
+  },
+  "source_says": "The certificate says \"Live Oak Cemetary 4/14/28\". It names no church.",
+  "source": "capture/records/1928-04-13-death-mary-yarbrough-countryman.jpg",
+  "change": {
+   "date": "1928-04-14",
+   "note": "Her death certificate says Live Oak Cemetery. That this is the one beside the church comes from John's grave. It does not show she was a Baptist."
+  }
+ },
+ {
+  "parish": "st-dennis",
+  "person": "177",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "177",
+   "what": "buried from",
+   "date": "1856",
+   "sure": "probable",
+   "source": "C",
+   "note": "Her headstone is in the churchyard. It says she died on March 26."
+  },
+  "source_says": "Card C has no 1856 burial, and no note of ours records one there. The date rests on a typed copy of a headstone, which has no card and no picture.",
+  "source": "research/cornwall.json; capture/sources/sources.json, card C",
+  "change": {
+   "sure": "possible",
+   "note": "Her headstone is in the churchyard, by a typed copy we do not hold. It says she died on March 26."
+  },
+  "why": "Goes back to probable once the headstone has a source card."
+ },
+ {
+  "parish": "st-dennis",
+  "person": "352",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "352",
+   "what": "buried from",
+   "date": "1819",
+   "sure": "probable",
+   "source": "C",
+   "note": "His headstone is in the churchyard. By it, he died on March 31."
+  },
+  "source_says": "Our notes say no 1819 burial for him was found in this database. The date rests on a typed copy of a headstone, which has no card and no picture.",
+  "source": "research/cornwall.json; capture/sources/sources.json, card C",
+  "change": {
+   "sure": "possible",
+   "note": "His headstone is in the churchyard, by a typed copy we do not hold. By it, he died on March 31. We found no burial entry."
+  },
+  "why": "Goes back to probable once the headstone has a source card."
+ },
+ {
+  "parish": "st-stephen-brannel",
+  "person": "708",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "708",
+   "what": "married",
+   "date": "1737-02-13",
+   "sure": "probable",
+   "source": "C"
+  },
+  "source_says": "Our notes on this database say only the year, 1737, was seen. The day, February 13, is from the tree.",
+  "source": "research/cornwall.json",
+  "change": {
+   "date": "1737"
+  }
+ },
+ {
+  "parish": "st-stephen-brannel",
+  "person": "709",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "709",
+   "what": "married",
+   "date": "1737-02-13",
+   "sure": "probable",
+   "source": "C"
+  },
+  "source_says": "Our notes on this database say only the year, 1737, was seen. The day, February 13, is from the tree.",
+  "source": "research/cornwall.json",
+  "change": {
+   "date": "1737"
+  }
+ },
+ {
+  "parish": "montauban",
+  "person": "h1448",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h1448",
+   "what": "married",
+   "date": "1646",
+   "sure": "possible",
+   "source": "ᒔ"
+  },
+  "source_says": "The card names the couple but has no year. 1646 is in our own notes with no source.",
+  "source": "capture/sources/sources.json, card ᒔ; research/ANCESTRY-BRIEF.md",
+  "change": {
+   "date": "",
+   "note": "A family history names the couple. We hold no source for the year 1646."
+  }
+ },
+ {
+  "parish": "montauban",
+  "person": "h1449",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h1449",
+   "what": "married",
+   "date": "1646",
+   "sure": "possible",
+   "source": "ᒔ"
+  },
+  "source_says": "As for h1448.",
+  "source": "capture/sources/sources.json, card ᒔ; research/ANCESTRY-BRIEF.md",
+  "change": {
+   "date": "",
+   "note": "A family history names the couple. We hold no source for the year 1646."
+  }
+ },
+ {
+  "parish": "montauban",
+  "person": "h1448",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "h1448",
+   "what": "baptized",
+   "date": "1629-02",
+   "sure": "possible",
+   "source": "ᒗ",
+   "note": "A family page gives his birth about February 10."
+  },
+  "source_says": "The page gives a birth, not a baptism. But the Reformed faith has better support than the file says: in 1687 the pastors wrote that Anthony \"has always professed the Reformed Religion, in which his parents raised him\".",
+  "source": "capture/records/1908-dupuy-book-trabue.jpg (page 259)",
+  "change": {
+   "date": "1629",
+   "note": "A family page gives his birth about February 10, not a baptism. His son's church certificate of 1687 says his parents raised him in the Reformed religion."
+  }
+ },
+ {
+  "parish": "manakin",
+  "person": "h1454",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h1454",
+   "what": "member",
+   "date": "1729-11",
+   "sure": "probable",
+   "source": "ᒒ",
+   "note": "He was Olympia's godfather. He also sat on the vestry."
+  },
+  "source_says": "The register has a Jean Levilain as godfather. It says nothing of the vestry. The Dupuy book, page 179, calls John Levilain, Jr. the vestryman. That is probably the son.",
+  "source": "capture/records/1729-11-12-birth-olympia-dupuy.jpg; capture/records/1908-dupuy-book-dupuy.jpg",
+  "change": {
+   "note": "A Jean Levilain was Olympia's godfather. His will of 1730 calls her his goddaughter, so it was very likely him and not his son of the same name."
+  },
+  "why": "His bio in family.json also says he was on the vestry. Check that too. The will is card ᒖ."
+ },
+ {
+  "parish": "manakin",
+  "person": "h724",
+  "kind": "unsupported",
+  "action": "change",
+  "now": {
+   "id": "h724",
+   "what": "member",
+   "date": "1701",
+   "sure": "probable",
+   "source": "ᐂ",
+   "note": "He settled here in 1701. He was later a church warden."
+  },
+  "source_says": "Pages 259 and 264 say he settled in King William Parish in 1701 and died there. They do not call him a church warden. Our notes have him in the vestry on September 30, 1723.",
+  "source": "capture/records/1908-dupuy-book-trabue.jpg; research/runs/2026-12-26-proven-links/huguenots/notes.md",
+  "change": {
+   "note": "He settled here in 1701. In 1687 his pastors wrote that he had always professed the Reformed religion. He was on the vestry in 1723."
+  },
+  "why": "The vestry book needs a source card. His bio says church warden \"for years\"."
+ },
+ {
+  "parish": "manakin",
+  "person": "h1452",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "h1452",
+   "what": "member",
+   "date": "1730-07",
+   "sure": "probable",
+   "source": "ᒓ",
+   "note": "The register has a child named Jak, born enslaved in his household. In 1743 he left five pounds to the poor of the parish."
+  },
+  "source_says": "The register has only Jak. The five pounds to the poor is from the will, on card ᒖ.",
+  "source": "capture/records/1730-07-17-birth-jak.jpg; capture/sources/sources.json, card ᒖ",
+  "change": {
+   "source": "ᒖ",
+   "date": "1743",
+   "note": "In his will of 1743 he left five pounds to the poor of the parish. In 1730 its register has a child named Jak, born enslaved in his household."
+  }
+ },
+ {
+  "parish": "manakin",
+  "person": "h363",
+  "kind": "more in the source",
+  "action": "change",
+  "now": {
+   "id": "h363",
+   "what": "baptized",
+   "date": "1729-11",
+   "sure": "probable",
+   "source": "ᒒ",
+   "note": "The printed register gives her birth, on November 12, and her godparents."
+  },
+  "source_says": "The page says more than our note does: she \"was baptized by Mr. Swift\". It gives no baptism day.",
+  "source": "capture/records/1729-11-12-birth-olympia-dupuy.jpg",
+  "change": {
+   "date": "1729",
+   "note": "The printed register says she was born on November 12 and baptized by a Mr. Swift. It does not give the day of the baptism."
+  }
+ },
+ {
+  "parish": "louisville-baptist",
+  "person": "h90",
+  "kind": "source missing",
+  "action": "change",
+  "now": {
+   "id": "h90",
+   "what": "member",
+   "date": "1835-08-28",
+   "sure": "probable",
+   "source": "ᐁ",
+   "note": "Its pastor until he died on this day."
+  },
+  "source_says": "Page 324 calls him pastor of the church and gives the day he died. It does not say he served until then. That is from a history of Kentucky Baptists that his page mentions but does not cite.",
+  "source": "capture/records/1908-dupuy-book-willson.jpg",
+  "change": {
+   "note": "Its pastor, by a family history. The date is the day he died."
+  }
+ },
+ {
+  "parish": "james-creek",
+  "person": "h168",
+  "kind": "too sure",
+  "action": "change",
+  "now": {
+   "id": "h168",
+   "what": "member",
+   "date": "1845-01",
+   "sure": "probable",
+   "source": "ᐍ"
+  },
+  "source_says": "A modern family page says he deeded two acres for the meeting house in January 1845. It does not say he was a member.",
+  "source": "capture/sources/sources.json, card ᐍ",
+  "change": {
+   "sure": "possible",
+   "note": "He gave the land for the meeting house, by a family page. It does not say he belonged."
+  }
+ },
+ {
+  "parish": "st-dennis",
+  "person": "",
+  "kind": "wrong",
+  "action": "change parish",
+  "now": {
+   "note": "The books begin in 1687."
+  },
+  "source_says": "Baptisms start in earnest in 1687, but our notes have a Margret Grig buried there in 1670.",
+  "source": "research/runs/2026-12-26-deeper-lines/cornwall/notes.md",
+  "change": {
+   "note": "The baptisms start in earnest in 1687."
+  }
+ },
+ {
+  "parish": "st-dennis",
+  "person": "",
+  "kind": "wrong",
+  "action": "change parish",
+  "now": {
+   "note": "after most of our people's baptisms here"
+  },
+  "source_says": "Every baptism we list here is from 1840 or earlier.",
+  "source": "parishes.json, lines for st-dennis",
+  "change": {
+   "note": "after all of our people's baptisms here"
+  }
+ },
+ {
+  "parish": "mill-creek",
+  "person": "",
+  "kind": "too sure",
+  "action": "change parish",
+  "now": {
+   "note": "They called themselves Old School, or Primitive, Baptists."
+  },
+  "source_says": "The name is from obituaries of 1889 and 1897 and a piece from about 1891, not from the church in 1823.",
+  "source": "capture/sources/sources.json, card ᐌ",
+  "change": {
+   "note": "Josiah's obituary calls it an Old School Baptist church."
+  }
+ },
+ {
+  "parish": "louisville-baptist",
+  "person": "",
+  "kind": "source missing",
+  "action": "change parish",
+  "now": {
+   "note": "He was its pastor in his last years."
+  },
+  "source_says": "The book on the card says he was its pastor, with no years.",
+  "source": "capture/records/1908-dupuy-book-willson.jpg",
+  "change": {
+   "note": "He was its pastor."
+  }
+ },
+ {
+  "parish": "champaign-presbyterian",
+  "person": "",
+  "kind": "unsupported",
+  "action": "change parish",
+  "now": {
+   "name": "A Presbyterian minister in Champaign"
+  },
+  "source_says": "No church is named.",
+  "source": "capture/records/1897-09-29-marriage-stipes-keelor.jpg",
+  "change": {
+   "name": "Remove this entry."
+  }
+ },
+ {
+  "parish": "(all Swedish parishes)",
+  "person": "32 lines",
+  "kind": "wrong",
+  "action": "change wording",
+  "now": {
+   "note": "From the archive's census index, which was copied from the church's household books."
+  },
+  "source_says": "It reads as if the index was copied from the household books. The census was. The archive typed the index later.",
+  "source": "the census index pictures in capture/sources/",
+  "change": {
+   "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+  }
+ },
+ {
+  "parish": "florenberg (not in the file)",
+  "person": "231",
+  "kind": "source missing",
+  "action": "consider adding",
+  "now": {
+   "notes.md": "Florenberg: No entry seen."
+  },
+  "source_says": "Her marriage entry in Fulda says the banns found nothing against it \"neque hic neque in paroecia Florae montana\", neither here nor in the parish of Florenberg. Our transcription leaves that out behind dots.",
+  "source": "capture/records/1820-01-22-marriage-ulmicher-haendler.png",
+  "change": {
+   "id": "231",
+   "what": "member",
+   "date": "1820-01",
+   "sure": "probable",
+   "source": "р",
+   "note": "Her marriage entry at Fulda says nothing was found against the wedding here or in this parish. Her banns were probably read here."
+  }
+ }
+]

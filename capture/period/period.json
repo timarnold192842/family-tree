@@ -1715,10 +1715,10 @@
  },
  {
   "file": "1922-husby-church-dal-river.jpg",
-  "date": "1922",
-  "title": "Husby church in 1922",
+  "date": "Between 1922 and 1957",
+  "title": "Husby church by the Dal river",
   "kind": "Photograph",
-  "text": "Husby church by the Dal river in 1922. Frida Karlsson, who grew up at Ytternora in this parish, was 20. She married Erik August Johansson in Husby on January 31, 1924.",
+  "text": "Husby church by the Dal river. The archive dates this set of pictures 1922 to 1957. Frida Karlsson grew up at Ytternora in this parish, and she married Erik August Johansson in Husby on January 31, 1924.",
   "people": [
    "k9",
    "k8",
@@ -3833,6 +3833,106 @@
   "source": "Historic American Buildings Survey. Library of Congress, HABS AZ-110, photo 008018",
   "url": "https://www.loc.gov/item/az0172/",
   "licence": "No known restrictions on images made by the U.S. government",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1931-husby-church.jpg",
+  "date": "1931",
+  "title": "Husby church in 1931",
+  "kind": "Photograph",
+  "text": "Husby church across the Dal river in 1931. Frida Karlsson and Erik August Johansson married in this parish in 1924, and Stig was born in it in 1933.",
+  "people": [
+   "k4",
+   "k8",
+   "k9"
+  ],
+  "place": "Husby, Dalarna",
+  "source": "I. Källström. Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/aa53e518-f543-4193-bd66-b24dfcc14b5f",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "1903-hedemora-church.jpg",
+  "date": "1903",
+  "title": "Hedemora church in 1903",
+  "kind": "Photograph",
+  "text": "Hedemora church from the south, with snow on the ground, in 1903. Johan Jansson and Anna Erika Eriksson were farming in this parish in 1900.",
+  "people": [
+   "k8",
+   "k16",
+   "k17",
+   "k34",
+   "k35"
+  ],
+  "place": "Hedemora, Dalarna",
+  "source": "Thorvald Gehrman. Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/cd35fecf-5437-4113-ad22-2a1ee148f445",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "undated-garpenberg-church.jpg",
+  "date": "Not dated",
+  "title": "Garpenberg church",
+  "kind": "Photograph",
+  "text": "Garpenberg church from the southeast, on an old plate with scratches. The date is not known. By the census, Johan Jansson and his son Erik August were born in this parish.",
+  "people": [
+   "k8",
+   "k16"
+  ],
+  "place": "Garpenberg, Dalarna",
+  "source": "Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/7e0b1607-d2eb-43c8-bdf8-2b38d3950828",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "undated-mariestad-cathedral.jpg",
+  "date": "Not dated, before about 1905",
+  "title": "Mariestad cathedral across the water",
+  "kind": "Postcard",
+  "text": "A postcard of Mariestad and its cathedral from the north, before the church was restored. By the census, Gunhilda Svensson was born in this parish in 1892.",
+  "people": [
+   "k11",
+   "k23",
+   "k46",
+   "k47"
+  ],
+  "place": "Mariestad, Västergötland",
+  "source": "Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/21268331-7826-4553-8d44-0d0df5ae863a",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
+  "regions": [],
+  "original": "",
+  "english": "",
+  "unsure": ""
+ },
+ {
+  "file": "undated-visnum-church.jpg",
+  "date": "Not dated",
+  "title": "Visnum church",
+  "kind": "Photograph",
+  "text": "The wooden church at Visnum, from the northwest. The date is not known. By the census, Elin Maria Olsson was born in this parish in 1892.",
+  "people": [
+   "k21"
+  ],
+  "place": "Visnum, Värmland",
+  "source": "Riksantikvarieämbetet (Swedish National Heritage Board), Kulturmiljöbild",
+  "url": "http://kulturarvsdata.se/raa/dokumentation/html/70e5fe23-014e-4753-9ea1-88ee1080526a",
+  "licence": "Public Domain Mark 1.0 (as tagged by Riksantikvarieämbetet)",
   "regions": [],
   "original": "",
   "english": "",

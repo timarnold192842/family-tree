@@ -22,3 +22,4 @@ Branch run/2026-12-27-near-links, from run/2026-12-27-open-ends at a618ae7. Tim 
 - 18:52 Bischoff helper stopped by a safety filter. Not retried. Its notes haven't been checked.
 - 18:57 Borna 1617 read blind and agreed: Christoph, late town judge, was Jacob's brother; Jacob's son is Joseph there, Jobst in 1630. apply7.py written, waiting on the tests. Last ten story pictures looked at, all taken.
 - 19:04 Parishes: data in (72 parishes, 168 people), view built on its own branch. Second checker reading every line. Both wait for the story-picture tests.
+- 19:16 Parish data corrected from the checker (apply11): 71 parishes, 164 people. Tests before that: 252 ok. Last research job out: the unread Mühltroff books (saxony2), until about 20:45.

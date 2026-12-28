@@ -1,260 +1,4036 @@
 [
  {
-  "id": "sample-fulda-dom",
-  "name": "SAMPLE Catholic church, Fulda",
-  "short": "SAMPLE Fulda church",
+  "id": "fulda-dom",
+  "name": "Cathedral parish of St. Salvator, Fulda",
+  "short": "Fulda Cathedral",
   "place": "Fulda, Hesse, Germany",
-  "lat": 50.5541,
-  "lon": 9.6718,
+  "lat": 50.55417,
+  "lon": 9.67175,
   "precision": "church",
   "faith": "catholic",
-  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "note": "The cathedral still stands. The parish wrote its entries in Latin and later in German.",
   "image": "1870-fulda-cathedral",
   "books": [
    {
-    "name": "SAMPLE Baptisms 1784 to 1813",
+    "name": "Baptisms, book 2-03, with 1784",
     "where": "Matricula",
-    "url": "https://data.matricula-online.eu/",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-03/?pg=178",
     "read": "part"
    },
    {
-    "name": "SAMPLE Marriages <1800 & later>",
-    "where": "",
-    "url": "",
-    "read": "no"
+    "name": "Baptisms, book 2-05, with 1845 and 1847",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-05/?pg=64",
+    "read": "part"
+   },
+   {
+    "name": "Baptisms, 1865 to 1898",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/2-06/?pg=33",
+    "read": "part"
+   },
+   {
+    "name": "Marriages, 1703 to 1801",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-01/?pg=136",
+    "read": "part"
+   },
+   {
+    "name": "Marriages, 1801 to 1842",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-02/?pg=35",
+    "read": "part"
+   },
+   {
+    "name": "Marriages, 1843 to 1873",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/3-03/?pg=10",
+    "read": "part"
+   },
+   {
+    "name": "Deaths, book 4-03, with 1851",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-03/?pg=156",
+    "read": "part"
+   },
+   {
+    "name": "Deaths, book 4-04, with 1883 and 1884",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/4-04/?pg=116",
+    "read": "part"
+   },
+   {
+    "name": "Family book A, volume I",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/6-05/?pg=88",
+    "read": "part"
+   },
+   {
+    "name": "Family book B, begun 1854",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCL/6-08/?pg=319",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "28",
+    "what": "baptized",
+    "date": "1868-09-03",
+    "sure": "proven",
+    "source": "а"
+   },
+   {
+    "id": "56",
+    "what": "baptized",
+    "date": "1845-10-26",
+    "sure": "proven",
+    "source": "в"
+   },
+   {
+    "id": "56",
+    "what": "married",
+    "date": "1868-09-22",
+    "sure": "proven",
+    "source": "б",
+    "note": "The wedding was in the Marienkapelle."
+   },
+   {
+    "id": "57",
+    "what": "married",
+    "date": "1868-09-22",
+    "sure": "proven",
+    "source": "б",
+    "note": "The wedding was in the Marienkapelle."
+   },
+   {
+    "id": "56",
+    "what": "had a child baptized",
+    "date": "1868-09-03",
+    "sure": "proven",
+    "source": "а"
+   },
+   {
+    "id": "57",
+    "what": "had a child baptized",
+    "date": "1868-09-03",
+    "sure": "proven",
+    "source": "а"
+   },
+   {
+    "id": "56",
+    "what": "buried from",
+    "date": "1884-03-08",
+    "sure": "proven",
+    "source": "е",
+    "note": "He died on March 5 and was buried on the 8th."
+   },
+   {
+    "id": "57",
+    "what": "baptized",
+    "date": "1847-05-16",
+    "sure": "proven",
+    "source": "г"
+   },
+   {
+    "id": "57",
+    "what": "buried from",
+    "date": "1883-12-21",
+    "sure": "proven",
+    "source": "д",
+    "note": "She died on December 18 and was buried on the 21st."
+   },
+   {
+    "id": "112",
+    "what": "baptized",
+    "date": "1784-04-18",
+    "sure": "proven",
+    "source": "й"
+   },
+   {
+    "id": "112",
+    "what": "married",
+    "date": "1810-12-18",
+    "sure": "proven",
+    "source": "к",
+    "note": "To his first wife, Barbara Krah."
+   },
+   {
+    "id": "112",
+    "what": "married",
+    "date": "1844-06-20",
+    "sure": "proven",
+    "source": "з"
+   },
+   {
+    "id": "113",
+    "what": "married",
+    "date": "1844-06-20",
+    "sure": "proven",
+    "source": "з"
+   },
+   {
+    "id": "112",
+    "what": "had a child baptized",
+    "date": "1845-10-26",
+    "sure": "proven",
+    "source": "в"
+   },
+   {
+    "id": "113",
+    "what": "had a child baptized",
+    "date": "1845-10-26",
+    "sure": "proven",
+    "source": "в"
+   },
+   {
+    "id": "112",
+    "what": "buried from",
+    "date": "1851-04-13",
+    "sure": "proven",
+    "source": "и",
+    "note": "He died on April 10 and was buried on the 13th."
+   },
+   {
+    "id": "114",
+    "what": "married",
+    "date": "1846-09-08",
+    "sure": "proven",
+    "source": "о"
+   },
+   {
+    "id": "115",
+    "what": "married",
+    "date": "1846-09-08",
+    "sure": "proven",
+    "source": "о"
+   },
+   {
+    "id": "114",
+    "what": "had a child baptized",
+    "date": "1847-05-16",
+    "sure": "proven",
+    "source": "г"
+   },
+   {
+    "id": "115",
+    "what": "had a child baptized",
+    "date": "1847-05-16",
+    "sure": "proven",
+    "source": "г"
+   },
+   {
+    "id": "115",
+    "what": "family book",
+    "date": "1821-07-12",
+    "sure": "proven",
+    "source": "ᒉ",
+    "note": "The date is her birthday, from the family book."
+   },
+   {
+    "id": "224",
+    "what": "had a child baptized",
+    "date": "1784-04-18",
+    "sure": "proven",
+    "source": "й"
+   },
+   {
+    "id": "225",
+    "what": "had a child baptized",
+    "date": "1784-04-18",
+    "sure": "probable",
+    "source": "й",
+    "note": "This entry calls her Elisabetha Jahn."
+   },
+   {
+    "id": "224",
+    "what": "married",
+    "date": "1776-09-24",
+    "sure": "probable",
+    "source": "л",
+    "note": "Very likely him, but not proven."
+   },
+   {
+    "id": "225",
+    "what": "married",
+    "date": "1776-09-24",
+    "sure": "probable",
+    "source": "л",
+    "note": "Very likely her, but not proven."
+   },
+   {
+    "id": "228",
+    "what": "married",
+    "date": "1814-07-12",
+    "sure": "proven",
+    "source": "п"
+   },
+   {
+    "id": "229",
+    "what": "married",
+    "date": "1814-07-12",
+    "sure": "proven",
+    "source": "п"
+   },
+   {
+    "id": "230",
+    "what": "married",
+    "date": "1820-01-22",
+    "sure": "proven",
+    "source": "р"
+   },
+   {
+    "id": "231",
+    "what": "married",
+    "date": "1820-01-22",
+    "sure": "proven",
+    "source": "р"
+   },
+   {
+    "id": "230",
+    "what": "family book",
+    "date": "1860-08-19",
+    "sure": "proven",
+    "source": "ᒉ",
+    "note": "The date is the day he died, from the family book."
+   },
+   {
+    "id": "231",
+    "what": "family book",
+    "date": "1831-02-26",
+    "sure": "proven",
+    "source": "ᒉ",
+    "note": "The date is the day she died, from the family book."
+   },
+   {
+    "id": "460",
+    "what": "married",
+    "date": "1787-01-09",
+    "sure": "proven",
+    "source": "с"
+   },
+   {
+    "id": "461",
+    "what": "married",
+    "date": "1787-01-09",
+    "sure": "proven",
+    "source": "с"
+   },
+   {
+    "id": "460",
+    "what": "family book",
+    "date": "1831-06-12",
+    "sure": "proven",
+    "source": "ᒉ",
+    "note": "The date is the day he died, from the family book."
+   },
+   {
+    "id": "461",
+    "what": "family book",
+    "date": "",
+    "sure": "proven",
+    "source": "ᒉ",
+    "note": "The family book says she died in February. The year is hard to read: 1829 or 1822."
+   }
+  ]
+ },
+ {
+  "id": "fulda-stadtpfarrei",
+  "name": "Town parish of St. Blasius, Fulda",
+  "short": "Fulda town parish",
+  "place": "Fulda, Hesse, Germany",
+  "lat": 50.551705,
+  "lon": 9.676793,
+  "precision": "church",
+  "faith": "catholic",
+  "note": "The church was built from 1771 to 1785 and still stands. This baptism was in Horas, now part of Fulda.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, book 1-06, with 1785",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/DE-Ful3_JCM/1-06/?pg=9",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "227",
+    "what": "baptized",
+    "date": "1785-03-12",
+    "sure": "proven",
+    "source": "ᒈ"
+   },
+   {
+    "id": "454",
+    "what": "had a child baptized",
+    "date": "1785-03-12",
+    "sure": "proven",
+    "source": "ᒈ"
+   },
+   {
+    "id": "455",
+    "what": "had a child baptized",
+    "date": "1785-03-12",
+    "sure": "proven",
+    "source": "ᒈ"
+   }
+  ]
+ },
+ {
+  "id": "marbach",
+  "name": "Parish of St. Aegidius, Marbach",
+  "short": "Marbach",
+  "place": "Marbach, near Fulda, Hesse, Germany",
+  "lat": 50.61722,
+  "lon": 9.72389,
+  "precision": "town",
+  "faith": "catholic",
+  "note": "The village of Dammersbach belonged to this parish. The church was rebuilt from 1921 to 1923, so most of it is newer than our people.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, marriages and deaths before 1781, with 1697 to 1779",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-01/?pg=143",
+    "read": "part"
+   },
+   {
+    "name": "Baptisms, marriages and deaths, 1781 to 1844",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/marbach-st-aegidius/1-02/?pg=4",
+    "read": "part"
    }
   ],
   "people": [
    {
     "id": "226",
     "what": "baptized",
-    "date": "1783-02-10",
+    "date": "1783-02",
     "sure": "proven",
-    "source": "з"
+    "source": "ᒁ"
    },
    {
-    "id": "113",
-    "what": "baptized",
-    "date": "1815",
-    "sure": "probable",
-    "source": "з"
+    "id": "452",
+    "what": "had a child baptized",
+    "date": "1783-02",
+    "sure": "proven",
+    "source": "ᒁ"
    },
    {
-    "id": "112",
+    "id": "453",
+    "what": "had a child baptized",
+    "date": "1783-02",
+    "sure": "proven",
+    "source": "ᒁ"
+   },
+   {
+    "id": "226",
     "what": "married",
-    "date": "1810",
+    "date": "1806-08-19",
+    "sure": "proven",
+    "source": "н",
+    "note": "The wedding was in Horas. Marbach wrote it down too."
+   },
+   {
+    "id": "227",
+    "what": "married",
+    "date": "1806-08-19",
+    "sure": "proven",
+    "source": "н",
+    "note": "The wedding was in Horas. Marbach wrote it down too."
+   },
+   {
+    "id": "452",
+    "what": "married",
+    "date": "1779-02-01",
+    "sure": "proven",
+    "source": "ᒂ"
+   },
+   {
+    "id": "453",
+    "what": "married",
+    "date": "1779-02-01",
+    "sure": "proven",
+    "source": "ᒂ"
+   },
+   {
+    "id": "453",
+    "what": "baptized",
+    "date": "1751-12-05",
+    "sure": "proven",
+    "source": "ᒄ"
+   },
+   {
+    "id": "906",
+    "what": "had a child baptized",
+    "date": "1751-12-05",
+    "sure": "proven",
+    "source": "ᒄ"
+   },
+   {
+    "id": "907",
+    "what": "had a child baptized",
+    "date": "1751-12-05",
     "sure": "probable",
-    "source": "б"
+    "source": "ᒄ",
+    "note": "The entry gives only her first names."
+   },
+   {
+    "id": "906",
+    "what": "married",
+    "date": "1740-05-17",
+    "sure": "proven",
+    "source": "ᒅ"
+   },
+   {
+    "id": "907",
+    "what": "married",
+    "date": "1740-05-17",
+    "sure": "probable",
+    "source": "ᒅ"
+   },
+   {
+    "id": "906",
+    "what": "married",
+    "date": "1729-11-22",
+    "sure": "probable",
+    "source": "ᒆ",
+    "note": "A first wife, Anna Maria Vogt. Probably the same man."
+   },
+   {
+    "id": "906",
+    "what": "baptized",
+    "date": "1697-11-20",
+    "sure": "possible",
+    "source": "ᒇ"
+   },
+   {
+    "id": "1812",
+    "what": "had a child baptized",
+    "date": "1697-11-20",
+    "sure": "possible",
+    "source": "ᒇ"
    }
   ]
  },
  {
-  "id": "sample-fulda-town",
-  "name": "SAMPLE Lutheran church, Fulda",
-  "short": "SAMPLE Fulda, second church",
-  "place": "Fulda, Hesse, Germany",
-  "lat": 50.5512,
-  "lon": 9.6795,
+  "id": "margretenhaun",
+  "name": "Parish of St. Margareta, Margretenhaun",
+  "short": "Margretenhaun",
+  "place": "Margretenhaun, near Fulda, Hesse, Germany",
+  "lat": 50.56667,
+  "lon": 9.76556,
+  "precision": "town",
+  "faith": "catholic",
+  "note": "The hamlet of Steinhaus belonged to this parish.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, with 1747 to 1756",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/en/deutschland/fulda/margretenhaun-st-margareta/1-01/?pg=169",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "452",
+    "what": "baptized",
+    "date": "1756-03-20",
+    "sure": "proven",
+    "source": "ᒃ"
+   },
+   {
+    "id": "904",
+    "what": "had a child baptized",
+    "date": "1756-03-20",
+    "sure": "proven",
+    "source": "ᒃ"
+   },
+   {
+    "id": "905",
+    "what": "had a child baptized",
+    "date": "1756-03-20",
+    "sure": "proven",
+    "source": "ᒃ"
+   }
+  ]
+ },
+ {
+  "id": "petersberg",
+  "name": "Parish of St. Peter, Petersberg",
+  "short": "Petersberg",
+  "place": "Petersberg, near Fulda, Hesse, Germany",
+  "lat": 50.55778,
+  "lon": 9.71194,
+  "precision": "town",
+  "faith": "catholic",
+  "note": "Their daughter's marriage entry of 1787 says this couple married at Petersberg. We have not seen the Petersberg books.",
+  "image": "1907-petersberg-near-fulda",
+  "books": [
+   {
+    "name": "Marriages, 1731 to 1768",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/de/deutschland/fulda/petersberg-st-peter/1-02/",
+    "read": "no"
+   },
+   {
+    "name": "Family book, 1712 to 1763",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/de/deutschland/fulda/petersberg-st-peter/6-01/",
+    "read": "no"
+   },
+   {
+    "name": "Family book, begun 1776",
+    "where": "Matricula",
+    "url": "https://data.matricula-online.eu/de/deutschland/fulda/petersberg-st-peter/6-02/",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "922",
+    "what": "married",
+    "date": "before 1787",
+    "sure": "probable",
+    "source": "с"
+   },
+   {
+    "id": "923",
+    "what": "married",
+    "date": "before 1787",
+    "sure": "probable",
+    "source": "с"
+   }
+  ]
+ },
+ {
+  "id": "kruspis",
+  "name": "Protestant parish of Kruspis",
+  "short": "Kruspis",
+  "place": "Kruspis, Haunetal, Hesse, Germany",
+  "lat": 50.77194,
+  "lon": 9.65889,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "Oberstoppel, where Barbara Daube was born, had a daughter church of Kruspis. We have not seen its books. We do not know if it was Lutheran or Reformed.",
+  "image": "",
+  "books": [
+   {
+    "name": "Church books, 1668 to 1719 and 1720 to 1830",
+    "where": "Archion",
+    "url": "https://www.archion.de/en/alle-archive/hessen/landeskirchliches-archiv-der-evangelischen-kirche-von-kurhessen-waldeck/kirchenkreis-hersfeld/kruspis-holzheim-staerklos-oberstoppel-unterstoppel",
+    "read": "no"
+   },
+   {
+    "name": "Church book of Oberstoppel, from 1830",
+    "where": "Archion",
+    "url": "https://www.archion.de/en/alle-archive/hessen/landeskirchliches-archiv-der-evangelischen-kirche-von-kurhessen-waldeck/kirchenkreis-hersfeld/oberstoppel",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "29",
+    "what": "member",
+    "date": "1867-07-30",
+    "sure": "possible",
+    "source": "8",
+    "note": "Her marriage record of 1892 says she was Protestant and born at Oberstoppel on this day. The parish is worked out from the village."
+   }
+  ]
+ },
+ {
+  "id": "schotten",
+  "name": "Protestant parish of Schotten",
+  "short": "Schotten church",
+  "place": "Schotten, Hesse, Germany",
+  "lat": 50.5026,
+  "lon": 9.1235,
   "precision": "church",
-  "faith": "lutheran",
-  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "faith": "evangelical",
+  "note": "The Gothic Church of Our Lady still stands.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, 1808 to 1835 and 1849 to 1860",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-schotten/schotten/301964",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "61",
+    "what": "member",
+    "date": "1875-10",
+    "sure": "proven",
+    "source": "9",
+    "note": "Her marriage was called out three times in the Protestant church at Schotten, before the civil wedding at Bornheim on October 17, 1875."
+   }
+  ]
+ },
+ {
+  "id": "bornheim",
+  "name": "Protestant church of Bornheim, Frankfurt",
+  "short": "Bornheim church",
+  "place": "Bornheim, Frankfurt am Main, Germany",
+  "lat": 50.130809,
+  "lon": 8.711544,
+  "precision": "church",
+  "faith": "evangelical",
+  "note": "The church dates from the 1770s. It has been called the Johanniskirche only since 1896. Its people were probably Lutheran, but our records do not say.",
+  "image": "1912-bornheim-from-a-zeppelin",
+  "books": [
+   {
+    "name": "Baptisms, 1814 to 1830",
+    "where": "Archion",
+    "url": "https://www.archion.de/en/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-frankfurt-am-bornheim/bornheim",
+    "read": "no"
+   },
+   {
+    "name": "Marriages, 1841 to 1868",
+    "where": "Archion",
+    "url": "https://www.archion.de/en/alle-archive/hessen/zentralarchiv-der-evangelischen-kirche-in-hessen-und-nassau/dekanat-frankfurt-am-bornheim/bornheim",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "124",
+    "what": "married",
+    "date": "1850-06-04",
+    "sure": "possible",
+    "source": "Q",
+    "note": "Johann's death record of 1875 says they married in Bornheim on this day. It names no church and no religion.",
+    "faith": ""
+   },
+   {
+    "id": "125",
+    "what": "married",
+    "date": "1850-06-04",
+    "sure": "possible",
+    "source": "Q",
+    "note": "Johann's death record of 1875 says they married in Bornheim on this day. It names no church and no religion.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "frankfurt-evangelisch",
+  "name": "A Protestant parish in Frankfurt, not known which",
+  "short": "Frankfurt, Protestant",
+  "place": "Frankfurt am Main, Germany",
+  "lat": 50.1109,
+  "lon": 8.6821,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "The town's marriage records give a religion but name no church. The pin is on the middle of the city.",
   "image": "",
   "books": [],
   "people": [
    {
-    "id": "226",
-    "what": "married",
-    "date": "1812",
-    "sure": "proven",
-    "source": "з"
+    "id": "62",
+    "what": "member",
+    "date": "1877-08-15",
+    "sure": "possible",
+    "source": "0",
+    "note": "His marriage record says he was Protestant. The church is not named."
+   },
+   {
+    "id": "30",
+    "what": "member",
+    "date": "1901-06-29",
+    "sure": "possible",
+    "source": "H",
+    "note": "His marriage record says he was Protestant. The church is not named."
+   },
+   {
+    "id": "31",
+    "what": "member",
+    "date": "1901-06-29",
+    "sure": "possible",
+    "source": "H",
+    "note": "Her marriage record says she was Protestant, like her father. Her mother was Catholic. The church is not named."
    }
   ]
  },
  {
-  "id": "sample-neuendettelsau",
-  "name": "SAMPLE Lutheran church, Neuendettelsau",
-  "short": "SAMPLE Neuendettelsau",
-  "place": "Neuendettelsau, Bavaria, Germany",
-  "lat": 49.2851,
-  "lon": 10.7887,
+  "id": "heppenheim",
+  "name": "Catholic parish of St. Peter, Heppenheim",
+  "short": "Heppenheim",
+  "place": "Heppenheim, Hesse, Germany",
+  "lat": 49.64144,
+  "lon": 8.64653,
   "precision": "church",
-  "faith": "lutheran",
-  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
-  "image": "1860-neuendettelsau-church-interior",
-  "books": [],
+  "faith": "catholic",
+  "note": "Most of the church there now was built from 1900 to 1904, after our people's time.",
+  "image": "",
+  "books": [
+   {
+    "name": "Heppenheim family book IV, 1810 to 1880, family 11012",
+    "where": "Printed book, Heppenheim history society",
+    "url": "https://www.geschichtsverein-heppenheim.de/sippenbuecher.html",
+    "read": "index"
+   }
+  ],
   "people": [
    {
-    "id": "64",
+    "id": "63",
+    "what": "member",
+    "date": "1856-11-28",
+    "sure": "possible",
+    "source": "0",
+    "note": "Her marriage record of 1877 says she was Catholic and born at Heppenheim on this day. It does not name the church."
+   }
+  ]
+ },
+ {
+  "id": "neuendettelsau",
+  "name": "St. Nikolai, Neuendettelsau",
+  "short": "Neuendettelsau",
+  "place": "Neuendettelsau, Bavaria, Germany",
+  "lat": 49.285419,
+  "lon": 10.788306,
+  "precision": "church",
+  "faith": "lutheran",
+  "note": "The picture shows the old church. The one there now is newer than our people. Wilhelm Löhe became well known as pastor here.",
+  "image": "1860-neuendettelsau-church-interior",
+  "books": [
+   {
+    "name": "Marriages and burials, 1766 to 1838",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/290818",
+    "read": "part"
+   },
+   {
+    "name": "All church books",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/alle-archive/bayern/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-bayern/dekanat-windsbach/neuendettelsau/342023",
+    "read": "part"
+   },
+   {
+    "name": "Family cards copied from the church books",
+    "where": "Ancestry",
+    "url": "https://www.ancestry.com/search/collections/60913/records/11351869",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "32",
     "what": "baptized",
-    "date": "1781",
-    "sure": "proven",
-    "source": "Ѐ"
+    "date": "1828-08",
+    "sure": "probable",
+    "source": "ѕ",
+    "note": "A card copied by hand from the church books says he was born here on August 21. We have not seen the baptism itself."
    },
    {
     "id": "64",
     "what": "married",
-    "date": "1815-05-02",
+    "date": "1827-07-01",
     "sure": "proven",
     "source": "Ѐ"
    },
    {
     "id": "65",
     "what": "married",
-    "date": "1815-05-02",
+    "date": "1827-07-01",
     "sure": "proven",
     "source": "Ѐ"
    },
    {
-    "id": "32",
-    "what": "baptized",
-    "date": "1828",
-    "sure": "proven",
-    "source": "Ѐ"
+    "id": "64",
+    "what": "had a child baptized",
+    "date": "1828-08",
+    "sure": "probable",
+    "source": "ѕ",
+    "note": "A card copied from the church books gives the birth on August 21, not the baptism."
+   },
+   {
+    "id": "65",
+    "what": "had a child baptized",
+    "date": "1828-08",
+    "sure": "probable",
+    "source": "ѕ",
+    "note": "A card copied from the church books gives the birth on August 21, not the baptism."
+   },
+   {
+    "id": "64",
+    "what": "buried from",
+    "date": "1840-07",
+    "sure": "probable",
+    "source": "Ѫ",
+    "note": "He died on July 17, by a card copied by hand from the church books."
+   },
+   {
+    "id": "65",
+    "what": "buried from",
+    "date": "1840-04",
+    "sure": "probable",
+    "source": "Ѫ",
+    "note": "She died on April 8, by a card copied by hand from the church books."
    }
   ]
  },
  {
-  "id": "sample-erfurt",
-  "name": "SAMPLE Protestant parish, Erfurt",
-  "short": "SAMPLE Erfurt",
+  "id": "pausa",
+  "name": "Parish of St. Michael, Pausa",
+  "short": "Pausa",
+  "place": "Pausa, Vogtland, Saxony, Germany",
+  "lat": 50.581,
+  "lon": 11.997,
+  "precision": "town",
+  "faith": "lutheran",
+  "note": "Our families lived in and around this town for centuries, but the papers that name them are court books. Only one record we hold names the church. The old church burned in 1822, and the one in the picture was new then.",
+  "image": "1844-pausa-town-view",
+  "books": [
+   {
+    "name": "Church books",
+    "where": "Archion",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "192",
+    "what": "member",
+    "date": "1810-05",
+    "sure": "proven",
+    "source": "Α",
+    "note": "His marriage was called out in church here too, before the wedding at Abtlöbnitz on May 20."
+   }
+  ]
+ },
+ {
+  "id": "thierbach",
+  "name": "Parish of Thierbach",
+  "short": "Thierbach",
+  "place": "Thierbach, Vogtland, Saxony, Germany",
+  "lat": 50.579281,
+  "lon": 11.940598,
+  "precision": "town",
+  "faith": "lutheran",
+  "note": "The church was destroyed in fighting in April 1945 and built again. Saxony had been Lutheran since the 1500s.",
+  "image": "",
+  "books": [
+   {
+    "name": "Church book, with 1583",
+    "where": "Archion",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "24576",
+    "what": "buried from",
+    "date": "1583",
+    "sure": "probable",
+    "source": "X",
+    "note": "A local historian read his death in the church book. We have not seen the page."
+   }
+  ]
+ },
+ {
+  "id": "abtloebnitz",
+  "name": "Parish of Abtlöbnitz",
+  "short": "Abtlöbnitz",
+  "place": "Abtlöbnitz, Saxony-Anhalt, Germany",
+  "lat": 51.08306,
+  "lon": 11.71667,
+  "precision": "town",
+  "faith": "lutheran",
+  "note": "The old village church still stands. Mollschütz, with its mill, is the next village.",
+  "image": "",
+  "books": [
+   {
+    "name": "Marriages of Abtlöbnitz and Mollschütz, with 1810",
+    "where": "Ancestry",
+    "url": "https://www.ancestry.com/search/collections/61132/records/1538103",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "192",
+    "what": "married",
+    "date": "1810-05-20",
+    "sure": "proven",
+    "source": "Α"
+   },
+   {
+    "id": "193",
+    "what": "married",
+    "date": "1810-05-20",
+    "sure": "proven",
+    "source": "Α"
+   }
+  ]
+ },
+ {
+  "id": "schkoelen",
+  "name": "Parish of St. Marien, Schkölen",
+  "short": "Schkölen",
+  "place": "Schkölen, Thuringia, Germany",
+  "lat": 51.04083,
+  "lon": 11.81972,
+  "precision": "town",
+  "faith": "lutheran",
+  "note": "The town became Prussian in 1815, and Prussia joined its Lutheran and Reformed churches from 1817. The record collection calls these books Lutheran, so we do too.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, with 1816 to 1824",
+    "where": "Ancestry",
+    "url": "https://www.ancestry.com/search/collections/61132/records/3538754",
+    "read": "part"
+   },
+   {
+    "name": "All church books, with burials 1800 to 1855",
+    "where": "Archion",
+    "url": "https://www.archion.de/en/alle-archive/sachsen-anhalt/landeskirchenarchiv-der-evangelischen-kirche-mitteldeutschland/magdeburg/kirchenkreis-naumburg-zeitz/schkoelen-st-marien/414104",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "96",
+    "what": "baptized",
+    "date": "1819-06-06",
+    "sure": "proven",
+    "source": "ђ"
+   },
+   {
+    "id": "192",
+    "what": "had a child baptized",
+    "date": "1816-03-12",
+    "sure": "proven",
+    "source": "Ѭ",
+    "note": "Ernst. Louis, Franz and Adolph followed in 1819, 1821 and 1824."
+   },
+   {
+    "id": "193",
+    "what": "had a child baptized",
+    "date": "1816-03-12",
+    "sure": "proven",
+    "source": "Ѭ",
+    "note": "Ernst. Louis, Franz and Adolph followed in 1819, 1821 and 1824."
+   }
+  ]
+ },
+ {
+  "id": "berlin-dreifaltigkeit",
+  "name": "Trinity Church (Dreifaltigkeitskirche), Berlin",
+  "short": "Trinity, Berlin",
+  "place": "Friedrichstadt, Berlin, Germany",
+  "lat": 52.511889,
+  "lon": 13.386361,
+  "precision": "church",
+  "faith": "united",
+  "note": "It was built for Lutherans and Reformed people together. The church is gone now.",
+  "image": "1906-berlin-dreifaltigkeitskirche",
+  "books": [
+   {
+    "name": "Marriages, September 1848, no. 140",
+    "where": "Page supplied by the family",
+    "url": "",
+    "read": "yes"
+   },
+   {
+    "name": "Baptisms, 1849",
+    "where": "Archion",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "96",
+    "what": "married",
+    "date": "1848-09-24",
+    "sure": "probable",
+    "source": "M",
+    "note": "The register does not name the church. The minister was Beneke, and an address book of 1849 has him at Trinity."
+   },
+   {
+    "id": "97",
+    "what": "married",
+    "date": "1848-09-24",
+    "sure": "probable",
+    "source": "M",
+    "note": "The register does not name the church. The minister was Beneke, and an address book of 1849 has him at Trinity."
+   },
+   {
+    "id": "48",
+    "what": "baptized",
+    "date": "1849-03-04",
+    "sure": "possible",
+    "source": "t",
+    "note": "Only the online tree says so. We have not seen the page."
+   }
+  ]
+ },
+ {
+  "id": "teltow",
+  "name": "St. Andreas, Teltow",
+  "short": "Teltow",
+  "place": "Teltow, Brandenburg, Germany",
+  "lat": 52.40238,
+  "lon": 13.264988,
+  "precision": "church",
+  "faith": "united",
+  "note": "Teltow was in Prussia, where the Lutheran and Reformed churches were joined from 1817.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, 1865 to 1894",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow",
+    "read": "no"
+   },
+   {
+    "name": "Marriages, 1852 to 1876",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow/253877",
+    "read": "no"
+   },
+   {
+    "name": "Burials, 1841 to 1879",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow/253877",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "48",
+    "what": "member",
+    "date": "1883-07-17",
+    "sure": "possible",
+    "source": "c",
+    "note": "His death record says he was Protestant and lived in Teltow. It does not name a church."
+   }
+  ]
+ },
+ {
+  "id": "erfurt",
+  "name": "A Protestant parish in Erfurt, not known which",
+  "short": "Erfurt, Protestant",
   "place": "Erfurt, Thuringia, Germany",
   "lat": 50.9871,
   "lon": 11.0265,
   "precision": "town",
-  "faith": "united",
-  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "faith": "evangelical",
+  "note": "Erfurt was in Prussia, where the Lutheran and Reformed churches were joined from 1817. The record only says Protestant. The pin is on the middle of the city.",
   "image": "",
   "books": [],
   "people": [
-   {
-    "id": "48",
-    "what": "married",
-    "date": "1874",
-    "sure": "probable",
-    "source": "c"
-   },
    {
     "id": "24",
-    "what": "baptized",
-    "date": "1875",
-    "sure": "probable",
-    "source": "e"
+    "what": "member",
+    "date": "1900-01-15",
+    "sure": "possible",
+    "source": "e",
+    "note": "His son's birth record says he was Protestant. It does not name a church."
+   },
+   {
+    "id": "25",
+    "what": "member",
+    "date": "1900-01-15",
+    "sure": "possible",
+    "source": "e",
+    "note": "Her son's birth record says she was Protestant. It does not name a church."
    }
   ]
  },
  {
-  "id": "sample-berlin",
-  "name": "SAMPLE Protestant parish, Berlin",
-  "short": "SAMPLE Berlin",
-  "place": "Berlin, Germany",
-  "lat": 52.517,
-  "lon": 13.3889,
+  "id": "gramenz",
+  "name": "Parish of Gramenz, Pomerania",
+  "short": "Gramenz",
+  "place": "Grzmiąca, Poland (Gramenz in Pomerania)",
+  "lat": 53.833,
+  "lon": 16.4,
   "precision": "town",
-  "faith": "evangelical",
-  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "faith": "lutheran",
+  "note": "The village of Grünwald was in this parish. The church is Roman Catholic now.",
+  "image": "",
+  "books": [
+   {
+    "name": "Church book, 1794 to 1858",
+    "where": "Archion, and film copies at FamilySearch",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "76",
+    "what": "married",
+    "date": "1805",
+    "sure": "possible",
+    "source": "J",
+    "note": "From a printed study of the church book. Two men of this name lived in the village."
+   },
+   {
+    "id": "77",
+    "what": "married",
+    "date": "1805",
+    "sure": "possible",
+    "source": "J",
+    "note": "The study has only a Miss Lübke. That she is the same woman comes from the online tree."
+   }
+  ]
+ },
+ {
+  "id": "deutschkreutz",
+  "name": "Parish of the Holy Cross, Deutschkreutz",
+  "short": "Deutschkreutz",
+  "place": "Deutschkreutz, Burgenland, Austria (Németkeresztúr, Hungary, until 1921)",
+  "lat": 47.60167,
+  "lon": 16.62806,
+  "precision": "town",
+  "faith": "catholic",
+  "note": "The church stands in the middle of the town. It was decorated anew in modern times.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, 1827 to 1895, with marriages and burials",
+    "where": "FamilySearch, films of the Hungarian National Archives",
+    "url": "https://www.familysearch.org/search/catalog/127714",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "27",
+    "what": "baptized",
+    "date": "1873-08-25",
+    "sure": "probable",
+    "source": "ᐥ",
+    "note": "House, name and age fit. No record says outright that this is her."
+   },
+   {
+    "id": "54",
+    "what": "had a child baptized",
+    "date": "1873-08-25",
+    "sure": "probable",
+    "source": "ᐥ"
+   },
+   {
+    "id": "55",
+    "what": "had a child baptized",
+    "date": "1873-08-25",
+    "sure": "probable",
+    "source": "ᐥ"
+   },
+   {
+    "id": "26",
+    "what": "had a child baptized",
+    "date": "1895-05-06",
+    "sure": "proven",
+    "source": "ᐣ"
+   },
+   {
+    "id": "27",
+    "what": "had a child baptized",
+    "date": "1895-05-06",
+    "sure": "proven",
+    "source": "ᐣ"
+   },
+   {
+    "id": "26",
+    "what": "member",
+    "date": "1903-09-17",
+    "sure": "probable",
+    "source": "ᐟ",
+    "note": "His town death record says he was Roman Catholic and was born and lived here. It does not name the church."
+   },
+   {
+    "id": "13",
+    "what": "member",
+    "date": "1904-02-25",
+    "sure": "probable",
+    "source": "ᒘ",
+    "note": "The extract from the birth register says she was Roman Catholic and born here. It does not give the baptism."
+   }
+  ]
+ },
+ {
+  "id": "hamilton-st-stephen",
+  "name": "St. Stephen, Hamilton, Ohio",
+  "short": "St. Stephen, Hamilton",
+  "place": "Hamilton, Ohio, United States",
+  "lat": 39.401606,
+  "lon": -84.560414,
+  "precision": "church",
+  "faith": "catholic",
+  "note": "This was the German Catholic parish of Hamilton. The church of 1853, made bigger in 1893, still stands. Many people from Deutschkreutz are in its cemetery.",
   "image": "",
   "books": [],
   "people": [
    {
-    "id": "96",
-    "what": "family book",
-    "date": "",
-    "sure": "probable",
-    "source": "c"
+    "id": "27",
+    "what": "buried from",
+    "date": "1962",
+    "sure": "possible",
+    "source": "B",
+    "note": "A list has a Theresa Boehm of Deutschkreutz, 1874 to 1962, in St. Stephen's Cemetery. Very probably her. It does not say where the funeral was.",
+    "faith": ""
    }
   ]
  },
  {
-  "id": "sample-husby",
-  "name": "SAMPLE Church of Sweden parish, Husby",
-  "short": "SAMPLE Husby",
+  "id": "st-dennis",
+  "name": "St Denys, St Dennis",
+  "short": "St Dennis",
+  "place": "St Dennis, Cornwall, England",
+  "lat": 50.38883,
+  "lon": -4.88434,
+  "precision": "church",
+  "faith": "anglican",
+  "note": "The tower is from the 1300s. The rest was rebuilt in 1847, after all of our people's baptisms here. The baptisms start in earnest in 1687.",
+  "image": "1858-st-dennis-churchyard-cross",
+  "books": [
+   {
+    "name": "Baptisms, marriages and burials, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "88",
+    "what": "baptized",
+    "date": "1812-06-18",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "88",
+    "what": "married",
+    "date": "1835-05-16",
+    "sure": "probable",
+    "source": "C",
+    "note": "To his first wife, Mary Varcoe."
+   },
+   {
+    "id": "88",
+    "what": "had a child baptized",
+    "date": "1840-10-11",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "89",
+    "what": "had a child baptized",
+    "date": "1840-10-11",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "176",
+    "what": "baptized",
+    "date": "1786",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "176",
+    "what": "had a child baptized",
+    "date": "1812-06-18",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "177",
+    "what": "had a child baptized",
+    "date": "1812-06-18",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "176",
+    "what": "buried from",
+    "date": "1867-08-10",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "177",
+    "what": "buried from",
+    "date": "1856",
+    "sure": "possible",
+    "source": "C",
+    "note": "Her headstone is in the churchyard, by a typed copy we do not hold. It says she died on March 26."
+   },
+   {
+    "id": "352",
+    "what": "baptized",
+    "date": "1761",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "352",
+    "what": "had a child baptized",
+    "date": "1786",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "353",
+    "what": "had a child baptized",
+    "date": "1786",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "352",
+    "what": "buried from",
+    "date": "1819",
+    "sure": "possible",
+    "source": "C",
+    "note": "His headstone is in the churchyard, by a typed copy we do not hold. By it, he died on March 31. We found no burial entry."
+   },
+   {
+    "id": "353",
+    "what": "buried from",
+    "date": "1835-07",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "704",
+    "what": "baptized",
+    "date": "1722",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "704",
+    "what": "married",
+    "date": "1756-05-02",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "705",
+    "what": "married",
+    "date": "1756-05-02",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "704",
+    "what": "had a child baptized",
+    "date": "1761",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "705",
+    "what": "had a child baptized",
+    "date": "1761",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "705",
+    "what": "baptized",
+    "date": "1731-10-10",
+    "sure": "possible",
+    "source": "C",
+    "note": "Two girls named Mary Osborne were baptized here, in 1731 and 1733. This one fits better."
+   },
+   {
+    "id": "705",
+    "what": "buried from",
+    "date": "1818-08-06",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1408",
+    "what": "married",
+    "date": "1707",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1409",
+    "what": "married",
+    "date": "1707",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1408",
+    "what": "had a child baptized",
+    "date": "1722",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1409",
+    "what": "had a child baptized",
+    "date": "1722",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1408",
+    "what": "buried from",
+    "date": "1755",
+    "sure": "possible",
+    "source": "C"
+   },
+   {
+    "id": "1410",
+    "what": "baptized",
+    "date": "1695",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1410",
+    "what": "had a child baptized",
+    "date": "1733",
+    "sure": "probable",
+    "source": "C",
+    "note": "Their daughter Mary. She may not be our Mary."
+   },
+   {
+    "id": "1411",
+    "what": "had a child baptized",
+    "date": "1733",
+    "sure": "probable",
+    "source": "C",
+    "note": "Their daughter Mary. She may not be our Mary."
+   },
+   {
+    "id": "2820",
+    "what": "had a child baptized",
+    "date": "1695",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "2821",
+    "what": "had a child baptized",
+    "date": "1695",
+    "sure": "probable",
+    "source": "C"
+   }
+  ]
+ },
+ {
+  "id": "st-stephen-brannel",
+  "name": "St Stephen, St Stephen-in-Brannel",
+  "short": "St Stephen in Brannel",
+  "place": "St Stephen-in-Brannel, Cornwall, England",
+  "lat": 50.344,
+  "lon": -4.891,
+  "precision": "town",
+  "faith": "anglican",
+  "note": "The church is mostly from the 1400s and still stands.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, marriages and burials, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   },
+   {
+    "name": "Marriages, printed copy, Phillimore volume 10",
+    "where": "Internet Archive",
+    "url": "https://archive.org/details/cornwallparishr01rowegoog/page/n81",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "177",
+    "what": "baptized",
+    "date": "1788",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "176",
+    "what": "married",
+    "date": "1811-07-27",
+    "sure": "probable",
+    "source": "ᓛ"
+   },
+   {
+    "id": "177",
+    "what": "married",
+    "date": "1811-07-27",
+    "sure": "probable",
+    "source": "ᓛ"
+   },
+   {
+    "id": "354",
+    "what": "baptized",
+    "date": "1739",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "354",
+    "what": "had a child baptized",
+    "date": "1788",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "355",
+    "what": "had a child baptized",
+    "date": "1788",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "354",
+    "what": "buried from",
+    "date": "1802-01-05",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "355",
+    "what": "buried from",
+    "date": "1819-01-12",
+    "sure": "possible",
+    "source": "C",
+    "note": "The entry says Dorothy Coode, aged 71. That fits her."
+   },
+   {
+    "id": "708",
+    "what": "married",
+    "date": "1737",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "709",
+    "what": "married",
+    "date": "1737",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "708",
+    "what": "had a child baptized",
+    "date": "1739",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "709",
+    "what": "had a child baptized",
+    "date": "1739",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "709",
+    "what": "baptized",
+    "date": "1716-12-09",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1416",
+    "what": "married",
+    "date": "1707",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1417",
+    "what": "married",
+    "date": "1707",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1418",
+    "what": "married",
+    "date": "1710-08-06",
+    "sure": "probable",
+    "source": "ᑀ"
+   },
+   {
+    "id": "1419",
+    "what": "married",
+    "date": "1710-08-06",
+    "sure": "probable",
+    "source": "ᑀ"
+   },
+   {
+    "id": "1418",
+    "what": "had a child baptized",
+    "date": "1716-12-09",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1418",
+    "what": "buried from",
+    "date": "1765-02-08",
+    "sure": "possible",
+    "source": "C"
+   },
+   {
+    "id": "2818",
+    "what": "married",
+    "date": "1673",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "2819",
+    "what": "married",
+    "date": "1673",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1409",
+    "what": "baptized",
+    "date": "1684",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "2818",
+    "what": "had a child baptized",
+    "date": "1684",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "359",
+    "what": "baptized",
+    "date": "1769-04",
+    "sure": "possible",
+    "source": "C",
+    "note": "Another girl, baptized at Colan in 1770, fits a little better."
+   },
+   {
+    "id": "718",
+    "what": "had a child baptized",
+    "date": "1769-04",
+    "sure": "possible",
+    "source": "C"
+   },
+   {
+    "id": "719",
+    "what": "had a child baptized",
+    "date": "1769-04",
+    "sure": "possible",
+    "source": "C"
+   }
+  ]
+ },
+ {
+  "id": "st-columb-major",
+  "name": "St Columba, St Columb Major",
+  "short": "St Columb Major",
+  "place": "St Columb Major, Cornwall, England",
+  "lat": 50.435694,
+  "lon": -4.940306,
+  "precision": "church",
+  "faith": "anglican",
+  "note": "A large church, mostly from the 1300s. It still stands.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, marriages and burials, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   },
+   {
+    "name": "Printed registers, 1539 to 1780",
+    "where": "Internet Archive",
+    "url": "https://archive.org/details/registersofparis00stco",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "89",
+    "what": "baptized",
+    "date": "1814-09-11",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "88",
+    "what": "married",
+    "date": "1839-10-06",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "89",
+    "what": "married",
+    "date": "1839-10-06",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "178",
+    "what": "married",
+    "date": "1814-05-31",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "179",
+    "what": "married",
+    "date": "1814-05-31",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "178",
+    "what": "had a child baptized",
+    "date": "1814-09-11",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "179",
+    "what": "had a child baptized",
+    "date": "1814-09-11",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "179",
+    "what": "baptized",
+    "date": "1793-07-14",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "358",
+    "what": "baptized",
+    "date": "1769",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "358",
+    "what": "married",
+    "date": "1792-08-04",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "359",
+    "what": "married",
+    "date": "1792-08-04",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "358",
+    "what": "had a child baptized",
+    "date": "1793-07-14",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "359",
+    "what": "had a child baptized",
+    "date": "1793-07-14",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "716",
+    "what": "had a child baptized",
+    "date": "1769",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "717",
+    "what": "had a child baptized",
+    "date": "1769",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "716",
+    "what": "buried from",
+    "date": "1820-09-06",
+    "sure": "possible",
+    "source": "C"
+   }
+  ]
+ },
+ {
+  "id": "st-breock",
+  "name": "St Breoke, St Breock",
+  "short": "St Breock",
+  "place": "St Breock, Cornwall, England",
+  "lat": 50.511,
+  "lon": -4.854,
+  "precision": "town",
+  "faith": "anglican",
+  "note": "The old church stands in a small valley near Wadebridge.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, marriages and burials, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "178",
+    "what": "baptized",
+    "date": "1786-12-25",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "356",
+    "what": "had a child baptized",
+    "date": "1786-12-25",
+    "sure": "probable",
+    "source": "C"
+   }
+  ]
+ },
+ {
+  "id": "st-columb-minor",
+  "name": "St Columba, St Columb Minor",
+  "short": "St Columb Minor",
+  "place": "St Columb Minor, Cornwall, England",
+  "lat": 50.417,
+  "lon": -5.05,
+  "precision": "town",
+  "faith": "anglican",
+  "note": "The church has a tall tower from the 1400s and still stands.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, marriages and burials, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "355",
+    "what": "baptized",
+    "date": "1748",
+    "sure": "probable",
+    "source": "C",
+    "note": "The younger of two sisters named Dorothy. The first was baptized in 1745."
+   },
+   {
+    "id": "710",
+    "what": "had a child baptized",
+    "date": "1748",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "711",
+    "what": "had a child baptized",
+    "date": "1748",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "354",
+    "what": "married",
+    "date": "1770",
+    "sure": "probable",
+    "source": "C",
+    "note": "St Stephen wrote the marriage down too, probably because the banns were read there."
+   },
+   {
+    "id": "355",
+    "what": "married",
+    "date": "1770",
+    "sure": "probable",
+    "source": "C",
+    "note": "St Stephen wrote the marriage down too, probably because the banns were read there."
+   }
+  ]
+ },
+ {
+  "id": "colan",
+  "name": "St Colan, Colan",
+  "short": "Colan",
+  "place": "Colan, Cornwall, England",
+  "lat": 50.412,
+  "lon": -5.002,
+  "precision": "town",
+  "faith": "anglican",
+  "note": "A small church from about 1250. The tower was rebuilt in 1879.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, marriages and burials, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "359",
+    "what": "baptized",
+    "date": "1770-01-02",
+    "sure": "possible",
+    "source": "C",
+    "note": "Another girl, baptized at St Stephen in Brannel in 1769, could be her instead."
+   },
+   {
+    "id": "718",
+    "what": "had a child baptized",
+    "date": "1770-01-02",
+    "sure": "possible",
+    "source": "C"
+   },
+   {
+    "id": "719",
+    "what": "had a child baptized",
+    "date": "1770-01-02",
+    "sure": "possible",
+    "source": "C"
+   }
+  ]
+ },
+ {
+  "id": "little-petherick",
+  "name": "St Petroc Minor, Little Petherick",
+  "short": "Little Petherick",
+  "place": "Little Petherick, Cornwall, England",
+  "lat": 50.512,
+  "lon": -4.937,
+  "precision": "town",
+  "faith": "anglican",
+  "note": "Most of the church there now was built in 1858, after our people's time.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, marriages and burials, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "716",
+    "what": "married",
+    "date": "1763",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "717",
+    "what": "married",
+    "date": "1763",
+    "sure": "probable",
+    "source": "C"
+   },
+   {
+    "id": "1432",
+    "what": "married",
+    "date": "1715-02-11",
+    "sure": "possible",
+    "source": "ᑁ"
+   },
+   {
+    "id": "1433",
+    "what": "married",
+    "date": "1715-02-11",
+    "sure": "possible",
+    "source": "ᑁ"
+   }
+  ]
+ },
+ {
+  "id": "st-issey",
+  "name": "St Issey",
+  "short": "St Issey",
+  "place": "St Issey, Cornwall, England",
+  "lat": 50.51,
+  "lon": -4.923,
+  "precision": "town",
+  "faith": "anglican",
+  "note": "The church fell in 1871 and was rebuilt, so it is newer than our people.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, 1737, from the bishop's copy, typed",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/search-database/baptisms/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "716",
+    "what": "baptized",
+    "date": "1737-04-12",
+    "sure": "probable",
+    "source": "ᑁ",
+    "note": "The place and his age at burial fit. No record says he is the same man."
+   },
+   {
+    "id": "1432",
+    "what": "had a child baptized",
+    "date": "1737-04-12",
+    "sure": "probable",
+    "source": "ᑁ"
+   },
+   {
+    "id": "1433",
+    "what": "had a child baptized",
+    "date": "1737-04-12",
+    "sure": "probable",
+    "source": "ᑁ"
+   }
+  ]
+ },
+ {
+  "id": "st-enoder",
+  "name": "St Enoder",
+  "short": "St Enoder",
+  "place": "St Enoder, Cornwall, England",
+  "lat": 50.37477,
+  "lon": -4.96527,
+  "precision": "church",
+  "faith": "anglican",
+  "note": "The old church still stands. It was much restored in 1870.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, marriages and burials, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "2821",
+    "what": "buried from",
+    "date": "1726-08-01",
+    "sure": "possible",
+    "source": "C",
+    "note": "A Beatrice Osborn was buried here that day. She may be ours."
+   }
+  ]
+ },
+ {
+  "id": "bible-christians-st-ervan",
+  "name": "Bible Christians, St Ervan circuit",
+  "short": "Bible Christians",
+  "place": "St Ervan, Cornwall, England",
+  "lat": 50.494333,
+  "lon": -4.973861,
+  "precision": "town",
+  "faith": "methodist",
+  "note": "The Bible Christians were Methodists who began in 1815. Their preachers went from place to place, so these baptisms may have been nearer St Dennis. The pin is on the village of St Ervan.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, 1822 and 1825, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "176",
+    "what": "had a child baptized",
+    "date": "1822",
+    "sure": "possible",
+    "source": "C",
+    "note": "A Robert and Ann Grigg. The children's names fit ours, but it could be another couple."
+   },
+   {
+    "id": "177",
+    "what": "had a child baptized",
+    "date": "1822",
+    "sure": "possible",
+    "source": "C",
+    "note": "A Robert and Ann Grigg. The children's names fit ours, but it could be another couple."
+   }
+  ]
+ },
+ {
+  "id": "bodmin-wesleyan",
+  "name": "Wesleyan Methodists, Bodmin circuit",
+  "short": "Bodmin Wesleyans",
+  "place": "Bodmin, Cornwall, England",
+  "lat": 50.466,
+  "lon": -4.718,
+  "precision": "town",
+  "faith": "methodist",
+  "note": "Wesleyan preachers rode a circuit, so these baptisms may have been nearer St Dennis. The pin is on the town of Bodmin.",
+  "image": "",
+  "books": [
+   {
+    "name": "Baptisms, 1827, 1829 and 1831, typed copy",
+    "where": "Cornwall OPC Database",
+    "url": "https://www.cornwall-opc-database.org/",
+    "read": "typed copy"
+   }
+  ],
+  "people": [
+   {
+    "id": "176",
+    "what": "had a child baptized",
+    "date": "1827-06-28",
+    "sure": "possible",
+    "source": "C",
+    "note": "William, son of Robert and Ann of St Dennis. It could be another couple."
+   },
+   {
+    "id": "177",
+    "what": "had a child baptized",
+    "date": "1827-06-28",
+    "sure": "possible",
+    "source": "C",
+    "note": "William, son of Robert and Ann of St Dennis. It could be another couple."
+   }
+  ]
+ },
+ {
+  "id": "delaware-christ-church",
+  "name": "Christ Church, Delaware, Ontario",
+  "short": "Christ Church, Delaware",
+  "place": "Delaware, Ontario, Canada",
+  "lat": 42.90996,
+  "lon": -81.42161,
+  "precision": "church",
+  "faith": "anglican",
+  "note": "The church our people knew was put up about 1834 and pulled down in 1884. The pin is on its cemetery.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "88",
+    "what": "buried from",
+    "date": "1866-10",
+    "sure": "probable",
+    "source": "ᒪ",
+    "note": "He died on October 14. A list of the stones has him here.",
+    "faith": ""
+   },
+   {
+    "id": "89",
+    "what": "buried from",
+    "date": "1855-07",
+    "sure": "probable",
+    "source": "ᒪ",
+    "note": "She died on July 28. A list of the stones has her here.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "zion-bay-city",
+  "name": "Zion Lutheran Church, Bay City",
+  "short": "Zion, Bay City",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.581514,
+  "lon": -83.910507,
+  "precision": "church",
+  "faith": "lutheran",
+  "note": "The obituary says only Zion Lutheran Church. This one is nearest to Monitor Township, where she lived, so we think it is the one. The pin is on its address today.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "17",
+    "what": "member",
+    "date": "1951",
+    "sure": "probable",
+    "source": "k",
+    "note": "From her obituary."
+   },
+   {
+    "id": "17",
+    "what": "buried from",
+    "date": "1951-10-02",
+    "sure": "probable",
+    "source": "k"
+   }
+  ]
+ },
+ {
+  "id": "zion-beaver",
+  "name": "Zion Lutheran Church, Beaver Township",
+  "short": "Zion, Beaver",
+  "place": "Beaver Township, Bay County, Michigan, United States",
+  "lat": 43.682721,
+  "lon": -84.10989,
+  "precision": "church",
+  "faith": "lutheran",
+  "note": "The church is on Seidlers Road, with its cemetery close by. The pin is on its address today.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "18",
+    "what": "married",
+    "date": "1895-03-10",
+    "sure": "possible",
+    "source": "t",
+    "note": "Only the online tree says so. We have not seen the record."
+   },
+   {
+    "id": "19",
+    "what": "married",
+    "date": "1895-03-10",
+    "sure": "possible",
+    "source": "t",
+    "note": "Only the online tree says so. We have not seen the record."
+   }
+  ]
+ },
+ {
+  "id": "immanuel-bay-city",
+  "name": "Immanuel Lutheran Church, Bay City",
+  "short": "Immanuel, Bay City",
+  "place": "Bay City, Michigan, United States",
+  "lat": 43.592277,
+  "lon": -83.877692,
+  "precision": "church",
+  "faith": "lutheran",
+  "note": "The congregation dates from the 1850s. The pin is on its address today.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "11",
+    "what": "member",
+    "date": "1972-05",
+    "sure": "probable",
+    "source": "ᒜ",
+    "note": "From her obituary. She was also in its Ladies Aid."
+   }
+  ]
+ },
+ {
+  "id": "trinity-reese",
+  "name": "Trinity Lutheran Church, Reese",
+  "short": "Trinity, Reese",
+  "place": "Reese, Michigan, United States",
+  "lat": 43.4484,
+  "lon": -83.70249,
+  "precision": "church",
+  "faith": "lutheran",
+  "note": "The pin is on the church's cemetery.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "20",
+    "what": "buried from",
+    "date": "1925-12-06",
+    "sure": "possible",
+    "source": "ю",
+    "note": "He was buried in Trinity Cemetery. A grave there does not show he belonged to the church.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "eternal-shepherd",
+  "name": "Eternal Shepherd Lutheran Church, Seneca",
+  "short": "Eternal Shepherd",
+  "place": "Seneca, South Carolina, United States",
+  "lat": 34.69721,
+  "lon": -82.92503,
+  "precision": "church",
+  "faith": "lutheran",
+  "note": "Their ashes are in the church's own columbarium.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "4",
+    "what": "buried from",
+    "date": "2014-11-28",
+    "sure": "probable",
+    "source": "n",
+    "faith": "",
+    "note": "His ashes are at the church, by his obituary. What we hold of it does not say he was a member."
+   },
+   {
+    "id": "5",
+    "what": "buried from",
+    "date": "2011-10-27",
+    "sure": "probable",
+    "source": "a",
+    "note": "Her obituary says her church's columbarium. Norman's names the church."
+   }
+  ]
+ },
+ {
+  "id": "husby",
+  "name": "Husby church",
+  "short": "Husby",
   "place": "Husby, Dalarna, Sweden",
-  "lat": 60.3906,
-  "lon": 15.9986,
+  "lat": 60.388556,
+  "lon": 16.000417,
   "precision": "church",
   "faith": "swedish",
-  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
-  "image": "1922-husby-church-dal-river",
-  "books": [],
+  "note": "The church is from the early 1200s and got its present shape about 1780. It still stands.",
+  "image": "1931-husby-church",
+  "books": [
+   {
+    "name": "Births, 1829 to 1849",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0012828",
+    "read": "no"
+   },
+   {
+    "name": "Births, 1871 to 1879",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/A0031611",
+    "read": "no"
+   },
+   {
+    "name": "Birth book extract, 1933",
+    "where": "Ancestry",
+    "url": "https://www.ancestry.com/search/collections/2262/records/36944482",
+    "read": "part"
+   },
+   {
+    "name": "Marriage book extract, 1924",
+    "where": "Ancestry",
+    "url": "https://www.ancestry.com/search/collections/61363/records/151868",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "k4",
+    "what": "member",
+    "date": "1933-09-18",
+    "sure": "proven",
+    "source": "θ",
+    "note": "Stig's birth was written into the birth and baptism book here, and he was counted in the parish. The page gives no baptism date."
+   },
+   {
+    "id": "k8",
+    "what": "married",
+    "date": "1924-01-31",
+    "sure": "proven",
+    "source": "ι"
+   },
+   {
+    "id": "k9",
+    "what": "married",
+    "date": "1924-01-31",
+    "sure": "proven",
+    "source": "ι"
+   },
+   {
+    "id": "k8",
+    "what": "member",
+    "date": "1933-09-18",
+    "sure": "proven",
+    "source": "θ",
+    "note": "Stig's birth was written into the birth and baptism book here, and he was counted in the parish. The page gives no baptism date."
+   },
+   {
+    "id": "k9",
+    "what": "member",
+    "date": "1933-09-18",
+    "sure": "proven",
+    "source": "θ",
+    "note": "Stig's birth was written into the birth and baptism book here, and he was counted in the parish. The page gives no baptism date."
+   },
+   {
+    "id": "k9",
+    "what": "baptized",
+    "date": "1902-05",
+    "sure": "possible",
+    "source": "γ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k9",
+    "what": "member",
+    "date": "1910",
+    "sure": "probable",
+    "source": "γ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k18",
+    "what": "baptized",
+    "date": "1873",
+    "sure": "possible",
+    "source": "ա",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k18",
+    "what": "member",
+    "date": "1880",
+    "sure": "probable",
+    "source": "ա",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k19",
+    "what": "baptized",
+    "date": "1877",
+    "sure": "possible",
+    "source": "գ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k19",
+    "what": "member",
+    "date": "1890",
+    "sure": "probable",
+    "source": "գ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k36",
+    "what": "baptized",
+    "date": "1848",
+    "sure": "possible",
+    "source": "ա",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k36",
+    "what": "member",
+    "date": "1880",
+    "sure": "probable",
+    "source": "ա",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k37",
+    "what": "baptized",
+    "date": "1847",
+    "sure": "possible",
+    "source": "ա",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k37",
+    "what": "member",
+    "date": "1880",
+    "sure": "probable",
+    "source": "ա",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k38",
+    "what": "baptized",
+    "date": "1850",
+    "sure": "possible",
+    "source": "գ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k38",
+    "what": "member",
+    "date": "1890",
+    "sure": "probable",
+    "source": "գ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k39",
+    "what": "baptized",
+    "date": "1847",
+    "sure": "possible",
+    "source": "գ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k39",
+    "what": "member",
+    "date": "1890",
+    "sure": "probable",
+    "source": "գ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   }
+  ]
+ },
+ {
+  "id": "hedemora",
+  "name": "Hedemora church",
+  "short": "Hedemora",
+  "place": "Hedemora, Dalarna, Sweden",
+  "lat": 60.277667,
+  "lon": 15.99194,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "A church from about 1300. It still stands. Our people belonged to the country parish, which had its own books.",
+  "image": "1903-hedemora-church",
+  "books": [
+   {
+    "name": "Births, 1828 to 1846",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0012975",
+    "read": "no"
+   },
+   {
+    "name": "Births, 1862 to 1875",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/A0031582",
+    "read": "no"
+   },
+   {
+    "name": "Household books, 1875 to 1885",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0012952",
+    "read": "no"
+   }
+  ],
   "people": [
    {
     "id": "k16",
-    "what": "baptized",
-    "date": "1866",
-    "sure": "proven",
-    "source": "ι"
+    "what": "member",
+    "date": "1900",
+    "sure": "probable",
+    "source": "է",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
    },
    {
     "id": "k17",
     "what": "baptized",
     "date": "1872",
-    "sure": "proven",
-    "source": "ζ"
+    "sure": "possible",
+    "source": "ζ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k17",
+    "what": "member",
+    "date": "1890",
+    "sure": "probable",
+    "source": "ζ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k34",
+    "what": "baptized",
+    "date": "1844",
+    "sure": "possible",
+    "source": "ζ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k34",
+    "what": "member",
+    "date": "1890",
+    "sure": "probable",
+    "source": "ζ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k35",
+    "what": "baptized",
+    "date": "1847",
+    "sure": "possible",
+    "source": "ζ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k35",
+    "what": "member",
+    "date": "1890",
+    "sure": "probable",
+    "source": "ζ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
    },
    {
     "id": "k8",
-    "what": "baptized",
-    "date": "1898",
-    "sure": "proven",
-    "source": "θ"
+    "what": "member",
+    "date": "1910",
+    "sure": "probable",
+    "source": "δ",
+    "note": "From the census page, which was copied from the church's household books."
    }
   ]
  },
  {
-  "id": "sample-st-dennis",
-  "name": "SAMPLE Church of England parish, St Dennis",
-  "short": "SAMPLE St Dennis",
-  "place": "St Dennis, Cornwall, England",
-  "lat": 50.3873,
-  "lon": -4.8832,
+  "id": "garpenberg",
+  "name": "Garpenberg church",
+  "short": "Garpenberg",
+  "place": "Garpenberg, Dalarna, Sweden",
+  "lat": 60.31556,
+  "lon": 16.20444,
   "precision": "church",
-  "faith": "anglican",
-  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
+  "faith": "swedish",
+  "note": "The old wooden church burned in 1784. The one in the picture replaced it and still stands.",
+  "image": "undated-garpenberg-church",
+  "books": [
+   {
+    "name": "Births, 1775 to 1860",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0073934",
+    "read": "no"
+   },
+   {
+    "name": "Births, 1861 to 1892",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/F0007974_00065",
+    "read": "no"
+   },
+   {
+    "name": "Household book, 1894 to 1900",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/F0007957",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "k8",
+    "what": "baptized",
+    "date": "1898-01",
+    "sure": "possible",
+    "source": "է",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k16",
+    "what": "baptized",
+    "date": "1866",
+    "sure": "possible",
+    "source": "ը",
+    "note": "Two boys named Johan were born in this parish that year. We do not know yet which is ours."
+   }
+  ]
+ },
+ {
+  "id": "rudskoga",
+  "name": "Rudskoga church",
+  "short": "Rudskoga",
+  "place": "Rudskoga, Värmland, Sweden",
+  "lat": 59.052722,
+  "lon": 14.2665,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "The church was finished in 1777 and still stands.",
+  "image": "undated-rudskoga-church",
+  "books": [
+   {
+    "name": "Births, 1768 to 1850",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0038635",
+    "read": "no"
+   },
+   {
+    "name": "Births, 1851 to 1868",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0038636",
+    "read": "no"
+   },
+   {
+    "name": "Births, 1869 to 1894",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/00035899",
+    "read": "no"
+   },
+   {
+    "name": "Household book, 1881 to 1890",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0038629",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "k10",
+    "what": "baptized",
+    "date": "1911-05",
+    "sure": "possible",
+    "source": "α",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k21",
+    "what": "member",
+    "date": "1900",
+    "sure": "probable",
+    "source": "դ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k42",
+    "what": "baptized",
+    "date": "1865",
+    "sure": "possible",
+    "source": "դ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k42",
+    "what": "member",
+    "date": "1900",
+    "sure": "probable",
+    "source": "դ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k43",
+    "what": "baptized",
+    "date": "1870",
+    "sure": "possible",
+    "source": "դ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k43",
+    "what": "member",
+    "date": "1900",
+    "sure": "probable",
+    "source": "դ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k86",
+    "what": "baptized",
+    "date": "1835",
+    "sure": "possible",
+    "source": "զ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k86",
+    "what": "member",
+    "date": "1880",
+    "sure": "probable",
+    "source": "զ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k87",
+    "what": "baptized",
+    "date": "1833",
+    "sure": "possible",
+    "source": "զ",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k87",
+    "what": "member",
+    "date": "1880",
+    "sure": "probable",
+    "source": "զ",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   }
+  ]
+ },
+ {
+  "id": "visnum",
+  "name": "Visnum church",
+  "short": "Visnum",
+  "place": "Visnum, Värmland, Sweden",
+  "lat": 59.12963,
+  "lon": 14.174933,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "A wooden church that still stands.",
+  "image": "undated-visnum-church",
+  "books": [
+   {
+    "name": "Births, 1891 to 1894",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/00035997",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "k21",
+    "what": "baptized",
+    "date": "1892",
+    "sure": "possible",
+    "source": "ե",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   }
+  ]
+ },
+ {
+  "id": "sodra-rada",
+  "name": "Södra Råda church",
+  "short": "Södra Råda",
+  "place": "Södra Råda, Värmland, Sweden",
+  "lat": 59.007917,
+  "lon": 14.192167,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "The pin is on the stone church, finished in 1859. The famous wooden church about a kilometer away burned in 2001 and has been built again.",
+  "image": "1912-sodra-rada-new-church",
+  "books": [
+   {
+    "name": "Births, 1825 to 1866",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0039158",
+    "read": "no"
+   },
+   {
+    "name": "Births, 1867 to 1894",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/A0027291",
+    "read": "no"
+   },
+   {
+    "name": "Household book, 1876 to 1880",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0039150",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "k20",
+    "what": "baptized",
+    "date": "1889",
+    "sure": "possible",
+    "source": "η",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k20",
+    "what": "member",
+    "date": "1900",
+    "sure": "probable",
+    "source": "η",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k40",
+    "what": "baptized",
+    "date": "1854",
+    "sure": "possible",
+    "source": "η",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k40",
+    "what": "member",
+    "date": "1900",
+    "sure": "probable",
+    "source": "η",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k41",
+    "what": "member",
+    "date": "1900",
+    "sure": "probable",
+    "source": "η",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   }
+  ]
+ },
+ {
+  "id": "amneharad",
+  "name": "Amnehärad church",
+  "short": "Amnehärad",
+  "place": "Amnehärad, Västergötland, Sweden",
+  "lat": 58.990083,
+  "lon": 14.0855,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "The stone church is probably from the 1200s. It still stands.",
+  "image": "undated-amneharad-church",
+  "books": [
+   {
+    "name": "Birth book extract, 1934",
+    "where": "Ancestry",
+    "url": "https://www.ancestry.com/search/collections/2262/records/37951110",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "k10",
+    "what": "member",
+    "date": "1930",
+    "sure": "probable",
+    "source": "α",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k20",
+    "what": "member",
+    "date": "1930",
+    "sure": "probable",
+    "source": "α",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k21",
+    "what": "member",
+    "date": "1930",
+    "sure": "probable",
+    "source": "α",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   }
+  ]
+ },
+ {
+  "id": "nysund",
+  "name": "Nysund church",
+  "short": "Nysund",
+  "place": "Åtorp, Nysund, Sweden",
+  "lat": 59.1182,
+  "lon": 14.3692,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "The wooden church still stands by the river Letälven.",
+  "image": "1913-nysund-church",
+  "books": [
+   {
+    "name": "Marriage book extract, 1934",
+    "where": "Ancestry",
+    "url": "https://www.ancestry.com/search/collections/61363/records/311226",
+    "read": "part"
+   },
+   {
+    "name": "Birth book, 1934, index only",
+    "where": "Ancestry",
+    "url": "https://www.ancestry.com/search/collections/2262/records/37106709",
+    "read": "index"
+   }
+  ],
+  "people": [
+   {
+    "id": "k5",
+    "what": "member",
+    "date": "1934-04-05",
+    "sure": "probable",
+    "source": "λ",
+    "note": "Her birth is in the book here, by the index. It does not give the baptism."
+   },
+   {
+    "id": "k10",
+    "what": "married",
+    "date": "1934-06-16",
+    "sure": "proven",
+    "source": "μ"
+   },
+   {
+    "id": "k11",
+    "what": "married",
+    "date": "1934-06-16",
+    "sure": "proven",
+    "source": "μ"
+   },
+   {
+    "id": "k11",
+    "what": "member",
+    "date": "1934-04-05",
+    "sure": "probable",
+    "source": "λ",
+    "note": "Her daughter's birth is in the book here, by the index."
+   },
+   {
+    "id": "k11",
+    "what": "member",
+    "date": "1930",
+    "sure": "probable",
+    "source": "β",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k23",
+    "what": "member",
+    "date": "1930",
+    "sure": "probable",
+    "source": "β",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   }
+  ]
+ },
+ {
+  "id": "mariestad",
+  "name": "Mariestad cathedral",
+  "short": "Mariestad",
+  "place": "Mariestad, Västergötland, Sweden",
+  "lat": 58.7125,
+  "lon": 13.8226,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "The picture shows the church before it was restored in the early 1900s.",
+  "image": "undated-mariestad-cathedral",
+  "books": [
+   {
+    "name": "Births, 1876 to 1894",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/A0017761",
+    "read": "no"
+   },
+   {
+    "name": "Births, 1895 to 1915",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/00074718",
+    "read": "no"
+   },
+   {
+    "name": "Household book, 1875 to 1880",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/C0051671",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "k11",
+    "what": "baptized",
+    "date": "1910-06",
+    "sure": "possible",
+    "source": "ε",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k11",
+    "what": "member",
+    "date": "1910",
+    "sure": "probable",
+    "source": "ε",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k23",
+    "what": "baptized",
+    "date": "1892",
+    "sure": "possible",
+    "source": "ε",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   },
+   {
+    "id": "k23",
+    "what": "member",
+    "date": "1910",
+    "sure": "probable",
+    "source": "ε",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k46",
+    "what": "member",
+    "date": "1910",
+    "sure": "probable",
+    "source": "ε",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   },
+   {
+    "id": "k47",
+    "what": "member",
+    "date": "1910",
+    "sure": "probable",
+    "source": "ε",
+    "note": "From the archive's typed index to the census. The census was copied from the church's household books."
+   }
+  ]
+ },
+ {
+  "id": "lastad",
+  "name": "Låstad church",
+  "short": "Låstad",
+  "place": "Låstad, Västergötland, Sweden",
+  "lat": 58.54861,
+  "lon": 13.79556,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "A very old church that still stands.",
+  "image": "1892-lastad-church-drawing",
+  "books": [
+   {
+    "name": "Births at Odensåker, 1838 to 1875",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/A0023088",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "k46",
+    "what": "baptized",
+    "date": "1844",
+    "sure": "possible",
+    "source": "ε",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   }
+  ]
+ },
+ {
+  "id": "ballefors",
+  "name": "Bällefors church",
+  "short": "Bällefors",
+  "place": "Bällefors, Västergötland, Sweden",
+  "lat": 58.587292,
+  "lon": 14.089278,
+  "precision": "church",
+  "faith": "swedish",
+  "note": "The stone church was built in the 1200s and made bigger in 1666.",
+  "image": "1900-ballefors-church",
+  "books": [
+   {
+    "name": "Births, 1853 to 1881",
+    "where": "Riksarkivet",
+    "url": "https://sok.riksarkivet.se/bildvisning/A0020792",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "k47",
+    "what": "baptized",
+    "date": "1854",
+    "sure": "possible",
+    "source": "ε",
+    "note": "The census index gives this as the birth parish. We have not seen the birth book."
+   }
+  ]
+ },
+ {
+  "id": "mount-carmel",
+  "name": "Mount Carmel Baptist Church, near Head River",
+  "short": "Mount Carmel",
+  "place": "Lookout Mountain, Georgia, United States",
+  "lat": 34.6729,
+  "lon": -85.4814,
+  "precision": "church",
+  "faith": "baptist",
+  "note": "The obituary does not say where it was. A Mount Carmel Church stands on the mountain near Cloudland and Head River, where he lived, so we think it is the one.",
   "image": "",
   "books": [],
   "people": [
    {
-    "id": "177",
-    "what": "baptized",
-    "date": "1830",
-    "sure": "possible",
-    "source": "A"
+    "id": "k24",
+    "what": "member",
+    "date": "1985-01",
+    "sure": "probable",
+    "source": "ᒞ",
+    "note": "From his obituary."
    }
   ]
  },
  {
-  "id": "sample-live-oak",
-  "name": "SAMPLE Baptist church, Aragon",
-  "short": "SAMPLE Live Oak",
+  "id": "rising-fawn-methodist",
+  "name": "Rising Fawn Methodist Church",
+  "short": "Rising Fawn Methodist",
+  "place": "Rising Fawn, Georgia, United States",
+  "lat": 34.7581,
+  "lon": -85.5327,
+  "precision": "town",
+  "faith": "methodist",
+  "note": "Her obituary names the church. The pin is on the middle of Rising Fawn.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "k27",
+    "what": "member",
+    "date": "1988-11",
+    "sure": "probable",
+    "source": "ᒠ",
+    "note": "From her obituary."
+   }
+  ]
+ },
+ {
+  "id": "chattanooga-baptist",
+  "name": "A Baptist church near Chattanooga, not known which",
+  "short": "Baptist, not named",
+  "place": "Chattanooga, Tennessee, United States",
+  "lat": 35.04583,
+  "lon": -85.30944,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "The obituaries say they were Baptists but name no church. The pin is on the middle of the city.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "k12",
+    "what": "member",
+    "date": "1968-01",
+    "sure": "probable",
+    "source": "ᐲ",
+    "note": "His obituary says he was a member of a Baptist church."
+   },
+   {
+    "id": "k13",
+    "what": "member",
+    "date": "1997-12",
+    "sure": "probable",
+    "source": "ᒢ",
+    "note": "Her obituary says only that she was a Baptist."
+   }
+  ]
+ },
+ {
+  "id": "live-oak-aragon",
+  "name": "Live Oak Baptist Church, Aragon",
+  "short": "Live Oak, Aragon",
   "place": "Aragon, Georgia, United States",
   "lat": 34.08201,
   "lon": -85.0955,
   "precision": "church",
   "faith": "baptist",
-  "note": "SAMPLE entry to test the page. Nothing here is a finding.",
-  "image": "",
+  "note": "They are buried beside this church. Nothing we have read says they belonged to it.",
+  "image": "1950-aragon-live-oak-church-map-crop",
   "books": [],
   "people": [
    {
     "id": "k50",
     "what": "buried from",
-    "date": "1919-01-05",
-    "sure": "proven",
-    "source": "О"
+    "date": "1919-01",
+    "sure": "possible",
+    "source": "Є",
+    "note": "A grave in the churchyard does not show he was a Baptist.",
+    "faith": ""
    },
    {
     "id": "k51",
-    "what": "member",
+    "what": "buried from",
+    "date": "1928-04-14",
+    "sure": "possible",
+    "source": "Ы",
+    "note": "Her death certificate says Live Oak Cemetery. That this is the one beside the church comes from John's grave. It does not show she was a Baptist.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "wofford-crossroads",
+  "name": "Wofford Crossroads Baptist Church, White",
+  "short": "Wofford Crossroads",
+  "place": "White, Georgia, United States",
+  "lat": 34.27231,
+  "lon": -84.75553,
+  "precision": "church",
+  "faith": "baptist",
+  "note": "They are buried beside this church. Nothing we have read says they belonged to it.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "k48",
+    "what": "buried from",
+    "date": "1922-07-30",
+    "sure": "possible",
+    "source": "Ψ",
+    "note": "His death certificate says Cross Roads Cemetery. A Find a Grave entry names the churchyard. A grave there does not show he was a Baptist.",
+    "faith": ""
+   },
+   {
+    "id": "k49",
+    "what": "buried from",
+    "date": "1901-12",
+    "sure": "possible",
+    "source": "Љ",
+    "note": "A grave in the churchyard does not show she was a Baptist.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "montauban",
+  "name": "Protestant church of Montauban",
+  "short": "Montauban",
+  "place": "Montauban, France",
+  "lat": 44.0181,
+  "lon": 1.3558,
+  "precision": "town",
+  "faith": "reformed",
+  "note": "Montauban was a Protestant town in those years. We have only family histories that use its church books.",
+  "image": "",
+  "books": [
+   {
+    "name": "Protestant registers",
+    "where": "Not looked for yet",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "h2896",
+    "what": "married",
+    "date": "1615-08-23",
+    "sure": "possible",
+    "source": "ᒗ"
+   },
+   {
+    "id": "h2897",
+    "what": "married",
+    "date": "1615-08-23",
+    "sure": "possible",
+    "source": "ᒗ"
+   },
+   {
+    "id": "h1448",
+    "what": "baptized",
+    "date": "1629",
+    "sure": "possible",
+    "source": "ᒗ",
+    "note": "A family page gives his birth about February 10, not a baptism. His son's church certificate of 1687 says his parents raised him in the Reformed religion."
+   },
+   {
+    "id": "h1448",
+    "what": "married",
     "date": "",
     "sure": "possible",
-    "source": "О"
+    "source": "ᒔ",
+    "note": "A family history names the couple. We hold no source for the year 1646."
    },
+   {
+    "id": "h1449",
+    "what": "married",
+    "date": "",
+    "sure": "possible",
+    "source": "ᒔ",
+    "note": "A family history names the couple. We hold no source for the year 1646."
+   }
+  ]
+ },
+ {
+  "id": "hague-walloon",
+  "name": "Walloon church, The Hague",
+  "short": "Walloon church, The Hague",
+  "place": "The Hague, Netherlands",
+  "lat": 52.0775,
+  "lon": 4.308,
+  "precision": "town",
+  "faith": "reformed",
+  "note": "This was the French-speaking Protestant church. In 1653 it met in the court chapel at the Binnenhof. The Walloon church there now is newer.",
+  "image": "",
+  "books": [
+   {
+    "name": "Walloon registers",
+    "where": "Not looked for yet",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "h2902",
+    "what": "married",
+    "date": "1653-09-18",
+    "sure": "possible",
+    "source": "ᒔ"
+   },
+   {
+    "id": "h2903",
+    "what": "married",
+    "date": "1653-09-18",
+    "sure": "possible",
+    "source": "ᒔ"
+   }
+  ]
+ },
+ {
+  "id": "manakin",
+  "name": "King William Parish, Manakin Town",
+  "short": "Manakin",
+  "place": "Manakin, Powhatan County, Virginia, United States",
+  "lat": 37.56472,
+  "lon": -77.70917,
+  "precision": "town",
+  "faith": "reformed",
+  "note": "French Protestants settled here from 1700. By law the parish was part of the Church of England, but its people were Huguenots, so we call it Reformed. The pin is on the memorial chapel, which is much newer.",
+  "image": "",
+  "books": [
+   {
+    "name": "Parish register, 1721 on, printed 1886",
+    "where": "Internet Archive",
+    "url": "https://archive.org/details/documentschiefl00socigoog/page/n109/mode/1up",
+    "read": "part"
+   }
+  ],
+  "people": [
+   {
+    "id": "h363",
+    "what": "baptized",
+    "date": "1729",
+    "sure": "probable",
+    "source": "ᒒ",
+    "note": "The printed register says she was born on November 12 and baptized by a Mr. Swift. It does not give the day of the baptism."
+   },
+   {
+    "id": "h726",
+    "what": "had a child baptized",
+    "date": "1729-11",
+    "sure": "probable",
+    "source": "ᒒ"
+   },
+   {
+    "id": "h727",
+    "what": "had a child baptized",
+    "date": "1729-11",
+    "sure": "probable",
+    "source": "ᒒ"
+   },
+   {
+    "id": "h726",
+    "what": "member",
+    "date": "",
+    "sure": "probable",
+    "source": "ᐃ",
+    "note": "For many years a church warden and vestryman."
+   },
+   {
+    "id": "h724",
+    "what": "member",
+    "date": "1701",
+    "sure": "probable",
+    "source": "ᐂ",
+    "note": "He settled here in 1701. In 1687 his pastors wrote that he had always professed the Reformed religion. He was on the vestry in 1723."
+   },
+   {
+    "id": "h1454",
+    "what": "member",
+    "date": "1729-11",
+    "sure": "probable",
+    "source": "ᒒ",
+    "note": "A Jean Levilain was Olympia's godfather. His will of 1730 calls her his goddaughter, so it was very likely him and not his son of the same name."
+   },
+   {
+    "id": "h1452",
+    "what": "member",
+    "date": "1743",
+    "sure": "probable",
+    "source": "ᒖ",
+    "note": "In his will of 1743 he left five pounds to the poor of the parish. In 1730 its register has a child named Jak, born enslaved in his household."
+   }
+  ]
+ },
+ {
+  "id": "weisenheim",
+  "name": "Protestant church of Weisenheim am Berg",
+  "short": "Weisenheim am Berg",
+  "place": "Weisenheim am Berg, Palatinate, Germany",
+  "lat": 49.51194,
+  "lon": 8.15028,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "The old Protestant church still stands. We do not know if our people were Lutheran or Reformed.",
+  "image": "",
+  "books": [
+   {
+    "name": "Church book, with 1768 and 1775",
+    "where": "Not looked for yet",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "h192",
+    "what": "baptized",
+    "date": "1775",
+    "sure": "possible",
+    "source": "ᑪ",
+    "note": "A descendant's page says he was born here on April 22. We have not seen the church book.",
+    "faith": ""
+   },
+   {
+    "id": "h384",
+    "what": "had a child baptized",
+    "date": "1775",
+    "sure": "possible",
+    "source": "ᑪ",
+    "note": "A descendant's page says his son was born here on April 22. We have not seen the church book.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "herxheim",
+  "name": "Protestant church of Herxheim am Berg",
+  "short": "Herxheim am Berg",
+  "place": "Herxheim am Berg, Palatinate, Germany",
+  "lat": 49.51,
+  "lon": 8.17972,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "The church is very old. Its long hall of 1729 burned in 1934 and was rebuilt. We do not know if our people were Lutheran or Reformed.",
+  "image": "",
+  "books": [
+   {
+    "name": "Church book, with 1736",
+    "where": "Not looked for yet",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "h384",
+    "what": "baptized",
+    "date": "1736",
+    "sure": "possible",
+    "source": "ᑪ",
+    "note": "A descendant's page says he was born here on December 5. We have not seen the church book.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "landestreu",
+  "name": "Protestant parish of Ugartsthal, with Landestreu",
+  "short": "Landestreu",
+  "place": "Ugartsthal and Landestreu, Galicia (now by Kalush, Ukraine)",
+  "lat": 49.03222,
+  "lon": 24.2925,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "Landestreu had no parish of its own. It belonged to the one at Ugartsthal, begun in 1784. One account says Lutherans founded Landestreu. The pin is on Ugartsthal.",
+  "image": "",
+  "books": [
+   {
+    "name": "Church books of Ugartsthal",
+    "where": "Not looked for yet",
+    "url": "",
+    "read": "no"
+   }
+  ],
+  "people": [
+   {
+    "id": "h384",
+    "what": "buried from",
+    "date": "1790-11",
+    "sure": "possible",
+    "source": "ᑪ",
+    "note": "He died at Landestreu on November 18, by a descendant's page."
+   },
+   {
+    "id": "h192",
+    "what": "buried from",
+    "date": "1840-05",
+    "sure": "possible",
+    "source": "ᑪ",
+    "note": "He died at Landestreu on May 9, by a descendant's page."
+   }
+  ]
+ },
+ {
+  "id": "lanczyn",
+  "name": "German Protestants of Lanczyn, Galicia",
+  "short": "Lanczyn",
+  "place": "Lanchyn, Ukraine (Lanczyn in Galicia)",
+  "lat": 48.5475,
+  "lon": 24.75167,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "A modern family book for Lanczyn lists the German families. We have seen only its index, and we do not know where they went to church.",
+  "image": "",
+  "books": [
+   {
+    "name": "Family book of Lanczyn, 1821 to 1900, by Manfred Daum",
+    "where": "Index online",
+    "url": "https://www.galiziengermandescendants.org/Data/Daum_Surnames/Lanczyn(Delatyn)1821-1900.htm",
+    "read": "index"
+   }
+  ],
+  "people": [
+   {
+    "id": "h24",
+    "what": "family book",
+    "date": "1872-11-20",
+    "sure": "probable",
+    "source": "ᑿ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h48",
+    "what": "family book",
+    "date": "1846",
+    "sure": "probable",
+    "source": "ᑿ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h49",
+    "what": "family book",
+    "date": "1851-10-01",
+    "sure": "probable",
+    "source": "ᑿ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h96",
+    "what": "family book",
+    "date": "1813-09-12",
+    "sure": "probable",
+    "source": "ᑿ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h97",
+    "what": "family book",
+    "date": "1818",
+    "sure": "probable",
+    "source": "ᑿ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h192",
+    "what": "family book",
+    "date": "1775-04-22",
+    "sure": "probable",
+    "source": "ᑿ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h193",
+    "what": "family book",
+    "date": "1778",
+    "sure": "probable",
+    "source": "ᑿ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "stanislau",
+  "name": "German Protestants of Stanislau, Galicia",
+  "short": "Stanislau",
+  "place": "Ivano-Frankivsk, Ukraine (Stanislau in Galicia)",
+  "lat": 48.92278,
+  "lon": 24.71056,
+  "precision": "town",
+  "faith": "evangelical",
+  "note": "A modern family book lists the German families of the district. We have seen only its index.",
+  "image": "",
+  "books": [
+   {
+    "name": "Family book of Stanislau, 1800 to 1915, by Manfred Daum",
+    "where": "Index online",
+    "url": "https://www.galiziengermandescendants.org/Data/Daum_Surnames/Stanislau1800-1915-Masc.htm",
+    "read": "index"
+   }
+  ],
+  "people": [
+   {
+    "id": "h24",
+    "what": "family book",
+    "date": "1872-11-20",
+    "sure": "probable",
+    "source": "ᒀ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h48",
+    "what": "family book",
+    "date": "",
+    "sure": "probable",
+    "source": "ᒀ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h49",
+    "what": "family book",
+    "date": "",
+    "sure": "probable",
+    "source": "ᒀ",
+    "note": "From the index to a printed family book. We take the people on one page to be one family.",
+    "faith": ""
+   },
+   {
+    "id": "h385",
+    "what": "family book",
+    "date": "1750",
+    "sure": "possible",
+    "source": "ᒀ",
+    "note": "She is there as the wife of a Werschler. She may not be ours.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "mill-creek",
+  "name": "Mill Creek Baptist Church, Lauderdale County",
+  "short": "Mill Creek",
+  "place": "Lauderdale County, Alabama, United States",
+  "lat": 34.7998,
+  "lon": -87.6773,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "Josiah Lindsey's obituary calls it an Old School Baptist church. We do not know where the church stood. The pin is on Florence, the county seat.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "h168",
+    "what": "member",
+    "date": "1823-08",
+    "sure": "probable",
+    "source": "ᐌ",
+    "note": "He joined that month, by his obituary."
+   },
+   {
+    "id": "h169",
+    "what": "baptized",
+    "date": "1823-05",
+    "sure": "possible",
+    "source": "ᐌ",
+    "note": "Her father, a preacher, baptized her. The church is not named."
+   },
+   {
+    "id": "h338",
+    "what": "member",
+    "date": "1820-04-26",
+    "sure": "possible",
+    "source": "ᐑ",
+    "note": "He showed the county his papers as an ordained minister. He was a Baptist preacher, but his church is not named."
+   }
+  ]
+ },
+ {
+  "id": "james-creek",
+  "name": "James Creek Primitive Baptist Church",
+  "short": "James Creek",
+  "place": "Itawamba County, Mississippi, United States",
+  "lat": 34.4432,
+  "lon": -88.66,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "Josiah Lindsey gave two acres for the meeting house. We do not know the exact spot. The pin is on Guntown.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "h168",
+    "what": "member",
+    "date": "1845-01",
+    "sure": "possible",
+    "source": "ᐍ",
+    "note": "He gave the land for the meeting house, by a family page. It does not say he belonged."
+   }
+  ]
+ },
+ {
+  "id": "live-oak-brown",
+  "name": "Live Oak Church, Brown County",
+  "short": "Live Oak, Brown County",
+  "place": "Near Brownwood, Texas, United States",
+  "lat": 31.7093,
+  "lon": -98.9912,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "The record does not say what kind of church it was. He was a Baptist minister later on, so we take it to be Baptist. The pin is on Brownwood.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "h10",
+    "what": "member",
+    "date": "1917-06-05",
+    "sure": "proven",
+    "source": "ჶ",
+    "note": "He was its minister, by his draft card. The card does not say what kind of church it was.",
+    "faith": ""
+   }
+  ]
+ },
+ {
+  "id": "porto-alegre",
+  "name": "Igreja Batista Central, Porto Alegre",
+  "short": "Central Baptist, Porto Alegre",
+  "place": "Porto Alegre, Brazil",
+  "lat": -30.03306,
+  "lon": -51.23,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "Harley and Alice Smith helped to start this church, and he was its pastor. The pin is on the middle of the city.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "h10",
+    "what": "member",
+    "date": "",
+    "sure": "probable",
+    "source": "ფ"
+   },
+   {
+    "id": "h11",
+    "what": "member",
+    "date": "",
+    "sure": "probable",
+    "source": "ფ"
+   }
+  ]
+ },
+ {
+  "id": "salvador-baptist",
+  "name": "First Baptist Church, Salvador",
+  "short": "First Baptist, Salvador",
+  "place": "Salvador, Bahia, Brazil",
+  "lat": -12.97472,
+  "lon": -38.47667,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "Five people started it on October 15, 1882. It was the first Baptist church for Brazilians. The pin is on the city.",
+  "image": "",
+  "books": [],
+  "people": [
    {
     "id": "h22",
     "what": "member",
-    "date": "1900",
+    "date": "1882-10-15",
+    "sure": "probable",
+    "source": "ღ",
+    "note": "One of the five who started it."
+   },
+   {
+    "id": "h23",
+    "what": "member",
+    "date": "1882-10-15",
+    "sure": "probable",
+    "source": "ღ",
+    "note": "One of the five who started it."
+   }
+  ]
+ },
+ {
+  "id": "rio-baptist",
+  "name": "First Baptist Church, Rio de Janeiro",
+  "short": "First Baptist, Rio",
+  "place": "Rio de Janeiro, Brazil",
+  "lat": -22.91111,
+  "lon": -43.20556,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "The Bagbys started a Baptist church here in 1884. The pin is on the city.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "h22",
+    "what": "member",
+    "date": "1884",
     "sure": "probable",
     "source": "ქ"
+   },
+   {
+    "id": "h23",
+    "what": "member",
+    "date": "1884",
+    "sure": "probable",
+    "source": "ქ"
+   }
+  ]
+ },
+ {
+  "id": "st-louis-baptist",
+  "name": "A Baptist church in St. Louis, not known which",
+  "short": "Baptist, St. Louis",
+  "place": "St. Louis, Missouri, United States",
+  "lat": 38.62722,
+  "lon": -90.19778,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "A Baptist magazine of 1902 says her father baptized her in St. Louis when she was about eleven. It does not name the church.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "h23",
+    "what": "baptized",
+    "date": "1870",
+    "sure": "probable",
+    "source": "ᐪ",
+    "note": "The year is worked out from her age."
+   },
+   {
+    "id": "h46",
+    "what": "member",
+    "date": "1870",
+    "sure": "probable",
+    "source": "ᐪ",
+    "note": "He was a Baptist minister and baptized his daughter here."
+   }
+  ]
+ },
+ {
+  "id": "louisville-baptist",
+  "name": "First Baptist Church, Louisville",
+  "short": "First Baptist, Louisville",
+  "place": "Louisville, Kentucky, United States",
+  "lat": 38.2527,
+  "lon": -85.7585,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "He was its pastor. The pin is on the middle of the city.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "h90",
+    "what": "member",
+    "date": "1835-08-28",
+    "sure": "probable",
+    "source": "ᐁ",
+    "note": "Its pastor, by a family history. The date is the day he died."
+   }
+  ]
+ },
+ {
+  "id": "quinlan-baptist",
+  "name": "A Baptist church at Quinlan, not known which",
+  "short": "Baptist, Quinlan",
+  "place": "Quinlan, Texas, United States",
+  "lat": 32.9104,
+  "lon": -96.1355,
+  "precision": "town",
+  "faith": "baptist",
+  "note": "His obituary says he was a Baptist for many years. It does not name the church. The pin is on the town where he lived.",
+  "image": "",
+  "books": [],
+  "people": [
+   {
+    "id": "h20",
+    "what": "member",
+    "date": "1951-03",
+    "sure": "possible",
+    "source": "ᐉ"
    }
   ]
  }

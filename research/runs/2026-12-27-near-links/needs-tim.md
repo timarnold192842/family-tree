@@ -13,3 +13,9 @@ Start with `../2026-12-27-open-ends/needs-tim-top.md`. New ones go here.
 - **Ancestry, Michigan marriages, film 70:** Ernest Grigg and Emma Kleinert, December 1901, both sets of parents. Then August Kleinert, about 1900, and Edward Kleinert's death certificate, for a home village.
 
 - **Dade County, Georgia, marriages, about 1878 to 1880 (Ancestry collection 4766): John Slaton, Slayton or Slatin and Laura Guinn, Gwinn or Guin.** It would show whether she was born a Guinn. Her death certificate, after April 1950, should name her father.
+
+- **The 1583 tax register entry for the Wallengrün mill.** It names the brothers Gall and Jacob Undeutsch as owners. Does it also say whose sons they were? Kai Hering, who wrote about it in the Erdachsenkurier, has read it. A short letter in German could ask for the exact words. I'll draft one if Tim says yes.
+- **Borna burials on Archion:** Christoph Undeutsch, town judge, before May 1617, and Jacob Undeutsch, 1614 to 1617. A burial or a funeral sermon could say where they were born and who their father was.
+- **Staatsarchiv Leipzig, 20598 Stadt Borna:** Christoph Undeutsch's will.
+- **Barbara Bischoff (k7):** a safety filter stopped the helper again. Tim's own request is still the best route.
+- **Pictures to save by hand from Wikimedia Commons** (it refused our helpers on December 27): the parish church at Deutschkreutz, for story 1903; the Trenton, Georgia, courthouse, for story 1945; Brueghel's painting of villagers at a lawyer's office, for story 1630. Links are in the notes in `story-pics/`.
