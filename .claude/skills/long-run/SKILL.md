@@ -40,7 +40,7 @@ A block, a CAPTCHA or "too many requests" ends that site for the run. Don't try 
 6. **Compare.** If a name, date, age or relationship differs, look again. If it still differs, both readings go in the note and the grade drops to possible or lower.
 7. **Argue against it.** Who else could this be? Name the best rival, and what rules them out.
 8. **Add a line to `findings.jsonl`** and run `.venv/bin/python scripts/check_run.py research/runs/<folder>`. What fails doesn't go on the tree. Never bend a field to make it pass.
-9. **Apply what passed** with `scripts/records.py` (see `docs/example-update.py`). Update notes, story, book, questions and plan. Then give every new or changed sentence about a person to a fresh helper with `.claude/agents/claim-checker.md` as its instructions, and fix what it finds before you commit.
+9. **Apply what passed** with `scripts/records.py` (see `docs/example-update.py`). Update notes, story, book, questions and plan, and `data/parishes.json` for any church or religion the record gives (it sets the Faith color). Then give every new or changed sentence about a person to a fresh helper with `.claude/agents/claim-checker.md` as its instructions, and fix what it finds before you commit.
 10. **Build, test, look, commit** that one job. `sh scripts/build.sh`, then `scripts/test.py`. If it breaks and you can't mend it, undo your own change and log it.
 11. One line in `log.md`: done, blocked or not found, and what comes next. Tick it in `research/queue.md`.
 
