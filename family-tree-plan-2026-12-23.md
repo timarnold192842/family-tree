@@ -2,8 +2,9 @@
 
 ## December 28, 2026, morning: 29 more newspaper pages
 
-Tim's GenealogyBank searches. Notes: `research/runs/2026-12-28-genealogybank/notes.md`. Nine new records, no new ancestors, no grade changed.
+Tim's GenealogyBank searches. Notes: `research/runs/2026-12-28-genealogybank/notes.md`. Ten new records, no new ancestors, no grade changed. New story 1943f, "The names at Feldbergstrasse 29." The tenants haven't been looked up yet in the Neuer Börneplatz and Federal Archives memorial books, or the house registration cards.
 
+- **Peter Annestrand and Sharon Lee (k2, k3):** very probably got their marriage license in San Antonio on October 15, 1990.
 - **Matilda Draves (19):** her 1963 obituaries give her maiden name, Pommerening, and her wedding day, March 10, 1895. They put her here by about 1884, so the ship of 1890 is less likely hers.
 - **Herman Draves (18)** had a sister, Mrs. Michael Landowsky, living in 1955.
 - **Taken back the same day:** Mary Standard (h19) was raised to proven, then put back to probable. The 1936 obituary says "Mrs. J. L. Hillman, Avera," not Agnes, and reads like Avera, Georgia.

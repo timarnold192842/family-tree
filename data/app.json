@@ -709,6 +709,12 @@
     "1860-slave-schedule-benjamin-slayton",
     "1895-jaudon-family-missouri"
    ]
+  },
+  "1943f": {
+   "docs": [
+    "1943-frankfurt-feldbergstrasse-29-tenants",
+    "1945-06-frankfurt-ruins-aerial"
+   ]
   }
  },
  "dropre": "^(The farmhouse now stands|House numbers may have|The purple line)"

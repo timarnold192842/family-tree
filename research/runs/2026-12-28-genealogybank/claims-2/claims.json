@@ -1,0 +1,42 @@
+[
+ {
+  "where": "story-1943f",
+  "kind": "wrong",
+  "now": "In the 1940 book seven names are left, and each has a new letter in it.",
+  "source_says": "Seven tenants are listed, but they are not all left from 1939. Küchler is new in 1940. The widow Levi is \"B.\" in 1939 and \"O. S.\" in 1940, so she may be another person. Five are the same: Metzger, Nachmann, L. Kahn, Blum and Morgenstern.",
+  "source": "capture/records/1943-frankfurt-feldbergstrasse-29-tenants.jpg, 1939 and 1940; the record text says five too",
+  "replace_with": "The 1940 book lists seven tenants, and every one has an S. or a J. after the first initial. Five of them were there in 1939 without it."
+ },
+ {
+  "where": "story-1943f",
+  "kind": "too sure",
+  "now": "That October the mass deportations of Jews from Frankfurt began. In the 1942 book nobody in the house has the letter.",
+  "source_says": "Both sentences are true, but side by side they read as if the deportations emptied the house. The books don't show when or why anybody left. The record's own caution, that a book was probably put together before its year began and people may have left earlier than it seems, is missing from the story.",
+  "source": "capture/records/records.json, 1943-frankfurt-feldbergstrasse-29-tenants, \"unsure\"; capture/records/1943-frankfurt-feldbergstrasse-29-tenants.jpg, 1941 and 1942",
+  "replace_with": "In the 1942 book nobody in the house has the letter. The mass deportations of Jews from Frankfurt had begun in October 1941. The books don't say when these people left, or why, and some may have gone before that."
+ },
+ {
+  "where": "story-1943f",
+  "kind": "wrong",
+  "now": "In 1943 there are nine again, and Friedrich is one of them.",
+  "source_says": "The house never had nine before in these books. The counts are 10, 7, 7, 2 and 9.",
+  "source": "capture/records/1943-frankfurt-feldbergstrasse-29-tenants.jpg",
+  "replace_with": "In 1943 there are nine, and Friedrich is one of them."
+ },
+ {
+  "where": "story-1943f",
+  "kind": "too sure",
+  "now": "We don't know how Friedrich got the flat, who had lived in it, or what he knew about them.",
+  "source_says": "True, but it leaves out what the books do show: O. S. Levi, a widow, is the only tenant put on the ground floor in 1940, and Friedrich is the only one put there in 1943. In 1939 two widows were on that floor, so there may have been two flats.",
+  "source": "capture/records/1943-frankfurt-feldbergstrasse-29-tenants.jpg, 1939, 1940 and 1943; the record text says this",
+  "replace_with": "In 1940 the one tenant listed on the ground floor was a widow, O. S. Levi. In 1943 it was Friedrich. There may have been two flats on that floor, so we can't say his had been hers. We don't know how he got it, or what he knew about the people before him."
+ },
+ {
+  "where": "story-1943f",
+  "kind": "too sure",
+  "now": "The books don't say, and we've found nothing else that does.",
+  "source_says": "It sounds as if we had searched. Our notes list the Neuer Börneplatz memorial database, the Federal Archives memorial book and the city house registration cards as still to be searched. The only search noted is one for a memorial stone at number 29, which found none.",
+  "source": "research/runs/2026-12-28-overnight/needs-tim.md, line 16; research/runs/2026-12-28-overnight/addressbooks/notes.md, find 1",
+  "replace_with": "The books don't say. We haven't yet searched the memorial books or the city's house registration cards, which might."
+ }
+]

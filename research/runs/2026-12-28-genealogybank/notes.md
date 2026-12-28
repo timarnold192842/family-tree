@@ -2,7 +2,7 @@
 
 Tim's searches: 29 new full-page PDFs in two zips, with typed findings (`part1/genealogybank-complete-findings-2026-12-28.md`). The zips are in `research/inbox/`. PDFs and page images stay out of git.
 
-## On the site: nine records
+## On the site: ten records
 John G. Arnold 1937, Herman Draves 1955, Matilda Draves 1963, Arthur Arndt 1979, Alma Arnold 1981, Mary Standard Butler 1936, Benjamin Polhill 1800, William Undeutsch 1948, George Gerhauser 1938. I read each one on the page image to its last line.
 
 - **Mary Standard to Agnes Butler (h19 to h9): better supported, still probable.** The obituary has "Mrs. J. L. Hillman, Avera" as a daughter, and the 1922 marriage index has J. L. Hillman and Agnes Butler. But it reads like Avera, Georgia, and ours lived in Mississippi. I'd raised it to proven, told Tim so, and took it back after the claim check.
@@ -14,7 +14,7 @@ John G. Arnold 1937, Herman Draves 1955, Matilda Draves 1963, Arthur Arndt 1979,
 - Benjamin Butler, November 24, 1936: left edge cut, names no family.
 - Bay City Tribune, May 26, 1904: drain tax in section 8, T13N R4E, Frankenlust. G. Gerhauser 60 acres, Fr. Gerhauser 20 acres and another quarter-quarter. How they are related isn't stated.
 - Walter Kleinert, 1915: born in Saginaw November 11, 1887. The notice breaks off at "He was married." No link to us known.
-- San Antonio Light, October 17, 1990: "Peter Annestrand & Sharon Lee" in a list of couples with no heading on that part of the page. Left off: it doesn't say what the list is, and they may be living. Tim decides.
+- San Antonio Light, October 17, 1990, page B4: **now on the site, on Tim's yes.** The whole page shows the list is the marriage licenses of Monday, October 15, carried over from the column before. The typed notes had missed that.
 
 ## Not opened at full size
 The typed notes only: Arndt funeral notices (December 31, page 6-A, and January 1, 1980), Alma Arnold December 12 and 14, 1981, Plesdonath 1957, Pomerening 1920 and 1935, Polhill 1856, Jaudon 1859, Yarborough 1847, 1859 and 1860. By the notes, none names a parent of anyone on the tree.
