@@ -38,3 +38,24 @@ Check these against the Grigg notes and stories before calling any of them new.
 ## The Trabue and Dupuy wills, Virginia, 1775 (h362, h363, h726)
 - **People by name:** Stephen, Temp, and Bettie with her daughter Jene, left to Olympia Trabue in February 1775. The Trabue will of that October counts people but doesn't name them. The inventory of December 21, 1775, in Chesterfield Will Book 3, may.
 - **The rest of the Dupuy will** is in the 1908 book, and our picture has only a part. Get the whole pages from the Internet Archive.
+
+## Correction to the Grigg entry above
+The story of 1819 already has the five shillings and the £50. New only: brother Jacob in the house, and Menawollas for the list of places.
+
+## The Klan hearing, December 1871 (k52)
+Our notes had most of this, with the right warnings.
+- **Not in the story: the fifth man was "Mr. Gwinn,"** and McKaig said Powell had been accused of making the Gwinns cook for his men in 1864 and cutting cloth from their loom. Powell said he wasn't there. Laura Slaton (k55) may have been born a Guinn, so both sides of that quarrel may be Kelly's ancestors' families. No first name is given. Say it only that carefully.
+- **New. McKaig had taken Powell to court for stealing timber from his land.** A Dade County case, before December 1871. It could give Powell's full name and settle whether he is Pete.
+- **New. Powell voted for E. D. Graham,** who sat across from him as a lawyer for the accused.
+- **New. McKaig was Sharrock's brother-in-law.**
+
+## Kolb, Arnold and Haberland, Bay County (34, 17)
+- **New. How Haberland Drive got its name, very likely.** Fred Haberland gave the details for Thomas Kolb's death certificate in 1915. Maria Arnold's obituary of 1951 names her sister as Mrs. Barbara Haberland. Haberland Drive runs through Thomas's old farm. So the farm very likely went to Thomas's daughter Barbara and her husband. To prove it: the deed or Thomas Kolb's estate, Bay County, 1915, and the 1916 atlas of Monitor Township, which we hold. Who owns Thomas's land there?
+
+## Small things on the certificates
+- **Mary Lou Lee, 1936 (k25):** the doctor left the cause of death blank. There's a pencil code, perhaps "200 B." Look up the list of causes of death for 1936.
+- **Caroline Kraft, 1914 (37):** the lines for a doctor's visits are crossed out, so it seems no doctor saw her.
+- **Coley Countryman, 1923:** the certificate seems to say divorced. Our note doesn't mention it.
+- **Harley Smith, 1917 (h10):** his church was Live Oak Church, Brown County. The word before "Minister" isn't read.
+- **Homer Lee, 1918 (k24):** short, medium build, blue eyes, black hair.
+- **Haberland, continued.** In the 1916 atlas Thomas's land in section 31 is parcel 3, 59.25 acres, shown only by number. The key isn't on the Monitor page. It may be on another page of the same atlas (Bangor Township, West Bay City, or a table at the back). The same page shows a Johann Kolb with 40 acres in section 36 and a Frederick Kolb with 20 in section 35. Maria Arnold's brothers in 1951 were George, John and Fred Kolb.
