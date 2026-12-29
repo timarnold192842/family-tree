@@ -29,7 +29,7 @@ cd web && npm install
 npx wrangler login                    # Tim, once, in the browser
 npx wrangler secret put SESSION_KEY   # once: a long random string, from "openssl rand -hex 32"
 npx wrangler secret put PASSCODE      # Tim types it. Four or more random words. Changing it signs everybody out
-cd .. && sh web/publish.sh            # after each build that should go online
+cd .. && sh web/publish.sh            # after every finished batch, by Tim's standing yes
 ```
 
 `sh web/publish.sh copy` makes the copy without sending it. The copy leaves out the two spreadsheets. It does **not** take out living people. To try it here, put a PASSCODE and a SESSION_KEY in `web/.dev.vars` and run `npx wrangler dev` in `web/`.

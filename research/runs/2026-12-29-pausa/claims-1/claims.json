@@ -1,0 +1,162 @@
+[
+ {
+  "where": "ancestry-research-instructions.md, item 4",
+  "kind": "wrong",
+  "now": "Her parents' marriage may be too early for the book.",
+  "source_says": "The online tree dates Michael Hase and Catharina Hadlich's marriage January 31, 1592, at Pausa. The register begins in 1586. This marriage entry is also the likeliest one to name Catharina Hadlich, and the old text asked for it. The new text dropped it.",
+  "source": "data/tree_facts.json (Kevin's online tree), 12290 and 12291; research/runs/2026-12-29-pausa/zip/pausa-registers-1901-p165.jpg",
+  "replace_with": "Pausa: marriage of Michael Hase and Catharina Hadlich, January 31, 1592, by the online tree (12290, 12291). Then the baptism of their daughter Anna, November 2, 1592, by the same tree."
+ },
+ {
+  "where": "research/runs/2026-12-29-pausa/letter.md, German item 4",
+  "kind": "source missing",
+  "now": "4. Taufe von Anna Hase, Tochter des Michael Hase, um 1592",
+  "source_says": "The tree has exact days for both the marriage and the baptism or birth. They would save the parish a search.",
+  "source": "data/tree_facts.json (Kevin's online tree), 6145, 12290, 12291",
+  "replace_with": "4. Trauung von Michael Hase und Catharina Hadlich, 31. Januar 1592, und Taufe ihrer Tochter Anna, um den 2. November 1592 (beide Daten aus einem Online-Stammbaum, nicht belegt)"
+ },
+ {
+  "where": "research/runs/2026-12-29-pausa/notes.md",
+  "kind": "wrong",
+  "now": "Kai Hering read Jobst's death in the Thierbach church book, by our note, which suggests that book is still there.",
+  "source_says": "Our card says Jobst died in 1583 'by the Thierbach church book as Günter Steiniger reads it.' Hering cites Steiniger. We don't know when Steiniger read it, or whether from the book itself. Our own parish note says the church was destroyed in April 1945.",
+  "source": "capture/sources/sources.json, key X; data/parishes.json, thierbach",
+  "replace_with": "Günter Steiniger took Jobst's death from the Thierbach church book, as Kai Hering reports. That suggests the book was still there in modern times, though we don't know when or how he read it. The church was destroyed in April 1945, so ask."
+ },
+ {
+  "where": "ancestry-research-instructions.md, item 1",
+  "kind": "too sure",
+  "now": "Thierbach: burial of Jobst Undeutsch, miller at Wallengrün, 1583 (24576). A local historian read this one, so the page probably survives.",
+  "source_says": "As above: Steiniger, at second hand through Hering. The source gives a death in 1583. We hold no date for his reading, and the church was destroyed in 1945.",
+  "source": "capture/sources/sources.json, key X; data/parishes.json, thierbach",
+  "replace_with": "Thierbach: death or burial of Jobst Undeutsch, miller at Wallengrün, 1583 (24576). Günter Steiniger cites the church book for it, so the page may well survive."
+ },
+ {
+  "where": "family-tree-plan-2026-12-23.md, December 29",
+  "kind": "too sure",
+  "now": "Neither is filmed, so the next step is a letter to the parish",
+  "source_says": "The list covers only what the Saxon church archive had filmed by January 2026. It can't show that nobody else filmed them.",
+  "source": "research/runs/2026-12-29-pausa/zip/list.txt",
+  "replace_with": "Neither is on the Saxon church archive's list of filmed parishes (January 2026), so the next step is a letter to the parish"
+ },
+ {
+  "where": "ancestry-research-instructions.md, From the parish",
+  "kind": "too sure",
+  "now": "They aren't among the parishes filmed by January 2026.",
+  "source_says": "Same limit: one archive's list.",
+  "source": "research/runs/2026-12-29-pausa/zip/list.txt",
+  "replace_with": "They aren't among the parishes the Saxon church archive had filmed by January 2026."
+ },
+ {
+  "where": "ancestry-research-instructions.md, From the parish",
+  "kind": "too sure",
+  "now": "gives the first year of every church book in Saxony",
+  "source_says": "It gives, parish by parish, the year the registers begin. Some parishes keep none, and footnotes tell of older books already lost. We hold three of its pages, so 'every' wasn't checked.",
+  "source": "research/runs/2026-12-29-pausa/zip/pausa-registers-1901-p165.jpg; research/runs/2026-12-29-pausa/scans/1901-kirchenbuecher-p192-thierbach.jpg",
+  "replace_with": "gives the year the registers begin, parish by parish, for the Kingdom of Saxony"
+ },
+ {
+  "where": "ancestry-research-instructions.md, From the parish",
+  "kind": "unsupported",
+  "now": "and the Thierbach near Naumburg on Archion",
+  "source_says": "Nothing we hold shows a Thierbach near Naumburg on Archion. Looked in research/, data/, capture/ and the zip. The only village the list shows is Thierbach, Leipziger Land.",
+  "source": "searched, not found",
+  "replace_with": "Cut it, or save the Archion page and cite it. Otherwise: The \"Thierbach, Leipziger Land\" on that list is another village."
+ },
+ {
+  "where": "data/family.json GR 24576",
+  "kind": "too sure",
+  "now": "Thierbach's church books began in 1579.",
+  "source_says": "That's a list printed around 1901, describing the registers then. It doesn't show that they survive. The entry cites nothing for the year.",
+  "source": "research/runs/2026-12-29-pausa/scans/1901-kirchenbuecher-p192-thierbach.jpg",
+  "replace_with": "By a list printed around 1901, Thierbach's church books begin in 1579."
+ },
+ {
+  "where": "data/family.json GR 12289",
+  "kind": "too sure",
+  "now": "Thierbach's church books began in 1579, so it could be there.",
+  "source_says": "Same list. Also, 1584 comes only from the online tree, which puts the birth at Unterreichenau (May 5, 1584), not Wallengrün. If he was baptized at Pausa, its book starts too late.",
+  "source": "research/runs/2026-12-29-pausa/scans/1901-kirchenbuecher-p192-thierbach.jpg; data/tree_facts.json (Kevin's online tree), 6144",
+  "replace_with": "A page that names the younger Gall's mother, or his baptism, about 1584 by the online tree. By a list printed around 1901, Thierbach's church books begin in 1579, so it could be there. We'd have to ask the parish."
+ },
+ {
+  "where": "data/family.json GR 12291",
+  "kind": "too sure",
+  "now": "Her baptism, about 1592, could be in Pausa's church books, which began in 1586.",
+  "source_says": "1592 is from the online tree only. The start year is from the 1901 list. The marriage is a better page to ask for.",
+  "source": "research/runs/2026-12-29-pausa/zip/pausa-registers-1901-p165.jpg; data/tree_facts.json (Kevin's online tree), 12291",
+  "replace_with": "A record that names Anna's mother. By a list printed around 1901, Pausa's church books begin in 1586. The online tree dates the marriage January 31, 1592, and Anna's birth that November, so both could be there."
+ },
+ {
+  "where": "data/family.json GR 6153",
+  "kind": "too sure",
+  "now": "The church books began in 1586.",
+  "source_says": "Same list, and it doesn't show survival.",
+  "source": "research/runs/2026-12-29-pausa/zip/pausa-registers-1901-p165.jpg",
+  "replace_with": "By a list printed around 1901, the church books begin in 1586."
+ },
+ {
+  "where": "ancestry-research-instructions.md, item 2",
+  "kind": "too sure",
+  "now": "Thierbach: baptism of Gall Undeutsch, about 1584, with his mother's name (12289).",
+  "source_says": "Year from the online tree only, which says May 5, 1584, at Unterreichenau. No record we hold gives his age or birthplace. And a baptism of the time may not name the mother.",
+  "source": "data/tree_facts.json (Kevin's online tree), 6144",
+  "replace_with": "Thierbach: baptism of Gall Undeutsch, May 5, 1584 by the online tree. It may name his mother (12289). The tree has him born at Unterreichenau, so he may not be in this book."
+ },
+ {
+  "where": "research/runs/2026-12-29-pausa/letter.md, German item 2",
+  "kind": "too sure",
+  "now": "2. Taufe von Gall (Gallus) Undeutsch, um 1584, mit dem Namen der Mutter",
+  "source_says": "'mit dem Namen der Mutter' reads as if the entry has it. The date is from the tree.",
+  "source": "data/tree_facts.json (Kevin's online tree), 6144",
+  "replace_with": "2. Taufe von Gall (Gallus) Undeutsch, um den 5. Mai 1584 (Datum aus einem Online-Stammbaum, nicht belegt). Ist die Mutter genannt?"
+ },
+ {
+  "where": "ancestry-research-instructions.md, item 3, and letter.md item 3",
+  "kind": "too sure",
+  "now": "marriage of Gall Undeutsch the elder, about 1579 to 1584",
+  "source_says": "The tree says 1579, with no source. 1579 is also just the year the book starts, so the marriage could be earlier. Gall left six children, and we don't know that the younger Gall was the eldest.",
+  "source": "data/tree_facts.json (Kevin's online tree), 12288; data/family.json 12288",
+  "replace_with": "marriage of Gall Undeutsch the elder, 1579 by the online tree. It could be just too early for the book. German: Trauung von Gall Undeutsch dem Älteren, um 1579 (nicht belegt), vielleicht mit Catharina Kemnitz"
+ },
+ {
+  "where": "ancestry-research-instructions.md, item 5, and letter.md item 5",
+  "kind": "unsupported",
+  "now": "baptism of Caspar Undeutsch, March 8, 1662",
+  "source_says": "No source we hold gives the day or says it was his baptism. Hering's card gives only the year 1662. FD repeats the day without a source. Looked in research/, capture/, data/tree_facts.json.",
+  "source": "capture/sources/sources.json, Hering part 5; data/family.json FD 1536",
+  "replace_with": "baptism of Caspar Undeutsch, 1662, perhaps March 8 (we don't know where that day comes from). German: 5. Taufe von Caspar Undeutsch, 1662, vielleicht am 8. März"
+ },
+ {
+  "where": "ancestry-research-instructions.md, item 6, and letter.md item 6",
+  "kind": "too sure",
+  "now": "Pausa: marriage of Lorenz Hase and Maria Düntzsch, before January 1618 (12306, 12307).",
+  "source_says": "A page of January 1618 shows them already married. None says where they married, as the zip's own note warns. That they are our couple is only probable.",
+  "source": "research/runs/2026-12-29-pausa/zip/notes-2026-12-29.md; data/family.json 12307",
+  "replace_with": "Pausa: marriage of Lorenz Hase and Maria Düntzsch, before January 1618, if they married there (probably 12306, 12307). German: 6. Trauung von Lorenz Hase und Maria Düntzsch, vor Januar 1618, falls sie in Pausa getraut wurden"
+ },
+ {
+  "where": "research/runs/2026-12-29-pausa/letter.md, title",
+  "kind": "unsupported",
+  "now": "Letter to the parish of Pausa and Thierbach",
+  "source_says": "Nothing we hold says the two are one parish today. The 1901 list has them as two.",
+  "source": "research/runs/2026-12-29-pausa/zip/pausa-registers-1901-p165.jpg; research/runs/2026-12-29-pausa/scans/1901-kirchenbuecher-p192-thierbach.jpg",
+  "replace_with": "Letter to the parish office for Pausa and Thierbach (check whether one office answers for both)"
+ },
+ {
+  "where": "research/runs/2026-12-29-pausa/letter.md, German text",
+  "kind": "too sure",
+  "now": "In der Liste der verfilmten Gemeinden (Januar 2026) habe ich beide nicht gefunden.",
+  "source_says": "True, but it doesn't say whose list, and the list has another Thierbach. Not a language error.",
+  "source": "research/runs/2026-12-29-pausa/zip/list.txt",
+  "replace_with": "In der Liste der verfilmten Kirchgemeinden des Landeskirchlichen Archivs (Januar 2026) habe ich Pausa und Thierbach im Vogtland nicht gefunden."
+ },
+ {
+  "where": "research/runs/2026-12-29-pausa/notes.md",
+  "kind": "unsupported",
+  "now": "Its own words (page 72 or so, machine text only)",
+  "source_says": "We hold pages 151, 165 and 192, not the page with this explanation.",
+  "source": "research/runs/2026-12-29-pausa/",
+  "replace_with": "Save that page as a scan and give its number, or add: we haven't saved this page."
+ }
+]

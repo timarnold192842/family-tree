@@ -115,7 +115,7 @@ There were several Varnum parishes. Ours is most likely the one near Kristineham
 
 The ten best pages from the overnight run, with links, are in `research/runs/2026-12-28-overnight/needs-tim.md`. More, line by line, are at the end of each helper's `notes.md` in that folder. In short:
 
-- **Archion, before the pass ends on January 22, 2027:** Vandsburg (Kleinert, see above). **Pausa isn't on Archion,** by Tim's search, so the marriage of Lorenz Hase and Maria Düntzsch, before 1618 (12306, 12307), means asking the parish or the church archive.
+- **Archion, before the pass ends on January 22, 2027:** Vandsburg (Kleinert, see above). **Pausa and Thierbach mean writing to the parish.** Neither is among the parishes the Saxon church archive had filmed by January 2026. See "From the parish" under the Undeutsch line.
 - **Dresden, on paper only:** the tax registers of 1583, 10040 nos. 0751/01 and 0752/01, for Gall Undeutsch's father.
 - **Kelly's side:** William Crow and James Crow, estates, Habersham and Rabun counties, Georgia, 1830 to 1850 (k202). Yarbrough and Yarborough estates, Abbeville and Fairfield, South Carolina (k204).
 - **Elizabeth's side:** the Polhill family record in Stafford (1943), and Joseph H. Luther's death record at Warren, about 1850 to 1860.
@@ -201,7 +201,14 @@ Tim has to open these. Matricula bars AI agents, and so does digitalisate-he.arc
 
 **In the archives, Dresden:** 12613 Gerichtsbücher, GB AG Pausa (the Mühltroff court books, from the mid-1500s; no. 061 has the 1619 settlement). 10040 Obersteuerkollegium nos. 0346, 0708/01, 0751/01 and 1376 (the tax registers Kai Hering used). These are now free to read online. Jobst's estate of 1583 won't be there: the Mühltroff books have a gap from 1579 to 1595. See `research/runs/2026-12-26-deeper-lines/saxony/notes.md`.
 
-**From the parish or the church archive (Pausa isn't on Archion, by Tim's search; Thierbach not checked):** Thierbach and Pausa church books, burials 1583, and the marriages of Gallus Undeutsch with Anna Hase, and of Michael Hase with Catharina Hadlich.
+**From the parish, by letter (December 29, 2026). Best next step on this line.** A list printed around 1901 gives the year the registers begin, parish by parish, for the Kingdom of Saxony: Thierbach 1579 (no marriages 1602 to 1605), Pausa 1586, Mühltroff 1577 (marriages 1576). None is among the parishes the Saxon church archive had filmed by January 2026. The "Thierbach, Leipziger Land" on that list is another village. The list shows what existed around 1901, not what survives. A draft letter in German is in `research/runs/2026-12-29-pausa/letter.md`. What to ask for, best first:
+1. Thierbach: death or burial of Jobst Undeutsch, miller at Wallengrün, 1583 (24576). Günter Steiniger cites the church book for it, so the page may well survive.
+2. Pausa: marriage of Michael Hase and Catharina Hadlich, January 31, 1592, by the online tree (12290, 12291). Then the baptism of their daughter Anna, November 2, 1592, by the same tree.
+3. Thierbach: baptism of Gall Undeutsch, May 5, 1584 by the online tree. It may name his mother (12289). The tree has him born at Unterreichenau, so he may not be in this book.
+4. Thierbach: marriage of Gall Undeutsch the elder, 1579 by the online tree, perhaps to Catharina Kemnitz. That could be just too early for the book.
+5. Pausa: baptism of Caspar Undeutsch, 1662, perhaps March 8 (we don't know where that day comes from), for his mother and Simon (3072, 3073).
+6. Pausa: marriage of Lorenz Hase and Maria Düntzsch, before January 1618, if they married there (probably 12306, 12307).
+7. Pausa: baptism of Johann Zisch, about 1640 to 1650 (3076, 6153).
 
 **December 26:** no Undeutsch in Raab's Regesten volume 1 (to 1485) or the Leipzig register (to 1559). The Jena site has a bot check, so Tim needs to open this one.
 

@@ -1,5 +1,10 @@
 # Family tree: status and plan
 
+## December 29, 2026: GitHub, the website, and when Pausa's church books begin
+
+- The folder is backed up to a private GitHub repository. The site is online behind a passcode. See `docs/PUBLISHING.md`.
+- Church books, by a list printed around 1901: Thierbach from 1579, Pausa from 1586. Neither is on the Saxon church archive's list of filmed parishes (January 2026), so the next step is a letter to the parish: `research/runs/2026-12-29-pausa/letter.md`. Nobody's grade changed.
+
 ## December 28, 2026, midday: church books from Archion, and two marriage returns
 
 Tim's downloads. Notes: `research/runs/2026-12-28-archion/notes.md`. New story 1859, "Who came to the christening."

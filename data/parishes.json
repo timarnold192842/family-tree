@@ -887,9 +887,9 @@
   "image": "1844-pausa-town-view",
   "books": [
    {
-    "name": "Church books",
-    "where": "Archion",
-    "url": "",
+    "name": "Baptisms, marriages and burials, each from 1586, by a list printed around 1901. Not among the parishes the Saxon church archive had filmed by January 2026",
+    "where": "Ask the parish",
+    "url": "https://archive.org/details/beitragekirchengeschichte151619011902/page/n172",
     "read": "no"
    }
   ],
@@ -917,9 +917,9 @@
   "image": "",
   "books": [
    {
-    "name": "Church book, with 1583",
-    "where": "Archion",
-    "url": "",
+    "name": "Baptisms, marriages and burials, each from 1579, with no marriages for 1602 to 1605, by a list printed around 1901. Not among the parishes the Saxon church archive had filmed by January 2026: the Thierbach on its list is another village, near Leipzig",
+    "where": "Ask the parish",
+    "url": "https://archive.org/details/beitragekirchengeschichte151619011902/page/n199",
     "read": "no"
    }
   ],
