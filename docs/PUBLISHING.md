@@ -14,7 +14,7 @@ All the research scans are in git too, including ones we may read but not show; 
 sh scripts/backup_originals.sh   # sends any new ones
 ```
 
-Backed up nowhere: a 1967 Chattanooga page in `private/originals` that prints strangers' Social Security numbers, any GEDCOM, and `inspiration/`. `site/` can be rebuilt.
+Backed up nowhere: any GEDCOM, and `inspiration/`. The untouched 1967 Chattanooga page, which prints Social Security numbers in a contest notice with no names, is on the Releases page by Tim's choice. Only the blacked-out copy may go on the site. `site/` can be rebuilt.
 
 ## The website, behind a passcode
 
