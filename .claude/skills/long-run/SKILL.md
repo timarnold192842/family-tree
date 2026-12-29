@@ -7,7 +7,7 @@ description: Work through the family-history research queue unattended for hours
 
 Tim is away. Don't stop to ask. Finish a job, check it, save it, take the next. `AGENTS.md` still applies in full.
 
-Starting this skill is Tim's yes to: a local branch, local commits on it, and one helper agent per find for the second reading. It is **not** a yes to push, publish, email, sign up, pay, accept terms or solve a human check.
+Starting this skill is Tim's yes to: a local branch, commits on it, pushing that branch to the private backup (`origin`), and one helper agent per find for the second reading. It is **not** a yes to push anywhere else, publish, email, sign up, pay, accept terms or solve a human check.
 
 ## Start
 

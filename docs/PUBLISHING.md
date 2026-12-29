@@ -5,7 +5,7 @@
 Since December 29, 2026 this folder is copied to a **private** repository, https://github.com/timarnold192842/family-tree. It names living people and holds pages we may not pass on, so never make it public, even for a minute: all of its history would show.
 
 ```
-git push origin --all      # send new commits on every branch
+git push origin --all      # send new commits on every branch; agents do this after each commit
 ```
 
 All the research scans are in git too, including ones we may read but not show; `research/NOT-TO-SHOW.md` lists those. Your original uploads (`private/originals` and `research/inbox`) are on the same repository's Releases page, as downloads:
