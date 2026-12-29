@@ -60,7 +60,8 @@ After a build, look for `NO PICTURE` or `BOOK missing` in the output. Both mean 
 | `src/app.js`, `tree.js`, `places.js`, `app.css` | The app: views, circle, map, styles. `src/basemap.js` and `atlas.css` are the map's ground and look |
 | `static/` | Portraits, the bundled base map, MapLibre. Copied into `site/`. Relief and old maps go in as scripts, so the map works from a plain folder |
 | `research/` | Raw findings and full scans, by batch |
-| `private/` | Everything Tim uploaded, as it came. Not in git |
+| `private/` | Everything Tim uploaded, as it came. Not in git; `sh scripts/backup_originals.sh` copies it to the private GitHub repository |
+| `research/NOT-TO-SHOW.md` | Scans that are backed up but must never go on the site. Add to it, not to `.gitignore` |
 
 ## data/family.json
 

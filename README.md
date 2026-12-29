@@ -35,7 +35,7 @@ There is no limit on how many files or images the site can have.
 | `geo/` | Map captures. `scripts/get_geo.sh` fetches the outlines needed to redraw the relief maps |
 | `FAMILY-HISTORY-FOR-LLM.md` | The whole project as one file for an AI chat |
 | `static/` | Portraits, map tiles and the map software |
-| `private/` | Everything you uploaded, as it came. Not in git, so back it up yourself |
+| `private/` | Everything you uploaded, as it came. Not in git. `sh scripts/backup_originals.sh` copies it to the private GitHub repository |
 | `docs/PUBLISHING.md` | How to back this up and put it on the web, and what to take out first |
 
 To work with Codex, open this folder in it. It reads `AGENTS.md` by itself. Claude Code reads the same file through `CLAUDE.md`.

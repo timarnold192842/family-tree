@@ -8,7 +8,13 @@ Since December 29, 2026 this folder is copied to a **private** repository, https
 git push origin --all      # send new commits on every branch
 ```
 
-Not in git, so not backed up there: `private/`, `site/` (it can be rebuilt), any GEDCOM, new files in `research/inbox/`, `inspiration/` and the page images listed in `.gitignore`. **Copy `private/` and `research/` to another drive yourself.**
+All the research scans are in git too, including ones we may read but not show; `research/NOT-TO-SHOW.md` lists those. Your original uploads (`private/originals` and `research/inbox`) are on the same repository's Releases page, as downloads:
+
+```
+sh scripts/backup_originals.sh   # sends any new ones
+```
+
+Backed up nowhere: a 1967 Chattanooga page in `private/originals` that prints strangers' Social Security numbers, any GEDCOM, and `inspiration/`. `site/` can be rebuilt.
 
 ## The website, behind a passcode
 
