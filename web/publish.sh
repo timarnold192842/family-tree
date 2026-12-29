@@ -1,6 +1,6 @@
 #!/bin/sh
 # Copy site/ to web/public/ and send it to Cloudflare. "sh web/publish.sh copy" only makes the copy.
-# Run it only when Tim says so. The family check comes first: see docs/PUBLISHING.md
+# Run it only when Tim says so. What may go up: see docs/PUBLISHING.md
 set -e
 cd "$(dirname "$0")/.."
 [ -s site/index.html ] || { echo "No site/. Run sh scripts/build.sh first."; exit 1; }

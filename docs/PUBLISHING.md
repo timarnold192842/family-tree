@@ -20,7 +20,9 @@ Backed up nowhere: any GEDCOM, and `inspiration/`. The untouched 1967 Chattanoog
 
 `web/` holds it. It is a Cloudflare Worker on the free plan: `worker.js` shows a passcode page and serves nothing else, pictures included, until the passcode is right. A browser stays signed in for 60 days. Search engines are told to stay away.
 
-A passcode keeps strangers out. It doesn't stop anyone who has it from passing it on or saving pages, so the checks below still come first.
+It is at https://family-tree.tarnold.workers.dev. On December 29, 2026 Tim chose to put everything up as it is, living people and the Archion and Matricula scans included, and to share the passcode with family without doing the family check first. The list below is now for a copy without a passcode, or if Tim changes this.
+
+A passcode keeps strangers out. It doesn't stop anyone who has it from passing it on or saving pages. Scans in `research/NOT-TO-SHOW.md` still never go up.
 
 ```
 cd web && npm install
@@ -30,7 +32,7 @@ npx wrangler secret put PASSCODE      # Tim types it. Four or more random words.
 cd .. && sh web/publish.sh            # after each build that should go online
 ```
 
-`sh web/publish.sh copy` makes the copy without sending it. The copy leaves out the two spreadsheets. It does **not** take out living people yet. To try it here, put a PASSCODE and a SESSION_KEY in `web/.dev.vars` and run `npx wrangler dev` in `web/`.
+`sh web/publish.sh copy` makes the copy without sending it. The copy leaves out the two spreadsheets. It does **not** take out living people. To try it here, put a PASSCODE and a SESSION_KEY in `web/.dev.vars` and run `npx wrangler dev` in `web/`.
 
 ## Before anything goes public
 
