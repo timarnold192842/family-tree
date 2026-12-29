@@ -1,0 +1,1 @@
+{ "private": true, "description": "Tools for the online copy", "devDependencies": { "wrangler": "^4.34.0" } }

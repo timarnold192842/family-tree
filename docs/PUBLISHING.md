@@ -1,20 +1,30 @@
 # Putting this on the web, and backing it up
 
-## Keep two repositories
+## The backup on GitHub
 
-1. **family-tree, private.** This folder: data, scans, research, scripts. It is your backup and your history.
-2. **A second one, public,** holding only the finished `site/` folder after the checks below. Anyone can see a public repository, all of its history included. So never make this one public, even for a minute.
-
-## Back it up
-
-The folder already has a git history on this computer. To copy it to GitHub, make an empty **private** repository there, then:
+Since December 29, 2026 this folder is copied to a **private** repository, https://github.com/timarnold192842/family-tree. It names living people and holds pages we may not pass on, so never make it public, even for a minute: all of its history would show.
 
 ```
-git remote add origin <address GitHub shows you>
-git push -u origin main
+git push origin --all      # send new commits on every branch
 ```
 
-`private/`, `site/` and any GEDCOM are not in git. `site/` can be rebuilt. **Copy `private/` to another drive yourself.**
+Not in git, so not backed up there: `private/`, `site/` (it can be rebuilt), any GEDCOM, new files in `research/inbox/`, `inspiration/` and the page images listed in `.gitignore`. **Copy `private/` and `research/` to another drive yourself.**
+
+## The website, behind a passcode
+
+`web/` holds it. It is a Cloudflare Worker on the free plan: `worker.js` shows a passcode page and serves nothing else, pictures included, until the passcode is right. A browser stays signed in for 60 days. Search engines are told to stay away.
+
+A passcode keeps strangers out. It doesn't stop anyone who has it from passing it on or saving pages, so the checks below still come first.
+
+```
+cd web && npm install
+npx wrangler login                    # Tim, once, in the browser
+npx wrangler secret put SESSION_KEY   # once: a long random string, from "openssl rand -hex 32"
+npx wrangler secret put PASSCODE      # Tim types it. Four or more random words. Changing it signs everybody out
+cd .. && sh web/publish.sh            # after each build that should go online
+```
+
+`sh web/publish.sh copy` makes the copy without sending it. The copy leaves out the two spreadsheets. It does **not** take out living people yet. To try it here, put a PASSCODE and a SESSION_KEY in `web/.dev.vars` and run `npx wrangler dev` in `web/`.
 
 ## Before anything goes public
 
@@ -30,13 +40,11 @@ The site names living people. Decide each of these with the people concerned:
 - [ ] Sources `t`, `3`, `π`, `ρ`
 - [ ] Portraits in `static/photos/` came from an online tree. Who owns them?
 - [ ] Scans from FamilySearch, Ancestry and newspapers: check each site's terms for republishing
+- [ ] Archion and Matricula pages: ask the archives, or show a card in the online copy instead of the page
+- [ ] Records marked "may be living" or "before publishing" in `licence` in `records.json`
 - [ ] `ancestry-records.csv` and `evidence-log.csv`: leave them out unless wanted
 
 Make the public copy with a script that removes these on every build, not by hand. Search the finished folder for each removed name before uploading.
-
-## GitHub Pages
-
-A plain folder of files works, and `site/` is one. The published site can be up to 1 GB, and ours is about 200 MB. On a free account the repository must be public. A Pages site is public on the internet even when its repository is private. Add an empty file called `.nojekyll`.
 
 ## The Claude artifact
 
