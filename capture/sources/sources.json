@@ -13685,5 +13685,28 @@
   "url": "https://www.archion.de/de/viewer/churchRegister/20078",
   "note": "",
   "covers": []
+ },
+ {
+  "key": "ᕉ",
+  "name": "Gollub country parish, marriages 1843 to 1875, image 54, pages 198 and 199, no. 15 of 1851. Evangelisches Zentralarchiv in Berlin, Archion",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1851-06-15",
+  "viewed": "December 28, 2026",
+  "doc": "1851-06-15-marriage-zoellmann-maschke",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "42",
+   "43",
+   "84",
+   "85",
+   "86",
+   "87"
+  ],
+  "url": "https://www.archion.de/de/viewer/churchRegister/245648",
+  "note": "",
+  "covers": []
  }
 ]

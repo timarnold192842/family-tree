@@ -4181,6 +4181,12 @@
     "where": "Archion",
     "url": "https://www.archion.de/de/viewer/churchRegister/245619",
     "read": "part"
+   },
+   {
+    "name": "Marriages, 1843 to 1875",
+    "where": "Archion",
+    "url": "https://www.archion.de/de/viewer/churchRegister/245648",
+    "read": "part"
    }
   ],
   "people": [
@@ -4257,6 +4263,20 @@
     "sure": "proven",
     "source": "ᕆ",
     "note": "Susanna."
+   },
+   {
+    "id": "42",
+    "what": "married",
+    "date": "1851-06-15",
+    "sure": "proven",
+    "source": "ᕉ"
+   },
+   {
+    "id": "43",
+    "what": "married",
+    "date": "1851-06-15",
+    "sure": "proven",
+    "source": "ᕉ"
    }
   ]
  },

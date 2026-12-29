@@ -37,3 +37,9 @@ At the top of `ancestry-research-instructions.md`.
 - **The Kleinert marriage** wasn't seen in images 55 to 75, a quick look. Rosa married at 22, so 1862 is the year to read next. 1859 is too early, if her age is right.
 - **Zoellmann and Maschke, Gollub, about 1851:** not seen. Partly read.
 - Downloads left, by the typed notes: 3 on the month's pass and 10 on a top-up.
+
+## Fourth zip, that evening: the 1851 wedding
+- **Michael Zellmann and Susanne Maschke, Gollub, June 15, 1851, no. 15.** I read it before the typed notes. No blind helper was used. It names both sets of parents, already proven.
+- **Where we differ from the typed notes:** the last banns look like June 9, not 8. His status is "ledigen Standes," like hers, not "Junggeselle." Her mother is Bunk here, not Bonk.
+- **By the typed notes only, not found:** the Kleinert and Schauer marriage at Vandsburg, October 1861 to December 1862 and 1859 (images 52 to 54); August Kleinert's baptism, late July to October 1842 (nos. 953 to 998). Pausa isn't on Archion.
+- **Downloads left: 2.** The "10 of 10" we noted before is for text recognition, not downloads.

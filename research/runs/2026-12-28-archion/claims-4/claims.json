@@ -1,0 +1,56 @@
+[
+ {
+  "file": "capture/records/records.json",
+  "now": "Her parents were both living and gave theirs.",
+  "problem": "Too sure. The entry says consent came from 'der Aeltern' and doesn't call either parent dead, as it does Peter. But 'der Aeltern' alone doesn't prove both were living: on the same page, nos. 13 and 14 each have a dead parent (Andreas Koepke; Anna Hoffmann, wife of Johann Brock) and still say 'der Aeltern' for the groom. Those two are in another pastor's hand, so it is likely, not certain.",
+  "replace_with": "Her parents gave theirs, and were probably both living."
+ },
+ {
+  "file": "capture/records/records.json",
+  "now": "Her mother is Bunk here and Bonk in Susanna's baptism.",
+  "problem": "Missing caution. Too sure. The entry says consent came from 'der Aeltern' and doesn't call either parent dead, as it does Peter. But 'der Aeltern' alone doesn't prove both were living: on the same page, nos. 13 and 14 each have a dead parent (Andreas Koepke; Anna Hoffmann, wife of Johann Brock) and still say 'der Aeltern' for the groom. Those two are in another pastor's hand, so it is likely, not certain.",
+  "replace_with": "Her mother is Bunk here and Bonk in Susanna's baptism. The bride's consent is from \"the parents,\" but nos. 13 and 14 say that for grooms with a dead parent, so it doesn't prove both of hers were living."
+ },
+ {
+  "file": "src/old/page.html",
+  "now": "Both of Susanna's parents were still living, and gave theirs.",
+  "problem": "Too sure. The entry says consent came from 'der Aeltern' and doesn't call either parent dead, as it does Peter. But 'der Aeltern' alone doesn't prove both were living: on the same page, nos. 13 and 14 each have a dead parent (Andreas Koepke; Anna Hoffmann, wife of Johann Brock) and still say 'der Aeltern' for the groom. Those two are in another pastor's hand, so it is likely, not certain. Also, the paragraph before says the mother is 'Bonk, not Bunk as in the index', and this page has Bunk, so the reader should be told.",
+  "replace_with": "Susanna's parents gave theirs, and were probably both still living. Her mother is Bunk on this page, as in the index."
+ },
+ {
+  "file": "data/family.json",
+  "now": "She was still living when Susanna married, in 1851.",
+  "problem": "Too sure. The entry says consent came from 'der Aeltern' and doesn't call either parent dead, as it does Peter. But 'der Aeltern' alone doesn't prove both were living: on the same page, nos. 13 and 14 each have a dead parent (Andreas Koepke; Anna Hoffmann, wife of Johann Brock) and still say 'der Aeltern' for the groom. Those two are in another pastor's hand, so it is likely, not certain.",
+  "replace_with": "She was probably still living when Susanna married, in 1851."
+ },
+ {
+  "file": "data/family.json",
+  "now": "Tim didn't find the wedding in the Vandsburg book for those months, or in 1859.",
+  "problem": "Too sure. The typed note says only images 52 to 54 for 1859, not the whole year, and only late July to October (nos. 953 to 998) for August Kleinert. Source: research/runs/2026-12-28-archion/wedding/gollub-1851-zoellmann-maschke-marriage-2026-12-28.md. 'Those months' also has nothing to point to: the sentence before gives years, and January to September 1861 was only looked at quickly.",
+  "replace_with": "Tim didn't find the wedding in the Vandsburg book from October 1861 to December 1862, or on three images of 1859."
+ },
+ {
+  "file": "data/family.json",
+  "now": "He was perhaps Frederick's brother. The page for November 5, 1837, the date in the family tree, has no Kleinert, by Tim's search. Tim also looked for two more records at Vandsburg and found neither: Frederick's marriage, in 1859 and from October 1861 to December 1862, and August Kleinert's baptism in 1842.",
+  "problem": "Too sure. The typed note says only images 52 to 54 for 1859, not the whole year, and only late July to October (nos. 953 to 998) for August Kleinert. Source: research/runs/2026-12-28-archion/wedding/gollub-1851-zoellmann-maschke-marriage-2026-12-28.md (person 92)",
+  "replace_with": "He was perhaps Frederick's brother. The page for November 5, 1837, the date in the family tree, has no Kleinert, by Tim's search. Tim also looked for two more records at Vandsburg and found neither: Frederick's marriage, on three images of 1859 and from October 1861 to December 1862, and August Kleinert's baptism, from late July to October 1842."
+ },
+ {
+  "file": "data/family.json",
+  "now": "A Schauer family lived there, and Frederick's wife was a Schauer. Tim also looked for two more records at Vandsburg and found neither: Frederick's marriage, in 1859 and from October 1861 to December 1862, and August Kleinert's baptism in 1842.",
+  "problem": "Too sure. The typed note says only images 52 to 54 for 1859, not the whole year, and only late July to October (nos. 953 to 998) for August Kleinert. Source: research/runs/2026-12-28-archion/wedding/gollub-1851-zoellmann-maschke-marriage-2026-12-28.md (person 93)",
+  "replace_with": "A Schauer family lived there, and Frederick's wife was a Schauer. Tim also looked for two more records at Vandsburg and found neither: Frederick's marriage, on three images of 1859 and from October 1861 to December 1862, and August Kleinert's baptism, from late July to October 1842."
+ },
+ {
+  "file": "research/queue.md",
+  "now": "His marriage isn't there in 1859 or from October 1861 to December 1862, and 1860 to September 1861 was looked at quickly. August Kleinert isn't there in 1842.",
+  "problem": "Too sure. The typed note says only images 52 to 54 for 1859, not the whole year, and only late July to October (nos. 953 to 998) for August Kleinert. Source: research/runs/2026-12-28-archion/wedding/gollub-1851-zoellmann-maschke-marriage-2026-12-28.md. 'Isn't there' is also stronger than 'not found'.",
+  "replace_with": "Tim didn't find his marriage there on images 52 to 54 (1859) or from October 1861 to December 1862, and 1860 to September 1861 was looked at quickly. He didn't find August Kleinert's baptism from late July to October 1842."
+ },
+ {
+  "file": "family-tree-plan-2026-12-23.md",
+  "now": "(1859, and October 1861 to December 1862), and August Kleinert's baptism there in 1842.",
+  "problem": "Too sure. The typed note says only images 52 to 54 for 1859, not the whole year, and only late July to October (nos. 953 to 998) for August Kleinert. Source: research/runs/2026-12-28-archion/wedding/gollub-1851-zoellmann-maschke-marriage-2026-12-28.md",
+  "replace_with": "(1859, images 52 to 54, and October 1861 to December 1862), and August Kleinert's baptism there (late July to October 1842)."
+ }
+]

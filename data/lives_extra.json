@@ -3584,6 +3584,11 @@
     1801,
     "radowisk",
     "married"
+   ],
+   [
+    1851,
+    "radowisk",
+    "lived"
    ]
   ]
  },
@@ -3609,6 +3614,11 @@
   "only": [
    [
     1842,
+    "radowisk",
+    "lived"
+   ],
+   [
+    1851,
     "radowisk",
     "lived"
    ]

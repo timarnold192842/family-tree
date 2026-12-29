@@ -9,6 +9,7 @@ Tim's downloads. Notes: `research/runs/2026-12-28-archion/notes.md`. New story 1
 - **Now possible:** Peter Zoellmann (84) and his likely parents (168, 169). New: Anna Klietz, Paul Maschke, Euphrosine Bunk, Johann Kleinert, Charlotte Musolf (85, 86, 87, 92, 93).
 - **Later the same day, from more of Tim's pages:** 84 to 87 are proven, by the baptisms of Michael (1826) and Susanna (1828). The name is Bonk, not Bunk. Johann and Charlotte Kleinert (92, 93) are probable. A Schauer couple lived in their village, so look for Rosine there.
 - **Vandsburg, October 1839:** Rosa Schauer (47) isn't there. The Rose Schauer born September 26 died in 1841, so she's ruled out. Her death certificate says she married at 22, so look first between October 1861 and October 1862.
+- **Evening:** Michael Zoellmann and Susanna Maschke's wedding, Gollub, June 15, 1851. It names both sets of parents. Not found: the Kleinert and Schauer wedding at Vandsburg (1859, images 52 to 54, and October 1861 to December 1862), and August Kleinert's baptism there (late July to October 1842). Pausa isn't on Archion.
 - Churches named in the day's obituaries are on the Parishes tab now. AGENTS.md says to do that every time.
 
 ## December 28, 2026, morning: 29 more newspaper pages
