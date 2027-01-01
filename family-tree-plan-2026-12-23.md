@@ -1,5 +1,23 @@
 # Family tree: status and plan
 
+## January 1, 2027, afternoon: Karl's baptism found
+
+Tim's Archion download, `research/inbox/teltow-undeutsch-baptisms-archion-2027-01-01.zip`, unpacked in `research/runs/2027-01-01-karl-friedrich/archion/zip/`.
+
+- **Now probable, up from possible:** Karl Undeutsch (24) as the son of Friedrich (48), the butcher the Teltow book calls Alexander, and of Auguste, born Schenke (49), up from unresolved. Teltow baptisms, 1875, no. 50: Carl Gustav Alexander, born August 10, baptized August 29. The claim check held it at probable, not proven: only the three first names tie that child to the Erfurt locksmith, and the surname is not rare in Thuringia.
+- Hermann's baptism, 1879, no. 75, has the same father and Rosalie, born Pisarcz. So the two were half brothers.
+- The Undeutsch line from Wilhelm back to 1542 now has no link below probable.
+- What would make it proven: Karl's marriage record (before January 15, 1900) or his death record at Gotha, with his birth date or parents.
+- Still open: whether Auguste died or the marriage ended, her wedding, and who brought Karl up.
+- **Not pushed.** On January 1 the backup repository on GitHub answered as public, so nothing was committed or pushed and the site was not updated. Waiting for Tim.
+
+## January 1, 2027, midday: Karl to Friedrich, looked for on the open web and not found
+
+- Four helpers searched our files and the open web for a record naming the parents of Karl Undeutsch (24). None was found. **The link to Friedrich (48) stays possible.** The pages that would settle it are behind logins: `research/runs/2027-01-01-karl-friedrich/FOR-TIM.md`, nine items in order, the Teltow baptism book on Archion first.
+- Softened three places that stated the link flat: the card for Hermann's 1906 marriage, Karl's note, and one sentence in the book.
+- New leads, unproven: Friedrich's widow as Rosalie Pisarz at Gross-Lichterfelde, 1904 to 1911, and a Marie Bohn, born Undeutsch, in the same house.
+- A second film, on the Undeutsch line, is drafted in `film-undeutsch/` (narration, claim check, voice). No picture yet.
+
 ## December 29, 2026: GitHub, the website, and when Pausa's church books begin
 
 - The folder is backed up to a private GitHub repository. The site is online behind a passcode. See `docs/PUBLISHING.md`.
@@ -547,7 +565,7 @@ Already searched on Ancestry, nothing found:
 - Karl Undeutsch's birth, Teltow, 1875
 - William Grigg's Ontario marriage, about 1866
 - Baby Maria Gerhäuser on the Celle, June 1853, passengers 43 to 185. Passengers 1 to 42 not checked
-- William Grigg in the GRO birth index, 1840 to 1842, all England (Tim, December 26, 2026): 15 boys, none with a mother born Meager or Magor, none in St Columb. Nothing to order. Griggs (12 boys) and Gregg (13) too: none ours. Still to try: a search by the mother's name, Meager or Magor, and the spellings Greig, Gregor and Grig. List in `research/runs/2026-12-26-keystones/ontario/notes.md`
+- William Grigg in the GRO birth index, 1840 to 1842, all England (Tim, December 26, 2026): 15 boys, none with a mother born Meager or Magor, none in St Columb. Nothing to order. Griggs (12 boys) and Gregg (13) too: none ours. Searches by the mother's name, with and without a first name, 1839 to 1843, found no Grigg at all. Still to try: his sisters Mary (1840) and Ann (about 1843), as a check on the index. List in `research/runs/2026-12-26-keystones/ontario/notes.md`
 - Barbara Bischoff Lee (k7) naturalization or arrival
 
 ## 4. Next gets

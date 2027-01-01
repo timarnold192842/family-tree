@@ -1294,7 +1294,7 @@
  },
  {
   "key": "Q",
-  "name": "Death register, Bornheim, 1875, no. 50: Johann Friedrich Krebs",
+  "name": "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1875, no. 50, page 56 (Archion image 104)",
   "kind": "record",
   "publisher": "Hessian State Archives, Marburg",
   "date": "1875-03-08",
@@ -13706,6 +13706,44 @@
    "87"
   ],
   "url": "https://www.archion.de/de/viewer/churchRegister/245648",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕊ",
+  "name": "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1875, no. 50, pages 56 and 57",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1875-08-29",
+  "viewed": "January 1, 2027",
+  "doc": "1875-08-29-baptism-karl-undeutsch",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "24",
+   "48",
+   "49"
+  ],
+  "url": "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow",
+  "note": "",
+  "covers": []
+ },
+ {
+  "key": "ᕋ",
+  "name": "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1879, no. 75",
+  "kind": "record",
+  "publisher": "Archion",
+  "date": "1880-01-11",
+  "viewed": "January 1, 2027",
+  "doc": "1880-01-11-baptism-hermann-undeutsch",
+  "file": "",
+  "card": false,
+  "facts": [],
+  "people": [
+   "48"
+  ],
+  "url": "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow",
   "note": "",
   "covers": []
  }

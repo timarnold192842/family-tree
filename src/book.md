@@ -239,7 +239,7 @@ Louis didn't. He became a tailor, and by 1848 he was in Berlin. We don't know wh
 
 !1848-09-24-marriage-entry-140-closeup|The groom's father|"The mill tenant Gottlob Undeutsch, who died at Schkölen."
 
-Their son [[48|Friedrich]] became a master butcher in Teltow, a small town outside the city. He died in Berlin's royal hospital, the Charité, at a quarter to two in the morning on July 17, 1883. He was 34. His son [[24|Karl]] was not quite eight.[^d1883]
+Their son [[48|Friedrich]] became a master butcher in Teltow, a small town outside the city. He died in Berlin's royal hospital, the Charité, at a quarter to two in the morning on July 17, 1883. He was 34. His son [[24|Karl]], very probably the boy baptized at Teltow in August 1875, was not quite eight.[^d1883]
 
 !1883-07-17-death-friedrich-undeutsch-berlin-2243|His trade and full name|The hospital reports the death of the master butcher Friedrich Undeutsch.
 
@@ -255,7 +255,7 @@ Karl grew up to work with metal. By January 1900 he was a journeyman locksmith i
 [^bap24]: [Baptism register](https://www.ancestry.com/search/collections/61132/records/3539215), Schkölen, 1824, no. 24. The word is Zeugarbeiter.
 [^adolph]: [Marriage register](https://www.ancestry.com/search/collections/61132/records/3519632), Schkölen, 1859, no. 21. Johann Gottlob Adolph Undeutsch, 35, was the son of Gottlob Undeutsch of Schkölen.
 [^m1848]: Berlin marriage register, September 1848, no. 140.
-[^d1883]: Berlin death register, 1883, no. 2243.
+[^d1883]: Berlin death register, 1883, no. 2243. It names no children. The Teltow baptism book, 1875, no. 50, has a Carl Gustav Alexander, son of Alexander Undeutsch, butcher, and Auguste, born Schenke. That this child is the Erfurt locksmith of 1900 rests on his three first names.
 [^b1900]: Erfurt birth register, 1900, no. 108.
 
 # The man in the shako | 1901 to 1951

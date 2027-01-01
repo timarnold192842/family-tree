@@ -16859,13 +16859,80 @@
    "125"
   ],
   "place": "",
-  "src": "Death register, Bornheim, 1875, no. 50: Johann Friedrich Krebs, Hessian State Archives, Marburg, 1875-03-08",
+  "src": "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1875, no. 50, page 56 (Archion image 104), Hessian State Archives, Marburg, 1875-03-08",
   "url": "https://digitalisate-he.arcinsys.de/hstam/903/10282/00108.jpg",
   "lic": "",
   "r": [],
   "o": "50. Krebs, Johann Friedrich, hiesiger Bürger und Metzger, — I. getraut dahier 4. Juni 1850 mit Louise Volz aus Lich, — geb. zu Frankfurt a/M 31. Januar 1818, — alt 57 J. 1 M. 5 T., — starb dahier Gelnhäuserstr. Nr. 55 Freitag den 5. März 1875, Mittags ½ 12 Uhr.\nGrundlage des Eintrags: Erklärung des Sohnes Hermann Krebs und Zeugniß des Arztes Dr. med. de Bary.\nEingetragen Bornheim den 8. März 1875.\nZur Beglaubigung: Blecher.",
   "e": "50. Krebs, Johann Friedrich, citizen and butcher here. First married here on June 4, 1850, to Louise Volz of Lich. Born at Frankfurt am Main on January 31, 1818. Aged 57 years, 1 month and 5 days. Died here at Gelnhäuser Strasse no. 55 on Friday, March 5, 1875, at half past eleven, toward midday.\nBasis of the entry: a statement by his son Hermann Krebs, and a certificate from the physician, Dr. de Bary.\nEntered at Bornheim, March 8, 1875.\nCertified: Blecher.",
   "u": "The name of the clerk, Blecher, is our best reading."
+ },
+ {
+  "id": "1875-08-29-baptism-karl-undeutsch",
+  "f": "documents/1875-08-29-baptism-karl-undeutsch.jpg",
+  "t": "thumbs/1875-08-29-baptism-karl-undeutsch.webp",
+  "w": 2200,
+  "h": 455,
+  "d": "1875-08-29",
+  "y": 1875,
+  "title": "The butcher's son, half past midnight",
+  "kind": "Baptism",
+  "g": "Records",
+  "text": "Carl Gustav Alexander Undeutsch was born on August 10, 1875, at half past twelve in the night, to parents living at Teltow, and baptized on August 29. His father was Alexander Undeutsch, a butcher. His mother was Auguste, born Schenke. The surname is underlined, as it is for every child on the page. In January 1900 a journeyman locksmith in Erfurt registered his own son. The clerk wrote him down as Karl Gustav Alexander Undeutsch, the same three first names, and he signed Karl Undeutsch. We take the two for one man.",
+  "p": [
+   "24",
+   "48",
+   "49"
+  ],
+  "place": "Teltow, Brandenburg, Germany",
+  "src": "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1875, no. 50, page 56 (Archion image 104)",
+  "url": "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow",
+  "lic": "Landeskirchliches Archiv der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "r": [
+   [
+    "Karl",
+    "Carl Gustav Alexander Undeutsch, born August 10 at half past twelve, early: half an hour after midnight. Legitimate.",
+    0.04,
+    0.7132,
+    0.25,
+    0.2762
+   ],
+   [
+    "His father",
+    "Alexander Undeutsch, Schlächter: butcher.",
+    0.3,
+    0.7132,
+    0.085,
+    0.2762
+   ],
+   [
+    "His mother",
+    "Auguste, born Schenke.",
+    0.39,
+    0.7132,
+    0.08,
+    0.2762
+   ],
+   [
+    "Teltow, August 29",
+    "Where the mother lived and the day of the baptism.",
+    0.52,
+    0.7132,
+    0.14,
+    0.2762
+   ],
+   [
+    "The godparents",
+    "Five of them. The first reads Otto Faller; a man of that name stood for Hermann too in 1880.",
+    0.75,
+    0.755,
+    0.15,
+    0.24
+   ]
+  ],
+  "o": "[Kopf:] Geborene und Getaufte im Jahr 1875. No. | Taufnamen des Kindes | Tag und Stunde der Geburt in Buchstaben und Zahlen. Tag. Stunde. | Ob es ehelich oder unehelich | Vor- und Zunamen des Vaters, auch Stand desselben | Vor- und Zunamen der Mutter | Wohnort der Mutter | Tag der Taufe | Namen des Predigers, der es getauft | Namen der Taufzeugen.\n50. | Carl Gustav Alexander Undeutsch | d. 10t. August, 12½ Uhr früh | ehelich | Alexander Undeutsch, Schlächter | Auguste geb. Schenke | Teltow | d. 29. August | ders. | 1. Herr Otto Faller, 2. \" Carl Graßmann, 3. Jgfr. Marie Ebel, 4. \" Louise Ruhle, 5. \" Marie Welle.",
+  "e": "[Heading:] Born and baptized in the year 1875. No. | Baptismal names of the child | Day and hour of birth, in letters and numbers. Day. Hour. | Whether legitimate or not | First name and surname of the father, and his trade | First name and surname of the mother | Where the mother lives | Day of baptism | Name of the minister who baptized | Names of the godparents.\n50. | Carl Gustav Alexander Undeutsch | August 10, at half past twelve, early in the morning [half an hour after midnight] | legitimate | Alexander Undeutsch, butcher | Auguste, born Schenke | Teltow | August 29 | the same [Pr. Fiedler, from the entry above] | 1. Mr. Otto Faller, 2. Mr. Carl Graßmann, 3. Miss Marie Ebel, 4. Miss Louise Ruhle, 5. Miss Marie Welle.",
+  "u": "The godparents' surnames are small and faint: Faller, Ebel, Ruhle and Welle are our best reading. The minister is \"the same\" as in no. 49 above, baptized the same day. On the full page that reads Pr. Fiedler. The page says Alexander, not Friedrich: the church book calls the butcher Friedrich Ludwig Alexander Undeutsch of Teltow by his third name, and so does his son Hermann's marriage record. The column is where the mother lived, not where the child was born. It doesn't give Auguste's other first name or her age. That the Erfurt locksmith is this child rests on the three first names alone: no record we hold gives the locksmith's birth date, and the surname is not rare in Thuringia."
  },
  {
   "id": "1875-10-17-marriage-marx-becker",
@@ -17356,6 +17423,63 @@
   "o": "Dwelling 422, family 422\nCountryman John H [or F] | w | m | 43 | [married] | Farmer | Georgia | Georgia | S C\n—— Allis | w | f | 24 | Wife | [married] | Keeping house | Georgia | Tenn | Tenn\n—— John H | w | m | 9 | Son | Georgia | GA | GA\n—— Lewis H | w | m | 4 | Son | Arkansas | GA | GA\n—— Leve [?] O | w | f | 1 | Daughter | Arkansas | GA | GA\n—— Mary E | w | f | 2/12, Mar | Daughter | Arkansas | GA | GA\n—— Mary P | w | f | 75 | Mother | [widowed] | At home | S Carolina | S C | S C",
   "e": "",
   "u": "We first read his initial as F. A second reader, who didn't know what we hoped for, read H. Of the two cards made later to index this family, one looks like H and the other like F."
+ },
+ {
+  "id": "1880-01-11-baptism-hermann-undeutsch",
+  "f": "documents/1880-01-11-baptism-hermann-undeutsch.jpg",
+  "t": "thumbs/1880-01-11-baptism-hermann-undeutsch.webp",
+  "w": 1900,
+  "h": 898,
+  "d": "1880-01-11",
+  "y": 1880,
+  "title": "The same butcher, another mother",
+  "kind": "Baptism",
+  "g": "Records",
+  "text": "Friedrich Karl Hermann Undeutsch was born at Teltow on December 6, 1879, at two in the afternoon, and baptized on January 11, 1880. His father is the same man as Karl's: Alexander Undeutsch, now a master butcher. His mother is Rosalie, born Pisarcz. So the two boys in the Teltow book had one father and two mothers. Otto Faller, who seems to be the first godparent of 1875, stood again.",
+  "p": [
+   "48"
+  ],
+  "place": "Teltow, Brandenburg, Germany",
+  "src": "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1879, no. 75",
+  "url": "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow",
+  "lic": "Landeskirchliches Archiv der Evangelischen Kirche Berlin-Brandenburg-schlesische Oberlausitz, through Archion. Downloaded by Tim for private use. Ask the archive before publishing it.",
+  "r": [
+   [
+    "Hermann",
+    "Friedrich, Karl, Hermann Undeutsch, born December 6 at two in the afternoon.",
+    0.08,
+    0.0217,
+    0.45,
+    0.2364
+   ],
+   [
+    "His parents",
+    "Alexander Undeutsch, master butcher, and Rosalie, born Pisarcz.",
+    0.61,
+    0.0217,
+    0.38,
+    0.2364
+   ],
+   [
+    "Baptized January 11, 1880",
+    "",
+    0.78,
+    0.3604,
+    0.21,
+    0.2739
+   ],
+   [
+    "The godparents",
+    "The third is Otto Faller.",
+    0.23,
+    0.6847,
+    0.57,
+    0.2987
+   ]
+  ],
+  "o": "75. | Friedrich, Karl, Hermann Undeutsch | 6. Dec., 2 Uhr Nchm. | dto. | Alexander Undeutsch, Schlächtermstr. | Rosalie, g. Pisarcz | dto. | 11. Jan. 1880 | dto. | 1. Wilh. Bathe, 2. Jul. Hitzig, 3. Otto Faller, 4. Gustav Ebel, 5. Johanna Puhlmann.",
+  "e": "75. | Friedrich, Karl, Hermann Undeutsch | December 6, at 2 in the afternoon | ditto [the entry above is not in our pictures; most likely legitimate] | Alexander Undeutsch, master butcher | Rosalie, born Pisarcz | ditto [not in our pictures; the 1906 marriage says born at Teltow] | January 11, 1880 | ditto [not in our pictures] | 1. Wilh. Bathe, 2. Jul. Hitzig, 3. Otto Faller, 4. Gustav Ebel, 5. Johanna Puhlmann.",
+  "u": "These are three screenshots of one line, taken in the Archion viewer. The page itself was not downloaded, so the heading and the entries above, which the ditto marks point to, are not in our pictures. The first godparent's surname could be Bathe or Bathel. Her surname is Pisarcz here and in 1906, and looks like Pilssarz on the 1883 death record. That this is 1879, no. 75, on image 152 of the book rests on Tim's note made at the viewer."
  },
  {
   "id": "1880-01-14-settlement-andrew-w-countryman",
@@ -22118,10 +22242,10 @@
   "h": 2200,
   "d": "1906-07-28",
   "y": 1906,
-  "title": "Karl's brother gets married",
+  "title": "Karl's half brother gets married",
   "kind": "Marriage",
   "g": "Records",
-  "text": "Hermann Undeutsch, a painter, was born in Teltow on December 6, 1879. His father was the master butcher Alexander Undeutsch, who lived in Teltow and died in Berlin. That's Friedrich Ludwig Alexander, Karl's father too. Hermann's mother was Rosina, who was still living in 1906.",
+  "text": "Hermann Undeutsch, a painter, was born in Teltow on December 6, 1879. His father was the master butcher Alexander Undeutsch, who lived in Teltow and died in Berlin. That's Friedrich Ludwig Alexander, whom the Teltow baptism book of 1875 names as the father of a Carl Gustav Alexander, very probably our Karl. Hermann's mother was Rosina, who was still living in 1906.",
   "p": [
    "48"
   ],
@@ -22147,9 +22271,9 @@
     0.065
    ]
   ],
-  "o": "Der Maler Friedrich Karl Hermann Undeutsch, evangelischer Religion, geboren am sechsten Dezember des Jahres tausend achthundert neunundsiebzig zu Teltow, wohnhaft in Lankwitz, Amalienstraße 12, Sohn des Schlächtermeisters Alexander Undeutsch, verstorben in Berlin und zuletzt wohnhaft in Teltow, und dessen Ehefrau Rosina geborenen Pisarcz, wohnhaft in Groß-Lichterfelde, Jägerstraße 18.",
+  "o": "Der Maler Friedrich Karl Hermann Undeutsch, der Persönlichkeit nach durch seine Geburts-Urkunde anerkannt, evangelischer Religion, geboren am sechsten Dezember des Jahres tausend achthundert neunundsiebzig zu Teltow, wohnhaft in Lankwitz, Amalienstraße 12, Sohn des Schlächtermeisters Alexander Undeutsch, verstorben in Berlin und zuletzt wohnhaft in Teltow, und dessen Ehefrau Rosina geborenen Pisarcz, wohnhaft in Groß-Lichterfelde, Jägerstraße 18.",
   "e": "The painter Friedrich Karl Hermann Undeutsch, Protestant, born on the sixth of December in the year eighteen hundred seventy-nine at Teltow, living in Lankwitz, Amalienstraße 12, son of the master butcher Alexander Undeutsch, who died in Berlin and last lived in Teltow, and his wife Rosina, born Pisarcz, living in Groß-Lichterfelde, Jägerstraße 18.",
-  "u": "This shows Friedrich was with Rosina by 1879. It doesn't say who Karl's mother was in 1875, so Karl and Hermann may be half brothers. Rosina's maiden name could start with a P or a T, and Friedrich's death record spells it more like Pilssarz."
+  "u": "This page doesn't name Karl. The two baptisms at Teltow, in 1875 and 1880, show one father and two mothers, so Karl and Hermann were half brothers. Rosina's maiden name could start with a P or a T. Her son's baptism has Rosalie, born Pisarcz, and Friedrich's death record spells it more like Pilssarz. Only the groom's part of the first page is written out here. He was identified by his birth certificate. The bride's part and the second page, with the witnesses, are not."
  },
  {
   "id": "1907-fulda-view",

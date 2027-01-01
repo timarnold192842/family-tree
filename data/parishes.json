@@ -1089,7 +1089,7 @@
     "name": "Baptisms, 1865 to 1894",
     "where": "Archion",
     "url": "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow",
-    "read": "no"
+    "read": "part"
    },
    {
     "name": "Marriages, 1852 to 1876",
@@ -1112,6 +1112,37 @@
     "sure": "possible",
     "source": "c",
     "note": "His death record says he was Protestant and lived in Teltow. It does not name a church."
+   },
+   {
+    "id": "24",
+    "what": "baptized",
+    "date": "1875-08-29",
+    "sure": "proven",
+    "source": "ᕊ"
+   },
+   {
+    "id": "48",
+    "what": "had a child baptized",
+    "date": "1875-08-29",
+    "sure": "proven",
+    "source": "ᕊ",
+    "note": "Karl. And Hermann on January 11, 1880."
+   },
+   {
+    "id": "49",
+    "what": "had a child baptized",
+    "date": "1875-08-29",
+    "sure": "proven",
+    "source": "ᕊ",
+    "note": "Karl."
+   },
+   {
+    "id": "48",
+    "what": "had a child baptized",
+    "date": "1880-01-11",
+    "sure": "proven",
+    "source": "ᕋ",
+    "note": "Hermann."
    }
   ]
  },

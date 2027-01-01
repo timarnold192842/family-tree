@@ -122,6 +122,8 @@ The ten best pages from the overnight run, with links, are in `research/runs/202
 
 ## Priority 1E: the German lines (Arnold and Undeutsch)
 
+**Karl Undeutsch (24) to Friedrich (48), January 1, 2027: now probable.** Teltow baptisms, 1875, no. 50, names both parents of a Carl Gustav Alexander. To prove he is the Erfurt locksmith, **next on this line:** Ancestry, "Erfurt, Germany, Marriages, 1874-1900", Undeutsch with Latsch or Lätsch, for Karl's birth date in his own marriage record; the Teltow burial books on Archion, 1875 to 1879, for Auguste Undeutsch, born Schenke (one download was left on the pass); and the right-hand page of the 1923 President Harding list. The rest is in `research/runs/2027-01-01-karl-friedrich/FOR-TIM.md`.
+
 **How it was done, so it can be repeated.** Find the parish on Matricula or Archion first. Look for a volume marked Registerbuch, or images marked Reg, before turning pages: these are old name indexes. Then open the page the index gives. Fulda cathedral parish also has family books (Familienbuch) that put three generations on one page.
 
 **Useful free indexes, Matricula, diocese of Fulda (no sign-in):**

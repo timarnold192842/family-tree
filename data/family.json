@@ -189,7 +189,7 @@
    "Undeutsch",
    "Karl Gustav Alexander Undeutsch",
    "born 1875",
-   "Father of Wilhelm. A journeyman locksmith and metalworker living at Thalstraße 4 in Erfurt when his son was born, and in Gotha by 1923. He had a younger brother or half brother, Hermann, a painter at Lankwitz, just outside Berlin. The tree says he was born in Teltow, by Berlin, on August 10, 1875, and lost his father when he was seven.",
+   "Father of Wilhelm. A journeyman locksmith at Thalstraße 4 in Erfurt in January 1900, and in Gotha by 1923. He is very probably the Carl Gustav Alexander Undeutsch who was born on August 10, 1875, at half past twelve in the night, to parents living at Teltow, by Berlin, and baptized there on August 29. The three first names are the same, and that is all that ties the two records. That child's father, Alexander, was a butcher, and his mother was Auguste, born Schenke. By December 1879 the butcher had another wife, Rosalie, and another son, Hermann, so the two boys were half brothers. The child was not quite eight when his father died. Nothing we hold says who brought him up, or how he came to Erfurt.",
    0
   ],
   [
@@ -381,15 +381,15 @@
    "Undeutsch",
    "Friedrich Ludwig Alexander Undeutsch",
    "1848–1883",
-   "The father of Karl, by the family's online tree. A master butcher, born in Berlin and living at Lindenstraße 38 in Teltow. He died at the Charité hospital in Berlin on July 17, 1883, aged 34.",
+   "Very probably the father of Karl. A master butcher, born in Berlin and living in Teltow, where the church book calls him Alexander. A Carl Gustav Alexander was baptized there in August 1875, the son of Alexander and Auguste, born Schenke. Hermann followed in December 1879, with Rosalie, born Pisarcz, as his mother. Friedrich's home in 1883 was Lindenstraße 38. He died at the Charité hospital in Berlin on July 17, 1883, aged 34. His death record names Rosa as his wife and no children.",
    1
   ],
   [
    49,
-   "Pilssarz",
+   "Schenke",
    "Pauline Auguste Schenke",
    "born 1854",
-   "By the family's online tree, Friedrich's first wife. She may have been Karl's mother. The tree has them marrying on July 5, 1874, thirteen months before Karl was born. By December 1879 he had a son, Hermann, with his second wife, Rosina, whose maiden name looks like Pisarcz or Pilssarz.",
+   "Very probably Karl's mother. The Teltow baptism book of 1875 names the mother of Carl Gustav Alexander Undeutsch as Auguste, born Schenke, and calls the boy legitimate. By December 1879 her husband had a son with another wife, Rosalie. So by then Auguste had died or the marriage had ended. We haven't found which. Her other first name, Pauline, her birth on February 1, 1854, and the wedding on July 5, 1874 are from the family's online tree only.",
    1
   ],
   [
@@ -2857,7 +2857,7 @@
    "https://digitalisate-he.arcinsys.de/hstam/903/9377/00172.jpg"
   ],
   "Q": [
-   "Death register, Bornheim, 1875, no. 50",
+   "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1875, no. 50, page 56 (Archion image 104)",
    "https://digitalisate-he.arcinsys.de/hstam/903/10282/00108.jpg"
   ],
   "L": [
@@ -5019,6 +5019,14 @@
   "ᕉ": [
    "Gollub country parish, marriages 1843 to 1875, image 54, pages 198 and 199, no. 15 of 1851. Evangelisches Zentralarchiv in Berlin, Archion",
    "https://www.archion.de/de/viewer/churchRegister/245648"
+  ],
+  "ᕊ": [
+   "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1875, no. 50, pages 56 and 57",
+   "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow"
+  ],
+  "ᕋ": [
+   "Church book of St. Andreas, Teltow, baptisms 1865 to 1894: 1879, no. 75",
+   "https://www.archion.de/de/alle-archive/berlin-/-brandenburg/landeskirchliches-archiv-der-evangelischen-kirche-berlin-brandenburg-schlesische-oberlausitz/kirchenkreis-teltow/teltow"
   ]
  },
  "REC": {
@@ -8410,7 +8418,7 @@
   ],
   "24": [
    3,
-   "eht"
+   "ehtᕊᕋc"
   ],
   "25": [
    3,
@@ -8446,11 +8454,11 @@
   ],
   "48": [
    3,
-   "ctІ"
+   "ctІᕊᕋ"
   ],
   "49": [
-   1,
-   "t"
+   2,
+   "tᕊᕋ"
   ],
   "88": [
    3,
@@ -14242,14 +14250,14 @@
    "A birth, baptism or marriage record made at the time, naming the parents."
   ],
   "48": [
-   2,
-   "Nothing we have read names a parent. The link comes from the family's online tree, which cites records we haven't opened.",
-   "Any record that names Karl and Friedrich together as child and father."
+   3,
+   "Teltow baptism book, 1875, no. 50: Carl Gustav Alexander Undeutsch, born August 10, 1875, son of Alexander Undeutsch, butcher. The journeyman locksmith in Erfurt in 1900 is entered under the same three first names, and nothing else ties the two: the Erfurt record gives no birth date or birthplace. That the butcher Alexander is Friedrich Ludwig Alexander rests on trade, town, and his son Hermann's records of 1880 and 1906.",
+   "Karl's marriage record, before January 15, 1900, or his death record at Gotha, with his birth date or his parents."
   ],
   "49": [
-   1,
-   "Nothing we have read names a parent, and the family's online tree gives no source for this one.",
-   "A record that names Karl's mother."
+   3,
+   "Teltow baptism book, 1875, no. 50 names the mother of Carl Gustav Alexander Undeutsch as Auguste, born Schenke. That this child is the Erfurt locksmith rests on his three first names. Her other first name, Pauline, and her birth date are from the online tree only.",
+   "Karl's marriage record, before January 15, 1900, or his death record at Gotha, with his birth date or his parents."
   ],
   "56": [
    4,

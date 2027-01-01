@@ -39,6 +39,7 @@ research/runs/2026-12-28-overnight/prussia/1936-*.jpg
 research/runs/2026-12-28-overnight/elizabeth/private-our-family-circle/
 research/runs/2026-12-28-archion/zip/
 research/runs/2026-12-28-archion/view/
+research/runs/2027-01-01-karl-friedrich/archion/zip/
 research/runs/2026-12-28-archion/blind/*.png
 research/runs/2026-12-28-archion/gollub-vandsburg-archion-2026-12-28/
 research/runs/2026-12-28-archion/blind2/*.png
@@ -48,4 +49,6 @@ research/runs/2026-12-28-genealogybank/part*/newspapers/
 research/runs/2026-12-28-genealogybank/full/
 research/runs/2026-12-28-genealogybank/png/
 research/runs/2026-12-28-genealogybank/crops/
+# pages of a 2008 book, kept as proof only
+research/runs/2027-01-01-karl-friedrich/teltow/*seider*.jpg
 ```
